@@ -94,8 +94,14 @@ def make_voice(ep, base, work):
         sh([sys.executable, str(REPO / "tools/elevenlabs-tts/tts.py"), "--out", str(out)])
     elif tts.get("engine") == "edge":
         # 只給測試用：ElevenLabs 沒點數時驗證整條流程
-        sh(["edge-tts", "--voice", tts.get("voice", "zh-TW-HsiaoChenNeural"),
-            "--text", text, "--write-media", str(out)])
+        voices = [tts.get("voice", "zh-TW-HsiaoChenNeural"), "zh-TW-HsiaoChenNeural"]
+        for i, vname in enumerate(voices * 2):
+            try:
+                sh(["edge-tts", "--voice", vname, "--text", text, "--write-media", str(out)]); break
+            except subprocess.CalledProcessError:
+                print("edge-tts 失敗，換一次", vname, flush=True); time.sleep(5)
+        else:
+            raise SystemExit("測試語音全部失敗")
     else:
         raise SystemExit("episode 沒有 audio 也沒有 tts 設定")
     return out
