@@ -139,7 +139,7 @@ def align(lines, voice, dur, no_align):
     spans = []
     for i in range(len(lines)):
         st = max(0.0, times[i] - (0.25 if i else 0))   # 開口前 0.25 秒切入
-        spans.append([st, times[i + 1] - 0.25 if i + 1 < len(lines) else dur])
+        spans.append([float(st), times[i + 1] - 0.25 if i + 1 < len(lines) else dur])
     for i in range(len(spans) - 1):
         spans[i][1] = spans[i + 1][0]
     return spans
@@ -192,6 +192,7 @@ def cover_fit(im, w, h):
 
 def render(ep, base, work, out, no_align):
     work.mkdir(parents=True, exist_ok=True)
+    out.parent.mkdir(parents=True, exist_ok=True)
     voice = make_voice(ep, base, work)
     dur = probe_duration(voice) + 0.6
     spans = align(ep["lines"], voice, dur, no_align)
