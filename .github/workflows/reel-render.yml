@@ -11,7 +11,13 @@ on:
       episode:
         description: "episode.json 路徑"
         required: true
-        default: "tools/reel-render/episodes/camerakong_a02_test.json"
+        default: "tools/reel-render/episodes/camerakong_a02_tech.json"
+      engine:
+        description: "tech＝科技圖卡（AI科技101 質感，三版）／basic＝照片慢推 v1"
+        required: true
+        default: "tech"
+        type: choice
+        options: [tech, basic]
 
 permissions:
   contents: write
@@ -36,7 +42,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install -q pillow faster-whisper edge-tts requests
+      - run: pip install -q pillow faster-whisper edge-tts requests numpy playwright && python -m playwright install --with-deps chromium
 
       - name: 渲染
         env:
@@ -45,12 +51,17 @@ jobs:
         run: |
           name=$(basename "${{ inputs.episode }}" .json)
           echo "NAME=$name" >> $GITHUB_ENV
-          python -u tools/reel-render/render_reel.py "${{ inputs.episode }}" --out "out/${name}.mp4" --workdir /tmp/rr
+          if [ "${{ inputs.engine }}" = "tech" ]; then
+            python -u tools/reel-render/tech/render_tech.py "${{ inputs.episode }}" --outdir out --workdir /tmp/rr
+          else
+            python -u tools/reel-render/render_reel.py "${{ inputs.episode }}" --out "out/${name}.mp4" --workdir /tmp/rr
+          fi
+          ls -la out
 
       - uses: actions/upload-artifact@v4
         with:
           name: reel-${{ env.NAME }}
-          path: out/${{ env.NAME }}.mp4
+          path: out/*.mp4
 
       - name: 傳到 Release 附件
         env:
@@ -59,5 +70,8 @@ jobs:
         run: |
           gh release view reel-renders >/dev/null 2>&1 || \
             gh release create reel-renders --title "Reel 渲染成品（發完即刪）" --notes "reel-render.yml 自動產生" --prerelease
-          gh release upload reel-renders "out/${NAME}.mp4" --clobber
-          echo "成品網址：https://github.com/${GH_REPO}/releases/download/reel-renders/${NAME}.mp4" | tee -a $GITHUB_STEP_SUMMARY
+          i=0; for f in out/*.mp4; do
+            i=$((i+1)); asset="${NAME}_v${i}.mp4"; cp "$f" "/tmp/$asset"
+            gh release upload reel-renders "/tmp/$asset" --clobber
+            echo "$(basename "$f") → https://github.com/${GH_REPO}/releases/download/reel-renders/${asset}" | tee -a $GITHUB_STEP_SUMMARY
+          done

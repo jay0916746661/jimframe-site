@@ -84,7 +84,7 @@ def make_voice(ep, base, work):
     if ep.get("audio"):
         return (base / ep["audio"]).resolve()
     tts = ep.get("tts", {})
-    text = "".join(l["zh"] for l in ep["lines"])
+    text = "".join(l.get("say", l["zh"]) for l in ep["lines"])
     out = work / "voice.mp3"
     if tts.get("engine") == "elevenlabs":
         os.environ["TTS_TEXT"] = text

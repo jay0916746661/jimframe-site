@@ -1,0 +1,161 @@
+{
+ "id": "camerakong_a02_tech",
+ "brand": "相機控",
+ "tag": "Kodak｜1888",
+ "accent": [
+  "#ffd27a",
+  "#ff7a3d"
+ ],
+ "tts": {
+  "engine": "edge",
+  "voice": "zh-TW-YunJheNeural"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major",
+  "music_db": 11.5
+ },
+ "images": {
+  "ad": {
+   "src": "social/media/camerakong/a02_02.jpg",
+   "crop": [
+    60,
+    130,
+    960,
+    560
+   ],
+   "credit": "照片：1888 年德國柯達廣告／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "social/media/camerakong/a02_03.jpg",
+   "crop": [
+    60,
+    130,
+    960,
+    560
+   ],
+   "credit": "照片：George Eastman 專利圖／NARA／Wikimedia Commons（公有領域）"
+  },
+  "p5": {
+   "src": "social/media/camerakong/a02_05.jpg",
+   "crop": [
+    60,
+    131,
+    960,
+    559
+   ],
+   "credit": "照片：1888 柯達相機攝／LOC（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "按下快門就能拍照，這件事只有 138 年。",
+   "en": "Point-and-shoot is only 138 years old.",
+   "v": [
+    "year",
+    "1888",
+    "拍照變簡單的那一年"
+   ],
+   "hl": [
+    "138 年"
+   ],
+   "say": "按下快門就能拍照，這件事只有一百三十八年。"
+  },
+  {
+   "zh": "那一年，柯達賣出一台 25 美元的相機。",
+   "en": "That year, Kodak sold a $25 camera.",
+   "v": [
+    "photo",
+    "ad",
+    "Kodak・1888",
+    "wide"
+   ],
+   "hl": [
+    "25 美元"
+   ],
+   "say": "那一年，柯達賣出一台二十五美元的相機。"
+  },
+  {
+   "zh": "裡面已經裝好 100 張底片。",
+   "en": "Loaded with 100 exposures.",
+   "v": [
+    "num",
+    100,
+    "",
+    "張",
+    "出廠就裝好的底片"
+   ],
+   "hl": [
+    "100 張"
+   ],
+   "say": "裡面已經裝好一百張底片。"
+  },
+  {
+   "zh": "在那之前，拍一張照片要扛相機、裝玻璃底片、自己沖洗。",
+   "en": "Before: heavy gear, glass plates, your own darkroom.",
+   "v": [
+    "photo",
+    "p3",
+    "Eastman 專利圖",
+    "sq"
+   ],
+   "hl": [
+    "玻璃底片"
+   ]
+  },
+  {
+   "zh": "柯達把這些麻煩，全部拿走。",
+   "en": "Kodak took all of that away.",
+   "v": [
+    "cmp",
+    "自己沖洗",
+    "交給工廠",
+    "拍照的分工"
+   ],
+   "hl": [
+    "全部拿走"
+   ]
+  },
+  {
+   "zh": "拍完把整台相機寄回工廠，照片洗好、底片裝好，再寄回你家。",
+   "en": "Mail the camera back; prints and a fresh roll come home.",
+   "v": [
+    "photo",
+    "p5",
+    "1888 柯達相機",
+    "wide"
+   ],
+   "hl": [
+    "寄回工廠"
+   ]
+  },
+  {
+   "zh": "廣告詞只有一句：你按按鈕，剩下的交給我們。",
+   "en": "\"You press the button, we do the rest.\"",
+   "v": [
+    "word",
+    "你按按鈕",
+    "You press the button"
+   ],
+   "hl": [
+    "你按按鈕"
+   ]
+  },
+  {
+   "zh": "你手機裡的每一張照片，都從這句話開始。你會想用底片拍一次嗎？",
+   "en": "Every photo on your phone started here. Would you shoot film once?",
+   "v": [
+    "chips",
+    [
+     "會",
+     "不會"
+    ],
+    "用底片拍一次？"
+   ],
+   "hl": [
+    "每一張照片"
+   ]
+  }
+ ]
+}
