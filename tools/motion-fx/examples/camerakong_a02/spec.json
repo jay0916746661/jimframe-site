@@ -1,0 +1,65 @@
+{
+ "y": 420,
+ "beats": [
+  {
+   "type": "counter",
+   "start": 0,
+   "end": 5.8,
+   "prefix": "$",
+   "value": 25,
+   "label": "一台相機的價格",
+   "kicker": "1 8 8 8",
+   "img": "src_round.jpg"
+  },
+  {
+   "type": "grid",
+   "start": 5.8,
+   "end": 9.6,
+   "n": 100,
+   "unit": "張底片",
+   "sub": "出廠前就已經裝好",
+   "img": "src_ad.jpg"
+  },
+  {
+   "type": "stack",
+   "start": 9.6,
+   "end": 15.0,
+   "tags": [
+    {
+     "html": "扛 <b>相機</b>",
+     "at": 9.7,
+     "until": 11.8
+    },
+    {
+     "html": "裝 <b>玻璃底片</b>",
+     "at": 11.85,
+     "until": 13.2
+    },
+    {
+     "html": "自己 <b>沖洗</b>",
+     "at": 13.25,
+     "until": 15.0
+    }
+   ],
+   "sub": "1888 年以前 · 拍一張照片"
+  },
+  {
+   "type": "photo",
+   "start": 15.0,
+   "end": 18.0,
+   "img": "src_factory.jpg",
+   "title": "全部拿走"
+  },
+  {
+   "type": "quote",
+   "start": 40.6,
+   "end": 45.1,
+   "lines": [
+    "你按按鈕，",
+    "剩下的交給我們"
+   ],
+   "sub": "柯達 1888 年廣告詞",
+   "img": "src_ad.jpg"
+  }
+ ]
+}
