@@ -70,6 +70,24 @@ def check():
     sys.exit(0 if ok else 1)
 
 
+def due_rows(rows):
+    now = datetime.now(TPE)
+    out = []
+    for r in rows:
+        if r["狀態"] != "待發":
+            continue
+        when = datetime.strptime(r["時間"], "%Y-%m-%d %H:%M").replace(tzinfo=TPE)
+        if when <= now:
+            out.append(r)
+    return out[:MAX_PER_RUN]
+
+
+def list_due():
+    rows = list(csv.DictReader(QUEUE.open(encoding="utf-8")))
+    for r in due_rows(rows):
+        print(r["檔案"])
+
+
 def run():
     rows = list(csv.DictReader(QUEUE.open(encoding="utf-8")))
     fields = list(rows[0].keys()) if rows else []
@@ -131,4 +149,9 @@ def run():
 
 
 if __name__ == "__main__":
-    check() if "--check" in sys.argv else run()
+    if "--check" in sys.argv:
+        check()
+    elif "--list-due" in sys.argv:
+        list_due()
+    else:
+        run()

@@ -24,11 +24,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          lfs: true
+          filter: blob:none
+          sparse-checkout: tools/yt-poster
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install google-api-python-client google-auth
+      - name: 只抓這次要上傳的影片
+        if: ${{ inputs.check != true }}
+        run: |
+          python tools/yt-poster/poster.py --list-due > /tmp/due.txt
+          echo "這次要上傳：$(wc -l < /tmp/due.txt) 支"
+          if [ -s /tmp/due.txt ]; then git sparse-checkout add $(cat /tmp/due.txt); fi
       - name: run
         env:
           YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
