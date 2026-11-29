@@ -857,6 +857,9 @@ def build(graph, limit, user_token, secrets):
         if account["error"]:
             result["account_errors"].append((account["username"], account["error"]))
         accounts.append(account)
+        result.setdefault("audience_src", []).append(
+            (account["username"], source["ig_id"], token, account.get("followers_count"))
+        )
         print(
             f"{account['username']}：追蹤 {fmt(account.get('followers_count'))}，列入 {len(account['rows'])} 則",
             flush=True,
@@ -868,6 +871,87 @@ def build(graph, limit, user_token, secrets):
     result["missing"] = missing_interest(names)
     result["extra"] = extra_usernames(names)
     return result
+
+
+AUDIENCE_MIN = 100
+AUDIENCE_BREAKDOWNS = ("age", "gender", "city", "country")
+AUDIENCE_COLUMNS = ["date", "username", "followers_count", "breakdown", "key", "value", "note"]
+GENDER_LABEL = {"F": "女", "M": "男", "U": "未知"}
+
+
+def fetch_audience(graph, result, out_dir, now, secrets):
+    """粉絲輪廓（follower_demographics）：只抓追蹤 >= 100 的帳號；失敗只記在檔案裡，不影響主流程。"""
+    rows, notes = [], []
+    date = f"{now:%Y-%m-%d}"
+    for username, ig_id, token, followers in result.get("audience_src") or []:
+        try:
+            fc = int(followers or 0)
+        except (TypeError, ValueError):
+            fc = 0
+        if fc < AUDIENCE_MIN:
+            notes.append((username, fc, f"追蹤未滿 {AUDIENCE_MIN}，Meta 不提供輪廓"))
+            continue
+        for bd in AUDIENCE_BREAKDOWNS:
+            try:
+                body = graph.get(f"{ig_id}/insights", token, metric="follower_demographics",
+                                 period="lifetime", metric_type="total_value", breakdown=bd)
+                data = (body.get("data") or [{}])[0]
+                res = (((data.get("total_value") or {}).get("breakdowns") or [{}])[0].get("results") or [])
+                if not res:
+                    rows.append({"date": date, "username": username, "followers_count": fc,
+                                 "breakdown": bd, "key": "", "value": "", "note": "沒有資料"})
+                for item in res:
+                    key = "/".join(str(v) for v in item.get("dimension_values") or [])
+                    rows.append({"date": date, "username": username, "followers_count": fc,
+                                 "breakdown": bd, "key": key, "value": item.get("value"), "note": ""})
+            except Exception as exc:  # noqa: BLE001
+                msg = shorten(scrub(exc, secrets))
+                rows.append({"date": date, "username": username, "followers_count": fc,
+                             "breakdown": bd, "key": "", "value": "", "note": msg})
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=AUDIENCE_COLUMNS, lineterminator="\n")
+    w.writeheader()
+    w.writerows(rows)
+    csv_path = out_dir / f"ig_audience_{now:%Y%m%d}.csv"
+    csv_path.write_bytes(redact(buf.getvalue(), secrets).encode("utf-8-sig"))
+    md = render_audience(rows, notes, now, csv_path.name)
+    (out_dir / "ig_audience_summary.md").write_text(redact(md, secrets), encoding="utf-8")
+    print(f"已寫入 {csv_path}", flush=True)
+    return csv_path
+
+
+def render_audience(rows, notes, now, csv_name):
+    by_acct = {}
+    for r in rows:
+        by_acct.setdefault(r["username"], {"fc": r["followers_count"], "bd": {}, "err": set()})
+        a = by_acct[r["username"]]
+        if r["note"] and r["note"] != "沒有資料":
+            a["err"].add(r["note"])
+        if r["key"]:
+            a["bd"].setdefault(r["breakdown"], []).append((r["key"], int(r["value"] or 0)))
+    lines = [f"### IG 粉絲輪廓（{now:%Y-%m-%d}）", "",
+             f"只抓追蹤 ≥ {AUDIENCE_MIN} 的帳號。資料檔：`{csv_name}`。", ""]
+    if by_acct:
+        lines += ["| 帳號 | 追蹤 | 性別 | 年齡前 2 | 城市前 3 | 國家前 3 |", "|---|---|---|---|---|---|"]
+        for name, a in sorted(by_acct.items(), key=lambda kv: -int(kv[1]["fc"] or 0)):
+            def top(bd, n, label=None):
+                items = sorted(a["bd"].get(bd, []), key=lambda x: -x[1])
+                tot = sum(v for _, v in items) or 1
+                out = []
+                for k, v in items[:n]:
+                    k = label.get(k, k) if label else k
+                    out.append(f"{k.split(',')[0]} {v * 100 // tot}%")
+                return "、".join(out) or "—"
+            if a["err"] and not a["bd"]:
+                lines.append(f"| {name} | {a['fc']} | 讀取失敗：{'；'.join(sorted(a['err']))[:120]} | | | |")
+                continue
+            lines.append(f"| {name} | {a['fc']} | {top('gender', 3, GENDER_LABEL)} | {top('age', 2)} | "
+                         f"{top('city', 3)} | {top('country', 3)} |")
+    else:
+        lines.append("目前沒有追蹤 ≥ 100 的帳號可抓。")
+    if notes:
+        lines += ["", "未滿 100 追蹤（跳過）：" + "、".join(f"{n}（{fc}）" for n, fc, _ in notes)]
+    return "\n".join(lines) + "\n"
 
 
 def run(graph, out_dir, now, limit, user_token):
@@ -884,6 +968,11 @@ def run(graph, out_dir, now, limit, user_token):
     print(status_line(result), flush=True)
     print(f"已寫入 {csv_path}", flush=True)
     print(f"已寫入 {summary_path}", flush=True)
+    if os.environ.get("IG_AUDIENCE", "1") != "0":
+        try:
+            fetch_audience(graph, result, out_dir, now, secrets)
+        except Exception as exc:  # noqa: BLE001
+            print(f"粉絲輪廓抓取失敗（不影響主數據）：{shorten(scrub(exc, secrets))}", flush=True)
     return 1 if result.get("fatal") else 0
 
 

@@ -1,0 +1,92 @@
+name: Threads／YouTube 數據抓取（只讀）
+
+# 2026-11-29 新增：跟「IG 數據抓取（只讀）」同一時間（每週日台北 21:13）跑，
+# 給週一 09:03 的週報用。IG 粉絲輪廓在 ig-insights 那邊一起抓（ig_insights.py）。
+# 只打 GET，只提交 social/insights/。某個帳號權限不足只會記在摘要裡，不會讓整個流程失敗。
+# 不要加 push／pull_request 觸發。
+
+on:
+  schedule:
+    - cron: "13 13 * * 0"   # UTC 週日 13:13 = 台北週日 21:13
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: platform-insights
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            tools/threads-poster
+            tools/yt-poster
+            social/insights
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests google-api-python-client google-auth
+
+      - name: Threads 數據
+        continue-on-error: true
+        env:
+          THREADS_TOKENS: ${{ secrets.THREADS_TOKENS }}
+          THREADS_TOKENS_EXTRA: ${{ secrets.THREADS_TOKENS_EXTRA }}
+          THREADS_TOKENS_DRINK: ${{ secrets.THREADS_TOKENS_DRINK }}
+          THREADS_TOKENS_PERFUME: ${{ secrets.THREADS_TOKENS_PERFUME }}
+        run: python -u tools/threads-poster/threads_insights.py
+
+      - name: YouTube 數據
+        continue-on-error: true
+        env:
+          YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
+          YT_TOKEN_CAMERAKONG: ${{ secrets.YT_TOKEN_CAMERAKONG }}
+          YT_TOKEN_PHILOSOPHY: ${{ secrets.YT_TOKEN_PHILOSOPHY }}
+          YT_TOKEN_MOUNTAINSEA: ${{ secrets.YT_TOKEN_MOUNTAINSEA }}
+          YT_TOKEN_DESSERT: ${{ secrets.YT_TOKEN_DESSERT }}
+          YT_TOKEN_FLOWER: ${{ secrets.YT_TOKEN_FLOWER }}
+          YT_TOKEN_BRAND: ${{ secrets.YT_TOKEN_BRAND }}
+          YT_TOKEN_PERFUME: ${{ secrets.YT_TOKEN_PERFUME }}
+          YT_TOKEN_WEEKEND: ${{ secrets.YT_TOKEN_WEEKEND }}
+          YT_TOKEN_UNTOLD: ${{ secrets.YT_TOKEN_UNTOLD }}
+          YT_TOKEN_PHOTO: ${{ secrets.YT_TOKEN_PHOTO }}
+          YT_TOKEN_ART: ${{ secrets.YT_TOKEN_ART }}
+          YT_TOKEN_COFFEE: ${{ secrets.YT_TOKEN_COFFEE }}
+          YT_TOKEN_JAZZ: ${{ secrets.YT_TOKEN_JAZZ }}
+          YT_TOKEN_GUITAR: ${{ secrets.YT_TOKEN_GUITAR }}
+          YT_TOKEN_SD: ${{ secrets.YT_TOKEN_SD }}
+          YT_TOKEN_ALCOHOL: ${{ secrets.YT_TOKEN_ALCOHOL }}
+          YT_TOKEN_AFTERREADING: ${{ secrets.YT_TOKEN_AFTERREADING }}
+        run: python -u tools/yt-poster/yt_stats.py
+
+      - name: 摘要放進這次執行的摘要頁
+        if: always()
+        run: |
+          for f in social/insights/threads_summary.md social/insights/yt_summary.md; do
+            [ -f "$f" ] && { cat "$f"; echo; } >> "$GITHUB_STEP_SUMMARY" || true
+          done
+
+      - name: 只把 social/insights 存回 repo
+        if: always()
+        run: |
+          set -euo pipefail
+          git config user.name "platform-insights"
+          git config user.email "platform-insights@users.noreply.github.com"
+          git add -- social/insights
+          bad=$(git diff --cached --name-only | grep -v '^social/insights/' || true)
+          if [ -n "${bad}" ]; then
+            echo "拒絕提交 social/insights 以外的檔案"; printf '%s\n' "${bad}"; exit 1
+          fi
+          if git diff --cached --quiet; then echo "沒有新的數據檔"; exit 0; fi
+          git commit -m "Threads／YouTube 數據 $(TZ=Asia/Taipei date +%F)"
+          git pull --rebase origin "${GITHUB_REF_NAME:?}"
+          git push origin "HEAD:${GITHUB_REF_NAME:?}"

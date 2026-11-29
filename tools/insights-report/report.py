@@ -18,6 +18,7 @@ import re
 import statistics as st
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 TPE = timezone(timedelta(hours=8))
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -365,6 +366,19 @@ def fmt(v):
 
 # ---------- 週報 Markdown ----------
 
+def platform_sections():
+    """2026-11-29 加：IG 粉絲輪廓、Threads、YouTube 三份週日摘要（檔案不在就跳過）。"""
+    base = Path(__file__).resolve().parents[2] / "social" / "insights"
+    out = []
+    for name in ("ig_audience_summary.md", "threads_summary.md", "yt_summary.md"):
+        f = base / name
+        if f.exists():
+            out += ["", f.read_text(encoding="utf-8").rstrip()]
+    if out:
+        out = ["", "## 其他平台與粉絲輪廓（週日自動抓）"] + out
+    return out
+
+
 def weekly_md(data, chans, now):
     reels = [x for x in data["reels"] if not x["removed"]]
     lines = [f"# IG 週報（{now:%Y-%m-%d}）", ""]
@@ -420,6 +434,7 @@ def weekly_md(data, chans, now):
     for g in group([x for x in reels if x["mature"]], "hook_type"):
         lines.append(f"| {g['group']}{'（樣本太少）' if g['few'] else ''} | {g['n']} | {g['rel_med']}× | {g['watch_med']}s |")
 
+    lines += platform_sections()
     lines += ["", "---", "這份是 `tools/insights-report/report.py` 自動產生的，規則寫死在程式裡，不需要 Claude。",
               "建議只是規則判斷，看到「樣本太少」就先別動那個頻道。"]
     return "\n".join(lines) + "\n"
