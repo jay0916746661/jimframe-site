@@ -112,7 +112,10 @@ def align(lines, voice, dur, no_align):
     else:
         from faster_whisper import WhisperModel
         model = WhisperModel(os.environ.get("WHISPER_MODEL", "base"), device="cpu", compute_type="int8")
-        segs, _ = model.transcribe(str(voice), language="zh", word_timestamps=True, vad_filter=False)
+        import numpy as np  # 自己用 ffmpeg 解碼，避開 PyAV 版本不合
+        pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(voice), "-ar", "16000", "-ac", "1",
+                              "-f", "f32le", "-"], capture_output=True, check=True).stdout
+        segs, _ = model.transcribe(np.frombuffer(pcm, dtype=np.float32), language="zh", word_timestamps=True, vad_filter=False)
         pts = []  # (累積字數, 時間)
         n = 0
         for s in segs:
