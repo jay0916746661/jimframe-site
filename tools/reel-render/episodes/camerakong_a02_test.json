@@ -1,0 +1,100 @@
+{
+ "id": "camerakong_a02_actions_test",
+ "brand": "相機控",
+ "title": "一台相機的身世",
+ "accent": "#E8A33C",
+ "bg": "#1d1d1f",
+ "tts": {
+  "engine": "edge",
+  "voice": "zh-TW-HsiaoChenNeural"
+ },
+ "images": {
+  "ad": {
+   "src": "social/media/camerakong/a02_02.jpg",
+   "crop": [
+    60,
+    130,
+    960,
+    560
+   ],
+   "credit": "照片：1888 年德國柯達廣告／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "social/media/camerakong/a02_03.jpg",
+   "crop": [
+    60,
+    130,
+    960,
+    560
+   ],
+   "credit": "照片：George Eastman 專利圖／NARA／Wikimedia Commons（公有領域）"
+  },
+  "p4": {
+   "src": "social/media/camerakong/a02_04.jpg",
+   "crop": [
+    60,
+    130,
+    960,
+    560
+   ],
+   "credit": "照片：George Eastman 專利 388,850／Wikimedia Commons（公有領域）"
+  },
+  "p5": {
+   "src": "social/media/camerakong/a02_05.jpg",
+   "crop": [
+    60,
+    131,
+    960,
+    559
+   ],
+   "credit": "照片：1888 柯達相機攝／LOC（公有領域）"
+  },
+  "p6": {
+   "src": "social/media/camerakong/a02_06.jpg",
+   "crop": [
+    60,
+    130,
+    960,
+    560
+   ],
+   "credit": "照片：Detroit Publishing／LOC（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "一八八八年，一台相機賣二十五美元。",
+   "en": "In 1888, a camera sold for 25 dollars.",
+   "img": "ad"
+  },
+  {
+   "zh": "裡面已經裝好一百張底片。",
+   "en": "It came loaded with 100 exposures.",
+   "img": "ad"
+  },
+  {
+   "zh": "在那之前，拍一張照片要扛相機、裝玻璃底片、自己沖洗。",
+   "en": "Before that, one photo meant hauling gear, glass plates and your own darkroom.",
+   "img": "p3"
+  },
+  {
+   "zh": "柯達說：這些麻煩，全部交給我們。",
+   "en": "Kodak said: leave all of that to us.",
+   "img": "p4"
+  },
+  {
+   "zh": "拍完把整台相機寄回工廠，照片洗好、底片裝好再寄回來。",
+   "en": "Mail the whole camera back; prints and a fresh roll come home.",
+   "img": "p5"
+  },
+  {
+   "zh": "廣告詞只有一句：你按按鈕，剩下的交給我們。",
+   "en": "\"You press the button, we do the rest.\"",
+   "img": "p6"
+  },
+  {
+   "zh": "從這天起，拍照變成每個人都能做的事。",
+   "en": "From then on, anyone could take a picture.",
+   "img": "p6"
+  }
+ ]
+}

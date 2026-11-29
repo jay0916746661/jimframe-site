@@ -1,0 +1,63 @@
+name: Reel 渲染（手動，試作）
+
+# 沒有 Claude 也能出片：讀 tools/reel-render/episodes/<集>.json，
+# 在 runner 上配音（ElevenLabs／測試用 edge）→ faster-whisper 對時 → 出 1080×1920 Reel → 自動驗收，
+# 成品傳到 Release「reel-renders」當附件（不進 repo，IG 可直接用網址抓），同時留 artifact。
+# 不發文、不改佇列。
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "episode.json 路徑"
+        required: true
+        default: "tools/reel-render/episodes/camerakong_a02_test.json"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/reel-render
+            tools/elevenlabs-tts
+            social/media/camerakong
+          persist-credentials: false
+
+      - name: 安裝 ffmpeg 與中文字型
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -q pillow faster-whisper edge-tts requests
+
+      - name: 渲染
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+        run: |
+          name=$(basename "${{ inputs.episode }}" .json)
+          echo "NAME=$name" >> $GITHUB_ENV
+          python -u tools/reel-render/render_reel.py "${{ inputs.episode }}" --out "out/${name}.mp4" --workdir /tmp/rr
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reel-${{ env.NAME }}
+          path: out/${{ env.NAME }}.mp4
+
+      - name: 傳到 Release 附件
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release view reel-renders >/dev/null 2>&1 || \
+            gh release create reel-renders --title "Reel 渲染成品（發完即刪）" --notes "reel-render.yml 自動產生" --prerelease
+          gh release upload reel-renders "out/${NAME}.mp4" --clobber
+          echo "成品網址：https://github.com/${GH_REPO}/releases/download/reel-renders/${NAME}.mp4" | tee -a $GITHUB_STEP_SUMMARY
