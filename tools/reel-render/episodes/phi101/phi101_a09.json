@@ -1,0 +1,156 @@
+{
+ "id": "phi101_a09",
+ "brand": "哲學101",
+ "tag": "波愛修斯｜命運之輪",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "尾牙抽不到獎很正常。一個在死牢裡寫書的人說，運氣本來就不是你的。",
+   "say": "尾牙抽不到獎很正常。一個在死牢裡寫書的人說，運氣本來就不是你的。",
+   "en": "Not winning the year-end raffle is normal. A man writing in a death cell said luck was never yours.",
+   "hl": [
+    "運氣本來就不是你的"
+   ],
+   "v": [
+    "word",
+    "運氣不是你的",
+    "Luck was never yours"
+   ]
+  },
+  {
+   "zh": "波愛修斯曾是羅馬的執政官，兩個兒子也當上執政官，人生站在最高點。",
+   "say": "波愛修斯曾是羅馬的執政官，兩個兒子也當上執政官，人生站在最高點。",
+   "en": "Boethius had been consul of Rome. His two sons became consuls too. He stood at the top.",
+   "hl": [
+    "最高點"
+   ],
+   "v": [
+    "cmp",
+    "他是執政官",
+    "兩個兒子也是",
+    "人生的最高點"
+   ]
+  },
+  {
+   "zh": "幾年後，他被控叛國，關進監牢，等著處死。",
+   "say": "幾年後，他被控叛國，關進監牢，等著處死。",
+   "en": "A few years later he was charged with treason, imprisoned, and awaited execution.",
+   "hl": [
+    "等著處死"
+   ],
+   "v": [
+    "word",
+    "等著處死",
+    "Awaiting execution"
+   ]
+  },
+  {
+   "zh": "他在牢裡寫了一本書，《哲學的慰藉》。",
+   "say": "他在牢裡寫了一本書，《哲學的慰藉》。",
+   "en": "In prison he wrote a book: The Consolation of Philosophy.",
+   "hl": [
+    "哲學的慰藉"
+   ],
+   "v": [
+    "q",
+    "？",
+    "他在牢裡寫了一本書"
+   ]
+  },
+  {
+   "zh": "書裡，哲學化身成一位女士來看他，告訴他：命運女神手上有一個輪子，她的工作就是轉動它。",
+   "say": "書裡，哲學化身成一位女士來看他，告訴他：命運女神手上有一個輪子，她的工作就是轉動它。",
+   "en": "In it, Philosophy visits him as a lady and tells him: Fortune holds a wheel, and her job is to turn it.",
+   "hl": [
+    "一個輪子"
+   ],
+   "v": [
+    "word",
+    "命運之輪",
+    "The Wheel of Fortune"
+   ]
+  },
+  {
+   "zh": "你在上面的時候，不能要求它停下來；它把你轉下去，也不是背叛你，因為轉動，本來就是它的本性。",
+   "say": "你在上面的時候，不能要求它停下來；它把你轉下去，也不是背叛你，因為轉動，本來就是它的本性。",
+   "en": "When you're on top you can't ask it to stop. When it turns you down, that is no betrayal. Turning is its nature.",
+   "hl": [
+    "本來就是它的本性"
+   ],
+   "v": [
+    "cmp",
+    "在上面",
+    "被轉下去",
+    "轉動是它的本性"
+   ]
+  },
+  {
+   "zh": "這本書後來成了中世紀最多人讀的書之一。",
+   "say": "這本書後來成了中世紀最多人讀的書之一。",
+   "en": "The book became one of the most widely read of the Middle Ages.",
+   "hl": [
+    "最多人讀"
+   ],
+   "v": [
+    "q",
+    "！",
+    "中世紀最多人讀的書之一"
+   ]
+  },
+  {
+   "zh": "所以今年沒抽到大獎，不是你運氣差。是輪子在轉，你剛好在下面。",
+   "say": "所以今年沒抽到大獎，不是你運氣差。是輪子在轉，你剛好在下面。",
+   "en": "So if you won nothing this year, you're not unlucky. The wheel is turning and you happen to be at the bottom.",
+   "hl": [
+    "輪子在轉"
+   ],
+   "v": [
+    "cmp",
+    "不是運氣差",
+    "是輪子在轉",
+    "你剛好在下面"
+   ]
+  },
+  {
+   "zh": "而你真正擁有的，本來就不在輪子上。",
+   "say": "而你真正擁有的，本來就不在輪子上。",
+   "en": "And what you truly own was never on the wheel.",
+   "hl": [
+    "不在輪子上"
+   ],
+   "v": [
+    "word",
+    "不在輪子上",
+    "Never on the wheel"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow for one a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "chips",
+    [
+     "每天一個煩惱",
+     "一位哲學家"
+    ],
+    "追蹤 哲學101"
+   ]
+  }
+ ]
+}

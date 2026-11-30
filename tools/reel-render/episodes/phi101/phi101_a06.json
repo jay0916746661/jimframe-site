@@ -1,0 +1,151 @@
+{
+ "id": "phi101_a06",
+ "brand": "哲學101",
+ "tag": "蘇格拉底 vs 亞里斯多德｜拖延",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {
+  "ari": {
+   "src": "img/ari.jpg",
+   "credit": "圖：哲學101 示意插畫"
+  },
+  "soc": {
+   "src": "img/soc.jpg",
+   "credit": "圖：哲學101 示意插畫"
+  }
+ },
+ "lines": [
+  {
+   "zh": "你考前一直拖，不是因為懶。2000 年前，蘇格拉底和亞里斯多德為這件事吵過。",
+   "say": "你考前一直拖，不是因為懶。兩千年前，蘇格拉底和亞里斯多德為這件事吵過。",
+   "en": "You keep putting off studying, and it's not laziness. 2,000 years ago, Socrates and Aristotle argued about exactly this.",
+   "hl": [
+    "不是因為懶"
+   ],
+   "v": [
+    "word",
+    "你不是懶",
+    "You're not lazy"
+   ]
+  },
+  {
+   "zh": "蘇格拉底說：沒有人會明知故犯。",
+   "say": "蘇格拉底說：沒有人會明知故犯。",
+   "en": "Socrates said: no one does wrong knowingly.",
+   "hl": [
+    "明知故犯"
+   ],
+   "v": [
+    "photo",
+    "soc",
+    "蘇格拉底：沒有人明知故犯",
+    "wide"
+   ]
+  },
+  {
+   "zh": "如果你真的知道念書比較好，你就會去念。你在滑手機，代表你心裡其實還不相信。",
+   "say": "如果你真的知道念書比較好，你就會去念。你在滑手機，代表你心裡其實還不相信。",
+   "en": "If you truly knew studying was better, you'd study. If you're scrolling, part of you doesn't believe it yet.",
+   "hl": [
+    "還不相信"
+   ],
+   "v": [
+    "cmp",
+    "真的知道",
+    "就會去做",
+    "蘇格拉底"
+   ]
+  },
+  {
+   "zh": "亞里斯多德不同意。他說人明明知道，還是會做錯，",
+   "say": "亞里斯多德不同意。他說人明明知道，還是會做錯，",
+   "en": "Aristotle disagreed. People know perfectly well, he said, and still do the wrong thing.",
+   "hl": [
+    "不同意"
+   ],
+   "v": [
+    "photo",
+    "ari",
+    "亞里斯多德：明明知道，還是會做錯",
+    "wide"
+   ]
+  },
+  {
+   "zh": "這種狀態有名字，叫意志軟弱。",
+   "say": "這種狀態有名字，叫意志軟弱。",
+   "en": "That state has a name: weakness of will.",
+   "hl": [
+    "意志軟弱"
+   ],
+   "v": [
+    "word",
+    "意志軟弱",
+    "akrasia"
+   ]
+  },
+  {
+   "zh": "那時候的知道，就像喝醉的人背誦詩句：每個字都說得出來，卻沒有進到心裡。",
+   "say": "那時候的知道，就像喝醉的人背誦詩句：每個字都說得出來，卻沒有進到心裡。",
+   "en": "Knowing, in that state, is like a drunk reciting poetry: every word comes out, none goes in.",
+   "hl": [
+    "喝醉的人背誦詩句"
+   ],
+   "v": [
+    "cmp",
+    "說得出來",
+    "沒進到心裡",
+    "像醉漢背詩"
+   ]
+  },
+  {
+   "zh": "他的建議很實際：別等到誘惑出現才跟它打。先把會讓你分心的東西拿走。",
+   "say": "他的建議很實際：別等到誘惑出現才跟它打。先把會讓你分心的東西拿走。",
+   "en": "His advice is practical: don't wait to fight temptation when it shows up. Remove the distraction first.",
+   "hl": [
+    "先把會讓你分心的東西拿走"
+   ],
+   "v": [
+    "word",
+    "先把它拿走",
+    "Remove it first"
+   ]
+  },
+  {
+   "zh": "所以今晚，不用再罵自己懶。把手機放到另一個房間，你就已經贏了亞里斯多德說的那一半。",
+   "say": "所以今晚，不用再罵自己懶。把手機放到另一個房間，你就已經贏了亞里斯多德說的那一半。",
+   "en": "So tonight, stop calling yourself lazy. Put the phone in another room and you've won Aristotle's half.",
+   "hl": [
+    "另一個房間"
+   ],
+   "v": [
+    "cmp",
+    "手機",
+    "另一個房間",
+    "你就贏了一半"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，期末考週，我們一起撐。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，期末考週，我們一起撐。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow, and we'll get through finals week together.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "每天一個煩惱 × 一位哲學家"
+   ]
+  }
+ ]
+}

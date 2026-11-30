@@ -1,0 +1,154 @@
+{
+ "id": "phi101_a11",
+ "brand": "哲學101",
+ "tag": "卡繆｜薛西弗斯",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "每天做一樣的工作，卡繆說，你應該是快樂的。",
+   "say": "每天做一樣的工作，卡繆說，你應該是快樂的。",
+   "en": "You do the same work every day. Camus says you should be happy.",
+   "hl": [
+    "你應該是快樂的"
+   ],
+   "v": [
+    "word",
+    "你應該是快樂的",
+    "You should be happy"
+   ]
+  },
+  {
+   "zh": "希臘神話裡，薛西弗斯被眾神懲罰，要把一塊巨石推上山頂。",
+   "say": "希臘神話裡，薛西弗斯被眾神懲罰，要把一塊巨石推上山頂。",
+   "en": "In Greek myth, the gods condemned Sisyphus to push a boulder up a mountain.",
+   "hl": [
+    "薛西弗斯"
+   ],
+   "v": [
+    "cmp",
+    "一個人",
+    "一塊巨石",
+    "推上山頂"
+   ]
+  },
+  {
+   "zh": "每次快到了，石頭就滾下去，他得走下山，從頭再推。永遠。",
+   "say": "每次快到了，石頭就滾下去，他得走下山，從頭再推。永遠。",
+   "en": "Each time he neared the top, the rock rolled down, and he had to walk down and start again. Forever.",
+   "hl": [
+    "永遠"
+   ],
+   "v": [
+    "word",
+    "永遠",
+    "Forever"
+   ]
+  },
+  {
+   "zh": "眾神覺得，沒有比無用又無望的勞動更可怕的懲罰。",
+   "say": "眾神覺得，沒有比無用又無望的勞動更可怕的懲罰。",
+   "en": "The gods thought no punishment was worse than futile, hopeless labor.",
+   "hl": [
+    "無用又無望"
+   ],
+   "v": [
+    "cmp",
+    "無用",
+    "無望",
+    "眾神眼中最可怕的懲罰"
+   ]
+  },
+  {
+   "zh": "1942 年，29 歲的卡繆寫《薛西弗斯的神話》，",
+   "say": "一九四二年，二十九歲的卡繆寫《薛西弗斯的神話》，",
+   "en": "In 1942, a 29-year-old Camus wrote The Myth of Sisyphus.",
+   "hl": [
+    "薛西弗斯的神話"
+   ],
+   "v": [
+    "year",
+    "1942",
+    "卡繆 29 歲｜《薛西弗斯的神話》"
+   ]
+  },
+  {
+   "zh": "他把目光放在一個別人沒注意的時刻：石頭滾下去之後，薛西弗斯走下山的那段路。",
+   "say": "他把目光放在一個別人沒注意的時刻：石頭滾下去之後，薛西弗斯走下山的那段路。",
+   "en": "He looked at a moment nobody else noticed: after the rock rolls down, the walk back down the mountain.",
+   "hl": [
+    "走下山的那段路"
+   ],
+   "v": [
+    "word",
+    "走下山的那段路",
+    "The walk back down"
+   ]
+  },
+  {
+   "zh": "那段路上，他是清醒的。他知道自己的處境，而且沒有被它打倒。",
+   "say": "那段路上，他是清醒的。他知道自己的處境，而且沒有被它打倒。",
+   "en": "On that walk he is awake. He knows his condition, and it has not defeated him.",
+   "hl": [
+    "清醒的"
+   ],
+   "v": [
+    "cmp",
+    "知道處境",
+    "沒有被打倒",
+    "那段路上，他是清醒的"
+   ]
+  },
+  {
+   "zh": "卡繆最後寫：攀向山頂的奮鬥，本身就足以充實人心。我們必須想像薛西弗斯是快樂的。",
+   "say": "卡繆最後寫：攀向山頂的奮鬥，本身就足以充實人心。我們必須想像薛西弗斯是快樂的。",
+   "en": "Camus ends: the struggle toward the heights is enough to fill a man's heart. One must imagine Sisyphus happy.",
+   "hl": [
+    "薛西弗斯是快樂的"
+   ],
+   "v": [
+    "word",
+    "想像他是快樂的",
+    "Il faut imaginer Sisyphe heureux"
+   ]
+  },
+  {
+   "zh": "明天早上的通勤路，就是你走下山的那段路。",
+   "say": "明天早上的通勤路，就是你走下山的那段路。",
+   "en": "Tomorrow morning's commute is your walk back down the mountain.",
+   "hl": [
+    "通勤路"
+   ],
+   "v": [
+    "cmp",
+    "通勤路",
+    "下山的那段路",
+    "明天早上"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow for one a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "每天一個煩惱 × 一位哲學家"
+   ]
+  }
+ ]
+}

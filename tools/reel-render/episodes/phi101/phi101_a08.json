@@ -1,0 +1,177 @@
+{
+ "id": "phi101_a08",
+ "brand": "哲學101",
+ "tag": "亞里斯多德｜新年新希望",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {
+  "ari": {
+   "src": "img/ari.jpg",
+   "credit": "圖：哲學101 示意插畫"
+  }
+ },
+ "lines": [
+  {
+   "zh": "你的跨年願望每年都失敗，是因為你許錯了句型。",
+   "say": "你的跨年願望每年都失敗，是因為你許錯了句型。",
+   "en": "Your New Year's resolutions fail every year because you phrase them wrong.",
+   "hl": [
+    "許錯了句型"
+   ],
+   "v": [
+    "word",
+    "你許錯了句型",
+    "You phrased it wrong"
+   ]
+  },
+  {
+   "zh": "2020 年，瑞典研究團隊追蹤了 1000 多個人的新年新希望。",
+   "say": "二〇二〇年，瑞典研究團隊追蹤了一千多個人的新年新希望。",
+   "en": "In 2020, a Swedish team followed the resolutions of more than 1,000 people.",
+   "hl": [
+    "1000 多個人"
+   ],
+   "v": [
+    "num",
+    1000,
+    "",
+    "多人",
+    "2020 年｜瑞典研究追蹤"
+   ]
+  },
+  {
+   "zh": "一年後，寫成「我要開始做什麼」的人，成功率接近六成；寫成「我不要再做什麼」的人，不到一半。",
+   "say": "一年後，寫成「我要開始做什麼」的人，成功率接近六成；寫成「我不要再做什麼」的人，不到一半。",
+   "en": "A year later, those who wrote \"I will start doing\" succeeded nearly 60% of the time; those who wrote \"I will stop doing\", less than half.",
+   "hl": [
+    "接近六成"
+   ],
+   "v": [
+    "cmp",
+    "我要開始：近 6 成",
+    "我不要再：不到一半",
+    "一年後的成功率"
+   ]
+  },
+  {
+   "zh": "這件事，亞里斯多德 2000 年前就講過：",
+   "say": "這件事，亞里斯多德兩千年前就講過：",
+   "en": "Aristotle said as much 2,000 years ago:",
+   "hl": [
+    "亞里斯多德"
+   ],
+   "v": [
+    "photo",
+    "ari",
+    "亞里斯多德《尼各馬可倫理學》",
+    "wide"
+   ]
+  },
+  {
+   "zh": "我們做正義的事，才成為正義的人；做勇敢的事，才成為勇敢的人。",
+   "say": "我們做正義的事，才成為正義的人；做勇敢的事，才成為勇敢的人。",
+   "en": "We become just by doing just acts, brave by doing brave acts.",
+   "hl": [
+    "做勇敢的事"
+   ],
+   "v": [
+    "cmp",
+    "做勇敢的事",
+    "成為勇敢的人",
+    "先做，才成為"
+   ]
+  },
+  {
+   "zh": "人是被重複的行動塑造出來的。",
+   "say": "人是被重複的行動塑造出來的。",
+   "en": "We are shaped by what we repeatedly do.",
+   "hl": [
+    "重複的行動"
+   ],
+   "v": [
+    "word",
+    "重複的行動",
+    "What we repeatedly do"
+   ]
+  },
+  {
+   "zh": "順帶一提，網路上那句「卓越不是一種行為，而是一種習慣」，其實不是亞里斯多德說的，",
+   "say": "順帶一提，網路上那句「卓越不是一種行為，而是一種習慣」，其實不是亞里斯多德說的，",
+   "en": "By the way, that line online, \"excellence is not an act but a habit\", was not actually said by Aristotle.",
+   "hl": [
+    "不是亞里斯多德說的"
+   ],
+   "v": [
+    "q",
+    "？",
+    "那句名言是誰說的"
+   ]
+  },
+  {
+   "zh": "是 1926 年一位美國作家整理他思想時寫的。",
+   "say": "是一九二六年一位美國作家整理他思想時寫的。",
+   "en": "An American writer wrote it in 1926 while summarizing his thought.",
+   "hl": [
+    "1926 年"
+   ],
+   "v": [
+    "year",
+    "1926",
+    "Will Durant《哲學的故事》"
+   ]
+  },
+  {
+   "zh": "所以今年別許「不要再熬夜」，改許「十二點上床」。",
+   "say": "所以今年別許「不要再熬夜」，改許「十二點上床」。",
+   "en": "So this year don't resolve to \"stop staying up late\". Resolve to \"be in bed at twelve\".",
+   "hl": [
+    "十二點上床"
+   ],
+   "v": [
+    "cmp",
+    "不要再熬夜",
+    "12 點上床",
+    "換個句型"
+   ]
+  },
+  {
+   "zh": "一個要開始做的動作，比一個要戒掉的東西，容易長成你。",
+   "say": "一個要開始做的動作，比一個要戒掉的東西，容易長成你。",
+   "en": "Something you start doing becomes part of you more easily than something you give up.",
+   "hl": [
+    "容易長成你"
+   ],
+   "v": [
+    "word",
+    "從「開始」許願",
+    "Start, don't stop"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，明年一整年，每週都有一個新的開始。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，明年一整年，每週都有一個新的開始。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow for a new start every week next year.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "chips",
+    [
+     "每天一個煩惱",
+     "一位哲學家"
+    ],
+    "追蹤 哲學101"
+   ]
+  }
+ ]
+}

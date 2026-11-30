@@ -1,0 +1,156 @@
+{
+ "id": "phi101_a07",
+ "brand": "哲學101",
+ "tag": "帕斯卡｜冬至",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "今晚是一年最長的夜。帕斯卡說，人類的不幸，都因為受不了這種安靜。",
+   "say": "今晚是一年最長的夜。帕斯卡說，人類的不幸，都因為受不了這種安靜。",
+   "en": "Tonight is the longest night of the year. Pascal said all human misery comes from not being able to bear this quiet.",
+   "hl": [
+    "最長的夜"
+   ],
+   "v": [
+    "word",
+    "一年最長的夜",
+    "The longest night"
+   ]
+  },
+  {
+   "zh": "他 19 歲就做出一台會算數的機器，是 17 世紀最聰明的人之一。",
+   "say": "他十九歲就做出一台會算數的機器，是十七世紀最聰明的人之一。",
+   "en": "At 19 he built a calculating machine. He was one of the sharpest minds of the 17th century.",
+   "hl": [
+    "會算數的機器"
+   ],
+   "v": [
+    "num",
+    19,
+    "",
+    "歲",
+    "做出會算數的機器"
+   ]
+  },
+  {
+   "zh": "他在筆記裡寫：人類所有的不幸，都來自一件事，不能安安靜靜待在一個房間裡。",
+   "say": "他在筆記裡寫：人類所有的不幸，都來自一件事，不能安安靜靜待在一個房間裡。",
+   "en": "He wrote in his notes: all of humanity's misery comes from one thing, not being able to sit quietly in a room.",
+   "hl": [
+    "待在一個房間裡"
+   ],
+   "v": [
+    "word",
+    "待在一個房間裡",
+    "To sit quietly in a room"
+   ]
+  },
+  {
+   "zh": "他舉例：送一隻兔子給獵人，他不會要；他要的是去打獵。",
+   "say": "他舉例：送一隻兔子給獵人，他不會要；他要的是去打獵。",
+   "en": "His example: offer a hunter the hare and he won't take it. What he wants is the hunt.",
+   "hl": [
+    "去打獵"
+   ],
+   "v": [
+    "cmp",
+    "一隻兔子",
+    "去打獵",
+    "獵人要的是後者"
+   ]
+  },
+  {
+   "zh": "我們追的不是兔子，是一件讓自己不用想事情的事。",
+   "say": "我們追的不是兔子，是一件讓自己不用想事情的事。",
+   "en": "We aren't chasing the hare. We're chasing something that keeps us from thinking.",
+   "hl": [
+    "不用想事情"
+   ],
+   "v": [
+    "word",
+    "不用想事情",
+    "Anything but thinking"
+   ]
+  },
+  {
+   "zh": "帕斯卡自己，也有過一個改變一生的夜晚。",
+   "say": "帕斯卡自己，也有過一個改變一生的夜晚。",
+   "en": "Pascal had a night of his own that changed his life.",
+   "hl": [
+    "改變一生的夜晚"
+   ],
+   "v": [
+    "q",
+    "？",
+    "他自己的那個夜晚"
+   ]
+  },
+  {
+   "zh": "1654 年 11 月的某個深夜，他寫下一張紙，縫進外套裡，",
+   "say": "一六五四年十一月的某個深夜，他寫下一張紙，縫進外套裡，",
+   "en": "Late one night in November 1654, he wrote on a sheet of paper and sewed it into his coat.",
+   "hl": [
+    "縫進外套裡"
+   ],
+   "v": [
+    "year",
+    "1654",
+    "11 月 23 日深夜｜一張紙"
+   ]
+  },
+  {
+   "zh": "帶了 8 年，直到他過世後才被發現。",
+   "say": "帶了八年，直到他過世後才被發現。",
+   "en": "He carried it for 8 years. It was found only after his death.",
+   "hl": [
+    "8 年"
+   ],
+   "v": [
+    "num",
+    8,
+    "",
+    "年",
+    "縫在外套裡，死後才被發現"
+   ]
+  },
+  {
+   "zh": "冬至的夜很長。吃完湯圓，試試看關掉螢幕十分鐘，讓自己待在房間裡，看會想到什麼。",
+   "say": "冬至的夜很長。吃完湯圓，試試看關掉螢幕十分鐘，讓自己待在房間裡，看會想到什麼。",
+   "en": "The solstice night is long. After the tangyuan, try 10 minutes with the screen off, in your room, and see what comes to mind.",
+   "hl": [
+    "關掉螢幕十分鐘"
+   ],
+   "v": [
+    "cmp",
+    "吃完湯圓",
+    "關掉螢幕 10 分鐘",
+    "冬至的夜很長"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每個節日，都有一位哲學家陪你過。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每個節日，都有一位哲學家陪你過。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow, and spend every holiday with a philosopher.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "每天一個煩惱 × 一位哲學家"
+   ]
+  }
+ ]
+}

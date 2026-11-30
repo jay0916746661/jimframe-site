@@ -1,0 +1,162 @@
+{
+ "id": "phi101_a04",
+ "brand": "哲學101",
+ "tag": "塞內卡｜時間",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {
+  "sen": {
+   "src": "img/sen.jpg",
+   "credit": "圖：哲學101 示意插畫"
+  }
+ },
+ "lines": [
+  {
+   "zh": "一年過得這麼快，不是因為時間短。塞內卡說，是你把它送人了。",
+   "say": "一年過得這麼快，不是因為時間短。塞內卡說，是你把它送人了。",
+   "en": "The year went fast not because time is short. Seneca says you gave it away.",
+   "hl": [
+    "送人了"
+   ],
+   "v": [
+    "word",
+    "你把時間送人了",
+    "You gave your time away"
+   ]
+  },
+  {
+   "zh": "他是尼祿的老師，羅馬最有錢的人之一。",
+   "say": "他是尼祿的老師，羅馬最有錢的人之一。",
+   "en": "He was Nero's tutor, one of the richest men in Rome.",
+   "hl": [
+    "尼祿的老師"
+   ],
+   "v": [
+    "photo",
+    "sen",
+    "塞內卡｜尼祿的老師",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他寫了一封長信給朋友，叫《論生命之短暫》。",
+   "say": "他寫了一封長信給朋友，叫《論生命之短暫》。",
+   "en": "He wrote a long letter to a friend: On the Shortness of Life.",
+   "hl": [
+    "論生命之短暫"
+   ],
+   "v": [
+    "word",
+    "《論生命之短暫》",
+    "De Brevitate Vitae"
+   ]
+  },
+  {
+   "zh": "第一段就說：我們擁有的時間並不少，是浪費了太多。",
+   "say": "第一段就說：我們擁有的時間並不少，是浪費了太多。",
+   "en": "It opens: it is not that we have little time, but that we waste much of it.",
+   "hl": [
+    "浪費了太多"
+   ],
+   "v": [
+    "cmp",
+    "時間不少",
+    "浪費太多",
+    "non exiguum temporis habemus"
+   ]
+  },
+  {
+   "zh": "他發現一件怪事：人對錢很小氣，有人想拿走你一塊地，你會跟他拚命；",
+   "say": "他發現一件怪事：人對錢很小氣，有人想拿走你一塊地，你會跟他拚命；",
+   "en": "He noticed something odd: people are stingy with money. Try to take a piece of someone's land and they'll fight you.",
+   "hl": [
+    "對錢很小氣"
+   ],
+   "v": [
+    "q",
+    "？",
+    "一件怪事"
+   ]
+  },
+  {
+   "zh": "可是有人來借時間，一場無聊的應酬、一段沒有結論的會議，大家都大方地給。",
+   "say": "可是有人來借時間，一場無聊的應酬、一段沒有結論的會議，大家都大方地給。",
+   "en": "But when someone asks for time, a dull dinner, a meeting with no conclusion, everyone gives freely.",
+   "hl": [
+    "大方地給"
+   ],
+   "v": [
+    "cmp",
+    "對錢：小氣",
+    "對時間：大方",
+    "誰來借都給"
+   ]
+  },
+  {
+   "zh": "他自己的解法很簡單：每天晚上熄燈以後，把今天從頭想一遍，",
+   "say": "他自己的解法很簡單：每天晚上熄燈以後，把今天從頭想一遍，",
+   "en": "His own fix was simple: every night after the lamp is out, go over the day from the start,",
+   "hl": [
+    "從頭想一遍"
+   ],
+   "v": [
+    "word",
+    "熄燈後回想一天",
+    "Review the day at night"
+   ]
+  },
+  {
+   "zh": "哪裡做得好，哪裡又把時間送了出去。",
+   "say": "哪裡做得好，哪裡又把時間送了出去。",
+   "en": "what went well, and where the time was given away again.",
+   "hl": [
+    "把時間送了出去"
+   ],
+   "v": [
+    "chips",
+    [
+     "哪裡做得好",
+     "哪裡把時間送出去"
+    ],
+    "每晚問自己"
+   ]
+  },
+  {
+   "zh": "年底不用急著列「今年做了什麼」。今晚先問：今天，有幾個小時是我自己的？",
+   "say": "年底不用急著列「今年做了什麼」。今晚先問：今天，有幾個小時是我自己的？",
+   "en": "No need to rush a list of what you did this year. Tonight, just ask: how many hours today were my own?",
+   "hl": [
+    "我自己的"
+   ],
+   "v": [
+    "photo",
+    "sen",
+    "今天，有幾個小時是我自己的？",
+    "sq"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，年底的焦慮，交給兩千年前的人來回答。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，年底的焦慮，交給兩千年前的人來回答。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow, and let someone from 2,000 years ago answer your year-end worries.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "每天一個煩惱 × 一位哲學家"
+   ]
+  }
+ ]
+}

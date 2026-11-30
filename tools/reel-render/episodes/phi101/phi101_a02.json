@@ -1,0 +1,157 @@
+{
+ "id": "phi101_a02",
+ "brand": "哲學101",
+ "tag": "斯多噶｜弓箭手",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {
+  "stoa": {
+   "src": "img/stoa.jpg",
+   "credit": "圖：哲學101 示意插畫"
+  }
+ },
+ "lines": [
+  {
+   "zh": "努力沒有回報，不代表你失敗了。2000 年前的羅馬人，用一把弓解釋這件事。",
+   "say": "努力沒有回報，不代表你失敗了。兩千年前的羅馬人，用一把弓解釋這件事。",
+   "en": "Effort without reward doesn't mean you failed. 2,000 years ago, the Romans explained it with a bow.",
+   "hl": [
+    "不代表你失敗"
+   ],
+   "v": [
+    "word",
+    "不代表你失敗",
+    "It doesn't mean you failed"
+   ]
+  },
+  {
+   "zh": "西塞羅轉述斯多噶學派的比喻：",
+   "say": "西塞羅轉述斯多噶學派的比喻：",
+   "en": "Cicero reports a Stoic comparison:",
+   "hl": [
+    "斯多噶學派"
+   ],
+   "v": [
+    "photo",
+    "stoa",
+    "西塞羅轉述｜斯多噶學派的比喻",
+    "wide"
+   ]
+  },
+  {
+   "zh": "一個弓箭手能決定的，是選好弓、拉滿、瞄準、放手。",
+   "say": "一個弓箭手能決定的，是選好弓、拉滿、瞄準、放手。",
+   "en": "What an archer controls: choosing the bow, drawing fully, aiming, releasing.",
+   "hl": [
+    "能決定的"
+   ],
+   "v": [
+    "chips",
+    [
+     "選好弓",
+     "拉滿",
+     "瞄準",
+     "放手"
+    ],
+    "弓箭手能決定的"
+   ]
+  },
+  {
+   "zh": "箭離開弦之後，風往哪裡吹，靶會不會動，已經不是他的事。",
+   "say": "箭離開弦之後，風往哪裡吹，靶會不會動，已經不是他的事。",
+   "en": "Once the arrow leaves the string, where the wind blows and whether the target moves are no longer his business.",
+   "hl": [
+    "不是他的事"
+   ],
+   "v": [
+    "cmp",
+    "風往哪吹",
+    "靶會不會動",
+    "這裡開始不歸他管"
+   ]
+  },
+  {
+   "zh": "所以他真正的目標，不是射中，而是把每一步做到最好。",
+   "say": "所以他真正的目標，不是射中，而是把每一步做到最好。",
+   "en": "So his real goal is not to hit, but to do every step as well as possible.",
+   "hl": [
+    "每一步做到最好"
+   ],
+   "v": [
+    "word",
+    "把每一步做好",
+    "Do every step well"
+   ]
+  },
+  {
+   "zh": "射中，值得爭取，但不是衡量他的標準。",
+   "say": "射中，值得爭取，但不是衡量他的標準。",
+   "en": "Hitting is worth pursuing, but it is not the measure of him.",
+   "hl": [
+    "不是衡量他的標準"
+   ],
+   "v": [
+    "cmp",
+    "射中：值得爭取",
+    "不是衡量標準",
+    "斯多噶"
+   ]
+  },
+  {
+   "zh": "年終考核、期末成績、面試結果，都是那個靶。它很重要，可是不全歸你管。",
+   "say": "年終考核、期末成績、面試結果，都是那個靶。它很重要，可是不全歸你管。",
+   "en": "Year-end reviews, final grades, interview results: they are the target. Important, but not fully yours to control.",
+   "hl": [
+    "那個靶"
+   ],
+   "v": [
+    "chips",
+    [
+     "年終考核",
+     "期末成績",
+     "面試結果"
+    ],
+    "都是那個靶"
+   ]
+  },
+  {
+   "zh": "把你管得到的那幾步做完，那支箭，就已經射好了。",
+   "say": "把你管得到的那幾步做完，那支箭，就已經射好了。",
+   "en": "Finish the steps you control, and the arrow is already well shot.",
+   "hl": [
+    "已經射好了"
+   ],
+   "v": [
+    "word",
+    "那支箭已經射好了",
+    "Already well shot"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每週一個讓你鬆一口氣的想法。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每週一個讓你鬆一口氣的想法。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow for ideas that let you breathe.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "chips",
+    [
+     "每天一個煩惱",
+     "一位哲學家"
+    ],
+    "追蹤 哲學101"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "phi101_a15",
+ "brand": "哲學101",
+ "tag": "蘇格拉底｜需要",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {
+  "soc": {
+   "src": "img/soc.jpg",
+   "credit": "圖：哲學101 示意插畫"
+  }
+ },
+ "lines": [
+  {
+   "zh": "蘇格拉底逛完市場，什麼都沒買，只說了一句：原來有這麼多東西我不需要。",
+   "say": "蘇格拉底逛完市場，什麼都沒買，只說了一句：原來有這麼多東西我不需要。",
+   "en": "Socrates walked through the market, bought nothing, and said: so many things I don't need.",
+   "hl": [
+    "我不需要"
+   ],
+   "v": [
+    "word",
+    "我不需要",
+    "So many things I don't need"
+   ]
+  },
+  {
+   "zh": "他常年赤腳，穿同一件舊斗篷。",
+   "say": "他常年赤腳，穿同一件舊斗篷。",
+   "en": "He went barefoot all year, in the same old cloak.",
+   "hl": [
+    "舊斗篷"
+   ],
+   "v": [
+    "photo",
+    "soc",
+    "蘇格拉底｜赤腳、一件舊斗篷",
+    "wide"
+   ]
+  },
+  {
+   "zh": "雅典的市集裡，有銀器、香料、紫色的布、從東方運來的奢侈品，他慢慢看過一攤又一攤。",
+   "say": "雅典的市集裡，有銀器、香料、紫色的布、從東方運來的奢侈品，他慢慢看過一攤又一攤。",
+   "en": "The Athenian market had silverware, spices, purple cloth, luxuries from the East. He looked at stall after stall.",
+   "hl": [
+    "一攤又一攤"
+   ],
+   "v": [
+    "chips",
+    [
+     "銀器",
+     "香料",
+     "紫色的布",
+     "東方的奢侈品"
+    ],
+    "雅典的市集"
+   ]
+  },
+  {
+   "zh": "據說他看完就說：這裡有好多東西，是我不需要的。",
+   "say": "據說他看完就說：這裡有好多東西，是我不需要的。",
+   "en": "The story goes that he then said: how many things there are here that I do not need.",
+   "hl": [
+    "據說"
+   ],
+   "v": [
+    "word",
+    "據說",
+    "So the story goes"
+   ]
+  },
+  {
+   "zh": "他不是窮到買不起。有朋友想送他一大塊地蓋房子，他拒絕了，",
+   "say": "他不是窮到買不起。有朋友想送他一大塊地蓋房子，他拒絕了，",
+   "en": "He wasn't too poor to buy. A friend offered him a large plot to build a house, and he refused,",
+   "hl": [
+    "他拒絕了"
+   ],
+   "v": [
+    "cmp",
+    "一大塊地",
+    "他拒絕了",
+    "朋友想送他"
+   ]
+  },
+  {
+   "zh": "說：如果我需要一雙鞋，你卻送我一張獸皮，叫我自己做，那不是很好笑嗎？",
+   "say": "說：如果我需要一雙鞋，你卻送我一張獸皮，叫我自己做，那不是很好笑嗎？",
+   "en": "saying: if I needed shoes and you gave me a whole hide to make them myself, wouldn't that be ridiculous?",
+   "hl": [
+    "很好笑"
+   ],
+   "v": [
+    "q",
+    "？",
+    "要鞋卻送獸皮"
+   ]
+  },
+  {
+   "zh": "對他來說，需要的越少，就越接近神。",
+   "say": "對他來說，需要的越少，就越接近神。",
+   "en": "For him, the less you need, the closer you are to the gods.",
+   "hl": [
+    "需要的越少"
+   ],
+   "v": [
+    "cmp",
+    "需要的越少",
+    "越接近神",
+    "蘇格拉底"
+   ]
+  },
+  {
+   "zh": "雙 12 結帳之前，把購物車從頭看一遍，像蘇格拉底逛市場那樣。",
+   "say": "雙十二結帳之前，把購物車從頭看一遍，像蘇格拉底逛市場那樣。",
+   "en": "Before you check out on 12.12, go through your cart the way Socrates walked the market.",
+   "hl": [
+    "購物車"
+   ],
+   "v": [
+    "photo",
+    "soc",
+    "結帳前，像他逛市場那樣看一遍",
+    "sq"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow for one a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "每天一個煩惱 × 一位哲學家"
+   ]
+  }
+ ]
+}
