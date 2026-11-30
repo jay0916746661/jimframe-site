@@ -1,0 +1,62 @@
+name: IG 留言關鍵字自動回覆（藝術101「名畫」）
+
+# 找 7 天內含關鍵字的新留言 → 私訊回覆連結 → 公開回一句。手動觸發；dry_run 預設 true 只列清單不送出。
+# Jim 確認文案後再加 schedule。權杖沿用 META_USER_TOKEN。
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true＝只列清單不送出；false＝正式回覆"
+        default: "true"
+        required: false
+        type: string
+      keyword:
+        description: "留言關鍵字"
+        default: "名畫"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ig-autoreply
+  cancel-in-progress: false
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/meta-poster
+            social/insights
+          fetch-depth: 50
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: 回覆
+        id: run
+        continue-on-error: true
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          IG_KEYWORD: ${{ github.event.inputs.keyword || '名畫' }}
+          DRY_RUN: ${{ (github.event.inputs.dry_run || 'true') == 'false' && '0' || '1' }}
+        run: python -u tools/meta-poster/ig_autoreply.py
+      - name: 存回紀錄（只有 social/insights/ig_autoreply_log.csv）
+        if: ${{ !cancelled() }}
+        run: |
+          set -euo pipefail
+          [ -f social/insights/ig_autoreply_log.csv ] || exit 0
+          git config user.name "ig-autoreply"
+          git config user.email "ig-autoreply@users.noreply.github.com"
+          git add -- social/insights/ig_autoreply_log.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "IG 名畫留言自動回覆紀錄 $(TZ=Asia/Taipei date '+%F %H:%M')"
+          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+      - if: ${{ !cancelled() && steps.run.outcome == 'failure' }}
+        run: exit 1
