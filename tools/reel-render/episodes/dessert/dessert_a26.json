@@ -1,0 +1,110 @@
+{
+ "id": "dessert_a26",
+ "brand": "甜點的身世",
+ "tag": "薑餅人｜Gingerbread",
+ "accent": [
+  "#ffd1dc",
+  "#ff9a8b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 94,
+  "mode": "major"
+ },
+ "images": {
+  "coin": {
+   "src": "img/a26_coin.jpg",
+   "credit": "圖：伊莉莎白一世金幣 1595–98／克里夫蘭美術館（CC0）"
+  },
+  "gb": {
+   "src": "img/a26_ginger.jpg",
+   "credit": "圖：甜點的身世 示意插畫"
+  }
+ },
+ "lines": [
+  {
+   "zh": "最早的薑餅人，長得像女王的客人。",
+   "say": "最早的薑餅人，長得像女王的客人。",
+   "en": "The first gingerbread men looked like the Queen's guests.",
+   "hl": [
+    "女王的客人"
+   ],
+   "v": [
+    "word",
+    "女王的客人",
+    "The Queen's guests"
+   ]
+  },
+  {
+   "zh": "英國伊莉莎白一世宴客時，會把薑餅做成客人模樣的小人，端給他們。",
+   "say": "英國伊莉莎白一世宴客時，會把薑餅做成客人模樣的小人，端給他們。",
+   "en": "Elizabeth I served her guests little gingerbread figures made in their own likeness.",
+   "hl": [
+    "伊莉莎白一世"
+   ],
+   "v": [
+    "photo",
+    "coin",
+    "伊莉莎白一世（金幣上的肖像）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "那時候的薑餅，是蜂蜜加麵包屑做的。",
+   "say": "那時候的薑餅，是蜂蜜加麵包屑做的。",
+   "en": "Back then, gingerbread was honey and breadcrumbs.",
+   "hl": [
+    "蜂蜜加麵包屑"
+   ],
+   "v": [
+    "cmp",
+    "蜂蜜",
+    "麵包屑",
+    "最早的薑餅"
+   ]
+  },
+  {
+   "zh": "至於薑餅屋，大概從德國開始；",
+   "say": "至於薑餅屋，大概從德國開始；",
+   "en": "Gingerbread houses probably began in Germany;",
+   "hl": [
+    "德國"
+   ],
+   "v": [
+    "photo",
+    "gb",
+    "薑餅屋｜德國",
+    "sq"
+   ]
+  },
+  {
+   "zh": "1812 年，格林兄弟出版了《糖果屋》，蓋薑餅屋變得更流行。",
+   "say": "一八一二年，格林兄弟出版了糖果屋，蓋薑餅屋變得更流行。",
+   "en": "after the Brothers Grimm published Hansel and Gretel in 1812, building them became even more popular.",
+   "hl": [
+    "糖果屋"
+   ],
+   "v": [
+    "year",
+    "1812",
+    "格林兄弟《糖果屋》"
+   ]
+  },
+  {
+   "zh": "有趣的是，格林原版裡那間屋子，是麵包做的。",
+   "say": "有趣的是，格林原版裡那間屋子，是麵包做的。",
+   "en": "The funny part: in the Grimms' original, the house was made of bread.",
+   "hl": [
+    "麵包做的"
+   ],
+   "v": [
+    "word",
+    "是麵包做的",
+    "Made of bread"
+   ]
+  }
+ ]
+}

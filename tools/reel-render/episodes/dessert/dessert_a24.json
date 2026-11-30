@@ -1,0 +1,123 @@
+{
+ "id": "dessert_a24",
+ "brand": "甜點的身世",
+ "tag": "聖誕布丁｜Christmas Pudding",
+ "accent": [
+  "#ffd1dc",
+  "#ff9a8b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 94,
+  "mode": "major"
+ },
+ "images": {
+  "pud": {
+   "src": "img/a24_pudding.jpg",
+   "credit": "圖：甜點的身世 示意插畫"
+  },
+  "coin": {
+   "src": "img/a24_coin.jpg",
+   "credit": "圖：甜點的身世 示意插畫"
+  }
+ },
+ "lines": [
+  {
+   "zh": "英國的聖誕布丁，祖先是一鍋有肉的粥。",
+   "say": "英國的聖誕布丁，祖先是一鍋有肉的粥。",
+   "en": "The British Christmas pudding began as a porridge with meat.",
+   "hl": [
+    "有肉的粥"
+   ],
+   "v": [
+    "word",
+    "一鍋有肉的粥",
+    "A porridge with meat"
+   ]
+  },
+  {
+   "zh": "中世紀，人們把穀物、肉、果乾和香料煮在一起，叫李子濃粥——",
+   "say": "中世紀，人們把穀物、肉、果乾和香料煮在一起，叫李子濃粥——",
+   "en": "In the Middle Ages, grains, meat, dried fruit and spices were cooked together as \"plum pottage\" —",
+   "hl": [
+    "李子濃粥"
+   ],
+   "v": [
+    "photo",
+    "pud",
+    "Plum Pottage → Christmas Pudding",
+    "sq"
+   ]
+  },
+  {
+   "zh": "但裡面沒有李子，plum 指的是葡萄乾。",
+   "say": "但裡面沒有李子，plum 指的是葡萄乾。",
+   "en": "but there were no plums; \"plum\" meant raisins.",
+   "hl": [
+    "葡萄乾"
+   ],
+   "v": [
+    "cmp",
+    "plum",
+    "葡萄乾",
+    "裡面沒有李子"
+   ]
+  },
+  {
+   "zh": "1647 年，克倫威爾上台，聖誕布丁一度被禁。",
+   "say": "一六四七年，克倫威爾上台，聖誕布丁一度被禁。",
+   "en": "In 1647, under Cromwell, the pudding was banned for a while.",
+   "hl": [
+    "被禁"
+   ],
+   "v": [
+    "year",
+    "1647",
+    "克倫威爾：聖誕布丁被禁"
+   ]
+  },
+  {
+   "zh": "後來，降臨期前的星期天，全家輪流攪布丁、許願，再藏一枚銀幣。",
+   "say": "後來，降臨期前的星期天，全家輪流攪布丁、許願，再藏一枚銀幣。",
+   "en": "Later, on the Sunday before Advent, families took turns stirring, made a wish, and hid a silver coin inside.",
+   "hl": [
+    "一枚銀幣"
+   ],
+   "v": [
+    "photo",
+    "coin",
+    "Stir-up Sunday｜藏一枚六便士",
+    "sq"
+   ]
+  },
+  {
+   "zh": "狄更斯寫進《小氣財神》，它就紅遍英國。",
+   "say": "狄更斯寫進小氣財神，它就紅遍英國。",
+   "en": "Dickens put it in A Christmas Carol, and it swept Britain.",
+   "hl": [
+    "小氣財神"
+   ],
+   "v": [
+    "year",
+    "1843",
+    "狄更斯《小氣財神》"
+   ]
+  },
+  {
+   "zh": "上桌前淋白蘭地，點火。",
+   "say": "上桌前淋白蘭地，點火。",
+   "en": "Before serving: pour brandy, and light it.",
+   "hl": [
+    "點火"
+   ],
+   "v": [
+    "word",
+    "淋白蘭地，點火",
+    "Pour brandy. Light it."
+   ]
+  }
+ ]
+}

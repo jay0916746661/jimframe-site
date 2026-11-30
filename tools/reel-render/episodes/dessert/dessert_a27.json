@@ -1,0 +1,111 @@
+{
+ "id": "dessert_a27",
+ "brand": "甜點的身世",
+ "tag": "荷蘭油球｜Oliebollen",
+ "accent": [
+  "#ffd1dc",
+  "#ff9a8b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 94,
+  "mode": "major"
+ },
+ "images": {
+  "ol": {
+   "src": "img/a27_olie.jpg",
+   "credit": "圖：甜點的身世 示意插畫"
+  },
+  "land": {
+   "src": "img/a27_land.jpg",
+   "credit": "圖：Jan Wijnants, c.1661／克里夫蘭美術館（CC0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "在荷蘭，跨年要吃一顆油球。",
+   "say": "在荷蘭，跨年要吃一顆油球。",
+   "en": "In the Netherlands, New Year's Eve means an \"oil ball\".",
+   "hl": [
+    "油球"
+   ],
+   "v": [
+    "word",
+    "油球",
+    "oliebol"
+   ]
+  },
+  {
+   "zh": "它叫 oliebol，直翻就是油球：麵團加葡萄乾，丟進熱油炸成圓球，撒滿糖粉。",
+   "say": "它叫 oliebol，直翻就是油球：麵團加葡萄乾，丟進熱油炸成圓球，撒滿糖粉。",
+   "en": "The oliebol: dough with raisins, dropped into hot oil, fried round and buried in powdered sugar.",
+   "hl": [
+    "oliebol"
+   ],
+   "v": [
+    "photo",
+    "ol",
+    "Oliebollen",
+    "sq"
+   ]
+  },
+  {
+   "zh": "1667 年，一本荷蘭食譜書記下了一道油餅，",
+   "say": "一六六七年，一本荷蘭食譜書記下了一道油餅，",
+   "en": "In 1667, a Dutch cookbook recorded \"oil cakes\" —",
+   "hl": [
+    "油餅"
+   ],
+   "v": [
+    "year",
+    "1667",
+    "《De verstandige kock》"
+   ]
+  },
+  {
+   "zh": "這是目前找到最早的食譜，也是油球的祖先。",
+   "say": "這是目前找到最早的食譜，也是油球的祖先。",
+   "en": "the earliest recipe found so far, and the oliebol's direct ancestor.",
+   "hl": [
+    "最早的食譜"
+   ],
+   "v": [
+    "photo",
+    "land",
+    "17 世紀的荷蘭",
+    "wide"
+   ]
+  },
+  {
+   "zh": "300 多年後，一到冬天，荷蘭街頭還是會冒出賣油球的小攤車。",
+   "say": "三百多年後，一到冬天，荷蘭街頭還是會冒出賣油球的小攤車。",
+   "en": "More than three centuries later, every winter, oliebollen stalls still pop up on Dutch streets.",
+   "hl": [
+    "小攤車"
+   ],
+   "v": [
+    "num",
+    300,
+    "",
+    "年＋",
+    "街頭還有油球攤車"
+   ]
+  },
+  {
+   "zh": "倒數那一刻，來一顆吧。",
+   "say": "倒數那一刻，來一顆吧。",
+   "en": "When the countdown hits zero, grab one.",
+   "hl": [
+    "來一顆"
+   ],
+   "v": [
+    "word",
+    "來一顆吧",
+    "Grab one"
+   ]
+  }
+ ]
+}

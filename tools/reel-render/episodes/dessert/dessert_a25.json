@@ -1,0 +1,128 @@
+{
+ "id": "dessert_a25",
+ "brand": "甜點的身世",
+ "tag": "潘娜朵妮｜Panettone",
+ "accent": [
+  "#ffd1dc",
+  "#ff9a8b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 94,
+  "mode": "major"
+ },
+ "images": {
+  "pan": {
+   "src": "img/a25_panettone.jpg",
+   "credit": "圖：甜點的身世 示意插畫"
+  },
+  "ms": {
+   "src": "img/a25_ms.jpg",
+   "credit": "圖：Attavante degli Attavanti, c.1500／克里夫蘭美術館（CC0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "義大利聖誕節吃的潘娜朵妮，名字傳說來自一個叫 Toni 的麵包師。",
+   "say": "義大利聖誕節吃的潘娜朵妮，名字傳說來自一個叫 Toni 的麵包師。",
+   "en": "Italy's Christmas panettone — legend says it is named after a baker called Toni.",
+   "hl": [
+    "Toni"
+   ],
+   "v": [
+    "word",
+    "pan di Toni",
+    "Toni's bread"
+   ]
+  },
+  {
+   "zh": "15 世紀的米蘭，一位貴族愛上了 Toni 的女兒，",
+   "say": "十五世紀的米蘭，一位貴族愛上了 Toni 的女兒，",
+   "en": "In 15th-century Milan, a nobleman fell for Toni's daughter",
+   "hl": [
+    "Toni 的女兒"
+   ],
+   "v": [
+    "photo",
+    "ms",
+    "15 世紀的義大利手抄本",
+    "tall"
+   ]
+  },
+  {
+   "zh": "幫他做出加了奶油、蛋和果乾的麵包，叫 Toni 的麵包。",
+   "say": "幫他做出加了奶油、蛋和果乾的麵包，叫 Toni 的麵包。",
+   "en": "and helped bake a bread with butter, eggs and dried fruit: \"Toni's bread\".",
+   "hl": [
+    "Toni 的麵包"
+   ],
+   "v": [
+    "chips",
+    [
+     "奶油",
+     "蛋",
+     "果乾"
+    ],
+    "Toni 的麵包"
+   ]
+  },
+  {
+   "zh": "這只是傳說。",
+   "say": "這只是傳說。",
+   "en": "That's only a legend.",
+   "hl": [
+    "傳說"
+   ],
+   "v": [
+    "q",
+    "？",
+    "只是傳說"
+   ]
+  },
+  {
+   "zh": "真正讓它長高的，是 1919 年的米蘭糕點師 Angelo Motta：",
+   "say": "真正讓它長高的，是一九一九年的米蘭糕點師 Angelo Motta：",
+   "en": "The man who made it tall was Milan pastry maker Angelo Motta in 1919:",
+   "hl": [
+    "Angelo Motta"
+   ],
+   "v": [
+    "year",
+    "1919",
+    "Angelo Motta｜米蘭"
+   ]
+  },
+  {
+   "zh": "麵團發酵 3 次，等將近 20 個小時，",
+   "say": "麵團發酵三次，等將近二十個小時，",
+   "en": "three rises, almost twenty hours of waiting,",
+   "hl": [
+    "20 個小時"
+   ],
+   "v": [
+    "num",
+    20,
+    "",
+    "小時",
+    "發酵 3 次"
+   ]
+  },
+  {
+   "zh": "才烤出那座蓬鬆的圓頂。",
+   "say": "才烤出那座蓬鬆的圓頂。",
+   "en": "and then that light, airy dome.",
+   "hl": [
+    "圓頂"
+   ],
+   "v": [
+    "photo",
+    "pan",
+    "蓬鬆的圓頂",
+    "sq"
+   ]
+  }
+ ]
+}

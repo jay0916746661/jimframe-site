@@ -1,0 +1,125 @@
+{
+ "id": "dessert_a23",
+ "brand": "甜點的身世",
+ "tag": "木柴蛋糕｜Bûche de Noël",
+ "accent": [
+  "#ffd1dc",
+  "#ff9a8b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 94,
+  "mode": "major"
+ },
+ "images": {
+  "cake": {
+   "src": "img/a23_cake.jpg",
+   "credit": "圖：甜點的身世 示意插畫"
+  },
+  "yule": {
+   "src": "img/a23_yule.jpg",
+   "credit": "圖：Winslow Homer, 1858／克里夫蘭美術館（CC0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "聖誕夜，法國人要吃一塊木頭。",
+   "say": "聖誕夜，法國人要吃一塊木頭。",
+   "en": "On Christmas Eve, the French eat a log.",
+   "hl": [
+    "一塊木頭"
+   ],
+   "v": [
+    "word",
+    "吃一塊木頭",
+    "The French eat a log"
+   ]
+  },
+  {
+   "zh": "很久以前，歐洲人過冬，會把一大根木頭搬進壁爐，燒過整個節日。",
+   "say": "很久以前，歐洲人過冬，會把一大根木頭搬進壁爐，燒過整個節日。",
+   "en": "Long ago, Europeans hauled a huge log into the hearth and burned it through the holidays.",
+   "hl": [
+    "一大根木頭"
+   ],
+   "v": [
+    "photo",
+    "yule",
+    "把大木頭拖回家（1858 年版畫）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "後來，大樹幹太難搬，這個習俗慢慢淡了。",
+   "say": "後來，大樹幹太難搬，這個習俗慢慢淡了。",
+   "en": "Later the custom faded — big trunks are hard to drag inside.",
+   "hl": [
+    "慢慢淡了"
+   ],
+   "v": [
+    "cmp",
+    "整根樹幹",
+    "慢慢淡了",
+    "18 世紀之後"
+   ]
+  },
+  {
+   "zh": "19 世紀，法國甜點師把木頭搬上餐桌：",
+   "say": "十九世紀，法國甜點師把木頭搬上餐桌：",
+   "en": "In the 19th century, French pastry chefs put the log on the table:",
+   "hl": [
+    "搬上餐桌"
+   ],
+   "v": [
+    "year",
+    "1800s",
+    "法國甜點師把木頭搬上餐桌"
+   ]
+  },
+  {
+   "zh": "海綿蛋糕捲起來，抹上巧克力奶油霜，用叉子刮出樹皮紋，再放幾朵蛋白霜小蘑菇。",
+   "say": "海綿蛋糕捲起來，抹上巧克力奶油霜，用叉子刮出樹皮紋，再放幾朵蛋白霜小蘑菇。",
+   "en": "a rolled sponge, chocolate buttercream, bark scratched with a fork, and a few meringue mushrooms.",
+   "hl": [
+    "樹皮紋"
+   ],
+   "v": [
+    "photo",
+    "cake",
+    "木柴蛋糕 Bûche de Noël",
+    "sq"
+   ]
+  },
+  {
+   "zh": "誰發明的？沒人說得準。",
+   "say": "誰發明的？沒人說得準。",
+   "en": "Who invented it? No one knows for sure.",
+   "hl": [
+    "沒人說得準"
+   ],
+   "v": [
+    "q",
+    "？",
+    "巴黎？里昂？沒有定論"
+   ]
+  },
+  {
+   "zh": "但你今晚切下去的，是一根燒了 1000 多年的木頭。",
+   "say": "但你今晚切下去的，是一根燒了一千多年的木頭。",
+   "en": "But tonight, you are cutting a log that has burned for over a thousand years.",
+   "hl": [
+    "1000 多年"
+   ],
+   "v": [
+    "num",
+    1000,
+    "",
+    "年＋",
+    "這根木頭燒了這麼久"
+   ]
+  }
+ ]
+}
