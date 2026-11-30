@@ -1389,7 +1389,7 @@ renderPopular();
 const venues=["全部","Bachata Crush","Flow","Barcade","La Salsa","Odoro","Zouk"];let filter=store.get("demo_filter","全部");let query="";let albumLimit=12;
 const renderAlbums=()=>{
  const q=query.replace(/[^\d]/g,"");
- const vis=albums.filter(a=>(filter==="全部"||a.venue===filter)&&(!q||a.date.includes(q)));
+ const vis=albums.filter(a=>(ADMIN||a.photos.length)&&(filter==="全部"||a.venue===filter)&&(!q||a.date.includes(q)));
  const shown=filter==="全部"&&!q?vis.slice(0,albumLimit):vis;
  document.getElementById("venues").innerHTML=venues.map(v=>`<button type="button" role="tab" aria-selected="${filter===v}" class="${filter===v?"is-selected":""}" data-venue="${v}">${v}</button>`).join("");
  document.getElementById("album-count").textContent=`2026 · ${vis.length} 本相簿${shown.length<vis.length?` · 目前顯示 ${shown.length} 本`:""}`;
