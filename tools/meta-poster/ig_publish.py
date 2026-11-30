@@ -11,6 +11,10 @@ python ig_publish.py --check   只檢查權限與帳號，寫 ig_status.txt
 - trial 欄填 MANUAL 或 SS_PERFORMANCE 就發成試用 Reel（只給非粉絲看，不推主頁）；
   留空＝照舊的正式 Reel。只對 type=reel 有效。
 - 每次最多發 4 則。
+- 正式 Reel（trial 留空）發成功後，會把同一支影片再發一則限動（2026-11-30 起）。
+  影片不合限動規格（例如超過 60 秒）就改用封面圖（要是 jpg）；都不行就跳過。
+  限動成功或失敗都不影響主貼文，結果記在 ig_story_log.csv。
+  不想跟限動的帳號寫進 STORY_SKIP；整個關掉把 STORY_ON 改成 False。輪播與試用 Reel 不跟。
 - media 是 repo 內的相對路徑，用 GitHub Pages 網址給 IG 抓（push 後約 1–2 分鐘才生效）。
 """
 import csv, sys, time, pathlib
@@ -25,6 +29,9 @@ QUEUE = HERE / "ig_queue.csv"
 STATUS = HERE / "ig_status.txt"
 LATE = timedelta(hours=3)
 FIELDS = ["id", "account", "publish_at", "type", "media", "caption", "status", "post_id", "note", "retry", "trial"]
+STORY_LOG = HERE / "ig_story_log.csv"
+STORY_ON = True          # 正式 Reel 發出後自動跟一則限動
+STORY_SKIP = set()       # 不跟限動的帳號（填 ig_queue.csv 的 account）
 MAX_RETRY = 3      # 暫時性錯誤重試到第幾次才真的標失敗
 # Meta 這幾種錯誤是暫時性的，訊息自己就寫「請稍後再試」，標成失敗等於白白丟掉一則
 TRANSIENT = ("2207085", "內部錯誤", "請稍後再試", "rate limit", "please try again", "temporarily")
@@ -101,6 +108,38 @@ def publish(row, igid, tok):
             time.sleep(30)
 
 
+def wants_story(row):
+    if not STORY_ON or row["type"] != "reel" or (row.get("trial") or "").strip():
+        return False
+    return row["account"] not in STORY_SKIP
+
+
+def story(row, igid, tok):
+    """把剛發出的正式 Reel 再發成限動。回傳 (限動 id, 用了什麼)；全部失敗就丟出最後一個錯誤。"""
+    urls = [meta.live_url(BASE + m) for m in row["media"].split()]
+    tries = [("影片", {"video_url": urls[0]})]
+    if len(urls) > 1 and urls[1].lower().endswith((".jpg", ".jpeg")):
+        tries.append(("封面圖", {"image_url": urls[1]}))
+    last = None
+    for kind, arg in tries:
+        try:
+            c = meta.post(f"{igid}/media", tok, media_type="STORIES", **arg)
+            wait_ready(c["id"], tok)
+            return meta.post(f"{igid}/media_publish", tok, creation_id=c["id"])["id"], kind
+        except Exception as e:  # noqa: BLE001
+            last = e
+    raise last
+
+
+def log_story(row, result, detail):
+    new = not STORY_LOG.exists()
+    with STORY_LOG.open("a", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, quoting=csv.QUOTE_ALL)
+        if new:
+            w.writerow(["time", "id", "account", "result", "detail"])
+        w.writerow([f"{datetime.now(TPE):%Y-%m-%d %H:%M}", row["id"], row["account"], result, str(detail)[:200]])
+
+
 def read():
     with QUEUE.open(encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
@@ -160,6 +199,13 @@ def main():
             try:
                 r["post_id"] = publish(r, igid, tok)
                 r["status"], r["note"] = "已發", f"{datetime.now(TPE):%m-%d %H:%M} 發出"
+                if wants_story(r):
+                    # 限動是附加的：失敗只記錄，不動主貼文的狀態
+                    try:
+                        sid, kind = story(r, igid, tok)
+                        log_story(r, "已發", f"{kind} {sid}")
+                    except Exception as e:  # noqa: BLE001
+                        log_story(r, "失敗", e)
             except Exception as e:  # noqa: BLE001
                 msg = str(e)
                 n = int(r.get("retry") or 0) + 1

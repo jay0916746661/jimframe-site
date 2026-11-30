@@ -48,6 +48,7 @@ jobs:
             git pull -q --rebase origin main || true
             python ig_publish.py || true
             git add ig_queue.csv ig_status.txt 2>/dev/null || true
+            git add ig_story_log.csv 2>/dev/null || true
             if ! git diff --cached --quiet; then
               git commit -q -m "IG 發文結果 $(date -u +%F' '%H:%M)"
               git pull -q --rebase origin main && git push -q || true
