@@ -1,14 +1,16 @@
 name: IG 留言關鍵字自動回覆（藝術101「名畫」）
 
-# 找 7 天內含關鍵字的新留言 → 私訊回覆連結 → 公開回一句。手動觸發；dry_run 預設 true 只列清單不送出。
-# Jim 確認文案後再加 schedule。權杖沿用 META_USER_TOKEN。
+# 找 7 天內含關鍵字的新留言 → 私訊回覆連結 → 公開回一句。手動觸發可選 dry_run=true 只列清單。
+# 2026-12-01 Jim 確認：公開回覆，每 30 分鐘自動跑（排程一律正式送出）。權杖沿用 META_USER_TOKEN。
 
 on:
+  schedule:
+    - cron: "7,37 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
         description: "true＝只列清單不送出；false＝正式回覆"
-        default: "true"
+        default: "false"
         required: false
         type: string
       keyword:
@@ -45,7 +47,7 @@ jobs:
         env:
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
           IG_KEYWORD: ${{ github.event.inputs.keyword || '名畫' }}
-          DRY_RUN: ${{ (github.event.inputs.dry_run || 'true') == 'false' && '0' || '1' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
         run: python -u tools/meta-poster/ig_autoreply.py
       - name: 存回紀錄（只有 social/insights/ig_autoreply_log.csv）
         if: ${{ !cancelled() }}

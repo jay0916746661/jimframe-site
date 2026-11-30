@@ -66,12 +66,15 @@ for m, c in todo[:MAX]:
     if DRY:
         row["dm"], row["public"] = "（會試私訊）", "（成功回：" + PUBLIC_OK + "；失敗回：" + PUBLIC_FALLBACK + "）"
     else:
-        try:
+        if "instagram_manage_messages" not in perms:
+            row["dm"], public = "略過（權杖沒有私訊權限）", PUBLIC_FALLBACK
+        else:
+          try:
             post(f"{API}/{page_id}/messages", {"recipient": '{"comment_id":"%s"}' % c["id"],
                                                "message": '{"text":%s}' % __import__("json").dumps(DM_TEXT),
                                                "access_token": tok})
             row["dm"], public = "成功", PUBLIC_OK
-        except RuntimeError as e:
+          except RuntimeError as e:
             row["dm"], row["note"], public = "失敗", str(e)[:200], PUBLIC_FALLBACK
         try:
             post(f"{API}/{c['id']}/replies", {"message": public, "access_token": tok})
@@ -89,5 +92,5 @@ with open(LOG, "a", encoding="utf-8-sig", newline="") as f:
     if new:
         w.writeheader()
     w.writerows(rows)
-if not DRY and any(r["dm"] == "失敗" and r["public"] == "失敗" for r in rows):
+if not DRY and any(r["public"] == "失敗" for r in rows):
     sys.exit(1)
