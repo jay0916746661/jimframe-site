@@ -91,7 +91,7 @@ def main():
         o = out / f"{name}_{label}.mp4"
         base.sh(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vid), "-i", str(mixes[k]),
                  "-af", "loudnorm=I=-14:TP=-1.2:LRA=11", "-ar", "48000", "-map", "0:v", "-map", "1:a",
-                 "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "5M", "-bufsize", "10M",
+                 "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "3M", "-bufsize", "6M",
                  "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(o)])
         base.check(o)
 
