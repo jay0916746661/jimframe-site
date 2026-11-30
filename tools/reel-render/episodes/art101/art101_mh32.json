@@ -1,0 +1,165 @@
+{
+ "id": "art101_mh32",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "霍爾班｜《大使》",
+ "images": {
+  "blob": {
+   "src": "img/art101_mh32_blob.jpg",
+   "credit": "圖：霍爾班／《大使》局部，倫敦國家美術館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+  },
+  "full": {
+   "src": "img/art101_mh32_full.jpg",
+   "credit": "圖：霍爾班／《大使》1533，倫敦國家美術館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+  },
+  "skull": {
+   "src": "img/art101_mh32_skull.jpg",
+   "credit": "圖：霍爾班《大使》局部，以程式斜角拉伸還原（示意）",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+  },
+  "cross": {
+   "src": "img/art101_mh32_cross.jpg",
+   "credit": "圖：霍爾班／《大使》局部，倫敦國家美術館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這幅畫要站到右下角往上斜著看，地上那團東西才會變成骷髏。",
+   "say": "這幅畫要站到右下角往上斜著看，地上那團東西才會變成骷髏。",
+   "en": "You have to look up at this painting from the bottom right before the thing on the floor turns into a skull.",
+   "hl": [
+    "骷髏"
+   ],
+   "v": [
+    "photo",
+    "blob",
+    "地上那團灰影",
+    "wide"
+   ]
+  },
+  {
+   "zh": "這是霍爾班 1533 年畫的《大使》。",
+   "say": "這是霍爾班一五三三年畫的《大使》。",
+   "en": "This is Holbein's The Ambassadors, painted in 1533.",
+   "hl": [
+    "大使"
+   ],
+   "v": [
+    "year",
+    "1533",
+    "霍爾班《大使》"
+   ]
+  },
+  {
+   "zh": "左邊是法國大使丹特維爾，右邊是他的好友，主教塞爾夫。",
+   "say": "左邊是法國大使丹特維爾，右邊是他的好友，主教塞爾夫。",
+   "en": "On the left, French ambassador Jean de Dinteville; on the right, his friend, Bishop Georges de Selve.",
+   "hl": [
+    "丹特維爾"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "左：丹特維爾｜右：塞爾夫",
+    "sq"
+   ]
+  },
+  {
+   "zh": "兩人中間擺滿天球儀、地球儀、魯特琴和書，全是當時最頂尖的知識。",
+   "say": "兩人中間擺滿天球儀、地球儀、魯特琴和書，全是當時最頂尖的知識。",
+   "en": "Between them: a celestial globe, a terrestrial globe, a lute and books, the cutting edge of their time.",
+   "hl": [
+    "最頂尖的知識"
+   ],
+   "v": [
+    "word",
+    "最頂尖的知識",
+    "The cutting edge of 1533"
+   ]
+  },
+  {
+   "zh": "腳下那團，是用變形透視畫的骷髏。斜著壓回去，就是這樣。",
+   "say": "腳下那團，是用變形透視畫的骷髏。斜著壓回去，就是這樣。",
+   "en": "The smear at their feet is a skull in anamorphic perspective. Squeeze it back and this is what you get.",
+   "hl": [
+    "變形透視"
+   ],
+   "v": [
+    "photo",
+    "skull",
+    "程式還原的骷髏（示意）",
+    "sq"
+   ]
+  },
+  {
+   "zh": "而且左上角綠色布簾後面，還藏著一個小小的十字架。",
+   "say": "而且左上角綠色布簾後面，還藏著一個小小的十字架。",
+   "en": "And behind the green curtain, top left, hides a tiny crucifix.",
+   "hl": [
+    "十字架"
+   ],
+   "v": [
+    "q",
+    "？",
+    "左上角還有一個"
+   ]
+  },
+  {
+   "zh": "布簾只拉開一角，十字架只露出一小段。",
+   "say": "布簾只拉開一角，十字架只露出一小段。",
+   "en": "The curtain is pulled back just a little, showing only part of it.",
+   "hl": [
+    "一角"
+   ],
+   "v": [
+    "photo",
+    "cross",
+    "布簾後的十字架",
+    "tall"
+   ]
+  },
+  {
+   "zh": "最炫耀的一張畫，藏著提醒你會死的東西。",
+   "say": "最炫耀的一張畫，藏著提醒你會死的東西。",
+   "en": "The showiest painting hides a reminder that you will die.",
+   "hl": [
+    "會死"
+   ],
+   "v": [
+    "word",
+    "你也會死",
+    "Memento mori"
+   ]
+  },
+  {
+   "zh": "站在這幅畫前，你會先看兩位大使，還是先找骷髏？",
+   "say": "站在這幅畫前，你會先看兩位大使，還是先找骷髏？",
+   "en": "Standing in front of it, would you look at the ambassadors first, or hunt for the skull?",
+   "hl": [
+    "骷髏"
+   ],
+   "v": [
+    "chips",
+    [
+     "先看兩位大使",
+     "先找骷髏"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

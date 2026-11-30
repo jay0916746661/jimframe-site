@@ -1,0 +1,168 @@
+{
+ "id": "art101_mh36",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "傑利柯｜梅杜莎之筏",
+ "images": {
+  "full": {
+   "src": "img/art101_mh36_full.jpg",
+   "credit": "圖：傑利柯／《梅杜莎之筏》1818–19，羅浮宮／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg"
+  },
+  "crowd": {
+   "src": "img/art101_mh36_crowd.jpg",
+   "credit": "圖：傑利柯／《梅杜莎之筏》局部，羅浮宮／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg"
+  },
+  "survivors": {
+   "src": "img/art101_mh36_survivors.jpg",
+   "credit": "圖：傑利柯／為生還者 Corréard 與 Savigny 畫的 6 幅習作，大都會藝術博物館（CC0）",
+   "page": "https://www.metmuseum.org/art/collection/search/337181"
+  },
+  "deathbed": {
+   "src": "img/art101_mh36_deathbed.jpg",
+   "credit": "圖：傑利柯／《Letellier 將軍臨終》，大都會藝術博物館（CC0）",
+   "page": "https://www.metmuseum.org/art/collection/search/854370"
+  }
+ },
+ "lines": [
+  {
+   "zh": "羅浮宮這幅巨大的船難畫，畫的不是神話，是新聞。",
+   "say": "羅浮宮這幅巨大的船難畫，畫的不是神話，是新聞。",
+   "en": "This huge shipwreck painting in the Louvre isn't a myth. It's the news.",
+   "hl": [
+    "新聞"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "傑利柯《梅杜莎之筏》",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1816 年 7 月，法國巡防艦梅杜莎號在西非外海擱淺。",
+   "say": "一八一六年七月，法國巡防艦梅杜莎號在西非外海擱淺。",
+   "en": "In July 1816, the French frigate Méduse ran aground off West Africa.",
+   "hl": [
+    "梅杜莎號"
+   ],
+   "v": [
+    "year",
+    "1816",
+    "7 月・西非外海擱淺"
+   ]
+  },
+  {
+   "zh": "140 多人被放上一艘臨時拼成的木筏。",
+   "say": "一百四十多人被放上一艘臨時拼成的木筏。",
+   "en": "More than 140 people were put on a makeshift raft.",
+   "hl": [
+    "木筏"
+   ],
+   "v": [
+    "photo",
+    "crowd",
+    "擠滿人的木筏",
+    "sq"
+   ]
+  },
+  {
+   "zh": "漂流 13 天後被找到，只剩 15 人還活著。",
+   "say": "漂流十三天後被找到，只剩十五人還活著。",
+   "en": "When it was found 13 days later, only 15 were still alive.",
+   "hl": [
+    "15 人"
+   ],
+   "v": [
+    "num",
+    15,
+    "",
+    "人",
+    "漂流 13 天後還活著"
+   ]
+  },
+  {
+   "zh": "畫家傑利柯找來 2 位生還者，當面訪談。",
+   "say": "畫家傑利柯找來兩位生還者，當面訪談。",
+   "en": "The painter Géricault tracked down two survivors and interviewed them.",
+   "hl": [
+    "生還者"
+   ],
+   "v": [
+    "photo",
+    "survivors",
+    "生還者習作",
+    "wide"
+   ]
+  },
+  {
+   "zh": "還和船上的木匠，一起做出木筏模型。",
+   "say": "還和船上的木匠，一起做出木筏模型。",
+   "en": "He also built a model of the raft with the ship's carpenter.",
+   "hl": [
+    "木筏模型"
+   ],
+   "v": [
+    "word",
+    "木筏模型",
+    "A scale model of the raft"
+   ]
+  },
+  {
+   "zh": "他跑到醫院和停屍間，觀察垂死的人。",
+   "say": "他跑到醫院和停屍間，觀察垂死的人。",
+   "en": "He went to hospitals and morgues to study the dying.",
+   "hl": [
+    "停屍間"
+   ],
+   "v": [
+    "photo",
+    "deathbed",
+    "傑利柯的臨終習作",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1819 年展出時，畫名只寫《船難場景》，但看畫的人都知道是哪一艘船。",
+   "say": "一八一九年展出時，畫名只寫船難場景，但看畫的人都知道是哪一艘船。",
+   "en": "Shown in 1819, it was titled only 'Scene of a Shipwreck', but everyone knew which ship it was.",
+   "hl": [
+    "船難場景"
+   ],
+   "v": [
+    "cmp",
+    "《船難場景》",
+    "梅杜莎號",
+    "1819 年的畫名 vs 大家心裡的答案"
+   ]
+  },
+  {
+   "zh": "你覺得這幅畫，比較像藝術，還是新聞？",
+   "say": "你覺得這幅畫，比較像藝術，還是新聞？",
+   "en": "Is this painting more art, or more news?",
+   "hl": [
+    "新聞"
+   ],
+   "v": [
+    "chips",
+    [
+     "藝術",
+     "新聞"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

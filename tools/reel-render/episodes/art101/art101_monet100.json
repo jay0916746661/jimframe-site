@@ -1,0 +1,149 @@
+{
+ "id": "art101_monet100",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "莫內｜逝世 100 週年",
+ "images": {
+  "portrait": {
+   "src": "img/art101_monet100_portrait.jpg",
+   "credit": "圖：納達爾工作室／莫內肖像（1899），Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg"
+  },
+  "pond1917": {
+   "src": "img/art101_monet100_pond1917.jpg",
+   "credit": "圖：莫內／《睡蓮池》1917–19，芝加哥藝術博物館（CC0）",
+   "page": "https://www.artic.edu/artworks/97933"
+  },
+  "pond1900": {
+   "src": "img/art101_monet100_pond1900.jpg",
+   "credit": "圖：莫內／《睡蓮池》1900，芝加哥藝術博物館（CC0）",
+   "page": "https://www.artic.edu/artworks/87088"
+  }
+ },
+ "lines": [
+  {
+   "zh": "今天 12/5，是莫內逝世 100 週年。他最大的睡蓮，是一份停戰禮物。",
+   "say": "今天十二月五日，是莫內逝世一百週年。他最大的睡蓮，是一份停戰禮物。",
+   "en": "Today, Dec 5, marks 100 years since Monet died. His biggest Water Lilies were an armistice gift.",
+   "hl": [
+    "停戰禮物"
+   ],
+   "v": [
+    "num",
+    100,
+    "",
+    "週年",
+    "莫內逝世・12/5"
+   ]
+  },
+  {
+   "zh": "1918 年 11 月 12 日，一戰停戰隔天，莫內寫信給好友、總理克里蒙梭。",
+   "say": "一九一八年十一月十二日，一戰停戰隔天，莫內寫信給好友、總理克里蒙梭。",
+   "en": "On Nov 12, 1918, the day after the WWI armistice, Monet wrote to his friend, Prime Minister Clemenceau.",
+   "hl": [
+    "克里蒙梭"
+   ],
+   "v": [
+    "photo",
+    "portrait",
+    "克勞德・莫內",
+    "tall"
+   ]
+  },
+  {
+   "zh": "他想捐 2 幅畫給國家，紀念勝利。",
+   "say": "他想捐兩幅畫給國家，紀念勝利。",
+   "en": "He offered two paintings to the nation, to mark the victory.",
+   "hl": [
+    "紀念勝利"
+   ],
+   "v": [
+    "word",
+    "紀念勝利",
+    "To mark the victory"
+   ]
+  },
+  {
+   "zh": "結果越畫越大，1922 年 4 月 12 日正式簽約，捐出 19 幅大型畫板。",
+   "say": "結果越畫越大，一九二二年四月十二日正式簽約，捐出十九幅大型畫板。",
+   "en": "The gift kept growing. The contract signed on April 12, 1922 covered 19 large panels.",
+   "hl": [
+    "19 幅"
+   ],
+   "v": [
+    "cmp",
+    "2 幅",
+    "19 幅",
+    "1922.4.12 正式簽約"
+   ]
+  },
+  {
+   "zh": "這些畫板被裝進巴黎橘園美術館兩間橢圓展廳，人站在中間，四周全是水面。",
+   "say": "這些畫板被裝進巴黎橘園美術館兩間橢圓展廳，人站在中間，四周全是水面。",
+   "en": "They were installed in two oval rooms at the Musée de l'Orangerie. Stand in the middle and water surrounds you.",
+   "hl": [
+    "橢圓展廳"
+   ],
+   "v": [
+    "photo",
+    "pond1917",
+    "《睡蓮池》1917–19（同時期小幅）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1926 年 12 月 5 日，莫內在吉維尼過世，86 歲，沒能看到展廳開幕。",
+   "say": "一九二六年十二月五日，莫內在吉維尼過世，八十六歲，沒能看到展廳開幕。",
+   "en": "Monet died at Giverny on Dec 5, 1926, aged 86, before the rooms opened.",
+   "hl": [
+    "沒能看到"
+   ],
+   "v": [
+    "year",
+    "1926",
+    "12.5・吉維尼・86 歲"
+   ]
+  },
+  {
+   "zh": "1927 年 5 月 17 日展廳開放。他畫了 20 多年的池塘，最後送給了戰後的法國。",
+   "say": "一九二七年五月十七日展廳開放。他畫了二十多年的池塘，最後送給了戰後的法國。",
+   "en": "The rooms opened on May 17, 1927. The pond he had painted for over 20 years became a gift to postwar France.",
+   "hl": [
+    "戰後的法國"
+   ],
+   "v": [
+    "photo",
+    "pond1900",
+    "《睡蓮池》1900",
+    "sq"
+   ]
+  },
+  {
+   "zh": "如果只能選一個，你想去巴黎橘園，還是吉維尼的池塘看睡蓮？",
+   "say": "如果只能選一個，你想去巴黎橘園，還是吉維尼的池塘看睡蓮？",
+   "en": "If you could pick one: the Orangerie in Paris, or the real pond at Giverny?",
+   "hl": [
+    "睡蓮"
+   ],
+   "v": [
+    "chips",
+    [
+     "巴黎橘園",
+     "吉維尼池塘"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}
