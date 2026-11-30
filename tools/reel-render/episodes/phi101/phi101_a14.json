@@ -1,0 +1,40 @@
+{
+ "id": "phi101_a14",
+ "brand": "哲學101",
+ "tag": "第歐根尼｜犬儒學派",
+ "accent": ["#9fd3ff", "#c9a6ff"],
+ "tts": {"engine": "elevenlabs"},
+ "look": {"key": 57, "bpm": 100, "mode": "major"},
+ "images": {
+  "jar": {"src": "img/a14_jar.jpg", "credit": "圖：哲學101 示意插畫"}
+ },
+ "lines": [
+  {"zh": "全世界最有權力的人站在他面前，他只說了一句：你擋到我曬太陽了。",
+   "en": "The most powerful man in the world stood before him. He said one thing: you're blocking my sun.",
+   "hl": ["你擋到我曬太陽了"], "v": ["word", "你擋到我曬太陽了", "You're blocking my sun"]},
+  {"zh": "第歐根尼住在雅典街頭的一個大陶甕裡，身上只有一件斗篷、一根杖、一個碗。",
+   "en": "Diogenes lived in a big clay jar on the streets of Athens, owning a cloak, a staff and a bowl.",
+   "hl": ["大陶甕"], "v": ["photo", "jar", "雅典街頭的大陶甕", "wide"]},
+  {"zh": "有一天他看到一個小孩用手捧水喝，就把碗也丟了，說：原來這個我也不需要。",
+   "en": "One day he saw a child drinking from cupped hands, threw away his bowl and said: I don't need this either.",
+   "hl": ["我也不需要"], "v": ["cmp", "一個碗", "一雙手", "連碗都丟了"]},
+  {"zh": "大白天，他提著燈籠在市集走，有人問他做什麼，他說：我在找一個真正的人。",
+   "en": "In broad daylight he walked the market with a lantern. Asked why, he said: I'm looking for an honest man.",
+   "hl": ["真正的人"], "v": ["q", "？", "大白天提著燈籠"]},
+  {"zh": "據說亞歷山大大帝來到科林斯，親自找他，問：你想要什麼，我都可以給你。",
+   "en": "The story goes that Alexander the Great came to Corinth to see him and asked: what do you want? I can give you anything.",
+   "hl": ["亞歷山大大帝"], "v": ["word", "我都可以給你", "Ask me for anything"]},
+  {"zh": "第歐根尼躺在地上，抬頭說：請你往旁邊站一點，你擋到我的陽光了。",
+   "en": "Lying on the ground, Diogenes looked up: stand a little to the side. You're blocking my sunlight.",
+   "hl": ["往旁邊站一點"], "v": ["photo", "jar", "請你往旁邊站一點", "sq"]},
+  {"zh": "亞歷山大後來說：如果我不是亞歷山大，我想當第歐根尼。",
+   "en": "Alexander later said: if I were not Alexander, I would wish to be Diogenes.",
+   "hl": ["我想當第歐根尼"], "v": ["word", "我想當第歐根尼", "If I were not Alexander"]},
+  {"zh": "別人的眼光，有時候就只是擋住你陽光的一個影子。",
+   "en": "Other people's opinions are sometimes just a shadow blocking your sun.",
+   "hl": ["一個影子"], "v": ["cmp", "別人的眼光", "一個影子", "只是擋住你的陽光"]},
+  {"zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow for one a day.",
+   "hl": ["哲學101"], "v": ["word", "哲學101", "每天一個煩惱 × 一位哲學家"]}
+ ]
+}
