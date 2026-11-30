@@ -1,0 +1,168 @@
+{
+ "id": "art101_mh34",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "寒食帖｜台北故宮",
+ "images": {
+  "open": {
+   "src": "img/art101_mh34_open.jpg",
+   "credit": "圖：蘇軾／黃州寒食詩卷（局部），國立故宮博物院，臺北（CC BY 4.0 @ www.npm.gov.tw）"
+  },
+  "naito": {
+   "src": "img/art101_mh34_naito.jpg",
+   "credit": "圖：內藤湖南跋（局部），蘇軾黃州寒食詩卷，國立故宮博物院，臺北（CC BY 4.0 @ www.npm.gov.tw）"
+  },
+  "wang": {
+   "src": "img/art101_mh34_wang.jpg",
+   "crop": [
+    0,
+    320,
+    808,
+    1010
+   ],
+   "credit": "圖：王世杰跋（局部），蘇軾黃州寒食詩卷，國立故宮博物院，臺北（CC BY 4.0 @ www.npm.gov.tw）"
+  },
+  "mid": {
+   "src": "img/art101_mh34_mid.jpg",
+   "crop": [
+    350,
+    0,
+    1300,
+    1300
+   ],
+   "credit": "圖：蘇軾／黃州寒食詩卷（局部），國立故宮博物院，臺北（CC BY 4.0 @ www.npm.gov.tw）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "一卷紙，逃過三場大火。蘇東坡的《寒食帖》，現在就在台北。",
+   "en": "One paper scroll survived three great fires. Su Dongpo's Cold Food Observance is now in Taipei.",
+   "hl": [
+    "三場大火"
+   ],
+   "v": [
+    "word",
+    "逃過三場大火",
+    "Survived three great fires"
+   ]
+  },
+  {
+   "zh": "這是他被貶黃州時寫的寒食詩，開頭寫著：自我來黃州，已過三寒食。",
+   "en": "Two poems he wrote in exile in Huangzhou. It opens: since I came to Huangzhou, three Cold Food festivals have passed.",
+   "hl": [
+    "自我來黃州"
+   ],
+   "v": [
+    "photo",
+    "open",
+    "卷首：自我來黃州",
+    "sq"
+   ]
+  },
+  {
+   "zh": "第一場：1860年英法聯軍火燒圓明園，它逃過一劫，後來流入日本。",
+   "say": "第一場：一八六〇年英法聯軍火燒圓明園，它逃過一劫，後來流入日本。",
+   "en": "Fire one: in 1860 Anglo-French troops burned the Old Summer Palace. It escaped, and later ended up in Japan.",
+   "hl": [
+    "圓明園"
+   ],
+   "v": [
+    "year",
+    "1860",
+    "英法聯軍火燒圓明園"
+   ]
+  },
+  {
+   "zh": "第二場：1923年關東大地震，東京陷入火海，收藏者菊池惺堂冒死把它搶出來。",
+   "say": "第二場：一九二三年關東大地震，東京陷入火海，收藏者菊池惺堂冒死把它搶出來。",
+   "en": "Fire two: the 1923 Great Kanto Earthquake set Tokyo ablaze. Collector Kikuchi Seido risked his life to save it.",
+   "hl": [
+    "冒死"
+   ],
+   "v": [
+    "photo",
+    "naito",
+    "內藤湖南跋：記下關東地震搶救",
+    "sq"
+   ]
+  },
+  {
+   "zh": "第三場：二戰時東京遭到空襲，它依然無恙。",
+   "en": "Fire three: Tokyo was bombed in World War II. The scroll came through unharmed.",
+   "hl": [
+    "依然無恙"
+   ],
+   "v": [
+    "word",
+    "二戰空襲",
+    "WWII air raids"
+   ]
+  },
+  {
+   "zh": "戰後王世杰託友人找到它、買回來，1959年元旦在台北寫下題跋。",
+   "say": "戰後王世杰託友人找到它、買回來，一九五九年元旦在台北寫下題跋。",
+   "en": "After the war, Wang Shijie had a friend track it down and buy it back, then wrote a colophon in Taipei on New Year's Day 1959.",
+   "hl": [
+    "王世杰"
+   ],
+   "v": [
+    "photo",
+    "wang",
+    "王世杰 1959 年題跋",
+    "tall"
+   ]
+  },
+  {
+   "zh": "現在它就收藏在台北士林的故宮北部院區。",
+   "en": "Today it's kept at the National Palace Museum in Shilin, Taipei.",
+   "hl": [
+    "故宮北部院區"
+   ],
+   "v": [
+    "cmp",
+    "東京",
+    "台北故宮",
+    "現藏 國立故宮博物院"
+   ]
+  },
+  {
+   "zh": "書畫會輪替展出，想看原件先查展覽公告；在家也能看高解析全卷。",
+   "en": "Calligraphy rotates off display to rest from light, so check before you go. The full scroll is free online in high resolution.",
+   "hl": [
+    "輪替展出"
+   ],
+   "v": [
+    "photo",
+    "mid",
+    "故宮 Open Data 高解析全卷",
+    "sq"
+   ]
+  },
+  {
+   "zh": "如果是你，會去故宮看原件，還是在家放大看高解析？",
+   "en": "Would you go see the original, or zoom in on the high-res scan at home?",
+   "hl": [
+    "原件"
+   ],
+   "v": [
+    "chips",
+    [
+     "去故宮看原件",
+     "在家看高解析"
+    ],
+    "留言說你的選擇"
+   ]
+  }
+ ]
+}

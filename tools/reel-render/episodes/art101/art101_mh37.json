@@ -1,0 +1,168 @@
+{
+ "id": "art101_mh37",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "翠玉白菜｜台北故宮",
+ "images": {
+  "cabbage": {
+   "src": "img/art101_mh37_cabbage.jpg",
+   "crop": [
+    0,
+    66,
+    1600,
+    2000
+   ],
+   "credit": "圖：清 翠玉白菜，國立故宮博物院，臺北（CC BY 4.0 @ www.npm.gov.tw）"
+  },
+  "insects": {
+   "src": "img/art101_mh37_insects.jpg",
+   "crop": [
+    150,
+    250,
+    1200,
+    1200
+   ],
+   "credit": "圖：清 翠玉白菜（葉尖局部），國立故宮博物院，臺北（CC BY 4.0 @ www.npm.gov.tw）"
+  },
+  "pot": {
+   "src": "img/art101_mh37_pot.jpg",
+   "crop": [
+    0,
+    66,
+    1600,
+    2000
+   ],
+   "credit": "圖：清 翠玉白菜（琺瑯盆陳設），國立故宮博物院，臺北（CC BY 4.0 @ www.npm.gov.tw）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "故宮最多人排隊看的翠玉白菜，在文資分級上其實不是國寶。",
+   "en": "The Jadeite Cabbage draws the longest lines at the museum, yet officially it isn't a National Treasure.",
+   "hl": [
+    "不是國寶"
+   ],
+   "v": [
+    "word",
+    "不是國寶",
+    "Not a National Treasure"
+   ]
+  },
+  {
+   "zh": "古物分三級：國寶、重要古物、一般古物，翠玉白菜被指定為重要古物。",
+   "en": "Antiquities have three grades: National Treasure, Important, and General. The cabbage is graded Important.",
+   "hl": [
+    "重要古物"
+   ],
+   "v": [
+    "photo",
+    "cabbage",
+    "清 翠玉白菜",
+    "tall"
+   ]
+  },
+  {
+   "zh": "肉形石也一樣，故宮三寶裡真正列為國寶的，是毛公鼎。",
+   "en": "Same for the Meat-shaped Stone. Of the museum's big three, only the Mao Gong Ding is a National Treasure.",
+   "hl": [
+    "毛公鼎"
+   ],
+   "v": [
+    "cmp",
+    "毛公鼎",
+    "國寶",
+    "翠玉白菜、肉形石＝重要古物"
+   ]
+  },
+  {
+   "zh": "它只有18.7公分長、9.1公分寬，比很多人想像的小。",
+   "say": "它只有十八點七公分長、九點一公分寬，比很多人想像的小。",
+   "en": "It's only 18.7 cm long and 9.1 cm wide, smaller than most people expect.",
+   "hl": [
+    "18.7公分"
+   ],
+   "v": [
+    "word",
+    "18.7 公分",
+    "Just 18.7 cm long"
+   ]
+  },
+  {
+   "zh": "工匠把白色、有裂痕和雜質的部分做成菜梗，深綠色變成菜葉。",
+   "en": "The carver turned the white, cracked, flawed part into the stalk, and the deep green into leaves.",
+   "hl": [
+    "菜梗"
+   ],
+   "v": [
+    "cmp",
+    "白色裂痕",
+    "菜梗",
+    "深綠色 → 菜葉"
+   ]
+  },
+  {
+   "zh": "葉尖上還藏著兩隻蟲：蟈蟈和蝗蟲。",
+   "en": "Two insects hide on the leaf tips: a katydid and a locust.",
+   "hl": [
+    "蟈蟈"
+   ],
+   "v": [
+    "photo",
+    "insects",
+    "葉尖上的蟈蟈",
+    "sq"
+   ]
+  },
+  {
+   "zh": "它原本不是單獨擺的，而是宮廷盆景，「種」在琺瑯花盆裡。",
+   "en": "It wasn't meant to stand alone. It was a palace potted display, planted in an enamel pot.",
+   "hl": [
+    "宮廷盆景"
+   ],
+   "v": [
+    "word",
+    "宮廷盆景",
+    "A palace potted display"
+   ]
+  },
+  {
+   "zh": "現在它在台北士林的故宮北部院區，展廳位置會調整，出發前先查官網。",
+   "en": "See it at the National Palace Museum in Shilin, Taipei. Galleries change, so check the website first.",
+   "hl": [
+    "故宮北部院區"
+   ],
+   "v": [
+    "photo",
+    "pot",
+    "原本的樣子：立在琺瑯盆裡",
+    "tall"
+   ]
+  },
+  {
+   "zh": "到故宮只能先排一個，你選翠玉白菜，還是毛公鼎？",
+   "en": "One line only: the Jadeite Cabbage, or the Mao Gong Ding?",
+   "hl": [
+    "翠玉白菜"
+   ],
+   "v": [
+    "chips",
+    [
+     "翠玉白菜",
+     "毛公鼎"
+    ],
+    "留言說你先排哪個"
+   ]
+  }
+ ]
+}

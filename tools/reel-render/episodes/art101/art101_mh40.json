@@ -1,0 +1,162 @@
+{
+ "id": "art101_mh40",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "名畫尺寸｜看展前先查",
+ "images": {
+  "mona": {
+   "src": "img/art101_mh40_mona.jpg",
+   "credit": "圖：達文西／蒙娜麗莎，羅浮宮；C2RMF，Wikimedia Commons（公有領域）"
+  },
+  "nightwatch": {
+   "src": "img/art101_mh40_nightwatch.jpg",
+   "credit": "圖：林布蘭／夜巡，阿姆斯特丹國家博物館（公有領域）"
+  },
+  "starry": {
+   "src": "img/art101_mh40_starry.jpg",
+   "credit": "圖：梵谷／星夜，紐約現代藝術博物館；Google Art Project，Wikimedia Commons（公有領域）"
+  },
+  "redhat": {
+   "src": "img/art101_mh40_redhat.jpg",
+   "credit": "圖：維梅爾／戴紅帽的女孩，華盛頓國家藝廊（CC0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "你以為很大的《蒙娜麗莎》，其實只有77×53公分。",
+   "say": "你以為很大的蒙娜麗莎，其實只有七十七乘五十三公分。",
+   "en": "You picture the Mona Lisa as huge. It's only 77 × 53 cm.",
+   "hl": [
+    "77×53公分"
+   ],
+   "v": [
+    "word",
+    "77×53",
+    "centimeters"
+   ]
+  },
+  {
+   "zh": "比一張A1海報還小一點。",
+   "say": "比一張A一海報還小一點。",
+   "en": "A little smaller than an A1 poster.",
+   "hl": [
+    "A1海報"
+   ],
+   "v": [
+    "photo",
+    "mona",
+    "《蒙娜麗莎》77×53 公分｜羅浮宮",
+    "tall"
+   ]
+  },
+  {
+   "zh": "林布蘭的《夜巡》卻高379.5公分，比住家天花板還高。",
+   "say": "林布蘭的夜巡卻高三百七十九點五公分，比住家天花板還高。",
+   "en": "Rembrandt's Night Watch is 379.5 cm tall, higher than a home ceiling.",
+   "hl": [
+    "379.5公分"
+   ],
+   "v": [
+    "cmp",
+    "77 公分",
+    "379.5 公分",
+    "蒙娜麗莎 vs 夜巡 的高度"
+   ]
+  },
+  {
+   "zh": "寬453.5公分，掛在阿姆斯特丹國家博物館。",
+   "say": "寬四百五十三點五公分，掛在阿姆斯特丹國家博物館。",
+   "en": "And 453.5 cm wide, at the Rijksmuseum in Amsterdam.",
+   "hl": [
+    "453.5公分"
+   ],
+   "v": [
+    "photo",
+    "nightwatch",
+    "《夜巡》379.5×453.5 公分｜阿姆斯特丹國家博物館",
+    "wide"
+   ]
+  },
+  {
+   "zh": "達利的《記憶的堅持》只有24.1×33公分，只比A4紙大一點。",
+   "say": "達利的記憶的堅持只有二十四點一乘三十三公分，只比A四紙大一點。",
+   "en": "Dalí's The Persistence of Memory is just 24.1 × 33 cm, barely bigger than A4.",
+   "hl": [
+    "24.1×33公分"
+   ],
+   "v": [
+    "word",
+    "24.1×33",
+    "The Persistence of Memory · cm"
+   ]
+  },
+  {
+   "zh": "梵谷的《星夜》73.7×92.1公分，一個大人張開雙手就抱得住。",
+   "say": "梵谷的星夜七十三點七乘九十二點一公分，一個大人張開雙手就抱得住。",
+   "en": "Van Gogh's Starry Night is 73.7 × 92.1 cm. You could wrap your arms around it.",
+   "hl": [
+    "星夜"
+   ],
+   "v": [
+    "photo",
+    "starry",
+    "《星夜》73.7×92.1 公分｜紐約 MoMA",
+    "wide"
+   ]
+  },
+  {
+   "zh": "最寬的《梅杜莎之筏》716公分、《格爾尼卡》776.6公分，都比客廳牆還寬。",
+   "say": "最寬的梅杜莎之筏七百一十六公分、格爾尼卡七百七十六點六公分，都比客廳牆還寬。",
+   "en": "The widest: The Raft of the Medusa at 716 cm and Guernica at 776.6 cm, wider than a living-room wall.",
+   "hl": [
+    "776.6公分"
+   ],
+   "v": [
+    "cmp",
+    "716 公分",
+    "776.6 公分",
+    "梅杜莎之筏 vs 格爾尼卡 的寬度"
+   ]
+  },
+  {
+   "zh": "最小的是維梅爾《戴紅帽的女孩》，只有22.8×18公分，比雜誌還小。",
+   "say": "最小的是維梅爾的戴紅帽的女孩，只有二十二點八乘十八公分，比雜誌還小。",
+   "en": "The smallest: Vermeer's Girl with the Red Hat, just 22.8 × 18 cm, smaller than a magazine.",
+   "hl": [
+    "22.8×18公分"
+   ],
+   "v": [
+    "photo",
+    "redhat",
+    "《戴紅帽的女孩》22.8×18 公分｜華盛頓國家藝廊",
+    "tall"
+   ]
+  },
+  {
+   "zh": "你比較想看巨幅大畫，還是迷你小畫？",
+   "en": "Which would you rather see: a giant canvas, or a tiny one?",
+   "hl": [
+    "迷你小畫"
+   ],
+   "v": [
+    "chips",
+    [
+     "巨幅大畫",
+     "迷你小畫"
+    ],
+    "留言說你的選擇"
+   ]
+  }
+ ]
+}

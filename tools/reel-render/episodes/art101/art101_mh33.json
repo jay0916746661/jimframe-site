@@ -1,0 +1,144 @@
+{
+ "id": "art101_mh33",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "美國哥德式｜1930",
+ "images": {
+  "ag": {
+   "src": "img/art101_mh33_ag.jpg",
+   "credit": "圖：格蘭特．伍德／美國哥德式，芝加哥藝術博物館；Wikimedia Commons（公有領域）"
+  },
+  "nan": {
+   "src": "img/art101_mh33_ag.jpg",
+   "crop": [
+    80,
+    320,
+    440,
+    550
+   ],
+   "credit": "圖：格蘭特．伍德／美國哥德式（局部），芝加哥藝術博物館；Wikimedia Commons（公有領域）"
+  },
+  "house": {
+   "src": "img/art101_mh33_house.jpg",
+   "credit": "圖：Eric Friedebach／American Gothic House，Flickr；Wikimedia Commons（CC BY 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "《美國哥德式》裡那對嚴肅的農夫，其實是畫家的妹妹和他的牙醫。",
+   "en": "That stern farm couple in American Gothic? The painter's sister and his dentist.",
+   "hl": [
+    "牙醫"
+   ],
+   "v": [
+    "word",
+    "妹妹和牙醫",
+    "His sister & his dentist"
+   ]
+  },
+  {
+   "zh": "1930年，格蘭特．伍德在愛荷華州的小鎮Eldon，看到一棟尖窗木屋。",
+   "say": "一九三〇年，格蘭特．伍德在愛荷華州的小鎮Eldon，看到一棟尖窗木屋。",
+   "en": "In 1930, Grant Wood spotted a house with a pointed window in Eldon, Iowa.",
+   "hl": [
+    "尖窗木屋"
+   ],
+   "v": [
+    "year",
+    "1930",
+    "愛荷華州 Eldon"
+   ]
+  },
+  {
+   "zh": "他決定畫出想像中住在裡面的人。這棟房子，今天還在。",
+   "en": "He decided to paint the people he imagined living there. The house still stands.",
+   "hl": [
+    "今天還在"
+   ],
+   "v": [
+    "photo",
+    "house",
+    "Eldon 的「美國哥德式之家」",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他找來30出頭的妹妹Nan，和60多歲的牙醫麥奇比當模特兒。",
+   "say": "他找來三十出頭的妹妹Nan，和六十多歲的牙醫麥奇比當模特兒。",
+   "en": "His models: his sister Nan, about 30, and his dentist McKeeby, in his 60s.",
+   "hl": [
+    "模特兒"
+   ],
+   "v": [
+    "cmp",
+    "妹妹 Nan",
+    "牙醫麥奇比",
+    "30 出頭 vs 60 多歲"
+   ]
+  },
+  {
+   "zh": "但兩人從沒同時待在畫室裡，伍德是一個一個分開畫的。",
+   "en": "But they were never in the studio together. Wood painted them separately.",
+   "hl": [
+    "分開畫"
+   ],
+   "v": [
+    "photo",
+    "nan",
+    "妹妹 Nan Wood",
+    "tall"
+   ]
+  },
+  {
+   "zh": "到底是夫妻還是父女？大家吵了幾十年，Nan自己說是父女。",
+   "en": "Husband and wife, or father and daughter? People still argue. Nan said: father and daughter.",
+   "hl": [
+    "父女"
+   ],
+   "v": [
+    "q",
+    "？",
+    "夫妻？還是父女？"
+   ]
+  },
+  {
+   "zh": "畫裡並肩站著的美國最有名一對，作畫時其實從沒站在一起。",
+   "en": "America's most famous pair stands side by side, yet never stood together while posing.",
+   "hl": [
+    "從沒站在一起"
+   ],
+   "v": [
+    "photo",
+    "ag",
+    "格蘭特．伍德《美國哥德式》1930",
+    "tall"
+   ]
+  },
+  {
+   "zh": "你覺得他們看起來比較像夫妻，還是父女？",
+   "en": "Do they look more like a married couple, or father and daughter?",
+   "hl": [
+    "父女"
+   ],
+   "v": [
+    "chips",
+    [
+     "夫妻",
+     "父女"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}
