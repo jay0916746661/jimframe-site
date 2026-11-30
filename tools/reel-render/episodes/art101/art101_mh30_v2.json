@@ -1,0 +1,166 @@
+{
+ "id": "art101_mh30_v2",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "范艾克｜《阿諾菲尼夫婦像》",
+ "images": {
+  "full": {
+   "src": "img/art101_mh30_v2_full.jpg",
+   "credit": "圖：揚・范艾克／《阿諾菲尼夫婦像》1434，倫敦國家美術館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg"
+  },
+  "mirror": {
+   "src": "img/art101_mh30_v2_mirror.jpg",
+   "credit": "圖：揚・范艾克／《阿諾菲尼夫婦像》局部，攝影 Sailko，倫敦國家美術館／Wikimedia Commons（CC BY 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Jan_van_eyck,_i_coniugio_arnolfini,_1434,_03_lampadario_e_specchio.jpg"
+  },
+  "sign": {
+   "src": "img/art101_mh30_v2_sign.jpg",
+   "credit": "圖：揚・范艾克／《阿諾菲尼夫婦像》局部，攝影 Sailko，倫敦國家美術館／Wikimedia Commons（CC BY 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Jan_van_eyck,_i_coniugio_arnolfini,_1434,_03_lampadario_e_specchio.jpg"
+  },
+  "turban": {
+   "src": "img/art101_mh30_v2_turban.jpg",
+   "credit": "圖：揚・范艾克／《男子肖像（自畫像？）》1433，倫敦國家美術館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man_by_Jan_van_Eyck-small.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這面鏡子裡，藏著畫家自己。",
+   "say": "這面鏡子裡，藏著畫家自己。",
+   "en": "Hidden in this mirror is the painter himself.",
+   "hl": [
+    "畫家自己"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "揚・范艾克《阿諾菲尼夫婦像》1434",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1434 年，揚・范艾克在布魯日畫下商人阿諾菲尼和妻子。",
+   "say": "一四三四年，揚・范艾克在布魯日畫下商人阿諾菲尼和妻子。",
+   "en": "In 1434 in Bruges, Jan van Eyck painted the merchant Arnolfini and his wife.",
+   "hl": [
+    "阿諾菲尼"
+   ],
+   "v": [
+    "year",
+    "1434",
+    "布魯日"
+   ]
+  },
+  {
+   "zh": "往牆上的圓鏡看，除了兩人的背影，門口還站著 2 個人。",
+   "say": "往牆上的圓鏡看，除了兩人的背影，門口還站著兩個人。",
+   "en": "Look in the round mirror: besides the couple's backs, two more people stand in the doorway.",
+   "hl": [
+    "門口"
+   ],
+   "v": [
+    "photo",
+    "mirror",
+    "鏡中：門口還有 2 個人",
+    "sq"
+   ]
+  },
+  {
+   "zh": "其中一個，很可能就是范艾克。",
+   "say": "其中一個，很可能就是范艾克。",
+   "en": "One of them is very likely van Eyck.",
+   "hl": [
+    "范艾克"
+   ],
+   "v": [
+    "q",
+    "？",
+    "門口的那個人是誰"
+   ]
+  },
+  {
+   "zh": "他前一年畫的這幅男子肖像，常被認為就是他的自畫像。",
+   "say": "他前一年畫的這幅男子肖像，常被認為就是他的自畫像。",
+   "en": "This portrait of a man, painted the year before, is often thought to be his self-portrait.",
+   "hl": [
+    "自畫像"
+   ],
+   "v": [
+    "photo",
+    "turban",
+    "《男子肖像（自畫像？）》1433",
+    "tall"
+   ]
+  },
+  {
+   "zh": "鏡子上方，他用花體字寫了一行拉丁文：揚・范艾克曾在此，1434。",
+   "say": "鏡子上方，他用花體字寫了一行拉丁文：揚・范艾克曾在此，一四三四。",
+   "en": "Above the mirror, in ornate letters, he wrote in Latin: Jan van Eyck was here, 1434.",
+   "hl": [
+    "范艾克曾在此"
+   ],
+   "v": [
+    "word",
+    "范艾克曾在此",
+    "Johannes de eyck fuit hic"
+   ]
+  },
+  {
+   "zh": "不是「范艾克畫」，是「范艾克在這裡」，像在當見證人。",
+   "say": "不是「范艾克畫」，是「范艾克在這裡」，像在當見證人。",
+   "en": "Not 'painted by' but 'was here', like a witness signing.",
+   "hl": [
+    "見證人"
+   ],
+   "v": [
+    "photo",
+    "sign",
+    "鏡子上方的拉丁文簽名",
+    "wide"
+   ]
+  },
+  {
+   "zh": "很多人以為妻子懷孕了，其實那是當時流行的長裙，提起來就長這樣。",
+   "say": "很多人以為妻子懷孕了，其實那是當時流行的長裙，提起來就長這樣。",
+   "en": "Many think the wife is pregnant. It is actually the fashion: a full gown held up like that.",
+   "hl": [
+    "長裙"
+   ],
+   "v": [
+    "cmp",
+    "懷孕？",
+    "流行長裙",
+    "15 世紀的時尚"
+   ]
+  },
+  {
+   "zh": "下次看到它，你會先看人，還是先找鏡子？",
+   "say": "下次看到它，你會先看人，還是先找鏡子？",
+   "en": "Next time you see it: the people first, or the mirror?",
+   "hl": [
+    "鏡子"
+   ],
+   "v": [
+    "chips",
+    [
+     "先看人",
+     "先找鏡子"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

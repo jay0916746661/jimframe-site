@@ -1,0 +1,162 @@
+{
+ "id": "art101_mh31_v2",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "霍普｜《夜鷹》",
+ "images": {
+  "corner": {
+   "src": "img/art101_mh31_v2_corner.jpg",
+   "credit": "圖：Naked Pictures of Bea Arthur（Wikis Take Manhattan）／格林威治大道與穆瑞廣場 2008，Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Naked_Pictures_of_Bea_Arthur_0031.jpg"
+  },
+  "night1948": {
+   "src": "img/art101_mh31_v2_night1948.jpg",
+   "credit": "圖：William P. Gottlieb／紐約 52 街夜景，約 1948，美國國會圖書館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:(52nd_Street,_New_York,_N.Y.,_ca._July_1948)_(LOC)_(4977075418).jpg"
+  },
+  "aic": {
+   "src": "img/art101_mh31_v2_aic.jpg",
+   "credit": "圖：ajay_suresh／芝加哥藝術博物館 2021，Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Art_Institute_of_Chicago_(51575570710).jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "全世界最有名的深夜餐館，你找不到它。",
+   "say": "全世界最有名的深夜餐館，你找不到它。",
+   "en": "The world's most famous late-night diner, and you can't find it.",
+   "hl": [
+    "找不到"
+   ],
+   "v": [
+    "q",
+    "？",
+    "霍普《夜鷹》1942"
+   ]
+  },
+  {
+   "zh": "1942 年，美國剛被捲進二戰，霍普在紐約畫下《夜鷹》。",
+   "say": "一九四二年，美國剛被捲進二戰，霍普在紐約畫下《夜鷹》。",
+   "en": "In 1942, just after America entered the Second World War, Hopper painted Nighthawks in New York.",
+   "hl": [
+    "夜鷹"
+   ],
+   "v": [
+    "photo",
+    "night1948",
+    "1940 年代的紐約深夜",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他說靈感來自格林威治村一家兩街交叉口的餐館，但簡化很多，也放大了。",
+   "say": "他說靈感來自格林威治村一家兩街交叉口的餐館，但簡化很多，也放大了。",
+   "en": "He said it was suggested by a diner where two streets meet in Greenwich Village, but he simplified it and made it bigger.",
+   "hl": [
+    "格林威治村"
+   ],
+   "v": [
+    "word",
+    "簡化，再放大",
+    "Simplified, and made bigger"
+   ]
+  },
+  {
+   "zh": "幾十年來，很多人照著畫去找那個街角。",
+   "say": "幾十年來，很多人照著畫去找那個街角。",
+   "en": "For decades, people have gone looking for that corner.",
+   "hl": [
+    "那個街角"
+   ],
+   "v": [
+    "photo",
+    "corner",
+    "格林威治大道路口（今日）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "有位作家翻了舊地圖和紀錄，發現大家猜的那塊地，當年是加油站。",
+   "say": "有位作家翻了舊地圖和紀錄，發現大家猜的那塊地，當年是加油站。",
+   "en": "A writer dug through old maps and records: the lot everyone pointed to was a gas station.",
+   "hl": [
+    "加油站"
+   ],
+   "v": [
+    "cmp",
+    "餐館？",
+    "加油站",
+    "1930–40 年代的那塊地"
+   ]
+  },
+  {
+   "zh": "再看仔細一點：玻璃窗那麼長，卻找不到一扇讓客人走進去的門。",
+   "say": "再看仔細一點：玻璃窗那麼長，卻找不到一扇讓客人走進去的門。",
+   "en": "Look closer: for all that glass, there is no door for customers to walk in.",
+   "hl": [
+    "門"
+   ],
+   "v": [
+    "num",
+    0,
+    "",
+    "扇門",
+    "玻璃牆一路延伸到轉角"
+   ]
+  },
+  {
+   "zh": "裡面 4 個人，沒有一個在看彼此。",
+   "say": "裡面四個人，沒有一個在看彼此。",
+   "en": "The four people inside: none is looking at another.",
+   "hl": [
+    "沒有一個"
+   ],
+   "v": [
+    "word",
+    "沒有人看彼此",
+    "No one meets anyone's eyes"
+   ]
+  },
+  {
+   "zh": "畫完幾個月，芝加哥藝術博物館用 3,000 美元買下它，至今還掛在那裡。",
+   "say": "畫完幾個月，芝加哥藝術博物館用三千美元買下它，至今還掛在那裡。",
+   "en": "Within months, the Art Institute of Chicago bought it for 3,000 dollars. It still hangs there.",
+   "hl": [
+    "3,000 美元"
+   ],
+   "v": [
+    "photo",
+    "aic",
+    "芝加哥藝術博物館",
+    "wide"
+   ]
+  },
+  {
+   "zh": "深夜一個人走過亮著燈的店，你會走進去，還是繼續走？",
+   "say": "深夜一個人走過亮著燈的店，你會走進去，還是繼續走？",
+   "en": "Walking alone at night past a lit-up shop: do you go in, or keep walking?",
+   "hl": [
+    "亮著燈的店"
+   ],
+   "v": [
+    "chips",
+    [
+     "走進去",
+     "繼續走"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "art101_mh29_v2",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "惠斯勒｜《母親》",
+ "images": {
+  "full": {
+   "src": "img/art101_mh29_v2_full.jpg",
+   "credit": "圖：惠斯勒／《灰與黑的排列一號》1871，奧賽美術館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg"
+  },
+  "face": {
+   "src": "img/art101_mh29_v2_face.jpg",
+   "credit": "圖：惠斯勒／《灰與黑的排列一號》1871 局部，奧賽美術館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg"
+  },
+  "self": {
+   "src": "img/art101_mh29_v2_self.jpg",
+   "credit": "圖：惠斯勒／《灰色的排列：畫家自畫像》約 1872，底特律美術館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Abbot_McNeill_Whistler_002.jpg"
+  },
+  "stamp": {
+   "src": "img/art101_mh29_v2_stamp.jpg",
+   "credit": "圖：美國郵政／「美國的母親」3 分郵票 1934，Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Whistler's_Mother_1934_Issue-3c.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "全世界最有名的媽媽，畫家其實不想讓你看媽媽。",
+   "say": "全世界最有名的媽媽，畫家其實不想讓你看媽媽。",
+   "en": "The world's most famous mother, and the painter didn't want you to look at her.",
+   "hl": [
+    "不想讓你看"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "惠斯勒《灰與黑的排列一號》1871",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1871 年在倫敦，據說原本約好的模特兒沒有來。",
+   "say": "一八七一年在倫敦，據說原本約好的模特兒沒有來。",
+   "en": "In London in 1871, the story goes, the model he had booked did not show up.",
+   "hl": [
+    "模特兒沒有來"
+   ],
+   "v": [
+    "year",
+    "1871",
+    "倫敦・模特兒放鴿子"
+   ]
+  },
+  {
+   "zh": "惠斯勒就請住在一起的媽媽安娜坐下來。",
+   "say": "惠斯勒就請住在一起的媽媽安娜坐下來。",
+   "en": "So Whistler asked his mother, Anna, who lived with him, to sit.",
+   "hl": [
+    "安娜"
+   ],
+   "v": [
+    "photo",
+    "self",
+    "畫家本人：惠斯勒自畫像，約 1872",
+    "tall"
+   ]
+  },
+  {
+   "zh": "她本來是站著畫，但六十多歲的她站不久，最後改成坐著。",
+   "say": "她本來是站著畫，但六十多歲的她站不久，最後改成坐著。",
+   "en": "She was meant to stand, but in her sixties she could not stand for long, so she sat.",
+   "hl": [
+    "改成坐著"
+   ],
+   "v": [
+    "cmp",
+    "站著",
+    "坐著",
+    "六十多歲，站不久"
+   ]
+  },
+  {
+   "zh": "畫名不叫《母親》，叫《灰與黑的排列一號》。",
+   "say": "畫名不叫《母親》，叫《灰與黑的排列一號》。",
+   "en": "The title isn't Mother. It's Arrangement in Grey and Black No. 1.",
+   "hl": [
+    "灰與黑的排列一號"
+   ],
+   "v": [
+    "photo",
+    "face",
+    "主角是灰和黑，不是人",
+    "sq"
+   ]
+  },
+  {
+   "zh": "惠斯勒說，觀眾何必在乎畫裡是誰，他要你看灰和黑怎麼排。",
+   "say": "惠斯勒說，觀眾何必在乎畫裡是誰，他要你看灰和黑怎麼排。",
+   "en": "Whistler said the public shouldn't care who the sitter is. He wanted you to see how grey and black are arranged.",
+   "hl": [
+    "灰和黑怎麼排"
+   ],
+   "v": [
+    "word",
+    "灰和黑怎麼排",
+    "An arrangement in grey and black"
+   ]
+  },
+  {
+   "zh": "1891 年法國政府買下它，這是法國國家第一次收藏美國畫家的作品。",
+   "say": "一八九一年法國政府買下它，這是法國國家第一次收藏美國畫家的作品。",
+   "en": "In 1891 the French state bought it, its first work by an American painter.",
+   "hl": [
+    "第一次"
+   ],
+   "v": [
+    "year",
+    "1891",
+    "法國國家收藏・現藏奧賽"
+   ]
+  },
+  {
+   "zh": "1934 年，美國郵政把它印上母親節郵票，大家從此只看到一個媽媽。",
+   "say": "一九三四年，美國郵政把它印上母親節郵票，大家從此只看到一個媽媽。",
+   "en": "In 1934 the US Post Office put it on a Mother's Day stamp, and from then on everyone saw only a mother.",
+   "hl": [
+    "母親節郵票"
+   ],
+   "v": [
+    "photo",
+    "stamp",
+    "1934 年美國母親節郵票",
+    "wide"
+   ]
+  },
+  {
+   "zh": "作品的意思，你覺得該聽作者的，還是看觀眾怎麼看？",
+   "say": "作品的意思，你覺得該聽作者的，還是看觀眾怎麼看？",
+   "en": "Should a work mean what its maker says, or what its viewers see?",
+   "hl": [
+    "作者"
+   ],
+   "v": [
+    "chips",
+    [
+     "聽作者的",
+     "看觀眾的"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

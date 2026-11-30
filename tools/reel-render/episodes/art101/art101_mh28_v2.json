@@ -1,0 +1,168 @@
+{
+ "id": "art101_mh28_v2",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "莫內｜白內障與睡蓮",
+ "images": {
+  "monet1922": {
+   "src": "img/art101_mh28_v2_monet1922.jpg",
+   "credit": "圖：佚名／莫內在吉維尼日本橋上（1922），《紐約時報》檔案／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Monet_in_Garden,_New_York_Times,_1922.JPG"
+  },
+  "bridge1899": {
+   "src": "img/art101_mh28_v2_bridge1899.jpg",
+   "credit": "圖：莫內／《睡蓮池與日本橋》1899，費城藝術博物館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_French_-_The_Japanese_Footbridge_and_the_Water_Lily_Pool,_Giverny_-_Google_Art_Project.jpg"
+  },
+  "bridge1922": {
+   "src": "img/art101_mh28_v2_bridge1922.jpg",
+   "credit": "圖：莫內／《日本橋》1920–22，紐約現代藝術博物館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:1920-22_Claude_Monet_The_Japanese_Footbridge_MOMA_NY_anagoria.JPG"
+  },
+  "red": {
+   "src": "img/art101_mh28_v2_red.jpg",
+   "credit": "圖：莫內／《日本橋》1920–22 局部，紐約現代藝術博物館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:1920-22_Claude_Monet_The_Japanese_Footbridge_MOMA_NY_anagoria.JPG"
+  }
+ },
+ "lines": [
+  {
+   "zh": "莫內畫最大的睡蓮時，他其實快看不見了。",
+   "say": "莫內畫最大的睡蓮時，他其實快看不見了。",
+   "en": "When Monet painted his biggest Water Lilies, he was nearly blind.",
+   "hl": [
+    "快看不見了"
+   ],
+   "v": [
+    "photo",
+    "monet1922",
+    "1922 年，莫內站在自己的日本橋上",
+    "tall"
+   ]
+  },
+  {
+   "zh": "他在吉維尼家裡挖了一座睡蓮池，將近 30 年，畫了 200 多幅。",
+   "say": "他在吉維尼家裡挖了一座睡蓮池，將近三十年，畫了兩百多幅。",
+   "en": "He dug a lily pond at Giverny and, over nearly 30 years, painted it more than 200 times.",
+   "hl": [
+    "睡蓮池"
+   ],
+   "v": [
+    "num",
+    200,
+    "",
+    "幅+",
+    "同一座池子・將近 30 年"
+   ]
+  },
+  {
+   "zh": "早年的池子，藍是藍、綠是綠，每片葉子都看得清清楚楚。",
+   "say": "早年的池子，藍是藍、綠是綠，每片葉子都看得清清楚楚。",
+   "en": "In the early pictures, blue is blue, green is green, every leaf crisp.",
+   "hl": [
+    "清清楚楚"
+   ],
+   "v": [
+    "photo",
+    "bridge1899",
+    "《睡蓮池與日本橋》1899",
+    "sq"
+   ]
+  },
+  {
+   "zh": "1912 年，醫生說他兩眼都有白內障。",
+   "say": "一九一二年，醫生說他兩眼都有白內障。",
+   "en": "In 1912, doctors found cataracts in both his eyes.",
+   "hl": [
+    "白內障"
+   ],
+   "v": [
+    "year",
+    "1912",
+    "診斷：雙眼白內障"
+   ]
+  },
+  {
+   "zh": "世界在他眼裡慢慢變黃、變紅，藍色幾乎消失。",
+   "say": "世界在他眼裡慢慢變黃、變紅，藍色幾乎消失。",
+   "en": "The world slowly turned yellow and red for him; blue almost disappeared.",
+   "hl": [
+    "藍色幾乎消失"
+   ],
+   "v": [
+    "cmp",
+    "藍綠分明",
+    "紅褐一片",
+    "他眼中的同一座池子"
+   ]
+  },
+  {
+   "zh": "同一座日本橋，到了 1920 年代，紅褐到幾乎認不出來。",
+   "say": "同一座日本橋，到了一九二零年代，紅褐到幾乎認不出來。",
+   "en": "The same footbridge, in the 1920s: so red and brown you can barely make it out.",
+   "hl": [
+    "認不出來"
+   ],
+   "v": [
+    "photo",
+    "bridge1922",
+    "同一座橋，1920–22",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1923 年，八十多歲的他終於動了手術，戴上特製眼鏡。",
+   "say": "一九二三年，八十多歲的他終於動了手術，戴上特製眼鏡。",
+   "en": "In 1923, in his eighties, he finally had surgery and wore special glasses.",
+   "hl": [
+    "特製眼鏡"
+   ],
+   "v": [
+    "year",
+    "1923",
+    "右眼手術・特製眼鏡"
+   ]
+  },
+  {
+   "zh": "據說他重新看清自己近年的畫，氣到毀掉了一些。",
+   "say": "據說他重新看清自己近年的畫，氣到毀掉了一些。",
+   "en": "It is said that when he saw his recent work clearly again, he destroyed some of it.",
+   "hl": [
+    "毀掉"
+   ],
+   "v": [
+    "photo",
+    "red",
+    "《日本橋》局部",
+    "sq"
+   ]
+  },
+  {
+   "zh": "如果你是莫內，看不清時畫的那些畫，你會毀掉，還是留下？",
+   "say": "如果你是莫內，看不清時畫的那些畫，你會毀掉，還是留下？",
+   "en": "If you were Monet, would you destroy the paintings made while half-blind, or keep them?",
+   "hl": [
+    "毀掉"
+   ],
+   "v": [
+    "chips",
+    [
+     "毀掉",
+     "留下"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}
