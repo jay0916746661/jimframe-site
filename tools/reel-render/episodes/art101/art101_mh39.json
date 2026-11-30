@@ -1,0 +1,149 @@
+{
+ "id": "art101_mh39",
+ "brand": "藝術101",
+ "tag": "格爾尼卡｜1937",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "images": {
+  "ruins": {
+   "src": "img/art101_mh39_ruins.jpg",
+   "credit": "圖：攝影者不詳／Guernica, Ruinen (1937)，德國聯邦檔案館 Bild 183-H25224 via Wikimedia Commons（CC BY-SA 3.0 DE）"
+  },
+  "reina": {
+   "src": "img/art101_mh39_reinasofia.jpg",
+   "credit": "圖：Omer Toledano／Museo Nacional Centro de Arte Reina Sofía (2020)，Wikimedia Commons（CC BY-SA 4.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "1937年，一座小鎮被從天上炸毀；為它畫的畫，等了44年才到西班牙。",
+   "say": "一九三七年，一座小鎮被從天上炸毀；為它畫的畫，等了四十四年才到西班牙。",
+   "en": "In 1937, a town was bombed from the sky. The painting made for it waited 44 years to reach Spain.",
+   "hl": [
+    "44年"
+   ],
+   "v": [
+    "year",
+    "1937",
+    "4.26 格爾尼卡被炸"
+   ]
+  },
+  {
+   "zh": "那天下午，巴斯克小鎮格爾尼卡，遭以德國空軍為主的部隊轟炸。",
+   "en": "That afternoon, the Basque town of Guernica was bombed, mostly by German air forces.",
+   "hl": [
+    "格爾尼卡"
+   ],
+   "v": [
+    "photo",
+    "ruins",
+    "1937 年轟炸後的格爾尼卡",
+    "wide"
+   ]
+  },
+  {
+   "zh": "人在巴黎的畢卡索，從報紙照片看到這場轟炸，5月1日動筆。",
+   "say": "人在巴黎的畢卡索，從報紙照片看到這場轟炸，五月一日動筆。",
+   "en": "In Paris, Picasso saw the bombing in newspaper photos and started painting on May 1.",
+   "hl": [
+    "畢卡索"
+   ],
+   "v": [
+    "word",
+    "在巴黎看報紙",
+    "He saw it in the papers"
+   ]
+  },
+  {
+   "zh": "6月4日，349×776公分的巨畫完成。",
+   "say": "六月四日，三百四十九乘七百七十六公分的巨畫完成。",
+   "en": "By June 4, a 3.5-by-7.8-meter canvas was finished.",
+   "hl": [
+    "巨畫"
+   ],
+   "v": [
+    "num",
+    776,
+    "",
+    "公分",
+    "寬 776 × 高 349 公分"
+   ]
+  },
+  {
+   "zh": "畫後來寄放在紐約，畢卡索的條件是：西班牙恢復民主，它才回去。",
+   "en": "It was kept in New York. Picasso's condition: it would go to Spain only once democracy returned.",
+   "hl": [
+    "恢復民主"
+   ],
+   "v": [
+    "cmp",
+    "西班牙沒有民主",
+    "畫留在紐約 MoMA",
+    "1958 年畢卡索把寄放延長到「恢復民主為止」"
+   ]
+  },
+  {
+   "zh": "畢卡索1973年過世。1981年9月10日，畫終於到了西班牙。",
+   "say": "畢卡索一九七三年過世。一九八一年九月十日，畫終於到了西班牙。",
+   "en": "Picasso died in 1973. On September 10, 1981, the painting finally reached Spain.",
+   "hl": [
+    "1981年"
+   ],
+   "v": [
+    "year",
+    "1981",
+    "9.10 抵達西班牙"
+   ]
+  },
+  {
+   "zh": "今天，它在馬德里的蘇菲亞王后藝術中心。",
+   "en": "Today it hangs in Madrid, at the Museo Reina Sofía.",
+   "hl": [
+    "蘇菲亞王后藝術中心"
+   ],
+   "v": [
+    "photo",
+    "reina",
+    "馬德里．蘇菲亞王后藝術中心",
+    "tall"
+   ]
+  },
+  {
+   "zh": "畫裡沒有一架飛機，只有哭喊的母親、受傷的馬、公牛和一盞燈。",
+   "en": "There isn't a single plane in it. Only a wailing mother, a wounded horse, a bull and a lamp.",
+   "hl": [
+    "沒有一架飛機"
+   ],
+   "v": [
+    "word",
+    "沒有一架飛機",
+    "Not a single plane"
+   ]
+  },
+  {
+   "zh": "如果是你，會堅持條件，還是先讓畫回家？",
+   "en": "If it were you: hold to the condition, or bring the painting home first?",
+   "hl": [
+    "回家"
+   ],
+   "v": [
+    "chips",
+    [
+     "堅持條件",
+     "先讓畫回家"
+    ],
+    "你會怎麼選？"
+   ]
+  }
+ ]
+}
