@@ -2,45 +2,151 @@
  "id": "art101_mh35",
  "brand": "藝術101",
  "tag": "金寶湯罐頭｜1962",
- "accent": ["#f2e3c6", "#c79a5b"],
- "tts": {"engine": "elevenlabs"},
- "look": {"key": 60, "bpm": 84, "mode": "major"},
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
  "images": {
-  "warhol": {"src": "img/art101_mh35_warhol.jpg", "credit": "圖：Jack Kightlinger／Andy Warhol 1977（白宮攝影），美國國家檔案館 NARA 175147 via Wikimedia Commons（公有領域）"},
-  "moma": {"src": "img/art101_mh35_moma.jpg", "credit": "圖：Casper Moller／MoMA exterior，Wikimedia Commons（CC BY 2.0）"}
+  "warhol": {
+   "src": "img/art101_mh35_warhol.jpg",
+   "credit": "圖：Jack Kightlinger／Andy Warhol 1977（白宮攝影），美國國家檔案館 NARA 175147 via Wikimedia Commons（公有領域）"
+  },
+  "moma": {
+   "src": "img/art101_mh35_moma.jpg",
+   "credit": "圖：Casper Moller／MoMA exterior，Wikimedia Commons（CC BY 2.0）"
+  }
  },
  "lines": [
-  {"zh": "沃荷第一次展出金寶湯罐頭時，一幅只賣100美元。",
+  {
+   "zh": "沃荷第一次展出金寶湯罐頭時，一幅只賣100美元。",
    "say": "沃荷第一次展出金寶湯罐頭時，一幅只賣一百美元。",
    "en": "When Warhol first showed his Campbell's Soup Cans, each one cost just $100.",
-   "hl": ["100美元"], "v": ["num", 100, "$", "美元", "一幅的價格"]},
-  {"zh": "主角是安迪．沃荷，地點在洛杉磯的Ferus畫廊。",
+   "hl": [
+    "100美元"
+   ],
+   "v": [
+    "num",
+    100,
+    "",
+    "美元",
+    "一幅的價格"
+   ]
+  },
+  {
+   "zh": "主角是安迪．沃荷，地點在洛杉磯的Ferus畫廊。",
    "en": "The artist: Andy Warhol. The venue: Ferus Gallery in Los Angeles.",
-   "hl": ["安迪．沃荷"], "v": ["photo", "warhol", "安迪．沃荷（1977）", "tall"]},
-  {"zh": "1962年7月9日，32幅湯罐頭排成一排，一幅一種口味。",
+   "hl": [
+    "安迪．沃荷"
+   ],
+   "v": [
+    "photo",
+    "warhol",
+    "安迪．沃荷（1977）",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1962年7月9日，32幅湯罐頭排成一排，一幅一種口味。",
    "say": "一九六二年七月九日，三十二幅湯罐頭排成一排，一幅一種口味。",
    "en": "July 9, 1962: 32 soup can paintings in a row, one flavor each.",
-   "hl": ["一幅一種口味"], "v": ["year", "1962", "7.9 洛杉磯 Ferus 畫廊"]},
-  {"zh": "結果只賣出五、六幅，買家之一是演員丹尼斯．霍柏。",
+   "hl": [
+    "一幅一種口味"
+   ],
+   "v": [
+    "year",
+    "1962",
+    "7.9 洛杉磯 Ferus 畫廊"
+   ]
+  },
+  {
+   "zh": "結果只賣出五、六幅，買家之一是演員丹尼斯．霍柏。",
    "en": "Only five or six sold. One buyer was actor Dennis Hopper.",
-   "hl": ["五、六幅"], "v": ["cmp", "展出 32 幅", "賣出 5、6 幅", "1962 年的首展"]},
-  {"zh": "畫廊老闆布魯姆卻覺得，32幅放在一起才對。",
+   "hl": [
+    "五、六幅"
+   ],
+   "v": [
+    "cmp",
+    "展出 32 幅",
+    "賣出 5、6 幅",
+    "1962 年的首展"
+   ]
+  },
+  {
+   "zh": "畫廊老闆布魯姆卻覺得，32幅放在一起才對。",
    "say": "畫廊老闆布魯姆卻覺得，三十二幅放在一起才對。",
    "en": "But gallery owner Irving Blum felt all 32 belonged together.",
-   "hl": ["放在一起"], "v": ["word", "32 幅要在一起", "They belong together"]},
-  {"zh": "他請買家退回，再用1,000美元、分10個月付給沃荷，把整組留下。",
+   "hl": [
+    "放在一起"
+   ],
+   "v": [
+    "word",
+    "32 幅要在一起",
+    "They belong together"
+   ]
+  },
+  {
+   "zh": "他請買家退回，再用1,000美元、分10個月付給沃荷，把整組留下。",
    "say": "他請買家退回，再用一千美元、分十個月付給沃荷，把整組留下。",
    "en": "He asked buyers to return them, then paid Warhol $1,000 over ten months for the whole set.",
-   "hl": ["整組留下"], "v": ["num", 1000, "$", "美元", "分 10 個月付清"]},
-  {"zh": "1996年，整組進了紐約現代藝術博物館。",
+   "hl": [
+    "整組留下"
+   ],
+   "v": [
+    "num",
+    1000,
+    "",
+    "美元",
+    "分 10 個月付清"
+   ]
+  },
+  {
+   "zh": "1996年，整組進了紐約現代藝術博物館。",
    "say": "一九九六年，整組進了紐約現代藝術博物館。",
    "en": "In 1996, the full set entered the Museum of Modern Art in New York.",
-   "hl": ["現代藝術博物館"], "v": ["photo", "moma", "紐約．現代藝術博物館 MoMA", "sq"]},
-  {"zh": "最冷清的一場展覽，讓它們從此不再分開。",
+   "hl": [
+    "現代藝術博物館"
+   ],
+   "v": [
+    "photo",
+    "moma",
+    "紐約．現代藝術博物館 MoMA",
+    "sq"
+   ]
+  },
+  {
+   "zh": "最冷清的一場展覽，讓它們從此不再分開。",
    "en": "The quietest show of all kept them together for good.",
-   "hl": ["不再分開"], "v": ["word", "從此不再分開", "Never split up"]},
-  {"zh": "換作是你，會把整組留下，還是一幅一幅賣掉？",
+   "hl": [
+    "不再分開"
+   ],
+   "v": [
+    "word",
+    "從此不再分開",
+    "Never split up"
+   ]
+  },
+  {
+   "zh": "換作是你，會把整組留下，還是一幅一幅賣掉？",
    "en": "If it were you: keep the whole set, or sell them one by one?",
-   "hl": ["整組"], "v": ["chips", ["整組留下", "一幅一幅賣"], "你會怎麼做？"]}
+   "hl": [
+    "整組"
+   ],
+   "v": [
+    "chips",
+    [
+     "整組留下",
+     "一幅一幅賣"
+    ],
+    "你會怎麼做？"
+   ]
+  }
  ]
 }

@@ -2,45 +2,155 @@
  "id": "art101_mh38",
  "brand": "藝術101",
  "tag": "Banksy｜2018",
- "accent": ["#f2e3c6", "#c79a5b"],
- "tts": {"engine": "elevenlabs"},
- "look": {"key": 60, "bpm": 84, "mode": "major"},
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
  "images": {
-  "sothebys": {"src": "img/art101_mh38_sothebys.jpg", "credit": "圖：Zeisterre／London 34-35 New Bond Street Sotheby's，Wikimedia Commons（CC BY-SA 3.0）"},
-  "shredder": {"src": "img/art101_mh38_shredder.jpg", "credit": "圖：Heiko Tobien／Streifenschnitt（示意：一般碎紙機），Wikimedia Commons（CC BY-SA 4.0）"},
-  "gavel": {"src": "img/art101_mh38_gavel.jpg", "credit": "圖：Jonathunder／CourtGavel（示意：木槌），Wikimedia Commons（CC BY-SA 3.0）"}
+  "sothebys": {
+   "src": "img/art101_mh38_sothebys.jpg",
+   "credit": "圖：Zeisterre／London 34-35 New Bond Street Sotheby's，Wikimedia Commons（CC BY-SA 3.0）"
+  },
+  "shredder": {
+   "src": "img/art101_mh38_shredder.jpg",
+   "credit": "圖：Heiko Tobien／Streifenschnitt（示意：一般碎紙機），Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "gavel": {
+   "src": "img/art101_mh38_gavel.jpg",
+   "credit": "圖：Jonathunder／CourtGavel（示意：木槌），Wikimedia Commons（CC BY-SA 3.0）"
+  }
  },
  "lines": [
-  {"zh": "一幅畫在落槌那一刻自己碎掉，3年後賣價翻了將近18倍。",
+  {
+   "zh": "一幅畫在落槌那一刻自己碎掉，3年後賣價翻了將近18倍。",
    "say": "一幅畫在落槌那一刻自己碎掉，三年後賣價翻了將近十八倍。",
    "en": "A painting shredded itself the moment the hammer fell. Three years later, it sold for almost 18 times the price.",
-   "hl": ["18倍"], "v": ["num", 18, "", "倍", "3 年後的賣價"]},
-  {"zh": "2018年10月，倫敦蘇富比，Banksy的《氣球女孩》上拍。",
+   "hl": [
+    "18倍"
+   ],
+   "v": [
+    "num",
+    18,
+    "",
+    "倍",
+    "3 年後的賣價"
+   ]
+  },
+  {
+   "zh": "2018年10月，倫敦蘇富比，Banksy的《氣球女孩》上拍。",
    "say": "二零一八年十月，倫敦蘇富比，Banksy的《氣球女孩》上拍。",
    "en": "October 2018, Sotheby's London. Banksy's Girl with Balloon goes under the hammer.",
-   "hl": ["氣球女孩"], "v": ["photo", "sothebys", "倫敦．蘇富比", "sq"]},
-  {"zh": "最後以104萬2千英鎊成交。",
+   "hl": [
+    "氣球女孩"
+   ],
+   "v": [
+    "photo",
+    "sothebys",
+    "倫敦．蘇富比",
+    "sq"
+   ]
+  },
+  {
+   "zh": "最後以104萬2千英鎊成交。",
    "say": "最後以一百零四萬兩千英鎊成交。",
    "en": "It sold for £1,042,000.",
-   "hl": ["成交"], "v": ["num", 1042000, "£", "", "2018 落槌價"]},
-  {"zh": "槌子一敲，藏在畫框裡的碎紙機就啟動了。",
+   "hl": [
+    "成交"
+   ],
+   "v": [
+    "num",
+    104,
+    "£",
+    "萬",
+    "2018 落槌價（英鎊）"
+   ]
+  },
+  {
+   "zh": "槌子一敲，藏在畫框裡的碎紙機就啟動了。",
    "en": "As the hammer fell, a shredder hidden in the frame switched on.",
-   "hl": ["碎紙機"], "v": ["photo", "gavel", "示意：落槌", "sq"]},
-  {"zh": "畫布被切成長條，切到一半，停住了。",
+   "hl": [
+    "碎紙機"
+   ],
+   "v": [
+    "photo",
+    "gavel",
+    "示意：落槌",
+    "sq"
+   ]
+  },
+  {
+   "zh": "畫布被切成長條，切到一半，停住了。",
    "en": "The canvas was cut into strips, then stopped halfway.",
-   "hl": ["一半"], "v": ["word", "切到一半", "Shredded halfway"]},
-  {"zh": "這件半碎的作品，改名《愛在垃圾桶裡》。",
+   "hl": [
+    "一半"
+   ],
+   "v": [
+    "word",
+    "切到一半",
+    "Shredded halfway"
+   ]
+  },
+  {
+   "zh": "這件半碎的作品，改名《愛在垃圾桶裡》。",
    "en": "The half-shredded work was renamed Love is in the Bin.",
-   "hl": ["愛在垃圾桶裡"], "v": ["photo", "shredder", "示意：碎紙機切出的長條", "wide"]},
-  {"zh": "2021年10月再上拍，以1,858萬2千英鎊成交。",
+   "hl": [
+    "愛在垃圾桶裡"
+   ],
+   "v": [
+    "photo",
+    "shredder",
+    "示意：碎紙機切出的長條",
+    "wide"
+   ]
+  },
+  {
+   "zh": "2021年10月再上拍，以1,858萬2千英鎊成交。",
    "say": "二零二一年十月再上拍，以一千八百五十八萬兩千英鎊成交。",
    "en": "In October 2021 it went back on sale and fetched £18,582,000.",
-   "hl": ["1,858萬"], "v": ["cmp", "2018｜£104 萬", "2021｜£1,858 萬", "同一件作品，碎掉之後"]},
-  {"zh": "碎掉的那一半，才是它真正的價值。",
+   "hl": [
+    "1,858萬"
+   ],
+   "v": [
+    "cmp",
+    "2018｜£104 萬",
+    "2021｜£1,858 萬",
+    "同一件作品，碎掉之後"
+   ]
+  },
+  {
+   "zh": "碎掉的那一半，才是它真正的價值。",
    "en": "The shredded half turned out to be where its real value lay.",
-   "hl": ["真正的價值"], "v": ["word", "碎掉才值錢", "The shred is the art"]},
-  {"zh": "你覺得它變貴，是因為作品本身，還是因為那場表演？",
+   "hl": [
+    "真正的價值"
+   ],
+   "v": [
+    "word",
+    "碎掉才值錢",
+    "The shred is the art"
+   ]
+  },
+  {
+   "zh": "你覺得它變貴，是因為作品本身，還是因為那場表演？",
    "en": "Did it get pricier because of the work itself, or because of the show?",
-   "hl": ["那場表演"], "v": ["chips", ["作品本身", "那場表演"], "你站哪邊？"]}
+   "hl": [
+    "那場表演"
+   ],
+   "v": [
+    "chips",
+    [
+     "作品本身",
+     "那場表演"
+    ],
+    "你站哪邊？"
+   ]
+  }
  ]
 }
