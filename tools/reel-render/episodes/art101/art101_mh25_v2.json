@@ -1,0 +1,172 @@
+{
+ "id": "art101_mh25_v2",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "林布蘭｜《夜巡》",
+ "images": {
+  "full": {
+   "src": "img/art101_mh25_v2_full.jpg",
+   "credit": "圖：林布蘭／《夜巡》1642，阿姆斯特丹國家博物館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Night_Watch_-_HD.jpg"
+  },
+  "captain": {
+   "src": "img/art101_mh25_v2_full.jpg",
+   "crop": [
+    760,
+    700,
+    620,
+    860
+   ],
+   "credit": "圖：林布蘭／《夜巡》局部，阿姆斯特丹國家博物館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Night_Watch_-_HD.jpg"
+  },
+  "resto": {
+   "src": "img/art101_mh25_v2_resto.jpg",
+   "credit": "圖：Vbena／修復中的《夜巡》2024，阿姆斯特丹國家博物館／Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Night_Watch_undergoing_restoration,_on_exhibit_in_2024.jpg"
+  },
+  "copy": {
+   "src": "img/art101_mh25_v2_copy.jpg",
+   "credit": "圖：傳格里特．倫登斯／《夜巡》小幅複製畫（裁切前），倫敦國家美術館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Lundens_-_Nachtwache-Kopie.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "林布蘭的《夜巡》，畫的其實是白天。",
+   "say": "林布蘭的《夜巡》，畫的其實是白天。",
+   "en": "Rembrandt's Night Watch actually takes place in daylight.",
+   "hl": [
+    "白天"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "林布蘭《夜巡》1642",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1642 年，阿姆斯特丹的民兵隊集資，請林布蘭畫一張團體像。",
+   "say": "一六四二年，阿姆斯特丹的民兵隊集資，請林布蘭畫一張團體像。",
+   "en": "In 1642, an Amsterdam militia company pooled money to commission a group portrait from Rembrandt.",
+   "hl": [
+    "團體像"
+   ],
+   "v": [
+    "year",
+    "1642",
+    "阿姆斯特丹民兵隊"
+   ]
+  },
+  {
+   "zh": "正中間黑衣、紅腰帶的是隊長班寧．柯克，旁邊一身黃衣的是副隊長。",
+   "say": "正中間黑衣、紅腰帶的是隊長班寧．柯克，旁邊一身黃衣的是副隊長。",
+   "en": "In the center, in black with a red sash, is Captain Banninck Cocq; beside him in yellow, his lieutenant.",
+   "hl": [
+    "隊長"
+   ],
+   "v": [
+    "photo",
+    "captain",
+    "隊長與副隊長",
+    "tall"
+   ]
+  },
+  {
+   "zh": "一百多年過去，表面的亮光漆越來越黃、越來越黑，再加上煙燻和灰塵。",
+   "say": "一百多年過去，表面的亮光漆越來越黃、越來越黑，再加上煙燻和灰塵。",
+   "en": "Over a century, the varnish yellowed and darkened, with soot and dust on top.",
+   "hl": [
+    "越來越黑"
+   ],
+   "v": [
+    "cmp",
+    "剛畫好",
+    "一百多年後",
+    "亮光漆變黃、變黑"
+   ]
+  },
+  {
+   "zh": "整幅畫暗到大家以為是晚上，就叫它《夜巡》。",
+   "say": "整幅畫暗到大家以為是晚上，就叫它《夜巡》。",
+   "en": "It grew so dark that people thought it was night, and called it The Night Watch.",
+   "hl": [
+    "夜巡"
+   ],
+   "v": [
+    "word",
+    "夜巡",
+    "The Night Watch"
+   ]
+  },
+  {
+   "zh": "後來清理過，才看出畫裡的光是白天的光，但名字已經改不回來了。",
+   "say": "後來清理過，才看出畫裡的光是白天的光，但名字已經改不回來了。",
+   "en": "Only after cleaning could you see the light was daylight, but the name had stuck.",
+   "hl": [
+    "白天的光"
+   ],
+   "v": [
+    "photo",
+    "resto",
+    "修復中的《夜巡》（2024）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "它還被裁過：1715 年要搬進市政廳，牆不夠大，四邊都被切掉。",
+   "say": "它還被裁過：一七一五年要搬進市政廳，牆不夠大，四邊都被切掉。",
+   "en": "It was also cut down: in 1715 it moved into the town hall, the wall was too small, and all four sides were trimmed.",
+   "hl": [
+    "切掉"
+   ],
+   "v": [
+    "year",
+    "1715",
+    "搬進市政廳"
+   ]
+  },
+  {
+   "zh": "當年留下的小幅複製畫裡，左邊還有好幾個人。2021 年，國家博物館用 AI 把他們補了回來。",
+   "say": "當年留下的小幅複製畫裡，左邊還有好幾個人。二零二一年，國家博物館用 AI 把他們補了回來。",
+   "en": "An early small copy still shows several more people on the left. In 2021, the Rijksmuseum used AI to put them back.",
+   "hl": [
+    "AI"
+   ],
+   "v": [
+    "photo",
+    "copy",
+    "裁切前的小幅複製畫",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你第一次看到這幅畫，也以為是晚上嗎？",
+   "say": "你第一次看到這幅畫，也以為是晚上嗎？",
+   "en": "The first time you saw it, did you think it was night too?",
+   "hl": [
+    "晚上"
+   ],
+   "v": [
+    "chips",
+    [
+     "以為是晚上",
+     "看得出是白天"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

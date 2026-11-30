@@ -1,0 +1,189 @@
+{
+ "id": "art101_mh27_v2",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "布勒哲爾｜《伊卡洛斯墜落》",
+ "images": {
+  "print": {
+   "src": "img/art101_mh27_v2_print.jpg",
+   "crop": [
+    380,
+    0,
+    560,
+    560
+   ],
+   "credit": "圖：諾維拉努斯仿布勒哲爾／《河景與伊卡洛斯墜落》版畫，美國國家藝廊（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Simon_Novellanus_after_Pieter_Bruegel_the_Elder,_River_Landscape_with_the_Fall_of_Icarus,_1553,_NGA_47622.jpg"
+  },
+  "farmer": {
+   "src": "img/art101_mh27_v2_full.jpg",
+   "crop": [
+    100,
+    400,
+    1800,
+    852
+   ],
+   "credit": "圖：傳布勒哲爾／《伊卡洛斯墜落的風景》，比利時皇家美術館／Google Arts & Culture（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels,_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg"
+  },
+  "legs": {
+   "src": "img/art101_mh27_v2_full.jpg",
+   "crop": [
+    1540,
+    720,
+    380,
+    380
+   ],
+   "credit": "圖：傳布勒哲爾／《伊卡洛斯墜落的風景》，比利時皇家美術館／Google Arts & Culture（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels,_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg"
+  },
+  "full": {
+   "src": "img/art101_mh27_v2_full.jpg",
+   "credit": "圖：傳布勒哲爾／《伊卡洛斯墜落的風景》，比利時皇家美術館／Google Arts & Culture（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels,_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg"
+  },
+  "museum": {
+   "src": "img/art101_mh27_v2_museum.jpg",
+   "credit": "圖：Suicasmo／比利時皇家美術館外觀，Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Museums_of_Fine_Arts_of_Belgium_20180629.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這幅畫的主角，只剩兩條腿。",
+   "say": "這幅畫的主角，只剩兩條腿。",
+   "en": "The hero of this painting is down to two legs.",
+   "hl": [
+    "兩條腿"
+   ],
+   "v": [
+    "word",
+    "只剩兩條腿",
+    "Just two legs"
+   ]
+  },
+  {
+   "zh": "希臘神話裡，伊卡洛斯用蠟黏羽毛做翅膀，飛得太靠近太陽，蠟融化，掉進海裡。",
+   "say": "希臘神話裡，伊卡洛斯用蠟黏羽毛做翅膀，飛得太靠近太陽，蠟融化，掉進海裡。",
+   "en": "In Greek myth, Icarus made wings of feathers and wax, flew too close to the sun, and fell into the sea.",
+   "hl": [
+    "太陽"
+   ],
+   "v": [
+    "photo",
+    "print",
+    "天上的伊卡洛斯（仿布勒哲爾版畫）",
+    "sq"
+   ]
+  },
+  {
+   "zh": "可是這幅畫裡，畫面最大的，是一個專心耕田的農夫。",
+   "say": "可是這幅畫裡，畫面最大的，是一個專心耕田的農夫。",
+   "en": "But the biggest figure in this painting is a farmer, busy plowing.",
+   "hl": [
+    "農夫"
+   ],
+   "v": [
+    "cmp",
+    "伊卡洛斯",
+    "農夫",
+    "神話主角 vs 畫面最大"
+   ]
+  },
+  {
+   "zh": "再過去，是一個抬頭發呆的牧羊人，和一艘正要開走的船。",
+   "say": "再過去，是一個抬頭發呆的牧羊人，和一艘正要開走的船。",
+   "en": "Beyond him, a shepherd gazing up, and a ship about to sail off.",
+   "hl": [
+    "牧羊人"
+   ],
+   "v": [
+    "photo",
+    "farmer",
+    "農夫、牧羊人、船",
+    "wide"
+   ]
+  },
+  {
+   "zh": "伊卡洛斯呢？在右下角，海面上只剩兩條腿。",
+   "say": "伊卡洛斯呢？在右下角，海面上只剩兩條腿。",
+   "en": "And Icarus? Lower right: just two legs in the water.",
+   "hl": [
+    "右下角"
+   ],
+   "v": [
+    "q",
+    "？",
+    "主角在哪？"
+   ]
+  },
+  {
+   "zh": "農夫沒回頭，牧羊人看錯方向，船也沒停下來。",
+   "say": "農夫沒回頭，牧羊人看錯方向，船也沒停下來。",
+   "en": "The farmer doesn't turn, the shepherd looks the wrong way, and the ship doesn't stop.",
+   "hl": [
+    "沒停下來"
+   ],
+   "v": [
+    "photo",
+    "legs",
+    "右下角：只剩兩條腿",
+    "sq"
+   ]
+  },
+  {
+   "zh": "1938 年，英國詩人奧登在布魯塞爾看到這幅畫，寫下一首詩：苦難總在別人照常過日子時發生。",
+   "say": "一九三八年，英國詩人奧登在布魯塞爾看到這幅畫，寫下一首詩：苦難總在別人照常過日子時發生。",
+   "en": "In 1938, the poet W. H. Auden saw it in Brussels and wrote a poem: suffering happens while others carry on.",
+   "hl": [
+    "奧登"
+   ],
+   "v": [
+    "year",
+    "1938",
+    "奧登〈美術館〉"
+   ]
+  },
+  {
+   "zh": "反轉是，學界多半認為它是布勒哲爾原作的早期仿本，作者是誰至今說不準。",
+   "say": "反轉是，學界多半認為它是布勒哲爾原作的早期仿本，作者是誰至今說不準。",
+   "en": "The twist: most scholars now think it's an early copy of a lost Bruegel, and the painter is still uncertain.",
+   "hl": [
+    "仿本"
+   ],
+   "v": [
+    "photo",
+    "museum",
+    "布魯塞爾・比利時皇家美術館",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你第一眼有找到伊卡洛斯嗎？",
+   "say": "你第一眼有找到伊卡洛斯嗎？",
+   "en": "Did you spot Icarus at first glance?",
+   "hl": [
+    "伊卡洛斯"
+   ],
+   "v": [
+    "chips",
+    [
+     "一眼就找到",
+     "找了好久"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

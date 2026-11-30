@@ -1,0 +1,180 @@
+{
+ "id": "art101_mh26_v2",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "杜象｜《噴泉》",
+ "images": {
+  "sign": {
+   "src": "img/art101_mh26_v2_photo.jpg",
+   "crop": [
+    80,
+    0,
+    1120,
+    1120
+   ],
+   "credit": "圖：史蒂格利茲／杜象《噴泉》照片 1917，Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg"
+  },
+  "photo": {
+   "src": "img/art101_mh26_v2_photo.jpg",
+   "credit": "圖：史蒂格利茲／杜象《噴泉》照片 1917，Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg"
+  },
+  "palace": {
+   "src": "img/art101_mh26_v2_palace.jpg",
+   "credit": "圖：佚名／紐約中央宮明信片（約1910年代），Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand-Central-Palace-NYC.jpg"
+  },
+  "blindman": {
+   "src": "img/art101_mh26_v2_blindman.jpg",
+   "crop": [
+    60,
+    150,
+    870,
+    580
+   ],
+   "credit": "圖：《盲人》雜誌第2期〈理查．馬特事件〉1917，Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Richard_Mutt_Case,_The_Blind_Man,_No._2,_New_York,_1917.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "最有影響力的現代藝術品，是一個小便斗。",
+   "say": "最有影響力的現代藝術品，是一個小便斗。",
+   "en": "The most influential modern artwork is a urinal.",
+   "hl": [
+    "小便斗"
+   ],
+   "v": [
+    "photo",
+    "sign",
+    "杜象《噴泉》1917",
+    "sq"
+   ]
+  },
+  {
+   "zh": "1917 年，杜象在紐約一家衛浴行買了它，倒過來放，簽上 R. Mutt 1917。",
+   "say": "一九一七年，杜象在紐約一家衛浴行買了它，倒過來放，簽上 R Mutt 一九一七。",
+   "en": "In 1917, Duchamp bought it from a plumbing supplier in New York, turned it over and signed it R. Mutt 1917.",
+   "hl": [
+    "倒過來放"
+   ],
+   "v": [
+    "year",
+    "1917",
+    "紐約・杜象"
+   ]
+  },
+  {
+   "zh": "那年紐約有個大展宣布：只要付 6 美元，誰的作品都能展。",
+   "say": "那年紐約有個大展宣布：只要付六美元，誰的作品都能展。",
+   "en": "That year, a New York show announced that anyone paying six dollars could exhibit.",
+   "hl": [
+    "6 美元"
+   ],
+   "v": [
+    "num",
+    6,
+    "",
+    "美元",
+    "付了就能參展"
+   ]
+  },
+  {
+   "zh": "他用假名送件，主辦單位還是不讓它出現在展場。",
+   "say": "他用假名送件，主辦單位還是不讓它出現在展場。",
+   "en": "He submitted it under a fake name, and the organizers still kept it out of the show.",
+   "hl": [
+    "假名"
+   ],
+   "v": [
+    "photo",
+    "palace",
+    "1917 年展覽會場：紐約中央宮",
+    "wide"
+   ]
+  },
+  {
+   "zh": "杜象自己就是主辦單位的董事，他直接辭職。",
+   "say": "杜象自己就是主辦單位的董事，他直接辭職。",
+   "en": "Duchamp was on the board himself. He resigned.",
+   "hl": [
+    "辭職"
+   ],
+   "v": [
+    "word",
+    "他直接辭職",
+    "He resigned"
+   ]
+  },
+  {
+   "zh": "展覽結束後原件不見了，我們知道它長什麼樣，全靠攝影師史蒂格利茲拍的這張照片。",
+   "say": "展覽結束後原件不見了，我們知道它長什麼樣，全靠攝影師史蒂格利茲拍的這張照片。",
+   "en": "The original vanished after the show. We only know what it looked like from Stieglitz's photograph.",
+   "hl": [
+    "史蒂格利茲"
+   ],
+   "v": [
+    "photo",
+    "photo",
+    "史蒂格利茲拍攝，1917",
+    "tall"
+   ]
+  },
+  {
+   "zh": "現在美術館裡展的，是杜象晚年授權做的複製品。",
+   "say": "現在美術館裡展的，是杜象晚年授權做的複製品。",
+   "en": "What museums show today are replicas Duchamp authorized late in life.",
+   "hl": [
+    "複製品"
+   ],
+   "v": [
+    "cmp",
+    "原件",
+    "複製品",
+    "原件下落不明・晚年授權複製"
+   ]
+  },
+  {
+   "zh": "他想問的其實很簡單：藝術家選中了它，它就是藝術嗎？",
+   "say": "他想問的其實很簡單：藝術家選中了它，它就是藝術嗎？",
+   "en": "His question was simple: if an artist chooses it, is it art?",
+   "hl": [
+    "選中"
+   ],
+   "v": [
+    "photo",
+    "blindman",
+    "《盲人》雜誌：「他選擇了它」",
+    "wide"
+   ]
+  },
+  {
+   "zh": "一百多年後，大家還在吵。你覺得它算藝術嗎？",
+   "say": "一百多年後，大家還在吵。你覺得它算藝術嗎？",
+   "en": "More than a century later, people are still arguing. Do you think it's art?",
+   "hl": [
+    "算藝術"
+   ],
+   "v": [
+    "chips",
+    [
+     "算藝術",
+     "不算"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}
