@@ -5,7 +5,7 @@
 1. photos/、videos/ 不進網站包；網頁裡指到它們的網址，在包裡改成
    raw.githubusercontent.com 的同一個檔（repo 是公開的，直接讀 main 分支）。
    原始碼不用改，本機 python3 -m http.server 照樣能看。
-2. social/media/ 只放「前 12 小時到後 48 小時內要發、還沒發」的素材，
+2. social/media/ 只放「前 6 小時到後 18 小時內要發、還沒發」的素材，
    給 IG／FB／Threads 抓（發文程式另有 raw 備援）。每 6 小時重建一次。
 3. 包超過 950MB 就讓工作失敗，不要硬推。
 
@@ -25,7 +25,7 @@ OUT = os.path.join(ROOT, "_site")
 RAW = "https://raw.githubusercontent.com/jay0916746661/jimframe-site/main/"
 PAGES = "https://jay0916746661.github.io/jimframe-site/"
 LIMIT = 950 * 1024 * 1024
-BACK_H, FWD_H = 12, 48
+BACK_H, FWD_H = 6, 18   # 11/30：12／48 時網站包 1125MB 超過上限，縮成 6／18（未來兩週最高約 780MB）
 DONE = {"已發", "取消", "改MBS", "範例"}
 
 # 不進網站包的目錄（photos／videos 走 raw；social/media 只放時間窗內的）

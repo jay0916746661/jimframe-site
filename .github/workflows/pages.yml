@@ -2,7 +2,7 @@ name: 網站部署（Pages，精簡包）
 
 # repo 約 11GB，Pages 上限 1GB。這裡不再整包發布，而是用 tools/pages-build/build.py 組一個精簡包：
 # - photos/ videos/ 不進包，網頁裡的網址改成 raw.githubusercontent.com（照片影片照樣放在 repo，流程不變）
-# - social/media/ 只放前 12 小時～後 48 小時要發的素材，所以每 6 小時重建一次
+# - social/media/ 只放前 6 小時～後 18 小時要發的素材，所以每 6 小時重建一次
 # 需要：Settings → Pages → Build and deployment → Source 選「GitHub Actions」。
 on:
   push:
