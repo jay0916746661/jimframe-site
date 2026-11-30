@@ -1,0 +1,166 @@
+{
+ "id": "phi101_a16",
+ "brand": "哲學101",
+ "tag": "馬可·奧理略｜沉思錄",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {
+  "stoa": {
+   "src": "img/stoa.jpg",
+   "credit": "圖：哲學101 示意插畫"
+  }
+ },
+ "lines": [
+  {
+   "zh": "羅馬皇帝也賴床。他在筆記裡罵自己：你是為了躺在被窩裡才出生的嗎？",
+   "say": "羅馬皇帝也賴床。他在筆記裡罵自己：你是為了躺在被窩裡才出生的嗎？",
+   "en": "Even a Roman emperor overslept. In his notebook he scolded himself: were you born to lie under the blankets?",
+   "hl": [
+    "賴床"
+   ],
+   "v": [
+    "word",
+    "皇帝也賴床",
+    "Even the emperor overslept"
+   ]
+  },
+  {
+   "zh": "馬可·奧理略統治羅馬帝國將近 20 年，很多時間在北方前線打仗。",
+   "say": "馬可·奧理略統治羅馬帝國將近二十年，很多時間在北方前線打仗。",
+   "en": "Marcus Aurelius ruled the Roman Empire for almost 20 years, much of it at war on the northern frontier.",
+   "hl": [
+    "將近 20 年"
+   ],
+   "v": [
+    "num",
+    20,
+    "近",
+    "年",
+    "統治羅馬帝國"
+   ]
+  },
+  {
+   "zh": "晚上，他在營帳裡寫一本只給自己看的筆記，後來被叫做《沉思錄》。",
+   "say": "晚上，他在營帳裡寫一本只給自己看的筆記，後來被叫做《沉思錄》。",
+   "en": "At night in his tent he kept a notebook meant only for himself. We call it the Meditations.",
+   "hl": [
+    "沉思錄"
+   ],
+   "v": [
+    "photo",
+    "stoa",
+    "《沉思錄》｜只寫給自己看",
+    "wide"
+   ]
+  },
+  {
+   "zh": "第 5 卷第 1 段，寫的就是早上起不來：",
+   "say": "第五卷第一段，寫的就是早上起不來：",
+   "en": "Book 5, section 1 is about not getting up in the morning:",
+   "hl": [
+    "早上起不來"
+   ],
+   "v": [
+    "word",
+    "早上起不來",
+    "Meditations 5.1"
+   ]
+  },
+  {
+   "zh": "天亮的時候，你不想起床，就對自己說：我起來，是為了去做一個人該做的工作。",
+   "say": "天亮的時候，你不想起床，就對自己說：我起來，是為了去做一個人該做的工作。",
+   "en": "At dawn, when you don't want to get up, tell yourself: I am rising to do the work of a human being.",
+   "hl": [
+    "人該做的工作"
+   ],
+   "v": [
+    "cmp",
+    "不想起床",
+    "人該做的工作",
+    "天亮時對自己說"
+   ]
+  },
+  {
+   "zh": "他接著問自己：被窩比較暖，所以呢？你是為了享受才生下來的，還是為了做事？",
+   "say": "他接著問自己：被窩比較暖，所以呢？你是為了享受才生下來的，還是為了做事？",
+   "en": "Then he asks himself: it's warmer in bed, so what? Were you born to feel nice, or to do things?",
+   "hl": [
+    "所以呢"
+   ],
+   "v": [
+    "q",
+    "？",
+    "被窩比較暖，所以呢"
+   ]
+  },
+  {
+   "zh": "你看那些植物、小鳥、螞蟻、蜘蛛、蜜蜂，每個都在做自己的工作。",
+   "say": "你看那些植物、小鳥、螞蟻、蜘蛛、蜜蜂，每個都在做自己的工作。",
+   "en": "Look at the plants, the birds, the ants, the spiders, the bees, each doing its own work.",
+   "hl": [
+    "自己的工作"
+   ],
+   "v": [
+    "chips",
+    [
+     "植物",
+     "小鳥",
+     "螞蟻",
+     "蜘蛛",
+     "蜜蜂"
+    ],
+    "都在做自己的工作"
+   ]
+  },
+  {
+   "zh": "一個皇帝，每天早上都要先說服自己一次。",
+   "say": "一個皇帝，每天早上都要先說服自己一次。",
+   "en": "An emperor had to talk himself into it every single morning.",
+   "hl": [
+    "說服自己"
+   ],
+   "v": [
+    "word",
+    "先說服自己一次",
+    "Every single morning"
+   ]
+  },
+  {
+   "zh": "所以明天鬧鐘響的時候，你不是懶，你只是跟羅馬皇帝一樣，需要先跟自己吵一架。",
+   "say": "所以明天鬧鐘響的時候，你不是懶，你只是跟羅馬皇帝一樣，需要先跟自己吵一架。",
+   "en": "So when the alarm rings tomorrow, you're not lazy. Like a Roman emperor, you just need to argue with yourself first.",
+   "hl": [
+    "你不是懶"
+   ],
+   "v": [
+    "cmp",
+    "你不是懶",
+    "先跟自己吵一架",
+    "跟羅馬皇帝一樣"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow for one a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "每天一個煩惱 × 一位哲學家"
+   ]
+  }
+ ]
+}

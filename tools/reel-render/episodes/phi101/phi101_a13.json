@@ -1,0 +1,146 @@
+{
+ "id": "phi101_a13",
+ "brand": "哲學101",
+ "tag": "莊子｜鼓盆而歌",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "妻子過世，他坐在地上敲著盆唱歌。這不是無情。",
+   "say": "妻子過世，他坐在地上敲著盆唱歌。這不是無情。",
+   "en": "His wife died, and he sat on the ground drumming on a basin and singing. This was not coldness.",
+   "hl": [
+    "不是無情"
+   ],
+   "v": [
+    "word",
+    "鼓盆而歌",
+    "He drummed and sang"
+   ]
+  },
+  {
+   "zh": "莊子的朋友惠子來弔喪，看到這一幕很生氣：",
+   "say": "莊子的朋友惠子來弔喪，看到這一幕很生氣：",
+   "en": "His friend Huizi came to mourn, saw this, and was furious:",
+   "hl": [
+    "惠子"
+   ],
+   "v": [
+    "q",
+    "？",
+    "惠子很生氣"
+   ]
+  },
+  {
+   "zh": "她跟你過了一輩子，替你養大孩子，她死了你不哭就算了，還唱歌，太過分了吧。",
+   "say": "她跟你過了一輩子，替你養大孩子，她死了你不哭就算了，還唱歌，太過分了吧。",
+   "en": "She spent her life with you and raised your children. Not crying is one thing, but singing? Too much.",
+   "hl": [
+    "太過分了吧"
+   ],
+   "v": [
+    "word",
+    "太過分了吧",
+    "This is too much"
+   ]
+  },
+  {
+   "zh": "莊子說：不是這樣的。她剛走的時候，我怎麼可能不難過。",
+   "say": "莊子說：不是這樣的。她剛走的時候，我怎麼可能不難過。",
+   "en": "Zhuangzi said: it's not like that. When she first died, how could I not grieve?",
+   "hl": [
+    "怎麼可能不難過"
+   ],
+   "v": [
+    "cmp",
+    "不是無情",
+    "怎麼可能不難過",
+    "莊子說"
+   ]
+  },
+  {
+   "zh": "可是我回頭想，她本來沒有生命，也沒有形體，連氣都沒有。",
+   "say": "可是我回頭想，她本來沒有生命，也沒有形體，連氣都沒有。",
+   "en": "But then I thought back: once she had no life, no form, not even breath.",
+   "hl": [
+    "本來沒有生命"
+   ],
+   "v": [
+    "chips",
+    [
+     "沒有生命",
+     "沒有形體",
+     "沒有氣"
+    ],
+    "她本來"
+   ]
+  },
+  {
+   "zh": "後來有了氣，有了形體，有了生命，現在又回去了。就像春夏秋冬在走。",
+   "say": "後來有了氣，有了形體，有了生命，現在又回去了。就像春夏秋冬在走。",
+   "en": "Then came breath, form, life. Now she has gone back. Like spring, summer, autumn, winter.",
+   "hl": [
+    "春夏秋冬"
+   ],
+   "v": [
+    "word",
+    "春夏秋冬",
+    "Like the four seasons"
+   ]
+  },
+  {
+   "zh": "她現在安安靜靜睡在天地這個大房間裡，我還在旁邊哭哭啼啼，好像是我不懂命運。所以我停了。",
+   "say": "她現在安安靜靜睡在天地這個大房間裡，我還在旁邊哭哭啼啼，好像是我不懂命運。所以我停了。",
+   "en": "She now sleeps peacefully in the great room of heaven and earth. If I kept wailing, it would mean I don't understand fate. So I stopped.",
+   "hl": [
+    "所以我停了"
+   ],
+   "v": [
+    "cmp",
+    "她睡在天地之間",
+    "我還在哭",
+    "所以我停了"
+   ]
+  },
+  {
+   "zh": "莊子沒有說不能難過。他說的是，難過之後，可以慢慢看懂。",
+   "say": "莊子沒有說不能難過。他說的是，難過之後，可以慢慢看懂。",
+   "en": "Zhuangzi never said you can't grieve. He said that after grief, you can slowly come to understand.",
+   "hl": [
+    "慢慢看懂"
+   ],
+   "v": [
+    "word",
+    "慢慢看懂",
+    "Grief, then understanding"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow for one a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "chips",
+    [
+     "每天一個煩惱",
+     "一位哲學家"
+    ],
+    "追蹤 哲學101"
+   ]
+  }
+ ]
+}

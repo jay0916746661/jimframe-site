@@ -1,0 +1,145 @@
+{
+ "id": "phi101_a10",
+ "brand": "哲學101",
+ "tag": "叔本華｜刺蝟困境",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "冬天想靠近人，又怕被刺傷。叔本華用一群刺蝟，就把人際關係講完了。",
+   "say": "冬天想靠近人，又怕被刺傷。叔本華用一群刺蝟，就把人際關係講完了。",
+   "en": "In winter we want to get close, and fear getting hurt. Schopenhauer explained it all with hedgehogs.",
+   "hl": [
+    "一群刺蝟"
+   ],
+   "v": [
+    "word",
+    "冬天的刺蝟",
+    "The hedgehog's dilemma"
+   ]
+  },
+  {
+   "zh": "他寫過一個寓言：一個很冷的冬天，一群刺蝟擠在一起取暖。",
+   "say": "他寫過一個寓言：一個很冷的冬天，一群刺蝟擠在一起取暖。",
+   "en": "He wrote a parable: one cold winter, a group of hedgehogs huddled together for warmth.",
+   "hl": [
+    "寓言"
+   ],
+   "v": [
+    "year",
+    "1851",
+    "叔本華《附錄與補遺》"
+   ]
+  },
+  {
+   "zh": "靠太近，被彼此的刺扎痛，只好散開；散開又太冷，只好再靠近。",
+   "say": "靠太近，被彼此的刺扎痛，只好散開；散開又太冷，只好再靠近。",
+   "en": "Too close, and the spines hurt, so they moved apart. Apart, it was too cold, so they came back.",
+   "hl": [
+    "再靠近"
+   ],
+   "v": [
+    "cmp",
+    "靠太近：痛",
+    "散開：冷",
+    "來來回回"
+   ]
+  },
+  {
+   "zh": "來來回回好幾次，最後牠們找到一個剛剛好的距離：不會太冷，也不會太痛。",
+   "say": "來來回回好幾次，最後牠們找到一個剛剛好的距離：不會太冷，也不會太痛。",
+   "en": "Back and forth, until they found a distance that was just right: not too cold, not too painful.",
+   "hl": [
+    "剛剛好的距離"
+   ],
+   "v": [
+    "word",
+    "剛剛好的距離",
+    "Just the right distance"
+   ]
+  },
+  {
+   "zh": "叔本華說，人也是這樣。寂寞把我們推向彼此，個性的刺又讓我們退開。",
+   "say": "叔本華說，人也是這樣。寂寞把我們推向彼此，個性的刺又讓我們退開。",
+   "en": "People are the same, he said. Loneliness pushes us together; our prickly natures push us apart.",
+   "hl": [
+    "人也是這樣"
+   ],
+   "v": [
+    "cmp",
+    "寂寞：推近",
+    "刺：退開",
+    "人也是這樣"
+   ]
+  },
+  {
+   "zh": "那個剛好的距離，我們叫做禮貌。",
+   "say": "那個剛好的距離，我們叫做禮貌。",
+   "en": "That just-right distance is what we call politeness.",
+   "hl": [
+    "禮貌"
+   ],
+   "v": [
+    "word",
+    "禮貌",
+    "Politeness"
+   ]
+  },
+  {
+   "zh": "他自己一生和人保持很遠的距離，晚年陪著他的，是一隻叫 Atma 的貴賓狗。",
+   "say": "他自己一生和人保持很遠的距離，晚年陪著他的，是一隻叫 Atma 的貴賓狗。",
+   "en": "He kept people at a distance all his life. In old age his companion was a poodle named Atma.",
+   "hl": [
+    "Atma"
+   ],
+   "v": [
+    "chips",
+    [
+     "Atma",
+     "一隻貴賓狗"
+    ],
+    "晚年陪著他的"
+   ]
+  },
+  {
+   "zh": "所以這個冬天，不用逼自己跟每個人都很近。找到你剛好的距離，就夠暖了。",
+   "say": "所以這個冬天，不用逼自己跟每個人都很近。找到你剛好的距離，就夠暖了。",
+   "en": "So this winter, don't force yourself to be close to everyone. Find your distance. That's warm enough.",
+   "hl": [
+    "就夠暖了"
+   ],
+   "v": [
+    "word",
+    "就夠暖了",
+    "Warm enough"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow for one a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "chips",
+    [
+     "每天一個煩惱",
+     "一位哲學家"
+    ],
+    "追蹤 哲學101"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "id": "phi101_a03",
+ "brand": "哲學101",
+ "tag": "伊比鳩魯｜選擇",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {
+  "epi": {
+   "src": "img/epi.jpg",
+   "credit": "圖：哲學101 示意插畫"
+  }
+ },
+ "lines": [
+  {
+   "zh": "「選擇越多越不快樂」，這個紅了 20 年的實驗，後來被打了問號。",
+   "say": "「選擇越多越不快樂」，這個紅了二十年的實驗，後來被打了問號。",
+   "en": "\"More choice makes us less happy\": the experiment was famous for 20 years. Then it got a question mark.",
+   "hl": [
+    "被打了問號"
+   ],
+   "v": [
+    "q",
+    "？",
+    "紅了 20 年的實驗"
+   ]
+  },
+  {
+   "zh": "2000 年，超市擺了一個果醬試吃攤。",
+   "say": "二〇〇〇年，超市擺了一個果醬試吃攤。",
+   "en": "In 2000, a supermarket set up a jam tasting booth.",
+   "hl": [
+    "果醬試吃攤"
+   ],
+   "v": [
+    "year",
+    "2000",
+    "超市的果醬試吃攤"
+   ]
+  },
+  {
+   "zh": "24 種口味的那天，只有 3% 的人買；只放 6 種，買的人變成 30%。",
+   "say": "二十四種口味的那天，只有百分之三的人買；只放六種，買的人變成百分之三十。",
+   "en": "With 24 flavors, only 3% bought. With 6, it was 30%.",
+   "hl": [
+    "30%"
+   ],
+   "v": [
+    "cmp",
+    "24 種：3%",
+    "6 種：30%",
+    "買的人"
+   ]
+  },
+  {
+   "zh": "可是 2010 年，有人把 50 個類似實驗放在一起算，平均效果接近零。",
+   "say": "可是二〇一〇年，有人把五十個類似實驗放在一起算，平均效果接近零。",
+   "en": "But in 2010, a meta-analysis of 50 similar experiments found an average effect close to zero.",
+   "hl": [
+    "接近零"
+   ],
+   "v": [
+    "num",
+    50,
+    "",
+    "個實驗",
+    "2010 年：平均效果接近 0"
+   ]
+  },
+  {
+   "zh": "選擇多，不一定讓人痛苦。那我們為什麼還是覺得累？",
+   "say": "選擇多，不一定讓人痛苦。那我們為什麼還是覺得累？",
+   "en": "More choice doesn't have to hurt. So why are we still tired?",
+   "hl": [
+    "覺得累"
+   ],
+   "v": [
+    "word",
+    "為什麼還是累",
+    "So why are we tired?"
+   ]
+  },
+  {
+   "zh": "2300 年前，伊比鳩魯給過答案。",
+   "say": "兩千三百年前，伊比鳩魯給過答案。",
+   "en": "2,300 years ago, Epicurus had an answer.",
+   "hl": [
+    "伊比鳩魯"
+   ],
+   "v": [
+    "photo",
+    "epi",
+    "伊比鳩魯的花園",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他把慾望分成 3 種：自然又必要的，像餓了要吃；自然但不必要的，像想吃好一點；",
+   "say": "他把慾望分成三種：自然又必要的，像餓了要吃；自然但不必要的，像想吃好一點；",
+   "en": "He sorted desires into 3 kinds: natural and necessary, like eating when hungry; natural but unnecessary, like eating well;",
+   "hl": [
+    "3 種"
+   ],
+   "v": [
+    "chips",
+    [
+     "自然又必要",
+     "自然但不必要",
+     "不自然也不必要"
+    ],
+    "慾望分 3 種"
+   ]
+  },
+  {
+   "zh": "還有既不自然也不必要的，像名聲，像要比別人多。",
+   "say": "還有既不自然也不必要的，像名聲，像要比別人多。",
+   "en": "and neither natural nor necessary, like fame, like having more than others.",
+   "hl": [
+    "比別人多"
+   ],
+   "v": [
+    "word",
+    "要比別人多",
+    "Fame. More than others."
+   ]
+  },
+  {
+   "zh": "他說，快樂來自滿足第一種，後面兩種，越追越空。",
+   "say": "他說，快樂來自滿足第一種，後面兩種，越追越空。",
+   "en": "Happiness, he said, comes from the first kind. The other two leave you emptier the more you chase.",
+   "hl": [
+    "越追越空"
+   ],
+   "v": [
+    "cmp",
+    "第一種",
+    "後面兩種",
+    "越追越空"
+   ]
+  },
+  {
+   "zh": "他寫信給朋友，只要一小罐起司，就說可以辦一場盛宴。",
+   "say": "他寫信給朋友，只要一小罐起司，就說可以辦一場盛宴。",
+   "en": "He wrote to a friend asking for a small pot of cheese, so he could have a feast.",
+   "hl": [
+    "一小罐起司"
+   ],
+   "v": [
+    "photo",
+    "epi",
+    "一小罐起司＝一場盛宴",
+    "sq"
+   ]
+  },
+  {
+   "zh": "累的不是選項多，是你怕沒選到最好的。",
+   "say": "累的不是選項多，是你怕沒選到最好的。",
+   "en": "What tires you isn't the options. It's the fear of not picking the best one.",
+   "hl": [
+    "怕沒選到最好的"
+   ],
+   "v": [
+    "cmp",
+    "選項多",
+    "怕沒選到最好",
+    "真正累的是後者"
+   ]
+  },
+  {
+   "zh": "雙 12 之前，先問一句：這是我需要的，還是我怕錯過的？",
+   "say": "雙十二之前，先問一句：這是我需要的，還是我怕錯過的？",
+   "en": "Before the 12.12 sales, ask: do I need this, or am I afraid of missing out?",
+   "hl": [
+    "我怕錯過的"
+   ],
+   "v": [
+    "chips",
+    [
+     "我需要的",
+     "我怕錯過的"
+    ],
+    "雙 12 前先問一句"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，下次購物車滿了，你會先想起他。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，下次購物車滿了，你會先想起他。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow, and think of him next time your cart is full.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "每天一個煩惱 × 一位哲學家"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "id": "phi101_a01",
+ "brand": "哲學101",
+ "tag": "愛比克泰德｜斯多噶",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {
+  "stoa": {
+   "src": "img/stoa.jpg",
+   "credit": "圖：哲學101 示意插畫"
+  }
+ },
+ "lines": [
+  {
+   "zh": "別人討厭你，其實不關你的事。說這句話的人，當過奴隸。",
+   "say": "別人討厭你，其實不關你的事。說這句話的人，當過奴隸。",
+   "en": "Whether people dislike you is not your business. The man who said so had been a slave.",
+   "hl": [
+    "不關你的事"
+   ],
+   "v": [
+    "word",
+    "不關你的事",
+    "Not your business"
+   ]
+  },
+  {
+   "zh": "他叫愛比克泰德，1 世紀的羅馬，連身體都不屬於自己。",
+   "say": "他叫愛比克泰德，一世紀的羅馬，連身體都不屬於自己。",
+   "en": "His name was Epictetus. In 1st-century Rome, not even his body was his own.",
+   "hl": [
+    "愛比克泰德"
+   ],
+   "v": [
+    "photo",
+    "stoa",
+    "愛比克泰德｜1 世紀的羅馬",
+    "wide"
+   ]
+  },
+  {
+   "zh": "據說主人扭他的腿，他說：再扭就斷了。",
+   "say": "據說主人扭他的腿，他說：再扭就斷了。",
+   "en": "The story goes that his master twisted his leg. He said: keep going and it will break.",
+   "hl": [
+    "據說"
+   ],
+   "v": [
+    "word",
+    "據說",
+    "So the story goes"
+   ]
+  },
+  {
+   "zh": "腿真的斷了，他只說：我剛剛不是說了嗎。",
+   "say": "腿真的斷了，他只說：我剛剛不是說了嗎。",
+   "en": "It broke. All he said was: didn't I tell you?",
+   "hl": [
+    "我剛剛不是說了嗎"
+   ],
+   "v": [
+    "q",
+    "！",
+    "我剛剛不是說了嗎"
+   ]
+  },
+  {
+   "zh": "後來他自由了，開了學校。學生把他的話編成一本小手冊，",
+   "say": "後來他自由了，開了學校。學生把他的話編成一本小手冊，",
+   "en": "Later he was freed and opened a school. A student turned his words into a little handbook.",
+   "hl": [
+    "小手冊"
+   ],
+   "v": [
+    "word",
+    "《手冊》",
+    "Enchiridion"
+   ]
+  },
+  {
+   "zh": "第一句就是：有些事在我們掌控之內，有些不在。",
+   "say": "第一句就是：有些事在我們掌控之內，有些不在。",
+   "en": "Its first line: some things are up to us, and some are not.",
+   "hl": [
+    "掌控之內"
+   ],
+   "v": [
+    "cmp",
+    "掌控之內",
+    "掌控之外",
+    "《手冊》第一句"
+   ]
+  },
+  {
+   "zh": "別人怎麼看你，不在。你怎麼待人，在。",
+   "say": "別人怎麼看你，不在。你怎麼待人，在。",
+   "en": "How others see you: not up to you. How you treat them: up to you.",
+   "hl": [
+    "你怎麼待人"
+   ],
+   "v": [
+    "chips",
+    [
+     "別人怎麼看你：不在",
+     "你怎麼待人：在"
+    ],
+    "分清楚這兩件事"
+   ]
+  },
+  {
+   "zh": "他還教學生一招：有人說你壞話，別急著辯解，就回他：",
+   "say": "他還教學生一招：有人說你壞話，別急著辯解，就回他：",
+   "en": "He taught one more move. If someone speaks ill of you, don't defend yourself. Just say:",
+   "hl": [
+    "別急著辯解"
+   ],
+   "v": [
+    "word",
+    "別急著辯解",
+    "Don't defend yourself"
+   ]
+  },
+  {
+   "zh": "他大概不知道我其他的缺點，不然不會只講這幾個。",
+   "say": "他大概不知道我其他的缺點，不然不會只講這幾個。",
+   "en": "He must not know my other faults, or he wouldn't have mentioned only these.",
+   "hl": [
+    "其他的缺點"
+   ],
+   "v": [
+    "photo",
+    "stoa",
+    "「他大概不知道我其他的缺點」",
+    "sq"
+   ]
+  },
+  {
+   "zh": "怕被討厭，是把力氣花在一件你管不到的事上。",
+   "say": "怕被討厭，是把力氣花在一件你管不到的事上。",
+   "en": "Fearing dislike means spending your strength on something you don't control.",
+   "hl": [
+    "你管不到的事"
+   ],
+   "v": [
+    "cmp",
+    "怕被討厭",
+    "你管不到的事",
+    "力氣花錯地方"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，下次焦慮的時候，你會有一個兩千年前的朋友。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，下次焦慮的時候，你會有一個兩千年前的朋友。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow, and have a 2,000-year-old friend next time you're anxious.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "每天一個煩惱 × 一位哲學家"
+   ]
+  }
+ ]
+}

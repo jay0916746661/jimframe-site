@@ -1,0 +1,159 @@
+{
+ "id": "phi101_a05",
+ "brand": "哲學101",
+ "tag": "盧梭｜比較心",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "你不快樂，不是因為過得差，是因為你開始看別人。",
+   "say": "你不快樂，不是因為過得差，是因為你開始看別人。",
+   "en": "You're not unhappy because life is bad. It's because you started watching others.",
+   "hl": [
+    "看別人"
+   ],
+   "v": [
+    "word",
+    "你開始看別人",
+    "You started watching others"
+   ]
+  },
+  {
+   "zh": "這是盧梭在 1755 年寫下的推論。",
+   "say": "這是盧梭在一七五五年寫下的推論。",
+   "en": "Rousseau wrote this down in 1755.",
+   "hl": [
+    "盧梭"
+   ],
+   "v": [
+    "year",
+    "1755",
+    "盧梭《論人類不平等的起源》"
+   ]
+  },
+  {
+   "zh": "他想像，人類一開始只需要照顧自己：餓了找吃的，累了就睡，這叫自愛。",
+   "say": "他想像，人類一開始只需要照顧自己：餓了找吃的，累了就睡，這叫自愛。",
+   "en": "He imagined early humans only caring for themselves: eat when hungry, sleep when tired. He called it self-love.",
+   "hl": [
+    "自愛"
+   ],
+   "v": [
+    "word",
+    "自愛",
+    "amour de soi"
+   ]
+  },
+  {
+   "zh": "後來大家聚在小屋前、大樹下，唱歌跳舞。每個人都開始看別人，也想被別人看。",
+   "say": "後來大家聚在小屋前、大樹下，唱歌跳舞。每個人都開始看別人，也想被別人看。",
+   "en": "Then people gathered under a big tree to sing and dance. Everyone began to look at others, and wanted to be looked at.",
+   "hl": [
+    "想被別人看"
+   ],
+   "v": [
+    "cmp",
+    "看別人",
+    "被別人看",
+    "大樹下"
+   ]
+  },
+  {
+   "zh": "唱得最好、跳得最好、長得最好看的人，被大家注意。",
+   "say": "唱得最好、跳得最好、長得最好看的人，被大家注意。",
+   "en": "The best singer, the best dancer, the best-looking got the attention.",
+   "hl": [
+    "被大家注意"
+   ],
+   "v": [
+    "chips",
+    [
+     "唱得最好",
+     "跳得最好",
+     "最好看"
+    ],
+    "被大家注意"
+   ]
+  },
+  {
+   "zh": "盧梭說，就在那一刻，一種新的東西出現了：想在別人眼中比較好。",
+   "say": "盧梭說，就在那一刻，一種新的東西出現了：想在別人眼中比較好。",
+   "en": "Rousseau said that in that moment something new appeared: wanting to look better in others' eyes.",
+   "hl": [
+    "比較好"
+   ],
+   "v": [
+    "q",
+    "？",
+    "一種新的東西出現了"
+   ]
+  },
+  {
+   "zh": "他把它叫做自尊心，也說這是不平等的第一步。",
+   "say": "他把它叫做自尊心，也說這是不平等的第一步。",
+   "en": "He called it amour-propre, and the first step toward inequality.",
+   "hl": [
+    "自尊心"
+   ],
+   "v": [
+    "word",
+    "自尊心",
+    "amour-propre"
+   ]
+  },
+  {
+   "zh": "12 月，每個人都在發年度回顧。你看到的是別人的大樹下，看不到他們回家之後。",
+   "say": "十二月，每個人都在發年度回顧。你看到的是別人的大樹下，看不到他們回家之後。",
+   "en": "In December everyone posts a year in review. You see their big tree, not what happens when they go home.",
+   "hl": [
+    "年度回顧"
+   ],
+   "v": [
+    "cmp",
+    "別人的大樹下",
+    "回家之後",
+    "你只看得到前面"
+   ]
+  },
+  {
+   "zh": "今天先關掉一個帳號，回去照顧你自己的那一份自愛。",
+   "say": "今天先關掉一個帳號，回去照顧你自己的那一份自愛。",
+   "en": "Mute one account today, and go back to taking care of yourself.",
+   "hl": [
+    "自愛"
+   ],
+   "v": [
+    "word",
+    "先關掉一個帳號",
+    "Mute one account today"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，在大家都在比的月份，留一個不用比的地方。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，在大家都在比的月份，留一個不用比的地方。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow for a place where nobody is comparing.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "chips",
+    [
+     "每天一個煩惱",
+     "一位哲學家"
+    ],
+    "追蹤 哲學101"
+   ]
+  }
+ ]
+}

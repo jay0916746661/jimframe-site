@@ -1,0 +1,165 @@
+{
+ "id": "phi101_a12",
+ "brand": "哲學101",
+ "tag": "塞內卡｜焦慮",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {
+  "sen": {
+   "src": "img/sen.jpg",
+   "credit": "圖：哲學101 示意插畫"
+  }
+ },
+ "lines": [
+  {
+   "zh": "讓你今晚睡不著的事，多半不會發生。塞內卡 2000 年前就寫在信裡了。",
+   "say": "讓你今晚睡不著的事，多半不會發生。塞內卡兩千年前就寫在信裡了。",
+   "en": "What keeps you awake tonight probably won't happen. Seneca put it in a letter 2,000 years ago.",
+   "hl": [
+    "多半不會發生"
+   ],
+   "v": [
+    "word",
+    "多半不會發生",
+    "Most of it never happens"
+   ]
+  },
+  {
+   "zh": "他寫信給朋友路西里烏斯：",
+   "say": "他寫信給朋友路西里烏斯：",
+   "en": "He wrote to his friend Lucilius:",
+   "hl": [
+    "路西里烏斯"
+   ],
+   "v": [
+    "photo",
+    "sen",
+    "塞內卡《道德書信》第 13 封",
+    "wide"
+   ]
+  },
+  {
+   "zh": "讓我們害怕的事，比真正壓垮我們的事多；我們在想像裡受的苦，比在現實裡多。",
+   "say": "讓我們害怕的事，比真正壓垮我們的事多；我們在想像裡受的苦，比在現實裡多。",
+   "en": "More things frighten us than crush us; we suffer more in imagination than in reality.",
+   "hl": [
+    "想像裡受的苦"
+   ],
+   "v": [
+    "cmp",
+    "想像裡的苦",
+    "現實裡的苦",
+    "前者比較多"
+   ]
+  },
+  {
+   "zh": "他教朋友做一件事：把你擔心的那件事拿出來審問。",
+   "say": "他教朋友做一件事：把你擔心的那件事拿出來審問。",
+   "en": "He taught his friend one move: put the worry on trial.",
+   "hl": [
+    "拿出來審問"
+   ],
+   "v": [
+    "word",
+    "拿出來審問",
+    "Put your fear on trial"
+   ]
+  },
+  {
+   "zh": "它已經發生了嗎？它一定會發生嗎？還是只是可能？",
+   "say": "它已經發生了嗎？它一定會發生嗎？還是只是可能？",
+   "en": "Has it happened? Is it certain to happen? Or is it only possible?",
+   "hl": [
+    "只是可能"
+   ],
+   "v": [
+    "chips",
+    [
+     "已經發生了嗎",
+     "一定會發生嗎",
+     "還是只是可能"
+    ],
+    "問它 3 個問題"
+   ]
+  },
+  {
+   "zh": "很多恐懼，問到第 2 題就站不住了。",
+   "say": "很多恐懼，問到第二題就站不住了。",
+   "en": "Many fears fall apart at question 2.",
+   "hl": [
+    "第 2 題"
+   ],
+   "v": [
+    "num",
+    2,
+    "第",
+    "題",
+    "恐懼就站不住了"
+   ]
+  },
+  {
+   "zh": "他也提醒：就算真的會發生，何必提前去迎接它？",
+   "say": "他也提醒：就算真的會發生，何必提前去迎接它？",
+   "en": "He adds: even if it will happen, why run out to meet it?",
+   "hl": [
+    "何必提前"
+   ],
+   "v": [
+    "q",
+    "？",
+    "何必提前去迎接"
+   ]
+  },
+  {
+   "zh": "到時候再痛就好，不用現在先痛一次。",
+   "say": "到時候再痛就好，不用現在先痛一次。",
+   "en": "Hurt when it comes. No need to hurt once in advance.",
+   "hl": [
+    "現在先痛一次"
+   ],
+   "v": [
+    "cmp",
+    "現在先痛",
+    "到時候再痛",
+    "不用痛兩次"
+   ]
+  },
+  {
+   "zh": "週日晚上睡不著的時候，把擔心的事寫下來，問它 3 個問題。",
+   "say": "週日晚上睡不著的時候，把擔心的事寫下來，問它三個問題。",
+   "en": "When you can't sleep on Sunday night, write the worry down and ask it 3 questions.",
+   "hl": [
+    "3 個問題"
+   ],
+   "v": [
+    "photo",
+    "sen",
+    "寫下來，問它 3 個問題",
+    "sq"
+   ]
+  },
+  {
+   "zh": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "say": "哲學101，用哲學家的答案，解生活的煩惱。追蹤我，每天一個生活煩惱，配一位哲學家的解答。",
+   "en": "Philosophy 101: everyday worries, answered by philosophers. Follow for one a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "每天一個煩惱 × 一位哲學家"
+   ]
+  }
+ ]
+}
