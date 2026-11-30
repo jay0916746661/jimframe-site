@@ -1,0 +1,172 @@
+{
+ "id": "art101_mh20_v2",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "陳澄波｜《嘉義街外》",
+ "images": {
+  "full": {
+   "src": "img/art101_mh20_paint.jpg",
+   "credit": "圖：陳澄波／《嘉義街外》1926 黑白圖錄照片（原作佚失），Wikimedia Commons／LY（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:嘉義町中_1926帝展.jpg"
+  },
+  "planks": {
+   "src": "img/art101_mh20_paint.jpg",
+   "crop": [
+    120,
+    520,
+    580,
+    440
+   ],
+   "credit": "圖：陳澄波／《嘉義街外》1926 局部，Wikimedia Commons／LY（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:嘉義町中_1926帝展.jpg"
+  },
+  "chen": {
+   "src": "img/art101_mh20_chen.jpg",
+   "credit": "圖：李賢輝／陳澄波肖像，Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Chen_Chengpo_nd.jpg"
+  },
+  "city": {
+   "src": "img/art101_mh20_city.jpg",
+   "credit": "圖：作者不詳／嘉義市役所（日治時期明信片），Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:嘉義市役所.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "台灣人第一張入選帝展的西畫，原作今天下落不明。",
+   "say": "台灣人第一張入選帝展的西畫，原作今天下落不明。",
+   "en": "The first Western-style painting by a Taiwanese artist ever accepted at Japan's Imperial Exhibition is now lost.",
+   "hl": [
+    "下落不明"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "陳澄波《嘉義街外》1926",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1926 年，陳澄波用這幅《嘉義街外》入選第 7 回帝展。",
+   "say": "一九二六年，陳澄波用這幅《嘉義街外》入選第七回帝展。",
+   "en": "In 1926, Chen Cheng-po's Outside Chiayi Street was accepted at the 7th Imperial Exhibition.",
+   "hl": [
+    "嘉義街外"
+   ],
+   "v": [
+    "year",
+    "1926",
+    "第 7 回帝展・入選"
+   ]
+  },
+  {
+   "zh": "他 1895 年生在嘉義，快 30 歲才去讀東京美術學校。",
+   "say": "他一八九五年生在嘉義，快三十歲才去讀東京美術學校。",
+   "en": "Born in Chiayi in 1895, he entered the Tokyo School of Fine Arts at nearly thirty.",
+   "hl": [
+    "快 30 歲"
+   ],
+   "v": [
+    "photo",
+    "chen",
+    "陳澄波（1895–1947）",
+    "tall"
+   ]
+  },
+  {
+   "zh": "畫的是他家附近的國華街一帶，當時正在挖下水道。",
+   "say": "畫的是他家附近的國華街一帶，當時正在挖下水道。",
+   "en": "It shows the streets near his home, around Guohua Street, while sewers were being dug.",
+   "hl": [
+    "下水道"
+   ],
+   "v": [
+    "word",
+    "正在變身的街",
+    "A street in the middle of change"
+   ]
+  },
+  {
+   "zh": "左下角，挖開的溝渠上，橫跨著 2 塊長木板。",
+   "say": "左下角，挖開的溝渠上，橫跨著兩塊長木板。",
+   "en": "Lower left: two long planks lie across a freshly dug trench.",
+   "hl": [
+    "長木板"
+   ],
+   "v": [
+    "photo",
+    "planks",
+    "左下角：溝渠與木板",
+    "sq"
+   ]
+  },
+  {
+   "zh": "右邊撐滿半個畫面的大樹，研究者說是木瓜樹。",
+   "say": "右邊撐滿半個畫面的大樹，研究者說是木瓜樹。",
+   "en": "The big tree filling the right half? Researchers say it's a papaya.",
+   "hl": [
+    "木瓜樹"
+   ],
+   "v": [
+    "q",
+    "？",
+    "右邊那棵大樹是？"
+   ]
+  },
+  {
+   "zh": "原作捐給了嘉義市役所，1947 年他罹難後就不見了。",
+   "say": "原作捐給了嘉義市役所，一九四七年他罹難後就不見了。",
+   "en": "The original went to the Chiayi city office and vanished after he was killed in 1947.",
+   "hl": [
+    "嘉義市役所"
+   ],
+   "v": [
+    "photo",
+    "city",
+    "嘉義市役所（日治時期）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "今天只剩黑白照片，還常被他後來 3 件同名作搞混。",
+   "say": "今天只剩黑白照片，還常被他後來三件同名作搞混。",
+   "en": "Only a black-and-white photo remains, often confused with his three later works of the same title.",
+   "hl": [
+    "黑白照片"
+   ],
+   "v": [
+    "cmp",
+    "原作：佚失",
+    "只剩黑白照片",
+    "之後還有 3 件同名作"
+   ]
+  },
+  {
+   "zh": "你家附近的街，這 10 年是變很多，還是幾乎沒變？",
+   "say": "你家附近的街，這十年是變很多，還是幾乎沒變？",
+   "en": "The street near your home: has it changed a lot in the last 10 years, or barely at all?",
+   "hl": [
+    "變很多"
+   ],
+   "v": [
+    "chips",
+    [
+     "變很多",
+     "幾乎沒變"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

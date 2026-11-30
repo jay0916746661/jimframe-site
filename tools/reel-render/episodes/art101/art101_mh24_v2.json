@@ -1,0 +1,173 @@
+{
+ "id": "art101_mh24_v2",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "達文西｜《蒙娜麗莎》",
+ "images": {
+  "face": {
+   "src": "img/art101_mh24_mona.jpg",
+   "crop": [
+    300,
+    150,
+    600,
+    700
+   ],
+   "credit": "圖：達文西／《蒙娜麗莎》局部，羅浮宮／C2RMF，Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+  },
+  "full": {
+   "src": "img/art101_mh24_mona.jpg",
+   "credit": "圖：達文西／《蒙娜麗莎》約 1503–1519，羅浮宮／C2RMF，Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+  },
+  "peru": {
+   "src": "img/art101_mh24_peru.jpg",
+   "credit": "圖：作者不詳／佩魯賈警方檔案照 1909，Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincenzo_peruggia.jpg"
+  },
+  "wall": {
+   "src": "img/art101_mh24_wall.jpg",
+   "credit": "圖：作者不詳／羅浮宮方形沙龍的空牆 1911，Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_stolen-1911.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "《蒙娜麗莎》會這麼紅，是因為她被偷了。",
+   "say": "《蒙娜麗莎》會這麼紅，是因為她被偷了。",
+   "en": "The Mona Lisa is this famous because she was stolen.",
+   "hl": [
+    "被偷了"
+   ],
+   "v": [
+    "photo",
+    "face",
+    "達文西《蒙娜麗莎》",
+    "sq"
+   ]
+  },
+  {
+   "zh": "1911 年 8 月 21 日，羅浮宮休館的星期一。",
+   "say": "一九一一年八月二十一日，羅浮宮休館的星期一。",
+   "en": "August 21, 1911: a Monday, and the Louvre was closed.",
+   "hl": [
+    "休館"
+   ],
+   "v": [
+    "year",
+    "1911",
+    "8.21・羅浮宮休館日"
+   ]
+  },
+  {
+   "zh": "曾在館裡裝玻璃框的義大利工人佩魯賈，把畫藏在工作服底下帶走。",
+   "say": "曾在館裡裝玻璃框的義大利工人佩魯賈，把畫藏在工作服底下帶走。",
+   "en": "Vincenzo Peruggia, an Italian worker who had fitted glass cases there, walked out with it under his smock.",
+   "hl": [
+    "佩魯賈"
+   ],
+   "v": [
+    "photo",
+    "peru",
+    "佩魯賈（1909 年警方檔案照）",
+    "tall"
+   ]
+  },
+  {
+   "zh": "隔天，畫家來臨摹，牆上只剩 4 根掛勾。",
+   "say": "隔天，畫家來臨摹，牆上只剩四根掛勾。",
+   "en": "The next day, a painter came to copy it and found only four iron pegs.",
+   "hl": [
+    "4 根掛勾"
+   ],
+   "v": [
+    "num",
+    4,
+    "",
+    "根",
+    "牆上只剩掛勾"
+   ]
+  },
+  {
+   "zh": "新聞登上全世界頭版，重新開館後，人潮專程來看那面空牆。",
+   "say": "新聞登上全世界頭版，重新開館後，人潮專程來看那面空牆。",
+   "en": "It made front pages worldwide. When the Louvre reopened, crowds came just to see the empty wall.",
+   "hl": [
+    "空牆"
+   ],
+   "v": [
+    "photo",
+    "wall",
+    "1911 年，羅浮宮的那面空牆",
+    "tall"
+   ]
+  },
+  {
+   "zh": "警方還約談了詩人阿波里奈爾，連畢卡索也被找去問話。",
+   "say": "警方還約談了詩人阿波里奈爾，連畢卡索也被找去問話。",
+   "en": "Police questioned the poet Apollinaire, and even Picasso.",
+   "hl": [
+    "畢卡索"
+   ],
+   "v": [
+    "q",
+    "？",
+    "嫌疑犯：詩人和畢卡索"
+   ]
+  },
+  {
+   "zh": "2 年後他在佛羅倫斯賣畫時被捕，說只想讓畫回到義大利。",
+   "say": "兩年後他在佛羅倫斯賣畫時被捕，說只想讓畫回到義大利。",
+   "en": "Two years later he was caught in Florence trying to sell it. He said he only wanted it back in Italy.",
+   "hl": [
+    "回到義大利"
+   ],
+   "v": [
+    "year",
+    "1913",
+    "佛羅倫斯・小偷落網"
+   ]
+  },
+  {
+   "zh": "被偷前，它是羅浮宮名作之一；回來後，成了全世界最有名的畫。",
+   "say": "被偷前，它是羅浮宮名作之一；回來後，成了全世界最有名的畫。",
+   "en": "Before, it was one of the Louvre's masterpieces. After, it was the most famous painting in the world.",
+   "hl": [
+    "全世界最有名"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "《蒙娜麗莎》，羅浮宮",
+    "sq"
+   ]
+  },
+  {
+   "zh": "如果你是佩魯賈，偷完會藏在家裡，還是馬上帶出國？",
+   "say": "如果你是佩魯賈，偷完會藏在家裡，還是馬上帶出國？",
+   "en": "If you were Peruggia, would you hide it at home, or take it abroad right away?",
+   "hl": [
+    "藏在家裡"
+   ],
+   "v": [
+    "chips",
+    [
+     "藏在家裡",
+     "馬上帶出國"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

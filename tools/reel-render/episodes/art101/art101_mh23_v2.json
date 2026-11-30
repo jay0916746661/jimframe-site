@@ -1,0 +1,172 @@
+{
+ "id": "art101_mh23_v2",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "孟克｜《吶喊》",
+ "images": {
+  "full": {
+   "src": "img/art101_mh23_scream.jpg",
+   "credit": "圖：孟克／《吶喊》1893，挪威國家博物館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art,_Architecture_and_Design.jpg"
+  },
+  "sky": {
+   "src": "img/art101_mh23_scream.jpg",
+   "crop": [
+    0,
+    0,
+    1611,
+    755
+   ],
+   "credit": "圖：孟克／《吶喊》1893 局部，挪威國家博物館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art,_Architecture_and_Design.jpg"
+  },
+  "selfp": {
+   "src": "img/art101_mh23_selfp.jpg",
+   "credit": "圖：孟克／《手持香菸的自畫像》1895，挪威國家博物館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Self-Portrait_with_Cigarette_-_NG.M.00470_-_National_Museum_of_Art,_Architecture_and_Design.jpg"
+  },
+  "litho": {
+   "src": "img/art101_mh23_litho.jpg",
+   "credit": "圖：孟克／《吶喊》石版畫 1895，大都會藝術博物館（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Scream_MET_DP860367.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "《吶喊》裡尖叫的，可能不是畫裡這個人。",
+   "say": "《吶喊》裡尖叫的，可能不是畫裡這個人。",
+   "en": "The one screaming in The Scream may not be the figure in the painting.",
+   "hl": [
+    "不是"
+   ],
+   "v": [
+    "q",
+    "？",
+    "到底是誰在尖叫"
+   ]
+  },
+  {
+   "zh": "孟克在日記裡寫，他和 2 個朋友在峽灣邊散步，太陽正在下山。",
+   "say": "孟克在日記裡寫，他和兩個朋友在峽灣邊散步，太陽正在下山。",
+   "en": "Munch wrote in his diary that he was walking by the fjord with two friends at sunset.",
+   "hl": [
+    "日記"
+   ],
+   "v": [
+    "photo",
+    "selfp",
+    "孟克《手持香菸的自畫像》1895",
+    "tall"
+   ]
+  },
+  {
+   "zh": "天空突然變得像血一樣紅。",
+   "say": "天空突然變得像血一樣紅。",
+   "en": "Suddenly the sky turned blood red.",
+   "hl": [
+    "血"
+   ],
+   "v": [
+    "word",
+    "血紅的天空",
+    "The sky turned blood red"
+   ]
+  },
+  {
+   "zh": "他停下腳步，感覺一聲無盡的尖叫穿過大自然。",
+   "say": "他停下腳步，感覺一聲無盡的尖叫穿過大自然。",
+   "en": "He stopped, and felt an endless scream passing through nature.",
+   "hl": [
+    "無盡的尖叫"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "孟克《吶喊》1893",
+    "sq"
+   ]
+  },
+  {
+   "zh": "所以畫裡的人摀著耳朵，他不是在叫，是在聽。",
+   "say": "所以畫裡的人摀著耳朵，他不是在叫，是在聽。",
+   "en": "That's why the figure covers his ears. He isn't screaming. He's listening.",
+   "hl": [
+    "在聽"
+   ],
+   "v": [
+    "cmp",
+    "以為：他在叫",
+    "其實：他在聽",
+    "雙手摀著耳朵"
+   ]
+  },
+  {
+   "zh": "1893 年這版的天空裡，有行小小的鉛筆字：只有瘋子才畫得出來。",
+   "say": "一八九三年這版的天空裡，有行小小的鉛筆字：只有瘋子才畫得出來。",
+   "en": "In the red sky of this 1893 version is a tiny pencil line: could only have been painted by a madman.",
+   "hl": [
+    "鉛筆字"
+   ],
+   "v": [
+    "photo",
+    "sky",
+    "紅色天空裡藏著一行鉛筆字",
+    "wide"
+   ]
+  },
+  {
+   "zh": "長年被當成觀眾塗鴉，2021 年博物館比對筆跡，確認是孟克自己寫的。",
+   "say": "長年被當成觀眾塗鴉，二〇二一年博物館比對筆跡，確認是孟克自己寫的。",
+   "en": "Long blamed on a visitor, in 2021 the museum matched the handwriting: Munch wrote it himself.",
+   "hl": [
+    "孟克自己"
+   ],
+   "v": [
+    "year",
+    "2021",
+    "挪威國家博物館比對筆跡"
+   ]
+  },
+  {
+   "zh": "他把《吶喊》畫了好幾版，有油彩、蛋彩、粉彩，還有版畫。",
+   "say": "他把《吶喊》畫了好幾版，有油彩、蛋彩、粉彩，還有版畫。",
+   "en": "He made several versions of The Scream: oil, tempera, pastel, and prints.",
+   "hl": [
+    "好幾版"
+   ],
+   "v": [
+    "photo",
+    "litho",
+    "1895 石版畫版《吶喊》",
+    "tall"
+   ]
+  },
+  {
+   "zh": "下次看到這張臉，你覺得他是在叫，還是在聽？",
+   "say": "下次看到這張臉，你覺得他是在叫，還是在聽？",
+   "en": "Next time you see that face: is he screaming, or listening?",
+   "hl": [
+    "在聽"
+   ],
+   "v": [
+    "chips",
+    [
+     "在叫",
+     "在聽"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}
