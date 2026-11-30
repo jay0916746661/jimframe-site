@@ -5,6 +5,7 @@ token 只從環境變數 THREADS_TOKENS 讀（每行 帳號=token），不寫進
   python poster.py            # 發出時間已到的列
   python poster.py --dry-run  # 只列出會發哪些，不真的發
   python poster.py --check    # 檢查每個 token 能不能用（不發文）
+串文：thread_group 相同的列是同一串，照 thread_seq 依序發，第 2 則起回覆上一則（reply_to_id）。
 """
 import csv
 import os
@@ -18,7 +19,8 @@ import requests
 API = "https://graph.threads.net/v1.0"
 TPE = timezone(timedelta(hours=8))
 QUEUE = Path(__file__).with_name("queue.csv")
-FIELDS = ["id", "account", "publish_at", "text", "image_url", "topic_tag", "status", "post_id", "note", "retry"]
+FIELDS = ["id", "account", "publish_at", "text", "image_url", "topic_tag", "status", "post_id", "note", "retry",
+          "thread_group", "thread_seq"]
 MAX_LEN = 500
 DAILY_CAP = 8      # 每帳號每天最多發幾則（程式自己的上限）
 PER_RUN_CAP = 6    # 每次執行最多發幾則
@@ -98,7 +100,7 @@ def live_url(url):
     return "https://raw.githubusercontent.com/jay0916746661/jimframe-site/main/" + url[len(base):]
 
 
-def publish(token, text, image_url="", topic_tag=""):
+def publish(token, text, image_url="", topic_tag="", reply_to_id=""):
     """image_url 可放多張，用 | 隔開：1 張＝單圖，2–20 張＝輪播。"""
     urls = [live_url(u.strip()) for u in (image_url or "").split("|") if u.strip()][:20]
     params = {"text": text}
@@ -117,6 +119,8 @@ def publish(token, text, image_url="", topic_tag=""):
         params["media_type"] = "TEXT"
     if topic_tag:
         params["topic_tag"] = topic_tag
+    if reply_to_id:  # 串文第 2 則起：回覆上一則
+        params["reply_to_id"] = reply_to_id
     try:
         creation = api("POST", "me/threads", token, **params)
     except RuntimeError as e:
@@ -260,6 +264,14 @@ def main():
             blocked.setdefault(acct0, r)
         else:
             stale.append(r)
+    # 串文：thread_group 相同的列是一串，照 thread_seq 排好；沒填 thread_group 的列完全照舊
+    groups = {}
+    for r in rows:
+        if r["thread_group"]:
+            groups.setdefault(r["thread_group"], []).append(r)
+    for chain in groups.values():
+        chain.sort(key=lambda x: int(x["thread_seq"] or 0) if (x["thread_seq"] or "0").isdigit() else 0)
+    seen_groups = set()
     sent = 0
     sent_this_run = set()  # 每次執行每個帳號最多發 1 則，補發時才不會一口氣全擠在同一分鐘
     for r in sorted(rows, key=lambda x: x["publish_at"]):
@@ -272,6 +284,67 @@ def main():
             continue
         acct = r["account"].lstrip("@")
         if due > now or acct in blocked or acct in sent_this_run:
+            continue
+        if r["thread_group"]:
+            # 一串算 1 次執行；每日上限照則數算，整串放得進今天的額度才開始發
+            grp = r["thread_group"]
+            if grp in seen_groups:
+                continue
+            seen_groups.add(grp)
+            chain = groups[grp]
+            todo = [x for x in chain if x["status"] == "待發"]
+            if any(x["status"] == "失敗" for x in chain):
+                continue  # 串裡有失敗的，後面都不發，等人處理
+            if sent >= PER_RUN_CAP or sent_today.get(acct, 0) + len(todo) > DAILY_CAP:
+                continue
+            long = [x for x in todo if len(x["text"]) > MAX_LEN]
+            if long:
+                long[0]["status"], long[0]["note"] = "失敗", f"超過 {MAX_LEN} 字（{len(long[0]['text'])} 字）"
+                blocked[acct] = long[0]
+                continue
+            first = chain.index(todo[0])
+            if first > 0 and not (chain[first - 1]["status"] == "已發" and chain[first - 1]["post_id"]):
+                print(f"[略過] 串文 {grp}：第 {first + 1} 則的上一則沒有 post_id，接不上，請人看")
+                continue
+            if acct not in tokens:
+                resolve_names(tokens)
+            if acct not in tokens:
+                print(f"[略過] 串文 {grp} {acct}：這次執行讀不到它的權杖，保留待發")
+                blocked[acct] = dict(r, note="這次執行讀不到它的權杖，保留待發")
+                continue
+            if dry:
+                print(f"[會發串文] {grp} {acct} {r['publish_at']} 共 {len(chain)} 則、這次發 {len(todo)} 則，"
+                      f"字數 {'/'.join(str(len(x['text'])) for x in todo)}｜{todo[0]['text'][:30]}…")
+                sent += 1
+                continue
+            prev = chain[first - 1]["post_id"] if first > 0 else ""
+            for x in todo:
+                try:
+                    pid = publish(tokens[acct], x["text"], x["image_url"], x["topic_tag"], reply_to_id=prev)
+                    x["status"], x["post_id"] = "已發", pid
+                    x["note"] = f"{datetime.now(TPE):%Y-%m-%d %H:%M} 發出"
+                    sent_today[acct] = sent_today.get(acct, 0) + 1
+                    prev = pid
+                    print(f"[已發] {x['id']} {acct} → {pid}" + ("（串文回覆）" if x is not todo[0] or first > 0 else "（串文第 1 則）"))
+                    write_queue(rows)  # 每則立刻存檔：中途當掉也不會重發已經發出去的
+                except Exception as e:  # noqa: BLE001
+                    msg = scrub(e, tokens)
+                    n = int(x.get("retry") or 0) + 1
+                    x["retry"] = str(n)
+                    stamp = f"{datetime.now(TPE):%m-%d %H:%M}"
+                    if is_transient(msg) and n < MAX_RETRY:
+                        x["note"] = f"{stamp} 第 {n} 次暫時性失敗，保持待發：{msg}"[:300]
+                        print(f"[暫時性失敗 第 {n}/{MAX_RETRY} 次，下一輪從這則接著發] {x['id']} {acct}: {msg}")
+                    else:
+                        x["status"] = "失敗"
+                        x["note"] = f"{stamp} 第 {n} 次失敗：{msg}"[:300]
+                        blocked[acct] = x
+                        print(f"[失敗] {x['id']} {acct}: {x['note']}（同一串後面的先不發）")
+                    break
+                time.sleep(8)
+            sent_this_run.add(acct)
+            sent += 1
+            time.sleep(10)
             continue
         if sent >= PER_RUN_CAP or sent_today.get(acct, 0) >= DAILY_CAP:
             continue
