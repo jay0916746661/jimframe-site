@@ -1,0 +1,139 @@
+{
+ "id": "rent_a03_tech",
+ "brand": "房東沒說的事",
+ "tag": "租屋訂金｜拿得回來嗎",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 52,
+  "bpm": 98,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "「很多人在排，你先付訂金，我幫你保留。」",
+   "en": "\"Lots of people are waiting. Pay a deposit and I'll hold it.\"",
+   "hl": [
+    "訂金"
+   ],
+   "v": [
+    "word",
+    "先付訂金",
+    "\"Pay to hold it\""
+   ]
+  },
+  {
+   "zh": "你匯了。隔天，你不想租了。",
+   "en": "You pay. The next day, you change your mind.",
+   "hl": [
+    "不想租了"
+   ],
+   "v": [
+    "q",
+    "？",
+    "錢拿得回來嗎"
+   ]
+  },
+  {
+   "zh": "依民法第 249 條，你反悔，房東可以不還。",
+   "en": "Under Civil Code Article 249, if you back out, the landlord keeps it.",
+   "hl": [
+    "可以不還"
+   ],
+   "v": [
+    "num",
+    249,
+    "第 ",
+    " 條",
+    "民法：定金的規則"
+   ],
+   "say": "依民法第二百四十九條，你反悔，房東可以不還。"
+  },
+  {
+   "zh": "反過來，房東反悔，要加倍還你。",
+   "en": "If the landlord backs out, he owes you double.",
+   "hl": [
+    "加倍"
+   ],
+   "v": [
+    "cmp",
+    "你反悔",
+    "拿不回",
+    "房東反悔，要加倍返還"
+   ]
+  },
+  {
+   "zh": "所以「不喜歡可以全額退」這種口頭承諾，不可靠。",
+   "en": "So a verbal \"full refund if you don't like it\" means little.",
+   "hl": [
+    "口頭承諾"
+   ],
+   "v": [
+    "word",
+    "口頭承諾不算數",
+    "Verbal promises don't count"
+   ]
+  },
+  {
+   "zh": "更常見的是：你根本還沒看到房子。",
+   "en": "More often, you haven't even seen the place.",
+   "hl": [
+    "還沒看到房子"
+   ],
+   "v": [
+    "word",
+    "還沒看房",
+    "Not even viewed"
+   ]
+  },
+  {
+   "zh": "沒看到人、沒進到屋，就不要付訂金。",
+   "en": "No meeting, no viewing: no deposit.",
+   "hl": [
+    "不要付"
+   ],
+   "v": [
+    "chips",
+    [
+     "看到人",
+     "進到屋"
+    ],
+    "兩個都有，才談訂金"
+   ]
+  },
+  {
+   "zh": "真的要付，把金額、地址、保留到哪一天寫下來。",
+   "en": "If you do pay, write down the amount, address and hold date.",
+   "hl": [
+    "寫下來"
+   ],
+   "v": [
+    "chips",
+    [
+     "金額",
+     "地址",
+     "保留期限"
+    ],
+    "寫成文字，雙方留底"
+   ]
+  },
+  {
+   "zh": "訂金付出去之前，先想三秒。",
+   "en": "Before the deposit leaves your account, take three seconds.",
+   "hl": [
+    "訂金"
+   ],
+   "v": [
+    "word",
+    "先想三秒",
+    "Take three seconds"
+   ]
+  }
+ ]
+}

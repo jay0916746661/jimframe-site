@@ -1,0 +1,155 @@
+{
+ "id": "rent_a04_tech",
+ "brand": "房東沒說的事",
+ "tag": "房東趕人｜要有理由",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 52,
+  "bpm": 98,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "租約還有半年，房東說：下個月搬走。",
+   "en": "Six months left on the lease. The landlord says: move out next month.",
+   "hl": [
+    "下個月搬走"
+   ],
+   "v": [
+    "word",
+    "下個月搬走",
+    "\"Move out next month\""
+   ]
+  },
+  {
+   "zh": "他可以這樣嗎？",
+   "en": "Can he do that?",
+   "hl": [
+    "可以"
+   ],
+   "v": [
+    "q",
+    "？",
+    "先翻你的合約"
+   ]
+  },
+  {
+   "zh": "合約如果寫了雙方可以提前終止，他一個月前通知就行。",
+   "en": "If the lease allows early termination, one month's notice is enough.",
+   "hl": [
+    "一個月前"
+   ],
+   "v": [
+    "word",
+    "先看合約",
+    "Check the lease first"
+   ]
+  },
+  {
+   "zh": "合約沒寫，他就要有法定的理由。",
+   "en": "If it doesn't, he needs a legal ground.",
+   "hl": [
+    "法定的理由"
+   ],
+   "v": [
+    "word",
+    "要有法定事由",
+    "A legal ground is required"
+   ]
+  },
+  {
+   "zh": "你欠租，累積到 2 個月的租金。",
+   "en": "You owe rent equal to two months.",
+   "hl": [
+    "2 個月"
+   ],
+   "v": [
+    "num",
+    2,
+    "",
+    " 個月",
+    "欠租累積到這個金額"
+   ],
+   "say": "你欠租，累積到兩個月的租金。"
+  },
+  {
+   "zh": "你改作別的用途，或沒問他就轉租。",
+   "en": "You changed the use, or sublet without asking.",
+   "hl": [
+    "轉租"
+   ],
+   "v": [
+    "chips",
+    [
+     "改作他用",
+     "擅自轉租"
+    ],
+    "房客違約的情況"
+   ]
+  },
+  {
+   "zh": "你故意弄壞不賠，或沒問他就裝修。",
+   "en": "You damaged things and won't pay, or renovated without consent.",
+   "hl": [
+    "裝修"
+   ],
+   "v": [
+    "chips",
+    [
+     "毀損不賠",
+     "擅自裝修"
+    ],
+    "房客違約的情況"
+   ]
+  },
+  {
+   "zh": "這些情況，他要 30 天前通知你。",
+   "en": "In these cases he must give 30 days' notice.",
+   "hl": [
+    "30 天前"
+   ],
+   "v": [
+    "num",
+    30,
+    "",
+    " 天前",
+    "要先通知房客"
+   ],
+   "say": "這些情況，他要三十天前通知你。"
+  },
+  {
+   "zh": "要拆掉重建，是 3 個月前通知。",
+   "en": "For rebuilding, it's three months' notice.",
+   "hl": [
+    "3 個月前"
+   ],
+   "v": [
+    "num",
+    3,
+    "",
+    " 個月前",
+    "為重新建築而收回"
+   ],
+   "say": "要拆掉重建，是三個月前通知。"
+  },
+  {
+   "zh": "「我兒子要回來住」，不在這份清單裡。",
+   "en": "\"My son is moving back\" is not on that list.",
+   "hl": [
+    "不在這份清單裡"
+   ],
+   "v": [
+    "word",
+    "不在清單裡",
+    "Not on the list"
+   ]
+  }
+ ]
+}
