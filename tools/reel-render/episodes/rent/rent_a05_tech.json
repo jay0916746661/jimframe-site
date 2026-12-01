@@ -1,0 +1,148 @@
+{
+ "id": "rent_a05_tech",
+ "brand": "房東沒說的事",
+ "tag": "凶宅｜房東要告訴你嗎",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 88,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "這間套房，比附近便宜三千。",
+   "en": "This studio is NT$3,000 cheaper than its neighbors.",
+   "hl": [
+    "便宜三千"
+   ],
+   "v": [
+    "q",
+    "？",
+    "為什麼這麼便宜"
+   ]
+  },
+  {
+   "zh": "房東沒說為什麼。",
+   "en": "The landlord doesn't say why.",
+   "hl": [
+    "沒說"
+   ],
+   "v": [
+    "word",
+    "房東沒說",
+    "He didn't say"
+   ]
+  },
+  {
+   "zh": "如果這裡出過事，他有義務告訴你嗎？",
+   "en": "If something happened here, must he tell you?",
+   "hl": [
+    "義務"
+   ],
+   "v": [
+    "q",
+    "要說嗎",
+    "Does he have to tell you?"
+   ]
+  },
+  {
+   "zh": "有。內政部版的租約，附了一張現況確認書。",
+   "en": "Yes. The official lease comes with a property condition form.",
+   "hl": [
+    "現況確認書"
+   ],
+   "v": [
+    "word",
+    "現況確認書",
+    "Property condition form"
+   ]
+  },
+  {
+   "zh": "上面有一欄，問房東：有沒有發生過非自然死亡。",
+   "en": "One box asks: has an unnatural death occurred here?",
+   "hl": [
+    "非自然死亡"
+   ],
+   "v": [
+    "word",
+    "非自然死亡",
+    "Unnatural death"
+   ]
+  },
+  {
+   "zh": "法院說的凶宅，指的就是這種，像是兇殺、一氧化碳中毒。",
+   "en": "That is what courts mean by a stigmatized home.",
+   "hl": [
+    "凶宅"
+   ],
+   "v": [
+    "chips",
+    [
+     "兇殺",
+     "一氧化碳中毒"
+    ],
+    "法院實務舉的例子"
+   ]
+  },
+  {
+   "zh": "在家自然病逝，通常不算。",
+   "en": "A natural death at home usually doesn't count.",
+   "hl": [
+    "不算"
+   ],
+   "v": [
+    "cmp",
+    "自然病逝",
+    "通常不算",
+    "認定看的是非自然死亡"
+   ]
+  },
+  {
+   "zh": "房東如果隱瞞，房客可以主張解約，要回押金和租金。",
+   "en": "If he hides it, the tenant can seek to cancel and recover deposit and rent.",
+   "hl": [
+    "解約"
+   ],
+   "v": [
+    "chips",
+    [
+     "主張解約",
+     "要回押金",
+     "要回租金"
+    ],
+    "律師整理的做法"
+   ]
+  },
+  {
+   "zh": "所以簽約那天，跟他要這張紙。",
+   "en": "So on signing day, ask for that form.",
+   "hl": [
+    "這張紙"
+   ],
+   "v": [
+    "word",
+    "跟他要這張紙",
+    "Ask for the form"
+   ]
+  },
+  {
+   "zh": "便宜三千的理由，應該寫在上面。",
+   "en": "The reason for that discount should be written on it.",
+   "hl": [
+    "便宜三千"
+   ],
+   "v": [
+    "word",
+    "理由寫在上面",
+    "It should be on the form"
+   ]
+  }
+ ]
+}
