@@ -1,0 +1,21 @@
+{
+ "id": "rent_a02_tech",
+ "brand": "房東沒說的事",
+ "tag": "租賃修法｜三年租期",
+ "accent": ["#f2a33a", "#e2583e"],
+ "tts": {"engine": "elevenlabs"},
+ "look": {"key": 52, "bpm": 96, "mode": "minor"},
+ "images": {},
+ "lines": [
+  {"zh": "2025 年 9 月，內政部通過一份草案。", "say": "二零二五年九月，內政部通過一份草案。", "en": "September 2025: the Interior Ministry approves a draft bill.", "hl": ["草案"], "v": ["year", "2025", "內政部通過租賃條例修正草案"]},
+  {"zh": "裡面寫著：房客可以有 3 年的租期保障。", "say": "裡面寫著：房客可以有三年的租期保障。", "en": "It said tenants would get three years of secure tenancy.", "hl": ["3 年"], "v": ["num", 3, "", "年", "草案原本的租期保障"]},
+  {"zh": "續約漲租，也不能超過房租指數的年增率。", "en": "Renewal increases would be capped at the rent index.", "hl": ["不能超過"], "v": ["word", "漲租有上限", "Rent increases capped"]},
+  {"zh": "很多租屋的人以為，這件事定了。", "en": "Many renters thought it was settled.", "hl": ["定了"], "v": ["q", "？", "真的定了嗎"]},
+  {"zh": "隔年 7 月，內政部證實：這兩項，這次先不修。", "say": "隔年七月，內政部證實：這兩項，這次先不修。", "en": "The next July, the ministry confirmed: both are dropped for now.", "hl": ["先不修"], "v": ["cmp", "3 年租期", "先不修", "2026 年 7 月"]},
+  {"zh": "考量是，擔心影響房東出租的意願。", "en": "The concern: landlords might stop renting out.", "hl": ["房東"], "v": ["word", "怕房東不租", "Fear landlords would exit"]},
+  {"zh": "留下來的是：租約期間不得漲租，房東不能擋你申請補貼、遷戶籍、報稅。", "en": "What stays: no mid-lease hikes, and landlords can't block subsidies, registration or tax filing.", "hl": ["留下來的"], "v": ["chips", ["租期內不漲租", "可申請補貼", "可遷戶籍", "可報稅"], "草案保留的項目"]},
+  {"zh": "而這份草案，還在行政院審查，沒有生效。", "en": "And the draft is still under Cabinet review. It is not law.", "hl": ["沒有生效"], "v": ["word", "還沒生效", "Still under review"]},
+  {"zh": "所以下次有人說，租約有 3 年保障，", "say": "所以下次有人說，租約有三年保障，", "en": "So next time someone says leases are protected for three years,", "hl": ["3 年保障"], "v": ["q", "3 年？", "有人這樣告訴你嗎"]},
+  {"zh": "你可以告訴他：那份草案，後來改了。", "en": "you can tell them: that draft was changed.", "hl": ["後來改了"], "v": ["word", "後來改了", "The draft was changed"]}
+ ]
+}
