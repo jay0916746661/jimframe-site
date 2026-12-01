@@ -1,6 +1,5 @@
 {
- "bad:IG:untold-1123-ep26-c:失敗": "2026-11-29",
- "bad:IG:untold-1124-ep27-c:失敗": "2026-11-29",
+ "bad:IG:perfume-b01-t:失敗": "2026-12-02",
  "bad:IG:untold-1125-ep28-c:失敗": "2026-11-29",
  "bad:IG:untold-1125-ep28-r:逾時": "2026-11-29",
  "run:46144715453": "2026-11-29",
@@ -14,6 +13,16 @@
  "run:46288675634": "2026-11-30",
  "run:46309024146": "2026-11-30",
  "run:46359221478": "2026-11-30",
+ "run:46458509615": "2026-12-02",
+ "run:46458882652": "2026-12-02",
+ "run:46460693531": "2026-12-02",
+ "run:46470594040": "2026-12-02",
+ "run:46554127857": "2026-12-02",
+ "run:46560675656": "2026-12-02",
  "stock:love.manual.tw:crit": "2026-11-29",
- "stock:taipei.weekendmap:warn": "2026-11-29"
+ "stock:taiwan.mountainsea:warn": "2026-12-02",
+ "stuck:Threads:drink-ep19-thc": "2026-12-02",
+ "stuck:Threads:jz-th-st-village-vanguard-1961-1": "2026-12-02",
+ "stuck:Threads:untold-1201-ep34-c": "2026-12-02",
+ "token:ig:lovestreettaipei": "2026-12-02"
 }
