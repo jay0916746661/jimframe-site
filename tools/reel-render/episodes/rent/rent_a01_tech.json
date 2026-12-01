@@ -1,0 +1,21 @@
+{
+ "id": "rent_a01_tech",
+ "brand": "房東沒說的事",
+ "tag": "租屋詐騙｜鑰匙寄給你",
+ "accent": ["#f2a33a", "#e2583e"],
+ "tts": {"engine": "elevenlabs"},
+ "look": {"key": 52, "bpm": 100, "mode": "minor"},
+ "images": {},
+ "lines": [
+  {"zh": "房東說他人在外地，鑰匙用超商寄給你。", "en": "The landlord says he's out of town. He'll mail you the key.", "hl": ["鑰匙"], "v": ["word", "鑰匙寄給你", "\"I'll mail you the key\""]},
+  {"zh": "你心想，這房東真好。", "en": "You think: what a nice landlord.", "hl": ["真好"], "v": ["q", "？", "真的有這麼好的房東嗎"]},
+  {"zh": "房子全新裝潢，租金還比行情便宜一截。", "en": "Newly renovated, and well below market rent.", "hl": ["便宜一截"], "v": ["cmp", "行情價", "便宜一截", "租金明顯低於行情，是第一個警訊"]},
+  {"zh": "接著他傳來一個取貨連結。", "en": "Then he sends you a pickup link.", "hl": ["取貨連結"], "v": ["word", "取貨連結", "A pickup link"]},
+  {"zh": "你填完資料，畫面跳出：尚未完成實名認證。", "en": "You fill it in. The page says: identity not verified.", "hl": ["實名認證"], "v": ["word", "尚未完成實名認證", "Identity not verified"]},
+  {"zh": "客服說，操作一下網路銀行就好。", "en": "\"Support\" says: just do a quick step in your online banking.", "hl": ["網路銀行"], "v": ["chips", ["操作網銀", "買點數"], "假客服會要你做的事"]},
+  {"zh": "有人就是在這一步，被轉走 5.5 萬元。", "say": "有人就是在這一步，被轉走五萬五千元。", "en": "At this step, one victim lost NT$55,000.", "hl": ["5.5 萬元"], "v": ["num", 55000, "$", "元", "一名受害者被轉走的金額"]},
+  {"zh": "刑事局提醒：物流業者不會要你匯款做認證。", "en": "Police reminder: couriers never ask for a transfer to verify you.", "hl": ["不會要你匯款"], "v": ["word", "物流不會要你匯款", "Couriers never ask for transfers"]},
+  {"zh": "沒看到人、沒進到屋、沒簽約，一塊錢都不要付。", "en": "No meeting, no viewing, no contract: don't pay a cent.", "hl": ["一塊錢都不要付"], "v": ["chips", ["看到人", "進到屋", "簽了約"], "三個都有，才付錢"]},
+  {"zh": "下次有房東說要把鑰匙寄給你，你就知道了。", "en": "Next time a landlord offers to mail you the key, you'll know.", "hl": ["鑰匙"], "v": ["word", "鑰匙寄給你？", "覺得怪就打 165"]}
+ ]
+}
