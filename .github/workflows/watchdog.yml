@@ -47,7 +47,7 @@ jobs:
         continue-on-error: true
         env:
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
-          IG_LOGIN_TOKENS: ${{ secrets.IG_LOGIN_TOKENS }}
+          IG_LOGIN_TOKENS: "${{ secrets.IG_LOGIN_TOKENS }},${{ secrets.IG_LOGIN_TOKENS_2 }}"
         run: |
           cd tools/meta-poster
           python ig_publish.py --check || true
