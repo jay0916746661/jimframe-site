@@ -1,0 +1,166 @@
+{
+ "id": "art101_news_lj",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "米開朗基羅｜《最後的審判》",
+ "images": {
+  "full": {
+   "src": "img/art101_lj_full.jpg",
+   "credit": "圖：米開朗基羅／《最後的審判》1536–41，梵蒂岡西斯汀禮拜堂／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg"
+  },
+  "bart": {
+   "src": "img/art101_lj_bart.jpg",
+   "credit": "圖：米開朗基羅／《最後的審判》局部 1536–41，梵蒂岡西斯汀禮拜堂／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg"
+  },
+  "rise": {
+   "src": "img/art101_lj_rise.jpg",
+   "credit": "圖：米開朗基羅／《最後的審判》左下角局部 1536–41，梵蒂岡西斯汀禮拜堂／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg"
+  },
+  "mich": {
+   "src": "img/art101_lj_mich.jpg",
+   "credit": "圖：達尼埃萊・達・沃爾泰拉／米開朗基羅肖像（局部），紐約大都會博物館／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_%C3%81ngel,_por_Daniele_da_Volterra_(detalle).jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "米開朗基羅在《最後的審判》裡，可能偷偷畫了自己兩次。",
+   "en": "Michelangelo may have hidden himself in The Last Judgment twice.",
+   "hl": [
+    "兩次"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "《最後的審判》西斯汀禮拜堂",
+    "tall"
+   ],
+   "say": "米開朗基羅在《最後的審判》裡，可能偷偷畫了自己兩次。"
+  },
+  {
+   "zh": "這週梵蒂岡博物館公布了今年清洗壁畫的新發現。",
+   "en": "This week the Vatican Museums revealed what this year's cleaning uncovered.",
+   "hl": [
+    "新發現"
+   ],
+   "v": [
+    "word",
+    "梵蒂岡最新公布",
+    "Vatican Museums, Nov 30"
+   ],
+   "say": "這週梵蒂岡博物館公布了今年清洗壁畫的新發現。"
+  },
+  {
+   "zh": "第一個大家早就知道：聖巴多羅買手上那張人皮，臉就是他自己。",
+   "en": "The first one is well known: the flayed skin held by St Bartholomew wears his face.",
+   "hl": [
+    "人皮"
+   ],
+   "v": [
+    "photo",
+    "bart",
+    "聖巴多羅買手上的人皮",
+    "sq"
+   ],
+   "say": "第一個大家早就知道：聖巴多羅買手上那張人皮，臉就是他自己。"
+  },
+  {
+   "zh": "第二個藏在左下角，從土裡復活的人群裡。",
+   "en": "The second is hidden in the lower left, among the dead rising from the earth.",
+   "hl": [
+    "左下角"
+   ],
+   "v": [
+    "q",
+    "？",
+    "第二個在哪裡"
+   ],
+   "say": "第二個藏在左下角，從土裡復活的人群裡。"
+  },
+  {
+   "zh": "策展人說，這次清洗證實了學者幾十年前的推測。",
+   "en": "The curator says the cleaning confirms a scholar's decades-old theory.",
+   "hl": [
+    "證實"
+   ],
+   "v": [
+    "photo",
+    "rise",
+    "左下角：從土裡復活的人群",
+    "wide"
+   ],
+   "say": "策展人說，這次清洗證實了學者幾十年前的推測。"
+  },
+  {
+   "zh": "這是他最後畫的一塊，就在他從鷹架摔下、摔斷腿，停工兩個月之後。",
+   "say": "這是他最後畫的一塊，就在他從鷹架摔下、摔斷腿，停工兩個月之後。",
+   "en": "He painted it last, after a fall from the scaffold broke his leg and stopped work for two months.",
+   "hl": [
+    "摔斷腿"
+   ],
+   "v": [
+    "year",
+    "1541",
+    "畫完《最後的審判》"
+   ]
+  },
+  {
+   "zh": "一次把自己畫成被剝下的皮，一次畫成死而復生的人。",
+   "en": "Once as a flayed skin, once as a man risen from the dead.",
+   "hl": [
+    "死而復生"
+   ],
+   "v": [
+    "cmp",
+    "被剝下的皮",
+    "死而復生",
+    "兩個米開朗基羅"
+   ],
+   "say": "一次把自己畫成被剝下的皮，一次畫成死而復生的人。"
+  },
+  {
+   "zh": "修復師還發現，他可能用多頭畫筆畫出平行線，像雕刻用的齒鑿。",
+   "en": "Restorers also think he used a multi-headed brush for parallel lines, like a sculptor's claw chisel.",
+   "hl": [
+    "多頭畫筆"
+   ],
+   "v": [
+    "photo",
+    "mich",
+    "米開朗基羅，雕刻家出身",
+    "tall"
+   ],
+   "say": "修復師還發現，他可能用多頭畫筆畫出平行線，像雕刻用的齒鑿。"
+  },
+  {
+   "zh": "你覺得哪一個比較像他心裡的自己？",
+   "en": "Which one feels more like how he saw himself?",
+   "hl": [
+    "自己"
+   ],
+   "v": [
+    "chips",
+    [
+     "被剝下的皮",
+     "死而復生"
+    ],
+    "留言告訴我"
+   ],
+   "say": "你覺得哪一個比較像他心裡的自己？"
+  }
+ ]
+}
