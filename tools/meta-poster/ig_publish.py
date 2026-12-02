@@ -96,6 +96,13 @@ def publish(row, igid, tok):
         c = meta.post(f"{igid}/media", tok, media_type="CAROUSEL", children=",".join(kids), caption=cap)
         wait_ready(c["id"], tok)
         cid = c["id"]
+    elif row["type"] == "story":
+        # 獨立限動：一張 JPEG 或一支影片，沒有文案、不能帶互動貼紙（API 限制）
+        u = urls[0]
+        arg = {"video_url": u} if u.lower().endswith((".mp4", ".mov")) else {"image_url": u}
+        c = meta.post(f"{igid}/media", tok, media_type="STORIES", **arg)
+        wait_ready(c["id"], tok)
+        cid = c["id"]
     else:
         raise RuntimeError(f"不認得的 type：{row['type']}")
     # 「Media ID is not available」常是 IG 還沒準備好；同一個容器只能發一次，重試不會重複發
