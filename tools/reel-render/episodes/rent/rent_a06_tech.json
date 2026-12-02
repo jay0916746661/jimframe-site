@@ -1,0 +1,147 @@
+{
+ "id": "rent_a06_tech",
+ "brand": "房東沒說的事",
+ "tag": "AI 照騙｜照片 vs 現場",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 53,
+  "bpm": 104,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "照片裡，陽光灑進來，木地板在發亮。",
+   "en": "In the photo, sunlight pours in and the wood floor glows.",
+   "hl": [
+    "發亮"
+   ],
+   "v": [
+    "word",
+    "照片裡",
+    "In the listing"
+   ]
+  },
+  {
+   "zh": "你到現場，牆角一片壁癌。",
+   "en": "On site, the corner is covered in damp mold.",
+   "hl": [
+    "壁癌"
+   ],
+   "v": [
+    "cmp",
+    "照片",
+    "壁癌",
+    "到現場才看到"
+   ]
+  },
+  {
+   "zh": "不是你看錯，是照片被 AI 修過。",
+   "en": "You're not wrong. The photo was edited by AI.",
+   "hl": [
+    "AI 修過"
+   ],
+   "v": [
+    "word",
+    "AI 修圖",
+    "AI-edited"
+   ],
+   "say": "不是你看錯，是照片被 A I 修過。"
+  },
+  {
+   "zh": "今年 6 月，就有網友發現，租屋網上有房東用 AI 改裝潢來招租。",
+   "en": "In June, renters spotted landlords using AI to redecorate listing photos.",
+   "hl": [
+    "改裝潢"
+   ],
+   "v": [
+    "year",
+    "2026",
+    "網友發現房東用 AI 改裝潢招租"
+   ],
+   "say": "今年六月，就有網友發現，租屋網上有房東用 A I 改裝潢來招租。"
+  },
+  {
+   "zh": "國外更誇張：污漬修掉、燈光調亮，還放進根本不存在的家具。",
+   "en": "Abroad it's worse: stains erased, lights brightened, furniture that doesn't exist.",
+   "hl": [
+    "不存在的家具"
+   ],
+   "v": [
+    "chips",
+    [
+     "修掉污漬",
+     "調亮燈光",
+     "放進假家具"
+    ],
+    "美國租屋網上的 AI 修圖"
+   ]
+  },
+  {
+   "zh": "有不動產講師提醒：修掉壁癌、修掉樑柱，就已經不是美化，是跟事實不符。",
+   "en": "An instructor warns: erasing mold or beams isn't touching up. It misstates the facts.",
+   "hl": [
+    "跟事實不符"
+   ],
+   "v": [
+    "word",
+    "跟事實不符",
+    "Not a touch-up"
+   ]
+  },
+  {
+   "zh": "怎麼分？看同一面牆，在不同照片裡長得一不一樣。",
+   "en": "How to tell? Check if the same wall looks the same across photos.",
+   "hl": [
+    "一不一樣"
+   ],
+   "v": [
+    "q",
+    "？",
+    "同一面牆，對得起來嗎"
+   ]
+  },
+  {
+   "zh": "外觀照，拿去跟地圖街景對一下。",
+   "en": "Compare the exterior shot with street view.",
+   "hl": [
+    "街景"
+   ],
+   "v": [
+    "word",
+    "對街景",
+    "Check street view"
+   ]
+  },
+  {
+   "zh": "最準的方法還是一個：親自去看。",
+   "en": "The surest way is still one thing: go see it.",
+   "hl": [
+    "親自去看"
+   ],
+   "v": [
+    "word",
+    "親自去看",
+    "Go in person"
+   ]
+  },
+  {
+   "zh": "照片會修圖，牆角不會。",
+   "en": "Photos get edited. Corners don't.",
+   "hl": [
+    "牆角不會"
+   ],
+   "v": [
+    "word",
+    "牆角不會修圖",
+    "Corners don't lie"
+   ]
+  }
+ ]
+}
