@@ -1,21 +1,84 @@
 {
- "tech101_ai": {
+ "untold.rent": {
+  "page_id": "1506845022509059",
+  "page_name": "房東沒說的事",
+  "ig_name": "房東沒說的事｜雙北租屋",
+  "bio": "房東沒說的事｜雙北租屋說明書\n🔑 押金、電費、合約、屋況，簽約前先知道\n📍 台北・新北，一集看懂一個生活圈\n📌 每則附法規出處與資料日期",
+  "has_cover": true,
+  "has_about": true,
+  "silhouette": false
+ },
+ "brand.origins.tw": {
+  "page_id": "1404772809394975",
+  "page_name": "品牌的身世",
+  "ig_name": "",
+  "bio": "你天天在用的品牌，都有一段沒人跟你說的身世 🏷️\n名字・logo・創辦人・起落的由來\n一次一個品牌｜收藏起來慢慢看",
+  "has_cover": true,
+  "has_about": true,
+  "silhouette": false
+ },
+ "flower.origins": {
+  "page_id": "1376639578875884",
+  "page_name": "花語之外",
+  "ig_name": "花語之外",
+  "bio": "你知道的花語，只是故事的一部分 🌸\n每一朵花的由來・旅行與秘密\n一次一朵花｜收藏起來慢慢看",
+  "has_cover": true,
+  "has_about": true,
+  "silhouette": false
+ },
+ "dessert.origins": {
+  "page_id": "1442037535665460",
+  "page_name": "甜點的身世",
+  "ig_name": "甜點的身世",
+  "bio": "每一道甜點，都有它的身世 🍮\n誰發明的・怎麼傳遍世界・為什麼長這樣\n一次一道甜點｜收藏起來慢慢看",
+  "has_cover": true,
+  "has_about": true,
+  "silhouette": false
+ },
+ "camerakong.tw": {
+  "page_id": "1443843655480327",
+  "page_name": "相機控｜相機的故事",
+  "ig_name": "",
+  "bio": "每一台相機都有它的故事 📷\n傳奇機型・品牌起落・名照背後的那台相機\n每週更新｜收藏起來慢慢看",
+  "has_cover": true,
+  "has_about": true,
+  "silhouette": false
+ },
+ "drinkstory.tw": {
+  "page_id": "1409814498879687",
+  "page_name": "酒精的故事",
+  "ig_name": "酒精的故事｜每杯酒背後的歷史",
+  "bio": "🥃 每杯酒背後，都有一段沒人說的故事\n📜 歷史考據＋專業冷知識｜每天兩集\n🔖 收藏起來，下次喝酒講給朋友聽\n🔞 未滿 18 歲請勿飲酒｜喝酒不開車",
+  "has_cover": true,
+  "has_about": true,
+  "silhouette": false
+ },
+ "untold.trip0": {
+  "page_id": "1321373941070401",
+  "page_name": "觀光客沒說的事",
+  "ig_name": "觀光客沒說的事｜旅遊熱點真相",
+  "bio": "網美照沒拍到的那一半\n熱門景點的好與壞，一次講清楚\n每天兩集｜峇里島・富士山・威尼斯",
+  "has_cover": true,
+  "has_about": true,
+  "silhouette": false
+ },
+ "philosophy101.tw": {
   "page_id": "1366280216575529",
   "page_name": "AI Tech 101",
-  "ig_name": "",
-  "bio": "",
-  "has_cover": false,
+  "ig_name": "哲學101｜哲學家的故事",
+  "bio": "兩千六百年，一個人一個故事。\n蘇格拉底到卡繆，孔子到王陽明。",
+  "has_cover": true,
   "has_about": true,
   "silhouette": false
  },
  "reading.after": {
   "page_id": "1386916644507983",
   "page_name": "讀完之後",
-  "ig_name": "",
-  "bio": "",
-  "has_cover": false,
-  "has_about": false,
-  "silhouette": true
+  "ig_name": "讀完之後｜一分鐘讀一本書",
+  "bio": "一本書讀完之後，留下來的那一句\n書摘・讀後感｜每週三本",
+  "has_cover": true,
+  "has_about": true,
+  "silhouette": false
  },
  "socialdance101": {
   "page_id": "1428314823695457",
@@ -26,56 +89,47 @@
   "has_about": true,
   "silhouette": false
  },
- "astro_labtw": {
+ "taipei.weekendmap": {
   "page_id": "1497666520091372",
-  "page_name": "星座實驗",
-  "ig_name": "星座實驗",
-  "bio": "不當占星師，當做實驗的人 🧪\n用程式算真實星象\n週一 十二星座實驗｜週日 一起對帳準不準\n↓ 留言你的星座，加入實驗",
+  "page_name": "雙北週末地圖",
+  "ig_name": "雙北週末地圖",
+  "bio": "雙北週末去哪？\n展覽・市集・演出・散步路線\n每週四更新本週清單 🗺️",
   "has_cover": true,
   "has_about": true,
   "silhouette": false
  },
- "love.manual.tw": {
+ "taiwan.mountainsea": {
   "page_id": "1463989620124882",
-  "page_name": "愛情說明書",
-  "ig_name": "愛情說明書",
-  "bio": "用心理學實驗講戀愛\n一集一個研究，不教話術、不站隊\n每天更新 💗",
-  "has_cover": false,
+  "page_name": "台灣山與海",
+  "ig_name": "台灣山與海",
+  "bio": "台灣的山與海，背後的故事\n步道・潛點・地形・人\n每週更新 ⛰️🌊",
+  "has_cover": true,
   "has_about": true,
-  "silhouette": true
+  "silhouette": false
  },
  "theguitarstory101": {
   "page_id": "1466970109822378",
   "page_name": "Guitarstory101",
-  "ig_name": "",
+  "ig_name": "吉他故事101｜一把琴一個人",
   "bio": "🎸 每一把琴背後，都有一個人\n電吉他・木吉他的故事，一次講一把",
-  "has_cover": false,
-  "has_about": false,
-  "silhouette": true
+  "has_cover": true,
+  "has_about": true,
+  "silhouette": false
  },
  "coffeestory101": {
   "page_id": "1469530542899142",
   "page_name": "Coffeestory101",
-  "ig_name": "coffeelover",
-  "bio": "",
-  "has_cover": false,
-  "has_about": false,
+  "ig_name": "咖啡101｜一分鐘咖啡史",
+  "bio": "每一杯咖啡，都有一段歷史\n一集一個故事＋一個專業點\n每天中午、晚上各一集",
+  "has_cover": true,
+  "has_about": true,
   "silhouette": false
  },
  "jazz101tw": {
   "page_id": "1418511651344150",
   "page_name": "Jazz101",
-  "ig_name": "jazz101",
+  "ig_name": "爵士101｜一分鐘爵士史",
   "bio": "🎷 一次看懂爵士樂的一百年\n紐奧良 → Bebop → 融合，6 個年代、34 位樂手\n每週更新｜聽法・名曲・樂手故事",
-  "has_cover": false,
-  "has_about": true,
-  "silhouette": false
- },
- "jimframe": {
-  "page_id": "352256395375846",
-  "page_name": "Jim",
-  "ig_name": "filmbyjim",
-  "bio": "",
   "has_cover": true,
   "has_about": true,
   "silhouette": false
@@ -83,10 +137,10 @@
  "art101.tw": {
   "page_id": "150622515865283",
   "page_name": "藝術101",
-  "ig_name": "",
-  "bio": "",
-  "has_cover": false,
-  "has_about": false,
-  "silhouette": true
+  "ig_name": "藝術101｜看懂當代藝術",
+  "bio": "看不懂的藝術，一次問清楚\n一件作品、一間畫廊、一個故事\nArt Taipei 一攤一分鐘｜坂本龍一系列進行中",
+  "has_cover": true,
+  "has_about": true,
+  "silhouette": false
  }
 }
