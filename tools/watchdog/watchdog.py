@@ -1,6 +1,6 @@
 """系統健康日報：每天自動檢查發文系統，有新問題才通知 Jim。不需要 Claude。
 
-檢查五件事：
+檢查七件事（6、7 為 12/2 新增：YouTube 佇列卡住／失敗、Threads 影片降級成純文字）：
   1. 庫存：各頻道排到哪天（沿用 tools/stock/stock.py 的算法），剩不到 10 天就列出來
   2. 佇列失敗：IG／Threads 最近 7 天標「失敗」「逾時」的貼文
   3. 卡住：狀態還是「待發」但已經過了預定時間 6 小時以上（代表發文機可能沒在跑）
@@ -33,6 +33,7 @@ import stock  # noqa: E402
 TPE = timezone(timedelta(hours=8))
 IGQ = ROOT / "tools/meta-poster/ig_queue.csv"
 THQ = ROOT / "tools/threads-poster/queue.csv"
+YTQ = ROOT / "tools/yt-poster/yt_queue.csv"
 BAD = {"失敗", "逾時"}
 TMP = Path(os.environ.get("WATCHDOG_TMP", "/tmp/watchdog"))  # workflow 產生的暫存檔，不進 repo
 
@@ -104,6 +105,38 @@ def check_queues(now, files):
     return alerts
 
 
+def check_youtube(now):
+    """YouTube 佇列：卡住（過 6 小時還待發）與最近 7 天失敗。12/2 yt-poster 壞了半天、177 支沒上，日報沒抓到。"""
+    alerts, stuck = [], []
+    for r in rows(YTQ):
+        try:
+            t = datetime.strptime((r.get("時間") or "")[:16], "%Y-%m-%d %H:%M").replace(tzinfo=TPE)
+        except ValueError:
+            continue
+        st, rid = (r.get("狀態") or "").strip(), r.get("id", "?")
+        if st == "待發" and t < now - timedelta(hours=6):
+            stuck.append(rid)
+        if st in BAD | {"錯誤"} and now - timedelta(days=7) <= t <= now:
+            alerts.append((f"bad:YT:{rid}", f"❌ YouTube {st}：{rid}（{r.get('頻道')}，{r.get('時間')}）— {(r.get('備註') or '')[:90]}"))
+    if stuck:
+        alerts.append((f"stuck:YT:{now:%Y-%m-%d}", f"⏸️ YouTube 卡住：{len(stuck)} 支過了 6 小時還沒上傳（例如 {stuck[0]}）→ 看 Actions 的 yt-poster 是否紅燈或配額用完"))
+    return alerts
+
+
+def check_degraded(now):
+    """Threads 影片／圖片發不出去時程式會自動改發純文字，貼文顯示「已發」但其實少了影片。同帳號 3 天內 2 次以上就通知。"""
+    hit = {}
+    for r in rows(THQ):
+        note = r.get("note") or ""
+        if "降級純文字" not in note:
+            continue
+        t = when(r)
+        if t and t >= now - timedelta(days=3):
+            hit.setdefault(r.get("account", "?"), []).append(r.get("id", "?"))
+    return [(f"degraded:{a}", f"🎞️ Threads 影片變純文字：{a} 3 天內 {len(ids)} 則（例如 {ids[-1]}）→ 帳號端可能出問題，先排 1 則影片測試")
+            for a, ids in hit.items() if len(ids) >= 2]
+
+
 def check_tokens(today):
     alerts = []
     ig = TMP / "ig_status.txt"
@@ -156,6 +189,8 @@ def main():
 
     table, alerts = check_stock(today)
     alerts += check_queues(now, repo_files())
+    alerts += check_youtube(now)
+    alerts += check_degraded(now)
     alerts += check_tokens(today)
     alerts += check_runs()
 

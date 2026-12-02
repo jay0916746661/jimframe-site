@@ -20,7 +20,7 @@ permissions:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,13 +32,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install google-api-python-client google-auth
-      - name: 只抓這次要上傳的影片
-        if: ${{ inputs.check != true }}
-        run: |
-          python tools/yt-poster/poster.py --list-due > /tmp/due.txt
-          echo "這次要上傳：$(wc -l < /tmp/due.txt) 支"
-          if [ -s /tmp/due.txt ]; then git sparse-checkout add $(cat /tmp/due.txt); fi
-      - name: run
+      - name: 上傳（守 5 小時、每 10 分鐘檢查一次；GitHub 每小時排程實際上常常一天才跑一次）
         env:
           YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
           YT_TOKEN_CAMERAKONG: ${{ secrets.YT_TOKEN_CAMERAKONG }}
@@ -59,15 +53,22 @@ jobs:
           YT_TOKEN_ALCOHOL: ${{ secrets.YT_TOKEN_ALCOHOL }}
           YT_TOKEN_AFTERREADING: ${{ secrets.YT_TOKEN_AFTERREADING }}
         run: |
-          if [ "${{ inputs.check }}" = "true" ]; then
-            python tools/yt-poster/poster.py --check
-          else
-            python tools/yt-poster/poster.py
-          fi
-      - name: commit queue
-        if: ${{ inputs.check != true }}
-        run: |
+          if [ "${{ inputs.check }}" = "true" ]; then python tools/yt-poster/poster.py --check; exit $?; fi
           git config user.name "yt-poster"
           git config user.email "actions@github.com"
-          git add tools/yt-poster/yt_queue.csv
-          git diff --cached --quiet || (git commit -m "yt-poster: update queue" && git pull --rebase && git push)
+          ROUNDS=30
+          for i in $(seq 1 $ROUNDS); do
+            git pull -q --rebase origin main || true
+            python tools/yt-poster/poster.py --list-due > /tmp/due.txt || true
+            if [ -s /tmp/due.txt ]; then
+              echo "第 $i 輪要上傳：$(wc -l < /tmp/due.txt) 支"
+              git sparse-checkout add $(cat /tmp/due.txt) || true
+              python tools/yt-poster/poster.py || true
+              git add tools/yt-poster/yt_queue.csv
+              if ! git diff --cached --quiet; then
+                git commit -q -m "yt-poster: update queue $(date -u +%F' '%H:%M)"
+                git pull -q --rebase origin main && git push -q || true
+              fi
+            fi
+            if [ $i -lt $ROUNDS ]; then sleep 600; fi
+          done

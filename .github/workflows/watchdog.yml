@@ -8,6 +8,7 @@ name: 系統健康日報（每天，有新問題才通知）
 on:
   schedule:
     - cron: "13 0 * * *"   # UTC 00:13 = 台北 08:13
+    - cron: "13 12 * * *"  # UTC 12:13 = 台北 20:13（12/2 加：白天壞掉當天晚上就知道）
   workflow_dispatch:
 
 permissions:

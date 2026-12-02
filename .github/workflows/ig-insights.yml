@@ -10,6 +10,7 @@ name: IG 數據抓取（只讀）
 on:
   schedule:
     - cron: "13 13 * * 0"   # UTC 週日 13:13 = 台北週日 21:13
+    - cron: "13 13 * * 3"   # 12/2 加：週三 21:13 再抓一次，週中就看得到每千觀看漲粉
   workflow_dispatch:
     inputs:
       limit:

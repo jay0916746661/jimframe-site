@@ -370,16 +370,21 @@ def main():
                 vurl, cap = hit if hit else resolve_ig_video(acct, r["publish_at"][:10])
                 r["text"] = r["text"] or short_caption(cap)
                 r["image_url"] = vurl
+            degraded = ""
             try:
                 pid = publish(tokens[acct], r["text"], r["image_url"], r["topic_tag"])
             except Exception as e:  # noqa: BLE001
                 if not r["image_url"]:
                     raise
-                print(f"[附圖失敗，改發純文字] {r['id']}: {scrub(e, tokens)}")
+                degraded = scrub(e, tokens)
+                print(f"[附圖失敗，改發純文字] {r['id']}: {degraded}")
                 pid = publish(tokens[acct], r["text"], "", r["topic_tag"])
                 r["image_url"] = ""
             r["status"], r["post_id"] = "已發", pid
             r["note"] = f"{datetime.now(TPE):%Y-%m-%d %H:%M} 發出"
+            if degraded:
+                # 留下記號給 watchdog：同帳號連續降級＝帳號端出問題（12/2 爵士 86 則影片全變純文字才被發現）
+                r["note"] += f"（降級純文字：{degraded[:80]}）"
             sent_today[acct] = sent_today.get(acct, 0) + 1
             sent_this_run.add(acct)
             print(f"[已發] {r['id']} {acct} → {pid}")
