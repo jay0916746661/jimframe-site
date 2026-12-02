@@ -15,13 +15,25 @@
   "mode": "major"
  },
  "images": {
-  "ari": {
-   "src": "img/ari.jpg",
-   "credit": "圖：哲學101 示意插畫"
+  "a06_art0": {
+   "src": "img/a06_art0.jpg",
+   "credit": "作品：Jacques Louis David〈The Death of Socrates〉1787｜大都會藝術博物館 公有領域"
   },
-  "soc": {
-   "src": "img/soc.jpg",
-   "credit": "圖：哲學101 示意插畫"
+  "a06_ill0": {
+   "src": "img/a06_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a06_art1": {
+   "src": "img/a06_art1.jpg",
+   "credit": "作品：Bernard Lepicié〈The Philosopher〉1744｜大都會藝術博物館 公有領域"
+  },
+  "a06_ill1": {
+   "src": "img/a06_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a06_ill2": {
+   "src": "img/a06_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
   }
  },
  "lines": [
@@ -47,7 +59,7 @@
    ],
    "v": [
     "photo",
-    "soc",
+    "a06_art0",
     "蘇格拉底：沒有人明知故犯",
     "wide"
    ]
@@ -60,10 +72,10 @@
     "還不相信"
    ],
    "v": [
-    "cmp",
-    "真的知道",
-    "就會去做",
-    "蘇格拉底"
+    "photo",
+    "a06_ill2",
+    "真的知道 ／ 就會去做",
+    "wide"
    ]
   },
   {
@@ -75,7 +87,7 @@
    ],
    "v": [
     "photo",
-    "ari",
+    "a06_ill0",
     "亞里斯多德：明明知道，還是會做錯",
     "wide"
    ]
@@ -101,10 +113,10 @@
     "喝醉的人背誦詩句"
    ],
    "v": [
-    "cmp",
-    "說得出來",
-    "沒進到心裡",
-    "像醉漢背詩"
+    "photo",
+    "a06_art1",
+    "說得出來 ／ 沒進到心裡",
+    "wide"
    ]
   },
   {
@@ -128,10 +140,10 @@
     "另一個房間"
    ],
    "v": [
-    "cmp",
-    "手機",
-    "另一個房間",
-    "你就贏了一半"
+    "photo",
+    "a06_ill1",
+    "手機 ／ 另一個房間",
+    "wide"
    ]
   },
   {

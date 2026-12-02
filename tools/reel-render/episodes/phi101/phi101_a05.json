@@ -14,7 +14,36 @@
   "bpm": 100,
   "mode": "major"
  },
- "images": {},
+ "images": {
+  "a05_art0": {
+   "src": "img/a05_art0.jpg",
+   "credit": "作品：Jean Antoine Houdon〈Jean Jacques Rousseau (1712–1778)〉late 18th century, after model of 1778｜大都會藝術博物館 公有領域"
+  },
+  "a05_ill0": {
+   "src": "img/a05_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a05_art1": {
+   "src": "img/a05_art1.jpg",
+   "credit": "作品：Unknown artist (German)〈Two Travelers under Tree with Village and Bridge〉1707｜芝加哥藝術博物館 公有領域"
+  },
+  "a05_ill1": {
+   "src": "img/a05_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a05_art2": {
+   "src": "img/a05_art2.jpg",
+   "credit": "作品：Heinrich Guttenberg (German, 1749-1818)〈The Last Words of Jean Jacques Rousseau〉c.1780｜芝加哥藝術博物館 公有領域"
+  },
+  "a05_ill2": {
+   "src": "img/a05_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a05_ill3": {
+   "src": "img/a05_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
  "lines": [
   {
    "zh": "你不快樂，不是因為過得差，是因為你開始看別人。",
@@ -50,9 +79,10 @@
     "自愛"
    ],
    "v": [
-    "word",
+    "photo",
+    "a05_art0",
     "自愛",
-    "amour de soi"
+    "wide"
    ]
   },
   {
@@ -63,10 +93,10 @@
     "想被別人看"
    ],
    "v": [
-    "cmp",
-    "看別人",
-    "被別人看",
-    "大樹下"
+    "photo",
+    "a05_art2",
+    "看別人 ／ 被別人看",
+    "wide"
    ]
   },
   {
@@ -77,13 +107,10 @@
     "被大家注意"
    ],
    "v": [
-    "chips",
-    [
-     "唱得最好",
-     "跳得最好",
-     "最好看"
-    ],
-    "被大家注意"
+    "photo",
+    "a05_ill0",
+    "唱得最好・跳得最好・最好看",
+    "wide"
    ]
   },
   {
@@ -94,9 +121,10 @@
     "比較好"
    ],
    "v": [
-    "q",
-    "？",
-    "一種新的東西出現了"
+    "photo",
+    "a05_ill2",
+    "一種新的東西出現了",
+    "wide"
    ]
   },
   {
@@ -107,9 +135,10 @@
     "自尊心"
    ],
    "v": [
-    "word",
+    "photo",
+    "a05_art1",
     "自尊心",
-    "amour-propre"
+    "wide"
    ]
   },
   {
@@ -120,10 +149,10 @@
     "年度回顧"
    ],
    "v": [
-    "cmp",
-    "別人的大樹下",
-    "回家之後",
-    "你只看得到前面"
+    "photo",
+    "a05_ill3",
+    "別人的大樹下 ／ 回家之後",
+    "wide"
    ]
   },
   {
@@ -134,9 +163,10 @@
     "自愛"
    ],
    "v": [
-    "word",
+    "photo",
+    "a05_ill1",
     "先關掉一個帳號",
-    "Mute one account today"
+    "wide"
    ]
   },
   {

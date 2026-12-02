@@ -15,9 +15,29 @@
   "mode": "major"
  },
  "images": {
-  "stoa": {
-   "src": "img/stoa.jpg",
-   "credit": "圖：哲學101 示意插畫"
+  "a02_art0": {
+   "src": "img/a02_art0.jpg",
+   "credit": "作品：India〈Archer Stringing a Bow〉11th century｜芝加哥藝術博物館 公有領域"
+  },
+  "a02_ill0": {
+   "src": "img/a02_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a02_art1": {
+   "src": "img/a02_art1.jpg",
+   "credit": "作品：佚名〈Marble portrait head of the philosopher Chrysipp〉1st century CE｜大都會藝術博物館 公有領域"
+  },
+  "a02_ill1": {
+   "src": "img/a02_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a02_art2": {
+   "src": "img/a02_art2.jpg",
+   "credit": "作品：佚名〈Marble statuette of a seated philosopher〉1st or 2nd century CE｜大都會藝術博物館 公有領域"
+  },
+  "a02_ill2": {
+   "src": "img/a02_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
   }
  },
  "lines": [
@@ -43,7 +63,7 @@
    ],
    "v": [
     "photo",
-    "stoa",
+    "a02_art0",
     "西塞羅轉述｜斯多噶學派的比喻",
     "wide"
    ]
@@ -56,14 +76,10 @@
     "能決定的"
    ],
    "v": [
-    "chips",
-    [
-     "選好弓",
-     "拉滿",
-     "瞄準",
-     "放手"
-    ],
-    "弓箭手能決定的"
+    "photo",
+    "a02_art2",
+    "選好弓・拉滿・瞄準・放手",
+    "wide"
    ]
   },
   {
@@ -74,10 +90,10 @@
     "不是他的事"
    ],
    "v": [
-    "cmp",
-    "風往哪吹",
-    "靶會不會動",
-    "這裡開始不歸他管"
+    "photo",
+    "a02_ill0",
+    "風往哪吹 ／ 靶會不會動",
+    "wide"
    ]
   },
   {
@@ -88,9 +104,10 @@
     "每一步做到最好"
    ],
    "v": [
-    "word",
+    "photo",
+    "a02_ill2",
     "把每一步做好",
-    "Do every step well"
+    "wide"
    ]
   },
   {
@@ -101,10 +118,10 @@
     "不是衡量他的標準"
    ],
    "v": [
-    "cmp",
-    "射中：值得爭取",
-    "不是衡量標準",
-    "斯多噶"
+    "photo",
+    "a02_art1",
+    "射中：值得爭取 ／ 不是衡量標準",
+    "wide"
    ]
   },
   {
@@ -132,9 +149,10 @@
     "已經射好了"
    ],
    "v": [
-    "word",
+    "photo",
+    "a02_ill1",
     "那支箭已經射好了",
-    "Already well shot"
+    "wide"
    ]
   },
   {

@@ -15,9 +15,29 @@
   "mode": "major"
  },
  "images": {
-  "epi": {
-   "src": "img/epi.jpg",
-   "credit": "圖：哲學101 示意插畫"
+  "a03_art0": {
+   "src": "img/a03_art0.jpg",
+   "credit": "作品：佚名〈Marble head of Epikouros〉2nd century CE｜大都會藝術博物館 公有領域"
+  },
+  "a03_ill0": {
+   "src": "img/a03_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a03_art1": {
+   "src": "img/a03_art1.jpg",
+   "credit": "作品：Georg Flegel〈Still Life〉probably ca. 1625–30｜大都會藝術博物館 公有領域"
+  },
+  "a03_ill1": {
+   "src": "img/a03_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a03_art2": {
+   "src": "img/a03_art2.jpg",
+   "credit": "作品：Nicolas Bernard Lépicié〈The Interior of a Large Market〉ca. 1775–78｜大都會藝術博物館 公有領域"
+  },
+  "a03_ill2": {
+   "src": "img/a03_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
   }
  },
  "lines": [
@@ -55,10 +75,10 @@
     "30%"
    ],
    "v": [
-    "cmp",
-    "24 種：3%",
-    "6 種：30%",
-    "買的人"
+    "photo",
+    "a03_art0",
+    "24 種：3% ／ 6 種：30%",
+    "wide"
    ]
   },
   {
@@ -84,9 +104,10 @@
     "覺得累"
    ],
    "v": [
-    "word",
+    "photo",
+    "a03_ill0",
     "為什麼還是累",
-    "So why are we tired?"
+    "wide"
    ]
   },
   {
@@ -98,7 +119,7 @@
    ],
    "v": [
     "photo",
-    "epi",
+    "a03_art1",
     "伊比鳩魯的花園",
     "wide"
    ]
@@ -128,9 +149,10 @@
     "比別人多"
    ],
    "v": [
-    "word",
+    "photo",
+    "a03_ill1",
     "要比別人多",
-    "Fame. More than others."
+    "wide"
    ]
   },
   {
@@ -156,9 +178,9 @@
    ],
    "v": [
     "photo",
-    "epi",
+    "a03_art2",
     "一小罐起司＝一場盛宴",
-    "sq"
+    "wide"
    ]
   },
   {
@@ -183,12 +205,10 @@
     "我怕錯過的"
    ],
    "v": [
-    "chips",
-    [
-     "我需要的",
-     "我怕錯過的"
-    ],
-    "雙 12 前先問一句"
+    "photo",
+    "a03_ill2",
+    "我需要的・我怕錯過的",
+    "wide"
    ]
   },
   {

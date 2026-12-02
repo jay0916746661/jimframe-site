@@ -15,9 +15,29 @@
   "mode": "major"
  },
  "images": {
-  "sen": {
-   "src": "img/sen.jpg",
-   "credit": "圖：哲學101 示意插畫"
+  "a12_art0": {
+   "src": "img/a12_art0.jpg",
+   "credit": "作品：Wedgwood Manufactory〈Seneca〉c. 1775｜芝加哥藝術博物館 公有領域"
+  },
+  "a12_ill0": {
+   "src": "img/a12_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a12_art1": {
+   "src": "img/a12_art1.jpg",
+   "credit": "作品：Jules Dupré (French, 1811-1889)〈Ships at Sea During Storm〉1830/49｜芝加哥藝術博物館 公有領域"
+  },
+  "a12_ill1": {
+   "src": "img/a12_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a12_art2": {
+   "src": "img/a12_art2.jpg",
+   "credit": "作品：Giovanni Battista Tiepolo〈Fantasy on the Death of Seneca〉1735/40｜芝加哥藝術博物館 公有領域"
+  },
+  "a12_ill2": {
+   "src": "img/a12_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
   }
  },
  "lines": [
@@ -43,7 +63,7 @@
    ],
    "v": [
     "photo",
-    "sen",
+    "a12_art0",
     "塞內卡《道德書信》第 13 封",
     "wide"
    ]
@@ -56,10 +76,10 @@
     "想像裡受的苦"
    ],
    "v": [
-    "cmp",
-    "想像裡的苦",
-    "現實裡的苦",
-    "前者比較多"
+    "photo",
+    "a12_art2",
+    "想像裡的苦 ／ 現實裡的苦",
+    "wide"
    ]
   },
   {
@@ -70,9 +90,10 @@
     "拿出來審問"
    ],
    "v": [
-    "word",
+    "photo",
+    "a12_ill0",
     "拿出來審問",
-    "Put your fear on trial"
+    "wide"
    ]
   },
   {
@@ -83,13 +104,10 @@
     "只是可能"
    ],
    "v": [
-    "chips",
-    [
-     "已經發生了嗎",
-     "一定會發生嗎",
-     "還是只是可能"
-    ],
-    "問它 3 個問題"
+    "photo",
+    "a12_ill2",
+    "已經發生了嗎・一定會發生嗎・還是只是可能",
+    "wide"
    ]
   },
   {
@@ -115,9 +133,10 @@
     "何必提前"
    ],
    "v": [
-    "q",
-    "？",
-    "何必提前去迎接"
+    "photo",
+    "a12_art1",
+    "何必提前去迎接",
+    "wide"
    ]
   },
   {
@@ -143,9 +162,9 @@
    ],
    "v": [
     "photo",
-    "sen",
+    "a12_ill1",
     "寫下來，問它 3 個問題",
-    "sq"
+    "wide"
    ]
   },
   {

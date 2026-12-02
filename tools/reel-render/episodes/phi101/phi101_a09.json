@@ -14,7 +14,32 @@
   "bpm": 100,
   "mode": "major"
  },
- "images": {},
+ "images": {
+  "a09_art0": {
+   "src": "img/a09_art0.jpg",
+   "credit": "作品：John La Farge〈The Wheel of Fortune〉1900｜大都會藝術博物館 公有領域"
+  },
+  "a09_ill0": {
+   "src": "img/a09_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a09_art1": {
+   "src": "img/a09_art1.jpg",
+   "credit": "作品：Giambologna〈Fortuna〉early 17th century｜大都會藝術博物館 公有領域"
+  },
+  "a09_ill1": {
+   "src": "img/a09_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a09_art2": {
+   "src": "img/a09_art2.jpg",
+   "credit": "作品：Rembrandt van Rijn〈The Ship of Fortune〉1633｜芝加哥藝術博物館 公有領域"
+  },
+  "a09_ill2": {
+   "src": "img/a09_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
  "lines": [
   {
    "zh": "尾牙抽不到獎很正常。一個在死牢裡寫書的人說，運氣本來就不是你的。",
@@ -37,10 +62,10 @@
     "最高點"
    ],
    "v": [
-    "cmp",
-    "他是執政官",
-    "兩個兒子也是",
-    "人生的最高點"
+    "photo",
+    "a09_art0",
+    "他是執政官 ／ 兩個兒子也是",
+    "wide"
    ]
   },
   {
@@ -51,9 +76,10 @@
     "等著處死"
    ],
    "v": [
-    "word",
+    "photo",
+    "a09_art2",
     "等著處死",
-    "Awaiting execution"
+    "wide"
    ]
   },
   {
@@ -64,9 +90,10 @@
     "哲學的慰藉"
    ],
    "v": [
-    "q",
-    "？",
-    "他在牢裡寫了一本書"
+    "photo",
+    "a09_ill0",
+    "他在牢裡寫了一本書",
+    "wide"
    ]
   },
   {
@@ -77,9 +104,10 @@
     "一個輪子"
    ],
    "v": [
-    "word",
+    "photo",
+    "a09_ill2",
     "命運之輪",
-    "The Wheel of Fortune"
+    "wide"
    ]
   },
   {
@@ -90,10 +118,10 @@
     "本來就是它的本性"
    ],
    "v": [
-    "cmp",
-    "在上面",
-    "被轉下去",
-    "轉動是它的本性"
+    "photo",
+    "a09_art1",
+    "在上面 ／ 被轉下去",
+    "wide"
    ]
   },
   {
@@ -117,10 +145,10 @@
     "輪子在轉"
    ],
    "v": [
-    "cmp",
-    "不是運氣差",
-    "是輪子在轉",
-    "你剛好在下面"
+    "photo",
+    "a09_ill1",
+    "不是運氣差 ／ 是輪子在轉",
+    "wide"
    ]
   },
   {

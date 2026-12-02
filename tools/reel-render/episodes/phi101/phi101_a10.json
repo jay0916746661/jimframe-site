@@ -14,7 +14,32 @@
   "bpm": 100,
   "mode": "major"
  },
- "images": {},
+ "images": {
+  "a10_art0": {
+   "src": "img/a10_art0.jpg",
+   "credit": "作品：佚名〈Hedgehog〉ca. 1550–1450 BCE｜大都會藝術博物館 公有領域"
+  },
+  "a10_ill0": {
+   "src": "img/a10_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a10_art1": {
+   "src": "img/a10_art1.jpg",
+   "credit": "作品：Allen & Ginter〈Porcupine, from the Quadrupeds series (N21) for 〉1890｜大都會藝術博物館 公有領域"
+  },
+  "a10_ill1": {
+   "src": "img/a10_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a10_art2": {
+   "src": "img/a10_art2.jpg",
+   "credit": "作品：Winslow Homer (American, 1836-1910)〈\"Winter\"—A Skating Scene〉published January 25, 1868｜芝加哥藝術博物館 公有領域"
+  },
+  "a10_ill2": {
+   "src": "img/a10_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
  "lines": [
   {
    "zh": "冬天想靠近人，又怕被刺傷。叔本華用一群刺蝟，就把人際關係講完了。",
@@ -50,10 +75,10 @@
     "再靠近"
    ],
    "v": [
-    "cmp",
-    "靠太近：痛",
-    "散開：冷",
-    "來來回回"
+    "photo",
+    "a10_art0",
+    "靠太近：痛 ／ 散開：冷",
+    "wide"
    ]
   },
   {
@@ -64,9 +89,10 @@
     "剛剛好的距離"
    ],
    "v": [
-    "word",
+    "photo",
+    "a10_ill1",
     "剛剛好的距離",
-    "Just the right distance"
+    "wide"
    ]
   },
   {
@@ -77,10 +103,10 @@
     "人也是這樣"
    ],
    "v": [
-    "cmp",
-    "寂寞：推近",
-    "刺：退開",
-    "人也是這樣"
+    "photo",
+    "a10_ill0",
+    "寂寞：推近 ／ 刺：退開",
+    "wide"
    ]
   },
   {
@@ -91,9 +117,10 @@
     "禮貌"
    ],
    "v": [
-    "word",
+    "photo",
+    "a10_art2",
     "禮貌",
-    "Politeness"
+    "wide"
    ]
   },
   {
@@ -104,12 +131,10 @@
     "Atma"
    ],
    "v": [
-    "chips",
-    [
-     "Atma",
-     "一隻貴賓狗"
-    ],
-    "晚年陪著他的"
+    "photo",
+    "a10_art1",
+    "Atma・一隻貴賓狗",
+    "wide"
    ]
   },
   {
@@ -120,9 +145,10 @@
     "就夠暖了"
    ],
    "v": [
-    "word",
+    "photo",
+    "a10_ill2",
     "就夠暖了",
-    "Warm enough"
+    "wide"
    ]
   },
   {

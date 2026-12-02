@@ -15,9 +15,29 @@
   "mode": "major"
  },
  "images": {
-  "ari": {
-   "src": "img/ari.jpg",
-   "credit": "圖：哲學101 示意插畫"
+  "a08_art0": {
+   "src": "img/a08_art0.jpg",
+   "credit": "作品：Rembrandt (Rembrandt van Rijn)〈Aristotle with a Bust of Homer〉1653｜大都會藝術博物館 公有領域"
+  },
+  "a08_ill0": {
+   "src": "img/a08_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a08_art1": {
+   "src": "img/a08_art1.jpg",
+   "credit": "作品：Kitagawa Utamaro 喜多川 歌麿〈House cleaning in preparation for the New Year〉c. 1797-1799｜芝加哥藝術博物館 公有領域"
+  },
+  "a08_ill1": {
+   "src": "img/a08_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a08_art2": {
+   "src": "img/a08_art2.jpg",
+   "credit": "作品：Theodorus van Hoytema〈New Year (Nieuwjaar)〉1894｜大都會藝術博物館 公有領域"
+  },
+  "a08_ill2": {
+   "src": "img/a08_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
   }
  },
  "lines": [
@@ -57,10 +77,10 @@
     "接近六成"
    ],
    "v": [
-    "cmp",
-    "我要開始：近 6 成",
-    "我不要再：不到一半",
-    "一年後的成功率"
+    "photo",
+    "a08_art0",
+    "我要開始：近 6 成 ／ 我不要再：不到一半",
+    "wide"
    ]
   },
   {
@@ -72,7 +92,7 @@
    ],
    "v": [
     "photo",
-    "ari",
+    "a08_ill0",
     "亞里斯多德《尼各馬可倫理學》",
     "wide"
    ]
@@ -85,10 +105,10 @@
     "做勇敢的事"
    ],
    "v": [
-    "cmp",
-    "做勇敢的事",
-    "成為勇敢的人",
-    "先做，才成為"
+    "photo",
+    "a08_art2",
+    "做勇敢的事 ／ 成為勇敢的人",
+    "wide"
    ]
   },
   {
@@ -99,9 +119,10 @@
     "重複的行動"
    ],
    "v": [
-    "word",
+    "photo",
+    "a08_art1",
     "重複的行動",
-    "What we repeatedly do"
+    "wide"
    ]
   },
   {
@@ -112,9 +133,10 @@
     "不是亞里斯多德說的"
    ],
    "v": [
-    "q",
-    "？",
-    "那句名言是誰說的"
+    "photo",
+    "a08_ill2",
+    "那句名言是誰說的",
+    "wide"
    ]
   },
   {
@@ -138,10 +160,10 @@
     "十二點上床"
    ],
    "v": [
-    "cmp",
-    "不要再熬夜",
-    "12 點上床",
-    "換個句型"
+    "photo",
+    "a08_ill1",
+    "不要再熬夜 ／ 12 點上床",
+    "wide"
    ]
   },
   {

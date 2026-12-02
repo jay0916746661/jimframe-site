@@ -14,7 +14,32 @@
   "bpm": 100,
   "mode": "major"
  },
- "images": {},
+ "images": {
+  "a07_art0": {
+   "src": "img/a07_art0.jpg",
+   "credit": "作品：Augustin de Saint-Aubin〈Portrait of Blaise Pascal〉1802｜大都會藝術博物館 公有領域"
+  },
+  "a07_ill0": {
+   "src": "img/a07_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a07_art1": {
+   "src": "img/a07_art1.jpg",
+   "credit": "作品：Edvard Munch (Norwegian, 1863–1944)〈The Girl by the Window〉1893｜芝加哥藝術博物館 公有領域"
+  },
+  "a07_ill1": {
+   "src": "img/a07_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a07_art2": {
+   "src": "img/a07_art2.jpg",
+   "credit": "作品：Utagawa Hiroshige 歌川 広重〈Snow at Akabane Bridge in Shiba (Shiba Akabane n〉c. 1843/47｜芝加哥藝術博物館 公有領域"
+  },
+  "a07_ill2": {
+   "src": "img/a07_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
  "lines": [
   {
    "zh": "今晚是一年最長的夜。帕斯卡說，人類的不幸，都因為受不了這種安靜。",
@@ -52,9 +77,10 @@
     "待在一個房間裡"
    ],
    "v": [
-    "word",
+    "photo",
+    "a07_art0",
     "待在一個房間裡",
-    "To sit quietly in a room"
+    "wide"
    ]
   },
   {
@@ -65,10 +91,10 @@
     "去打獵"
    ],
    "v": [
-    "cmp",
-    "一隻兔子",
-    "去打獵",
-    "獵人要的是後者"
+    "photo",
+    "a07_ill1",
+    "一隻兔子 ／ 去打獵",
+    "wide"
    ]
   },
   {
@@ -79,9 +105,10 @@
     "不用想事情"
    ],
    "v": [
-    "word",
+    "photo",
+    "a07_ill0",
     "不用想事情",
-    "Anything but thinking"
+    "wide"
    ]
   },
   {
@@ -92,9 +119,10 @@
     "改變一生的夜晚"
    ],
    "v": [
-    "q",
-    "？",
-    "他自己的那個夜晚"
+    "photo",
+    "a07_art2",
+    "他自己的那個夜晚",
+    "wide"
    ]
   },
   {
@@ -133,10 +161,10 @@
     "關掉螢幕十分鐘"
    ],
    "v": [
-    "cmp",
-    "吃完湯圓",
-    "關掉螢幕 10 分鐘",
-    "冬至的夜很長"
+    "photo",
+    "a07_art1",
+    "吃完湯圓 ／ 關掉螢幕 10 分鐘",
+    "wide"
    ]
   },
   {

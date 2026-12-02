@@ -15,9 +15,29 @@
   "mode": "major"
  },
  "images": {
-  "soc": {
-   "src": "img/soc.jpg",
-   "credit": "圖：哲學101 示意插畫"
+  "a15_art0": {
+   "src": "img/a15_art0.jpg",
+   "credit": "作品：George Baxter〈Socrates〉1840｜芝加哥藝術博物館 公有領域"
+  },
+  "a15_ill0": {
+   "src": "img/a15_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a15_art1": {
+   "src": "img/a15_art1.jpg",
+   "credit": "作品：Greek; Athens〈Pelike (Storage Jar)〉about 510-500 BCE｜芝加哥藝術博物館 公有領域"
+  },
+  "a15_ill1": {
+   "src": "img/a15_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a15_art2": {
+   "src": "img/a15_art2.jpg",
+   "credit": "作品：Nikosthenes〈Terracotta kylix: eye-cup (drinking cup)〉ca. 530 BCE｜大都會藝術博物館 公有領域"
+  },
+  "a15_ill2": {
+   "src": "img/a15_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
   }
  },
  "lines": [
@@ -43,7 +63,7 @@
    ],
    "v": [
     "photo",
-    "soc",
+    "a15_art0",
     "蘇格拉底｜赤腳、一件舊斗篷",
     "wide"
    ]
@@ -56,14 +76,10 @@
     "一攤又一攤"
    ],
    "v": [
-    "chips",
-    [
-     "銀器",
-     "香料",
-     "紫色的布",
-     "東方的奢侈品"
-    ],
-    "雅典的市集"
+    "photo",
+    "a15_art2",
+    "銀器・香料・紫色的布・東方的奢侈品",
+    "wide"
    ]
   },
   {
@@ -74,9 +90,10 @@
     "據說"
    ],
    "v": [
-    "word",
+    "photo",
+    "a15_ill0",
     "據說",
-    "So the story goes"
+    "wide"
    ]
   },
   {
@@ -87,10 +104,10 @@
     "他拒絕了"
    ],
    "v": [
-    "cmp",
-    "一大塊地",
-    "他拒絕了",
-    "朋友想送他"
+    "photo",
+    "a15_ill2",
+    "一大塊地 ／ 他拒絕了",
+    "wide"
    ]
   },
   {
@@ -101,9 +118,10 @@
     "很好笑"
    ],
    "v": [
-    "q",
-    "？",
-    "要鞋卻送獸皮"
+    "photo",
+    "a15_art1",
+    "要鞋卻送獸皮",
+    "wide"
    ]
   },
   {
@@ -129,9 +147,9 @@
    ],
    "v": [
     "photo",
-    "soc",
+    "a15_ill1",
     "結帳前，像他逛市場那樣看一遍",
-    "sq"
+    "wide"
    ]
   },
   {

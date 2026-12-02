@@ -14,7 +14,32 @@
   "bpm": 100,
   "mode": "major"
  },
- "images": {},
+ "images": {
+  "a13_art0": {
+   "src": "img/a13_art0.jpg",
+   "credit": "作品：Sesson Shukei〈Landscape of the Four Seasons〉About 1560｜芝加哥藝術博物館 公有領域"
+  },
+  "a13_ill0": {
+   "src": "img/a13_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a13_art1": {
+   "src": "img/a13_art1.jpg",
+   "credit": "作品：Soga Shōhaku〈Chinese Scholar Contemplating a Waterfall〉late18th–early 19th century｜大都會藝術博物館 公有領域"
+  },
+  "a13_ill1": {
+   "src": "img/a13_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a13_art2": {
+   "src": "img/a13_art2.jpg",
+   "credit": "作品：佚名〈Noh robe (Nuihaku) with Design of Butterflies an〉17th century｜大都會藝術博物館 公有領域"
+  },
+  "a13_ill2": {
+   "src": "img/a13_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
  "lines": [
   {
    "zh": "妻子過世，他坐在地上敲著盆唱歌。這不是無情。",
@@ -37,9 +62,10 @@
     "惠子"
    ],
    "v": [
-    "q",
-    "？",
-    "惠子很生氣"
+    "photo",
+    "a13_art0",
+    "惠子很生氣",
+    "wide"
    ]
   },
   {
@@ -50,9 +76,10 @@
     "太過分了吧"
    ],
    "v": [
-    "word",
+    "photo",
+    "a13_art2",
     "太過分了吧",
-    "This is too much"
+    "wide"
    ]
   },
   {
@@ -63,10 +90,10 @@
     "怎麼可能不難過"
    ],
    "v": [
-    "cmp",
-    "不是無情",
-    "怎麼可能不難過",
-    "莊子說"
+    "photo",
+    "a13_ill0",
+    "不是無情 ／ 怎麼可能不難過",
+    "wide"
    ]
   },
   {
@@ -77,13 +104,10 @@
     "本來沒有生命"
    ],
    "v": [
-    "chips",
-    [
-     "沒有生命",
-     "沒有形體",
-     "沒有氣"
-    ],
-    "她本來"
+    "photo",
+    "a13_ill2",
+    "沒有生命・沒有形體・沒有氣",
+    "wide"
    ]
   },
   {
@@ -94,9 +118,10 @@
     "春夏秋冬"
    ],
    "v": [
-    "word",
+    "photo",
+    "a13_art1",
     "春夏秋冬",
-    "Like the four seasons"
+    "wide"
    ]
   },
   {
@@ -121,9 +146,10 @@
     "慢慢看懂"
    ],
    "v": [
-    "word",
+    "photo",
+    "a13_ill1",
     "慢慢看懂",
-    "Grief, then understanding"
+    "wide"
    ]
   },
   {

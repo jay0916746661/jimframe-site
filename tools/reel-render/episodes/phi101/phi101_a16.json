@@ -15,9 +15,25 @@
   "mode": "major"
  },
  "images": {
-  "stoa": {
-   "src": "img/stoa.jpg",
-   "credit": "圖：哲學101 示意插畫"
+  "a16_art0": {
+   "src": "img/a16_art0.jpg",
+   "credit": "作品：佚名〈Marcus Aurelius〉late 16th century｜大都會藝術博物館 公有領域"
+  },
+  "a16_ill0": {
+   "src": "img/a16_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a16_art1": {
+   "src": "img/a16_art1.jpg",
+   "credit": "作品：Roman, minted in Rome〈Aureus (Coin) Portraying Marcus Aurelius〉153-154, issued by Antoninus Pius｜芝加哥藝術博物館 公有領域"
+  },
+  "a16_ill1": {
+   "src": "img/a16_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a16_ill2": {
+   "src": "img/a16_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
   }
  },
  "lines": [
@@ -58,7 +74,7 @@
    ],
    "v": [
     "photo",
-    "stoa",
+    "a16_art0",
     "《沉思錄》｜只寫給自己看",
     "wide"
    ]
@@ -71,9 +87,10 @@
     "早上起不來"
    ],
    "v": [
-    "word",
+    "photo",
+    "a16_ill2",
     "早上起不來",
-    "Meditations 5.1"
+    "wide"
    ]
   },
   {
@@ -84,10 +101,10 @@
     "人該做的工作"
    ],
    "v": [
-    "cmp",
-    "不想起床",
-    "人該做的工作",
-    "天亮時對自己說"
+    "photo",
+    "a16_ill0",
+    "不想起床 ／ 人該做的工作",
+    "wide"
    ]
   },
   {
@@ -111,15 +128,10 @@
     "自己的工作"
    ],
    "v": [
-    "chips",
-    [
-     "植物",
-     "小鳥",
-     "螞蟻",
-     "蜘蛛",
-     "蜜蜂"
-    ],
-    "都在做自己的工作"
+    "photo",
+    "a16_art1",
+    "植物・小鳥・螞蟻・蜘蛛",
+    "wide"
    ]
   },
   {
@@ -143,10 +155,10 @@
     "你不是懶"
    ],
    "v": [
-    "cmp",
-    "你不是懶",
-    "先跟自己吵一架",
-    "跟羅馬皇帝一樣"
+    "photo",
+    "a16_ill1",
+    "你不是懶 ／ 先跟自己吵一架",
+    "wide"
    ]
   },
   {

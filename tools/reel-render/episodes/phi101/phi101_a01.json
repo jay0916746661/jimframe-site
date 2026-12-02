@@ -15,9 +15,29 @@
   "mode": "major"
  },
  "images": {
-  "stoa": {
-   "src": "img/stoa.jpg",
-   "credit": "圖：哲學101 示意插畫"
+  "a01_art0": {
+   "src": "img/a01_art0.jpg",
+   "credit": "作品：佚名〈Marble statuette of a seated philosopher〉1st or 2nd century CE｜大都會藝術博物館 公有領域"
+  },
+  "a01_ill0": {
+   "src": "img/a01_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a01_art1": {
+   "src": "img/a01_art1.jpg",
+   "credit": "作品：佚名〈Marble portrait head of the philosopher Chrysipp〉1st century CE｜大都會藝術博物館 公有領域"
+  },
+  "a01_ill1": {
+   "src": "img/a01_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "a01_art2": {
+   "src": "img/a01_art2.jpg",
+   "credit": "作品：Édouard Manet (French, 1832-1883)〈Beggar with a Duffle Coat (Philosopher)〉1865–67｜芝加哥藝術博物館 公有領域"
+  },
+  "a01_ill2": {
+   "src": "img/a01_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
   }
  },
  "lines": [
@@ -43,7 +63,7 @@
    ],
    "v": [
     "photo",
-    "stoa",
+    "a01_art0",
     "愛比克泰德｜1 世紀的羅馬",
     "wide"
    ]
@@ -56,9 +76,10 @@
     "據說"
    ],
    "v": [
-    "word",
+    "photo",
+    "a01_ill2",
     "據說",
-    "So the story goes"
+    "wide"
    ]
   },
   {
@@ -69,9 +90,10 @@
     "我剛剛不是說了嗎"
    ],
    "v": [
-    "q",
-    "！",
-    "我剛剛不是說了嗎"
+    "photo",
+    "a01_ill0",
+    "我剛剛不是說了嗎",
+    "wide"
    ]
   },
   {
@@ -95,10 +117,10 @@
     "掌控之內"
    ],
    "v": [
-    "cmp",
-    "掌控之內",
-    "掌控之外",
-    "《手冊》第一句"
+    "photo",
+    "a01_art1",
+    "掌控之內 ／ 掌控之外",
+    "wide"
    ]
   },
   {
@@ -125,9 +147,10 @@
     "別急著辯解"
    ],
    "v": [
-    "word",
+    "photo",
+    "a01_ill1",
     "別急著辯解",
-    "Don't defend yourself"
+    "wide"
    ]
   },
   {
@@ -139,9 +162,9 @@
    ],
    "v": [
     "photo",
-    "stoa",
+    "a01_art2",
     "「他大概不知道我其他的缺點」",
-    "sq"
+    "wide"
    ]
   },
   {
