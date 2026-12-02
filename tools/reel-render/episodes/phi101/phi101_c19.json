@@ -1,0 +1,119 @@
+{
+ "id": "phi101_c19",
+ "brand": "哲學101",
+ "tag": "伊比鳩魯｜怕死",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "minor"
+ },
+ "images": {
+  "c19_ill0": {
+   "src": "img/c19_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c19_ill1": {
+   "src": "img/c19_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c19_ill2": {
+   "src": "img/c19_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c19_ill3": {
+   "src": "img/c19_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "怕死的人，可以聽聽這兩千三百年前的說法。",
+   "say": "怕死的人，可以聽聽這兩千三百年前的說法。",
+   "en": "Afraid of death? Hear this argument from 2,300 years ago.",
+   "hl": [
+    "兩千三百年"
+   ],
+   "v": [
+    "word",
+    "兩千三百年",
+    ""
+   ]
+  },
+  {
+   "zh": "伊比鳩魯在給朋友的信裡寫：死亡和我們無關。",
+   "say": "伊比鳩魯在給朋友的信裡寫：死亡和我們無關。",
+   "en": "Epicurus wrote to a friend: death is nothing to us.",
+   "hl": [
+    "和我們無關"
+   ],
+   "v": [
+    "photo",
+    "c19_ill0",
+    "和我們無關",
+    "wide"
+   ]
+  },
+  {
+   "zh": "我們在的時候，死亡不在；死亡來了，我們已經不在。",
+   "say": "我們在的時候，死亡不在；死亡來了，我們已經不在。",
+   "en": "Where we are, death is not. Where death is, we are not.",
+   "hl": [
+    "已經不在"
+   ],
+   "v": [
+    "photo",
+    "c19_ill1",
+    "已經不在",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他說，人真正受苦的，是對死亡的想像。",
+   "say": "他說，人真正受苦的，是對死亡的想像。",
+   "en": "What hurts, he said, is imagining death.",
+   "hl": [
+    "想像"
+   ],
+   "v": [
+    "photo",
+    "c19_ill2",
+    "想像",
+    "wide"
+   ]
+  },
+  {
+   "zh": "把怕死的力氣，拿來好好吃一頓飯。",
+   "say": "把怕死的力氣，拿來好好吃一頓飯。",
+   "en": "Spend the energy of fearing death on a good meal.",
+   "hl": [
+    "好好吃"
+   ],
+   "v": [
+    "photo",
+    "c19_ill3",
+    "好好吃",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

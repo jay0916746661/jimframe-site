@@ -1,0 +1,118 @@
+{
+ "id": "phi101_c17",
+ "brand": "哲學101",
+ "tag": "維根斯坦｜語言的界限",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c17_ill0": {
+   "src": "img/c17_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c17_ill1": {
+   "src": "img/c17_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c17_ill2": {
+   "src": "img/c17_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c17_ill3": {
+   "src": "img/c17_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "你說不出來的感覺，就很難被你看見。",
+   "say": "你說不出來的感覺，就很難被你看見。",
+   "en": "A feeling you can't name is hard to see.",
+   "hl": [
+    "說不出來"
+   ],
+   "v": [
+    "word",
+    "說不出來",
+    ""
+   ]
+  },
+  {
+   "zh": "1921 年，維根斯坦出版《邏輯哲學論》。",
+   "say": "一九二一年，維根斯坦出版《邏輯哲學論》。",
+   "en": "In 1921, Wittgenstein published the Tractatus.",
+   "hl": [
+    "1921"
+   ],
+   "v": [
+    "year",
+    "1921",
+    "維根斯坦《邏輯哲學論》"
+   ]
+  },
+  {
+   "zh": "其中一句：我的語言的界限，就是我的世界的界限。",
+   "say": "其中一句：我的語言的界限，就是我的世界的界限。",
+   "en": "One line: the limits of my language are the limits of my world.",
+   "hl": [
+    "界限"
+   ],
+   "v": [
+    "photo",
+    "c17_ill0",
+    "界限",
+    "wide"
+   ]
+  },
+  {
+   "zh": "書裡很多想法，是他在一戰當兵時寫在筆記本上的。",
+   "say": "書裡很多想法，是他在一戰當兵時寫在筆記本上的。",
+   "en": "Many of its ideas were jotted in notebooks while he served in WWI.",
+   "hl": [
+    "一戰"
+   ],
+   "v": [
+    "photo",
+    "c17_ill1",
+    "一戰",
+    "wide"
+   ]
+  },
+  {
+   "zh": "多學一個詞，世界就大一點。",
+   "say": "多學一個詞，世界就大一點。",
+   "en": "Learn one more word, your world gets a bit bigger.",
+   "hl": [
+    "多學一個詞"
+   ],
+   "v": [
+    "photo",
+    "c17_ill2",
+    "多學一個詞",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "id": "phi101_c08",
+ "brand": "哲學101",
+ "tag": "孔子｜一個字",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c08_art0": {
+   "src": "img/c08_art0.jpg",
+   "credit": "Yashima Gakutei〈The Ten Great Disciples o…〉｜芝加哥藝術博物館・公有領域"
+  },
+  "c08_ill0": {
+   "src": "img/c08_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c08_ill1": {
+   "src": "img/c08_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c08_ill2": {
+   "src": "img/c08_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c08_ill3": {
+   "src": "img/c08_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "如果一輩子只能記一個字，孔子選了這個。",
+   "say": "如果一輩子只能記一個字，孔子選了這個。",
+   "en": "If you could keep one word for life, Confucius chose this.",
+   "hl": [
+    "一個字"
+   ],
+   "v": [
+    "word",
+    "一個字",
+    ""
+   ]
+  },
+  {
+   "zh": "子貢問他：有沒有一句話可以終身奉行？",
+   "say": "子貢問他：有沒有一句話可以終身奉行？",
+   "en": "Zigong asked: is there one word to live by for life?",
+   "hl": [
+    "終身奉行"
+   ],
+   "v": [
+    "photo",
+    "c08_art0",
+    "終身奉行",
+    "wide"
+   ]
+  },
+  {
+   "zh": "孔子說：恕。己所不欲，勿施於人。",
+   "say": "孔子說：恕。己所不欲，勿施於人。",
+   "en": "Confucius said: reciprocity. Don't do to others what you don't want.",
+   "hl": [
+    "恕"
+   ],
+   "v": [
+    "photo",
+    "c08_ill0",
+    "恕",
+    "wide"
+   ]
+  },
+  {
+   "zh": "不是要你對每個人好，是先別做你最討厭的那件事。",
+   "say": "不是要你對每個人好，是先別做你最討厭的那件事。",
+   "en": "Not be nice to all. Just don't do what you hate most.",
+   "hl": [
+    "最討厭"
+   ],
+   "v": [
+    "photo",
+    "c08_ill1",
+    "最討厭",
+    "wide"
+   ]
+  },
+  {
+   "zh": "今天回訊息前，先換位一秒。",
+   "say": "今天回訊息前，先換位一秒。",
+   "en": "Before you reply today, switch seats for one second.",
+   "hl": [
+    "換位一秒"
+   ],
+   "v": [
+    "photo",
+    "c08_ill2",
+    "換位一秒",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

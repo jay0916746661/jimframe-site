@@ -1,0 +1,118 @@
+{
+ "id": "phi101_c01",
+ "brand": "哲學101",
+ "tag": "尼采｜更強大",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c01_ill0": {
+   "src": "img/c01_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c01_ill1": {
+   "src": "img/c01_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c01_ill2": {
+   "src": "img/c01_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c01_ill3": {
+   "src": "img/c01_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "殺不死你的，不會自動讓你變強。",
+   "say": "殺不死你的，不會自動讓你變強。",
+   "en": "What doesn't kill you doesn't automatically make you stronger.",
+   "hl": [
+    "不會自動"
+   ],
+   "v": [
+    "word",
+    "不會自動",
+    ""
+   ]
+  },
+  {
+   "zh": "這句話出自尼采 1888 年的《偶像的黃昏》。",
+   "say": "這句話出自尼采 一八八八年的《偶像的黃昏》。",
+   "en": "The line comes from Nietzsche's Twilight of the Idols, 1888.",
+   "hl": [
+    "1888"
+   ],
+   "v": [
+    "year",
+    "1888",
+    "尼采《偶像的黃昏》"
+   ]
+  },
+  {
+   "zh": "他寫的時候，身體一直在生病。",
+   "say": "他寫的時候，身體一直在生病。",
+   "en": "He wrote it while chronically ill.",
+   "hl": [
+    "生病"
+   ],
+   "v": [
+    "photo",
+    "c01_ill0",
+    "生病",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他的意思是：你得自己把痛，變成你的東西。",
+   "say": "他的意思是：你得自己把痛，變成你的東西。",
+   "en": "His point: you have to turn the pain into something of yours.",
+   "hl": [
+    "變成你的"
+   ],
+   "v": [
+    "photo",
+    "c01_ill1",
+    "變成你的",
+    "wide"
+   ]
+  },
+  {
+   "zh": "撐過去不是重點，撐過去之後你做了什麼才是。",
+   "say": "撐過去不是重點，撐過去之後你做了什麼才是。",
+   "en": "Surviving isn't the point. What you do after is.",
+   "hl": [
+    "做了什麼"
+   ],
+   "v": [
+    "photo",
+    "c01_ill2",
+    "做了什麼",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

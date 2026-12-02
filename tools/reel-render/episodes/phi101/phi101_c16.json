@@ -1,0 +1,118 @@
+{
+ "id": "phi101_c16",
+ "brand": "哲學101",
+ "tag": "鄂蘭｜平庸之惡",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "minor"
+ },
+ "images": {
+  "c16_ill0": {
+   "src": "img/c16_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c16_ill1": {
+   "src": "img/c16_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c16_ill2": {
+   "src": "img/c16_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c16_ill3": {
+   "src": "img/c16_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "最大的惡，常常是一個很普通的人做的。",
+   "say": "最大的惡，常常是一個很普通的人做的。",
+   "en": "The greatest evil is often done by a very ordinary person.",
+   "hl": [
+    "很普通"
+   ],
+   "v": [
+    "word",
+    "很普通",
+    ""
+   ]
+  },
+  {
+   "zh": "1961 年，鄂蘭到耶路撒冷看艾希曼受審。",
+   "say": "一九六一年，鄂蘭到耶路撒冷看艾希曼受審。",
+   "en": "In 1961, Arendt watched Eichmann's trial in Jerusalem.",
+   "hl": [
+    "艾希曼"
+   ],
+   "v": [
+    "year",
+    "1961",
+    "艾希曼耶路撒冷大審"
+   ]
+  },
+  {
+   "zh": "她以為會看到惡魔，結果看到一個只會說「我照規定做」的官僚。",
+   "say": "她以為會看到惡魔，結果看到一個只會說我照規定做的官僚。",
+   "en": "She expected a monster. She saw a bureaucrat who followed orders.",
+   "hl": [
+    "照規定做"
+   ],
+   "v": [
+    "photo",
+    "c16_ill0",
+    "照規定做",
+    "wide"
+   ]
+  },
+  {
+   "zh": "她叫它平庸之惡：不思考，也能造成可怕的事。",
+   "say": "她叫它平庸之惡：不思考，也能造成可怕的事。",
+   "en": "She called it the banality of evil: harm without thinking.",
+   "hl": [
+    "平庸之惡"
+   ],
+   "v": [
+    "photo",
+    "c16_ill1",
+    "平庸之惡",
+    "wide"
+   ]
+  },
+  {
+   "zh": "照做之前，先想一秒：這樣對嗎？",
+   "say": "照做之前，先想一秒：這樣對嗎？",
+   "en": "Before you comply, think for a second: is this right?",
+   "hl": [
+    "這樣對嗎"
+   ],
+   "v": [
+    "photo",
+    "c16_ill2",
+    "這樣對嗎",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

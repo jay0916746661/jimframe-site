@@ -1,0 +1,118 @@
+{
+ "id": "phi101_c15",
+ "brand": "哲學101",
+ "tag": "馬基維利｜被怕還是被愛",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c15_ill0": {
+   "src": "img/c15_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c15_ill1": {
+   "src": "img/c15_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c15_ill2": {
+   "src": "img/c15_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c15_ill3": {
+   "src": "img/c15_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "被人怕比被人愛安全？馬基維利還有下半句。",
+   "say": "被人怕比被人愛安全？馬基維利還有下半句。",
+   "en": "Better feared than loved? Machiavelli had a second half.",
+   "hl": [
+    "下半句"
+   ],
+   "v": [
+    "word",
+    "下半句",
+    ""
+   ]
+  },
+  {
+   "zh": "《君王論》第 17 章，他說兩者不可兼得時，被畏懼比較安全。",
+   "say": "《君王論》第十七章，他說兩者不可兼得時，被畏懼比較安全。",
+   "en": "Chapter 17: if you can't have both, being feared is safer.",
+   "hl": [
+    "被畏懼"
+   ],
+   "v": [
+    "year",
+    "1532",
+    "《君王論》出版"
+   ]
+  },
+  {
+   "zh": "但他緊接著說：千萬不能被恨。",
+   "say": "但他緊接著說：千萬不能被恨。",
+   "en": "Then right away: but you must never be hated.",
+   "hl": [
+    "不能被恨"
+   ],
+   "v": [
+    "photo",
+    "c15_ill0",
+    "不能被恨",
+    "wide"
+   ]
+  },
+  {
+   "zh": "被怕，是別人知道你有底線；被恨，是你踩了別人的。",
+   "say": "被怕，是別人知道你有底線；被恨，是你踩了別人的。",
+   "en": "Feared means you have a line. Hated means you crossed theirs.",
+   "hl": [
+    "底線"
+   ],
+   "v": [
+    "photo",
+    "c15_ill1",
+    "底線",
+    "wide"
+   ]
+  },
+  {
+   "zh": "有原則可以，別讓人恨你。",
+   "say": "有原則可以，別讓人恨你。",
+   "en": "Have principles. Just don't make people hate you.",
+   "hl": [
+    "有原則"
+   ],
+   "v": [
+    "photo",
+    "c15_ill2",
+    "有原則",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "phi101_c04",
+ "brand": "哲學101",
+ "tag": "斯賓諾莎｜去理解",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c04_ill0": {
+   "src": "img/c04_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c04_ill1": {
+   "src": "img/c04_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c04_ill2": {
+   "src": "img/c04_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c04_ill3": {
+   "src": "img/c04_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "生氣之前，先問一句：為什麼？",
+   "say": "生氣之前，先問一句：為什麼？",
+   "en": "Before getting angry, ask one thing: why?",
+   "hl": [
+    "為什麼"
+   ],
+   "v": [
+    "word",
+    "為什麼",
+    ""
+   ]
+  },
+  {
+   "zh": "斯賓諾莎在《政治論》裡寫過一句話。",
+   "say": "斯賓諾莎在《政治論》裡寫過一句話。",
+   "en": "Spinoza wrote a line in his Political Treatise.",
+   "hl": [
+    "政治論"
+   ],
+   "v": [
+    "year",
+    "1677",
+    "斯賓諾莎《政治論》"
+   ]
+  },
+  {
+   "zh": "不要嘲笑、不要哀嘆、不要詛咒，而要去理解。",
+   "say": "不要嘲笑、不要哀嘆、不要詛咒，而要去理解。",
+   "en": "Not to mock, lament, or curse, but to understand.",
+   "hl": [
+    "去理解"
+   ],
+   "v": [
+    "photo",
+    "c04_ill0",
+    "去理解",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他是磨鏡片維生的人，看事情也像磨鏡片。",
+   "say": "他是磨鏡片維生的人，看事情也像磨鏡片。",
+   "en": "He ground lenses for a living, and saw things the same way.",
+   "hl": [
+    "磨鏡片"
+   ],
+   "v": [
+    "photo",
+    "c04_ill1",
+    "磨鏡片",
+    "wide"
+   ]
+  },
+  {
+   "zh": "看懂原因，情緒就沒那麼大聲了。",
+   "say": "看懂原因，情緒就沒那麼大聲了。",
+   "en": "Once you see the cause, the feeling gets quieter.",
+   "hl": [
+    "看懂原因"
+   ],
+   "v": [
+    "photo",
+    "c04_ill2",
+    "看懂原因",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

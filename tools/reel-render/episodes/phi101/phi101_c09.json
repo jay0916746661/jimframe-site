@@ -1,0 +1,123 @@
+{
+ "id": "phi101_c09",
+ "brand": "哲學101",
+ "tag": "老子｜像水",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c09_art0": {
+   "src": "img/c09_art0.jpg",
+   "credit": "佚名〈Daoist Immortal, probably…〉｜大都會博物館・公有領域"
+  },
+  "c09_ill0": {
+   "src": "img/c09_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c09_ill1": {
+   "src": "img/c09_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c09_ill2": {
+   "src": "img/c09_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c09_ill3": {
+   "src": "img/c09_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "最強的人，常常看起來最不爭。",
+   "say": "最強的人，常常看起來最不爭。",
+   "en": "The strongest often look like they're not competing.",
+   "hl": [
+    "最不爭"
+   ],
+   "v": [
+    "word",
+    "最不爭",
+    ""
+   ]
+  },
+  {
+   "zh": "《老子》第八章：上善若水。",
+   "say": "《老子》第八章：上善若水。",
+   "en": "Laozi, chapter 8: the highest good is like water.",
+   "hl": [
+    "上善若水"
+   ],
+   "v": [
+    "photo",
+    "c09_art0",
+    "上善若水",
+    "wide"
+   ]
+  },
+  {
+   "zh": "水善利萬物而不爭，還願意待在大家討厭的低處。",
+   "say": "水善利萬物而不爭，還願意待在大家討厭的低處。",
+   "en": "Water benefits all and doesn't compete, staying where others won't.",
+   "hl": [
+    "低處"
+   ],
+   "v": [
+    "photo",
+    "c09_ill0",
+    "低處",
+    "wide"
+   ]
+  },
+  {
+   "zh": "可是他也說：攻破堅硬的東西，沒有勝過水的。",
+   "say": "可是他也說：攻破堅硬的東西，沒有勝過水的。",
+   "en": "Yet nothing beats water at wearing down the hard and strong.",
+   "hl": [
+    "勝過水"
+   ],
+   "v": [
+    "photo",
+    "c09_ill1",
+    "勝過水",
+    "wide"
+   ]
+  },
+  {
+   "zh": "不爭，不是放棄，是換一種贏法。",
+   "say": "不爭，不是放棄，是換一種贏法。",
+   "en": "Not competing isn't giving up. It's another way to win.",
+   "hl": [
+    "換一種贏法"
+   ],
+   "v": [
+    "photo",
+    "c09_ill2",
+    "換一種贏法",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

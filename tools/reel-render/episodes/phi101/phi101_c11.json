@@ -1,0 +1,123 @@
+{
+ "id": "phi101_c11",
+ "brand": "哲學101",
+ "tag": "柏拉圖｜洞穴",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c11_art0": {
+   "src": "img/c11_art0.jpg",
+   "credit": "Jan Saenredam〈Plato’s Cave〉｜芝加哥藝術博物館・公有領域"
+  },
+  "c11_ill0": {
+   "src": "img/c11_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c11_ill1": {
+   "src": "img/c11_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c11_ill2": {
+   "src": "img/c11_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c11_ill3": {
+   "src": "img/c11_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "你每天看的世界，可能只是牆上的影子。",
+   "say": "你每天看的世界，可能只是牆上的影子。",
+   "en": "The world you see daily might be shadows on a wall.",
+   "hl": [
+    "影子"
+   ],
+   "v": [
+    "word",
+    "影子",
+    ""
+   ]
+  },
+  {
+   "zh": "柏拉圖《理想國》第七卷，講了一個洞穴。",
+   "say": "柏拉圖《理想國》第七卷，講了一個洞穴。",
+   "en": "Plato's Republic, Book 7, tells of a cave.",
+   "hl": [
+    "洞穴"
+   ],
+   "v": [
+    "photo",
+    "c11_art0",
+    "洞穴",
+    "wide"
+   ]
+  },
+  {
+   "zh": "一群人從小被綁著，只看得到牆上的影子，就以為那是全部。",
+   "say": "一群人從小被綁著，只看得到牆上的影子，就以為那是全部。",
+   "en": "Prisoners chained from birth see only shadows and think that's all.",
+   "hl": [
+    "以為那是全部"
+   ],
+   "v": [
+    "photo",
+    "c11_ill0",
+    "以為那是全部",
+    "wide"
+   ]
+  },
+  {
+   "zh": "有人走出去看到太陽，回來說，卻沒人信。",
+   "say": "有人走出去看到太陽，回來說，卻沒人信。",
+   "en": "One gets out, sees the sun, comes back. No one believes him.",
+   "hl": [
+    "沒人信"
+   ],
+   "v": [
+    "photo",
+    "c11_ill1",
+    "沒人信",
+    "wide"
+   ]
+  },
+  {
+   "zh": "今天的洞穴，叫同溫層。",
+   "say": "今天的洞穴，叫同溫層。",
+   "en": "Today's cave is called an echo chamber.",
+   "hl": [
+    "同溫層"
+   ],
+   "v": [
+    "photo",
+    "c11_ill2",
+    "同溫層",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

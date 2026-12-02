@@ -1,0 +1,122 @@
+{
+ "id": "phi101_c12",
+ "brand": "哲學101",
+ "tag": "笛卡兒｜懷疑",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c12_art0": {
+   "src": "img/c12_art0.jpg",
+   "credit": "Grateloup〈Descartes〉｜芝加哥藝術博物館・公有領域"
+  },
+  "c12_ill0": {
+   "src": "img/c12_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c12_ill1": {
+   "src": "img/c12_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c12_ill2": {
+   "src": "img/c12_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c12_ill3": {
+   "src": "img/c12_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "先懷疑，再相信。這招有四百年了。",
+   "say": "先懷疑，再相信。這招有四百年了。",
+   "en": "Doubt first, then believe. The trick is four centuries old.",
+   "hl": [
+    "先懷疑"
+   ],
+   "v": [
+    "word",
+    "先懷疑",
+    ""
+   ]
+  },
+  {
+   "zh": "1637 年，笛卡兒出版《談談方法》。",
+   "say": "一六三七年，笛卡兒出版《談談方法》。",
+   "en": "In 1637, Descartes published his Discourse on Method.",
+   "hl": [
+    "1637"
+   ],
+   "v": [
+    "year",
+    "1637",
+    "笛卡兒《談談方法》"
+   ]
+  },
+  {
+   "zh": "他決定把能懷疑的東西全部丟掉，看還剩什麼。",
+   "say": "他決定把能懷疑的東西全部丟掉，看還剩什麼。",
+   "en": "He threw out everything doubtable to see what remained.",
+   "hl": [
+    "全部丟掉"
+   ],
+   "v": [
+    "photo",
+    "c12_art0",
+    "全部丟掉",
+    "wide"
+   ]
+  },
+  {
+   "zh": "最後剩下：我在懷疑，所以我在。我思故我在。",
+   "say": "最後剩下：我在懷疑，所以我在。我思故我在。",
+   "en": "What remained: I doubt, so I exist. I think, therefore I am.",
+   "hl": [
+    "我思故我在"
+   ],
+   "v": [
+    "photo",
+    "c12_ill0",
+    "我思故我在",
+    "wide"
+   ]
+  },
+  {
+   "zh": "看到爆炸新聞，先問：哪裡可以懷疑？",
+   "say": "看到爆炸新聞，先問：哪裡可以懷疑？",
+   "en": "When news explodes, first ask: what can I doubt?",
+   "hl": [
+    "哪裡可以懷疑"
+   ],
+   "v": [
+    "photo",
+    "c12_ill1",
+    "哪裡可以懷疑",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "phi101_c10",
+ "brand": "哲學101",
+ "tag": "王陽明｜知行合一",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c10_ill0": {
+   "src": "img/c10_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c10_ill1": {
+   "src": "img/c10_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c10_ill2": {
+   "src": "img/c10_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c10_ill3": {
+   "src": "img/c10_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "知道卻做不到，代表你還沒真的知道。",
+   "say": "知道卻做不到，代表你還沒真的知道。",
+   "en": "Knowing but not doing means you don't really know yet.",
+   "hl": [
+    "還沒真的知道"
+   ],
+   "v": [
+    "word",
+    "還沒真的知道",
+    ""
+   ]
+  },
+  {
+   "zh": "1509 年，王陽明在貴陽開始講知行合一。",
+   "say": "一五零九年，王陽明在貴陽開始講知行合一。",
+   "en": "In 1509, Wang Yangming began teaching unity of knowing and doing.",
+   "hl": [
+    "知行合一"
+   ],
+   "v": [
+    "year",
+    "1509",
+    "王陽明在貴陽講知行合一"
+   ]
+  },
+  {
+   "zh": "他舉例：看到好色就喜歡，不是看完才決定喜歡。",
+   "say": "他舉例：看到好色就喜歡，不是看完才決定喜歡。",
+   "en": "You like a beautiful color the moment you see it, not after.",
+   "hl": [],
+   "v": [
+    "photo",
+    "c10_ill0",
+    "看到就喜歡",
+    "wide"
+   ]
+  },
+  {
+   "zh": "真的知道，行動會自己跟上。",
+   "say": "真的知道，行動會自己跟上。",
+   "en": "Real knowing pulls the action along.",
+   "hl": [
+    "自己跟上"
+   ],
+   "v": [
+    "photo",
+    "c10_ill1",
+    "自己跟上",
+    "wide"
+   ]
+  },
+  {
+   "zh": "今天挑一件知道很久的事，做五分鐘。",
+   "say": "今天挑一件知道很久的事，做五分鐘。",
+   "en": "Pick one thing you've known for ages. Do it for five minutes.",
+   "hl": [
+    "五分鐘"
+   ],
+   "v": [
+    "photo",
+    "c10_ill2",
+    "五分鐘",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}
