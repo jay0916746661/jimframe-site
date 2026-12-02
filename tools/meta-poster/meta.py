@@ -6,7 +6,8 @@ from datetime import datetime, timezone
 
 API = "https://graph.facebook.com/v21.0"
 IG_API = "https://graph.instagram.com/v21.0"
-KNOWN_IG = {"perfume101tw": "17841463784968737", "jimframe": "17841409075863983"}  # 開發者後台看到的 IG 帳號編號
+KNOWN_IG = {"perfume101tw": "17841463784968737", "jimframe": "17841409075863983", "zhinv.diary": "17841449641733404"}  # 開發者後台看到的 IG 帳號編號
+INFO = []  # 讀到哪些權杖（只有帳號名）
 DIAG = []  # Instagram 登入權杖的診斷訊息（不含權杖）
 HOST = {}  # token -> API base；Instagram 登入的權杖走 graph.instagram.com
 TOKEN = os.environ.get("META_USER_TOKEN", "").strip()
@@ -60,6 +61,9 @@ def ig_login_accounts():
         DIAG.append("IG_LOGIN_TOKENS 沒讀到（Secret 名稱不對或是空的）")
     elif "=" not in raw:
         DIAG.append("IG_LOGIN_TOKENS 格式不對，要寫成 帳號=權杖")
+    pairs = [l for l in raw.replace(",", "\n").splitlines() if "=" in l]
+    INFO.clear()
+    INFO.append(f"讀到 {len(pairs)} 組權杖：" + "、".join(l.split("=", 1)[0].strip().strip('"\'') or "（沒寫帳號）" for l in pairs))
     for line in raw.replace(",", "\n").splitlines():
         if "=" not in line:
             continue

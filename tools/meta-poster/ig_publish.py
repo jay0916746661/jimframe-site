@@ -200,7 +200,7 @@ def main():
         acc = accounts()
         for r in due[:4]:
             if r["account"] not in acc:
-                r["status"], r["note"] = "失敗", "找不到這個 IG 帳號" + (f"（{'；'.join(meta.DIAG)}）" if meta.DIAG else "")
+                r["status"], r["note"] = "失敗", "找不到這個 IG 帳號" + f"（{'；'.join(meta.INFO + meta.DIAG)}；權杖實際對到：{'、'.join(acc) or '無'}）"
                 continue
             igid, tok = acc[r["account"]]
             try:
