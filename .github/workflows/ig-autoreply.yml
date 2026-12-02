@@ -1,7 +1,8 @@
-name: IG 留言關鍵字自動回覆（藝術101「名畫」）
+name: IG 留言關鍵字自動回覆（全頻道，讀 autoreply_channels.csv）
 
 # 找 7 天內含關鍵字的新留言 → 私訊回覆連結 → 公開回一句。手動觸發可選 dry_run=true 只列清單。
 # 2026-12-01 Jim 確認：公開回覆，每 30 分鐘自動跑（排程一律正式送出）。權杖沿用 META_USER_TOKEN。
+# 2026-12-02 改全頻道：帳號與關鍵字在 tools/meta-poster/autoreply_channels.csv；排程觸發後守 5 小時、每 30 分鐘掃一次（GitHub 排程常漏跑）。
 
 on:
   schedule:
@@ -13,9 +14,14 @@ on:
         default: "false"
         required: false
         type: string
+      account:
+        description: "只跑某個帳號（空白＝設定表裡全部開啟的帳號）"
+        default: ""
+        required: false
+        type: string
       keyword:
-        description: "留言關鍵字"
-        default: "名畫"
+        description: "臨時換關鍵字（要同時填帳號）"
+        default: ""
         required: false
         type: string
 
@@ -29,7 +35,7 @@ concurrency:
 jobs:
   reply:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 320
     steps:
       - uses: actions/checkout@v4
         with:
@@ -46,19 +52,24 @@ jobs:
         continue-on-error: true
         env:
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
-          IG_KEYWORD: ${{ github.event.inputs.keyword || '名畫' }}
+          IG_ACCOUNT: ${{ github.event.inputs.account || '' }}
+          IG_KEYWORD: ${{ github.event.inputs.keyword || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
-        run: python -u tools/meta-poster/ig_autoreply.py
-      - name: 存回紀錄（只有 social/insights/ig_autoreply_log.csv）
-        if: ${{ !cancelled() }}
         run: |
-          set -euo pipefail
-          [ -f social/insights/ig_autoreply_log.csv ] || exit 0
           git config user.name "ig-autoreply"
           git config user.email "ig-autoreply@users.noreply.github.com"
-          git add -- social/insights/ig_autoreply_log.csv
-          git diff --cached --quiet && exit 0
-          git commit -m "IG 名畫留言自動回覆紀錄 $(TZ=Asia/Taipei date '+%F %H:%M')"
-          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+          ROUNDS=1; [ "${{ github.event_name }}" = "schedule" ] && ROUNDS=10
+          rc=0
+          for i in $(seq 1 $ROUNDS); do
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" || true
+            python -u tools/meta-poster/ig_autoreply.py || rc=1
+            git add -- social/insights/ig_autoreply_log_all.csv 2>/dev/null || true
+            if ! git diff --cached --quiet; then
+              git commit -q -m "IG 留言自動回覆紀錄 $(TZ=Asia/Taipei date '+%F %H:%M')"
+              for k in 1 2 3; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+            fi
+            if [ $i -lt $ROUNDS ]; then sleep 1800; fi
+          done
+          exit $rc
       - if: ${{ !cancelled() && steps.run.outcome == 'failure' }}
         run: exit 1

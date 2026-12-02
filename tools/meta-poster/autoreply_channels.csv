@@ -1,0 +1,31 @@
+﻿"enabled","account","keyword","link","dm_text","public_ok","public_fallback"
+"1","art101.tw","名畫","https://art101tw.github.io","嗨！謝謝你留言「名畫」🎨
+每一幅名畫背後的完整故事都整理在這裡 👉 {link}
+也可以在網站訂閱電子報，每週一篇名畫故事寄到你的信箱 📩","已經私訊給你囉 📩 沒看到的話，點一下「訊息請求」","完整故事整理在 {link_short}（個人檔案也有連結）🎨"
+"1","art101.tw","路線","https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%AB%E5%BE%B7%E8%B7%AF%E4%B8%89%E6%AE%B512%E5%B7%B751%E5%BC%8417%E8%99%9F&destination=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B597%E8%99%9F&waypoints=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B521%E8%99%9F%7C%E5%8F%B0%E5%8C%97%E5%B8%82%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B577%E8%99%9F","嗨！謝謝你留言「路線」📍
+敦化南路四間畫廊的走路導航在這裡（新苑藝術 → 谷公館 → 藍騎士藝術空間 → 亞紀畫廊，約 35 分鐘）👉 {link}
+週三到週六下午 1 點後出發四間都有開；換展期間可能休息，出發前看一下各畫廊公告 🙂","已經私訊給你囉 📩 沒看到的話，點一下「訊息請求」","四間畫廊的地址都在貼文裡，複製到 Google 地圖就能導航 📍"
+"1","reading.after","讀","","嗨！謝謝你留言「讀」📖 重點整理給你：
+
+{caption_digest}
+
+讀完覺得哪一點最有感？回我一句就好 🙂","已經私訊給你囉 📩 沒看到的話，點一下「訊息請求」","重點都整理在這則貼文的文案裡，收藏起來慢慢看 📖"
+"1","coffeestory101","地圖","https://coffeestory101.github.io","嗨！謝謝你留言「地圖」☕
+台北老咖啡館的地址、故事和推薦品項都整理在這裡 👉 {link}
+存起來，下次路過就知道要點什麼 🗺️","已經私訊給你囉 📩 沒看到的話，點一下「訊息請求」","台北咖啡地圖整理在 {link_short}（個人檔案也有連結）☕"
+"1","jazz101tw","歌單","https://jay0916746661.github.io/jimframe-site/jazz/listen.html","嗨！謝謝你留言「歌單」🎷
+每一集提到的人和唱片都整理在這裡，可以照著年代一路聽下去 👉 {link}","已經私訊給你囉 📩 沒看到的話，點一下「訊息請求」","整理在 {link_short}（個人檔案也有連結）🎷"
+"1","socialdance101","舞種","https://socialdance101tw.github.io","嗨！謝謝你留言「舞種」💃
+各種社交舞的由來、音樂和怎麼分辨都整理在這裡 👉 {link}","已經私訊給你囉 📩 沒看到的話，點一下「訊息請求」","整理在 {link_short}（個人檔案也有連結）💃"
+"0","perfume101tw","香調","","先填網站或整理頁網址再把 enabled 改成 1","",""
+"0","theguitarstory101","吉他","","先填網站或整理頁網址再把 enabled 改成 1","",""
+"0","untold.trip0","清單","","先填網站或整理頁網址再把 enabled 改成 1","",""
+"0","untold.rent","檢查","","先填網站或整理頁網址再把 enabled 改成 1","",""
+"0","philosophy101.tw","書單","","先填網站或整理頁網址再把 enabled 改成 1","",""
+"0","taipei.weekendmap","週末","","先填網站或整理頁網址再把 enabled 改成 1","",""
+"0","drinkstory.tw","酒單","","先填網站或整理頁網址再把 enabled 改成 1","",""
+"0","camerakong.tw","相機","","先填網站或整理頁網址再把 enabled 改成 1","",""
+"0","dessert.origins","甜點","","先填網站或整理頁網址再把 enabled 改成 1","",""
+"0","brand.origins.tw","品牌","","先填網站或整理頁網址再把 enabled 改成 1","",""
+"0","flower.origins","花語","","先填網站或整理頁網址再把 enabled 改成 1","",""
+"0","taiwan.mountainsea","路線","","先填網站或整理頁網址再把 enabled 改成 1","",""
