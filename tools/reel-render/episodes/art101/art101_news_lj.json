@@ -34,6 +34,11 @@
    "src": "img/art101_lj_mich.jpg",
    "credit": "圖：達尼埃萊・達・沃爾泰拉／米開朗基羅肖像（局部），紐約大都會博物館／Wikimedia Commons（公有領域）",
    "page": "https://commons.wikimedia.org/wiki/File:Miguel_%C3%81ngel,_por_Daniele_da_Volterra_(detalle).jpg"
+  },
+  "death": {
+   "src": "img/art101_lj_death.jpg",
+   "credit": "圖：米開朗基羅／《最後的審判》左下角局部 1536–41，梵蒂岡西斯汀禮拜堂／Wikimedia Commons（公有領域）；紅圈為本頻道標示",
+   "page": "https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg"
   }
  },
  "lines": [
@@ -79,17 +84,17 @@
    "say": "第一個大家早就知道：聖巴多羅買手上那張人皮，臉就是他自己。"
   },
   {
-   "zh": "第二個藏在左下角，從土裡復活的人群裡。",
-   "en": "The second is hidden in the lower left, among the dead rising from the earth.",
+   "zh": "第二個藏在左下角的復活人群裡，就在死神的布褶之間。",
+   "en": "The second hides among the risen dead in the lower left, in the folds of Death's robe.",
    "hl": [
-    "左下角"
+    "死神"
    ],
    "v": [
     "q",
     "？",
     "第二個在哪裡"
    ],
-   "say": "第二個藏在左下角，從土裡復活的人群裡。"
+   "say": "第二個藏在左下角的復活人群裡，就在死神的布褶之間。"
   },
   {
    "zh": "策展人說，這次清洗證實了學者幾十年前的推測。",
@@ -99,8 +104,8 @@
    ],
    "v": [
     "photo",
-    "rise",
-    "左下角：從土裡復活的人群",
+    "death",
+    "紅圈：戴兜帽的死神",
     "wide"
    ],
    "say": "策展人說，這次清洗證實了學者幾十年前的推測。"
