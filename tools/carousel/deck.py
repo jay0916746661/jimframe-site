@@ -63,7 +63,7 @@ STYLE = {
     "camerakong":    dict(bg="#161616", fg="#efe9df", accent="#d6a23a", sub="#8f8a80", account="camerakong.tw", folder="camerakong"),
     "dessert":       dict(bg="#fbf8f3", fg="#2a2420", accent="#c2185b", sub="#8a817a", account="dessert.origins", folder="dessert"),
     "flower":        dict(bg="#e9e8e6", fg="#22211f", accent="#7a5c8f", sub="#85827e", account="flower.origins", folder="flower"),
-    "zhinv":         dict(bg="#fff4f4", fg="#2b1f22", accent="#e0566f", sub="#8f7f82", account="lovestreettaipei", folder="zhinv"),
+    "zhinv":         dict(bg="#fff4f4", fg="#2b1f22", accent="#e0566f", sub="#8f7f82", account="zhinv.diary", folder="zhinv"),
 }
 DEFAULT = dict(bg="#f3f0ea", fg="#1e1e1e", accent="#b4532a", sub="#808080", account="", folder="misc")
 
