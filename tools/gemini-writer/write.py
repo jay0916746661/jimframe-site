@@ -42,6 +42,15 @@ KINDS = {
               "## 待查\n（你不確定的地方逐條列出；找不到出處的寧可寫「待查」，不要自己補）",
     "文案": "請替這個題目寫 IG 文案與 Threads 版：{topic}\n\n格式：\n## IG 文案\n（第一行鉤子；150–300 字；結尾提問；3–5 個 hashtag）\n"
             "## Threads 版\n（500 字內）\n## 出處\n## 待查",
+    "輪播": "請做一組「一張看完」收藏型輪播，主題：{topic}\n"
+            "這種輪播要讓人想存起來對照用：同一類東西列 6–9 項，每項一句話講出差別。不是故事，是對照表。\n"
+            "完全照下面格式輸出，不要多加別的段落（程式會直接拿去出圖）：\n"
+            "---\nchannel: {key}\nid: （英文小寫與 - ，例如 nine-jazz-styles）\ntitle: （封面大字，12 字內）\n"
+            "kicker: 一張看完\ncta: （結尾一句，叫人收藏或下次怎麼用，20 字內）\n---\n"
+            "## 項目名稱｜標籤（年代、地區或價格等，可省略）\n一句話重點（20 字內，講出跟別項的差別）\n補充一到兩句（每句 30 字內）\n\n"
+            "（每個項目一個 ##，6–9 項。人名、品牌、作品、風格用官方原名，不要自己翻譯；不確定的數字寧可不寫）\n\n"
+            "```caption\n（IG 文案：第一行鉤子；正文 100–200 字；結尾一句請人收藏或留言；3–5 個 hashtag）\n```\n"
+            "## 出處\n（每項至少一個網址）\n## 待查\n（不確定的逐條列出）",
     "Threads": "請寫 {count} 則 Threads 貼文，主題方向：{topic}\n每則 500 字內、口語、第一句就要抓人；每則之間用一行 --- 分開；"
                "最後列 ## 出處 和 ## 待查。",
 }
@@ -88,7 +97,7 @@ def build_prompt(ch, kind, topic, count):
     rules += "\n\n" + (own.read_text(encoding="utf-8") if own.exists() else "")
     seen = recent_topics(ch["accounts"])
     tmpl = KINDS[kind]
-    task = tmpl.format(topic=topic or "（自由發揮，符合頻道定位）", count=count,
+    task = tmpl.format(topic=topic or "（自由發揮，符合頻道定位）", count=count, key=ch["key"],
                        min_chars=ch.get("min_chars", 140), max_chars=ch.get("max_chars", 180))
     prompt = f"頻道：{ch['name']}\n\n{task}\n\n已經做過的題目（最近的在前面，不要重複）：\n" + \
              "\n".join(f"- {s}" for s in seen[:150])

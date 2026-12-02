@@ -17,7 +17,7 @@ on:
         required: true
         type: choice
         default: 選題
-        options: [選題, 單集稿, 文案, Threads]
+        options: [選題, 單集稿, 文案, Threads, 輪播]
       topic:
         description: "題目（單集稿必填；多集用 ；分隔，一次最多 10 集）"
         required: false

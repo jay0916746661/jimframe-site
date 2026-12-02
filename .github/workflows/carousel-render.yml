@@ -1,0 +1,90 @@
+name: 輪播出圖（手動）
+
+# 降級後的生產線（2026-12-02）：Gemini 寫稿選「輪播」→ 草稿在 drafts/<頻道>/ → 這裡按 Run workflow 出圖。
+# 不用 Claude、不用配音。出圖結果放在這次執行的 artifact 先看；勾「排進佇列」才會把圖放進 social/media 並加一列 IG 待發。
+# 圖的樣式在 tools/carousel/deck.py 的 STYLE（每個頻道一組顏色）。
+
+on:
+  workflow_dispatch:
+    inputs:
+      draft:
+        description: "草稿路徑，例如 drafts/jazz101/20261203_1200_輪播_九種爵士風格.md"
+        required: true
+        type: string
+      publish_at:
+        description: "排程時間（台北，例如 2026-12-05 12:00）；空白＝只出圖不排"
+        required: false
+        default: ""
+        type: string
+      queue:
+        description: "出圖後排進 IG 佇列（要填時間）"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: carousel-render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /tools/carousel/
+            /tools/meta-poster/ig_queue.csv
+            /drafts/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 裝字型與 Pillow
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk >/dev/null && pip install -q pillow
+      - name: 出圖
+        env:
+          DRAFT: ${{ inputs.draft }}
+          WHEN: ${{ inputs.publish_at }}
+        run: |
+          set -euo pipefail
+          [ -f "$DRAFT" ] || { echo "找不到草稿：$DRAFT"; exit 1; }
+          cp "$DRAFT" /tmp/deck.md
+          if [ -n "$WHEN" ]; then
+            # 把時間寫進設定區塊（已經有就換掉）
+            python3 - <<'PY'
+          import os, re
+          p = "/tmp/deck.md"; t = open(p, encoding="utf-8").read(); w = os.environ["WHEN"]
+          if re.search(r"^publish_at:.*$", t, re.M):
+              t = re.sub(r"^publish_at:.*$", f"publish_at: {w}", t, count=1, flags=re.M)
+          else:
+              t = re.sub(r"^---\n", f"---\npublish_at: {w}\n", t, count=1, flags=re.M)
+          open(p, "w", encoding="utf-8").write(t)
+          PY
+          fi
+          mkdir -p /tmp/out
+          python3 tools/carousel/deck.py /tmp/deck.md --out /tmp/out
+          ls /tmp/out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: carousel
+          path: /tmp/out/*.jpg
+      - name: 排進 IG 佇列
+        if: ${{ inputs.queue && inputs.publish_at != '' }}
+        run: |
+          set -euo pipefail
+          git config user.name "carousel-render"
+          git config user.email "carousel-render@users.noreply.github.com"
+          python3 tools/carousel/deck.py /tmp/deck.md --queue
+          git add --sparse -- social/media tools/meta-poster/ig_queue.csv
+          bad=$(git diff --cached --name-only | grep -v -e '^social/media/' -e '^tools/meta-poster/ig_queue.csv$' || true)
+          if [ -n "$bad" ]; then echo "拒絕提交其他檔案：$bad"; exit 1; fi
+          git diff --cached --quiet && { echo "沒有變動"; exit 0; }
+          git commit -q -m "輪播出圖＋排程：${{ inputs.draft }} ${{ inputs.publish_at }}"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 10; done
+          exit 1
