@@ -58,6 +58,12 @@ STYLE = {
     "weekendmap":    dict(bg="#f2efe6", fg="#1f2a24", accent="#2e7d5b", sub="#77806f", account="taipei.weekendmap", folder="weekendmap"),
     "mountainsea":   dict(bg="#eaf0ee", fg="#17262a", accent="#2b6f8a", sub="#6c7d80", account="taiwan.mountainsea", folder="mountainsea"),
     "jimframe":      dict(bg="#111111", fg="#f2f2f2", accent="#d9b26f", sub="#9a9a9a", account="jimframe", folder="jimframe"),
+    "rent":          dict(bg="#eef1f3", fg="#1b2329", accent="#c0392b", sub="#6f7b84", account="untold.rent", folder="untold.rent"),
+    "brand":         dict(bg="#0f1b2d", fg="#f2ead8", accent="#c9a45c", sub="#8d93a0", account="brand.origins.tw", folder="brand.origins.tw"),
+    "camerakong":    dict(bg="#161616", fg="#efe9df", accent="#d6a23a", sub="#8f8a80", account="camerakong.tw", folder="camerakong"),
+    "dessert":       dict(bg="#fbf8f3", fg="#2a2420", accent="#c2185b", sub="#8a817a", account="dessert.origins", folder="dessert"),
+    "flower":        dict(bg="#e9e8e6", fg="#22211f", accent="#7a5c8f", sub="#85827e", account="flower.origins", folder="flower"),
+    "zhinv":         dict(bg="#fff4f4", fg="#2b1f22", accent="#e0566f", sub="#8f7f82", account="lovestreettaipei", folder="zhinv"),
 }
 DEFAULT = dict(bg="#f3f0ea", fg="#1e1e1e", accent="#b4532a", sub="#808080", account="", folder="misc")
 

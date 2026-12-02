@@ -11,7 +11,7 @@ on:
         description: "頻道"
         required: true
         type: choice
-        options: [coffee101, jazz101, art101, guitar101, sd101, perfume101, drink, untold, reading, philosophy101, psychology101, weekendmap, mountainsea, jimframe]
+        options: [coffee101, jazz101, art101, guitar101, sd101, perfume101, drink, untold, reading, philosophy101, psychology101, weekendmap, mountainsea, jimframe, rent, brand, camerakong, dessert, flower, zhinv]
       kind:
         description: "種類"
         required: true
