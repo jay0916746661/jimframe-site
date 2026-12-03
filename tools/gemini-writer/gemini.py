@@ -102,7 +102,7 @@ def generate(prompt, system="", model=None, search=False, temperature=0.8, retri
                 use_search = False
                 note.append("搜尋查證的免費額度用完，改成不搜尋（出處請人工補）")
                 continue
-            if "HTTP 429" in s and model not in FALLBACKS[-1:]:
+            if ("HTTP 429" in s or "HTTP 503" in s) and model not in FALLBACKS[-1:]:
                 nxt = next((m for m in FALLBACKS if m != model and m not in tried_models), None)
                 if nxt:
                     tried_models.add(model)
