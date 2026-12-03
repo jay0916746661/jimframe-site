@@ -15,6 +15,8 @@ import urllib.request
 
 BASE = "https://generativelanguage.googleapis.com/v1beta"
 DEFAULT_MODEL = "gemini-flash-latest"
+# 免費額度 429 時依序改用（各模型免費額度分開算）
+FALLBACKS = ["gemini-2.5-flash", "gemini-2.5-flash-lite"]
 
 
 class GeminiError(RuntimeError):
@@ -74,7 +76,8 @@ def generate(prompt, system="", model=None, search=False, temperature=0.8, retri
         body["systemInstruction"] = {"parts": [{"text": system}]}
     use_search = search
     tried_pick = False
-    for attempt in range(retries + 2):
+    tried_models = set()
+    for attempt in range(retries + 6):
         b = dict(body)
         if use_search:
             b["tools"] = [{"google_search": {}}]
@@ -95,6 +98,17 @@ def generate(prompt, system="", model=None, search=False, temperature=0.8, retri
             if ("HTTP 429" in s or "HTTP 500" in s or "HTTP 503" in s) and attempt < retries:
                 time.sleep(20 * (attempt + 1))
                 continue
+            if "HTTP 429" in s and use_search:
+                use_search = False
+                note.append("搜尋查證的免費額度用完，改成不搜尋（出處請人工補）")
+                continue
+            if "HTTP 429" in s and model not in FALLBACKS[-1:]:
+                nxt = next((m for m in FALLBACKS if m != model and m not in tried_models), None)
+                if nxt:
+                    tried_models.add(model)
+                    note.append(f"{model} 免費額度用完，改用 {nxt}")
+                    model = nxt
+                    continue
             raise
         cands = data.get("candidates") or []
         if not cands:
