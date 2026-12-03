@@ -1,0 +1,174 @@
+{
+ "id": "art101_mh54",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "古希臘彩色雕像｜Gods in Color 2003",
+ "images": {
+  "sphinx": {
+   "src": "img/art101_mh54_sphinx.jpg",
+   "credit": "圖：大理石人面獅身像，大都會藝術博物館；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Marble_capital_and_finial_in_the_form_of_a_sphinx_MET_DT375020.jpg"
+  },
+  "winck": {
+   "src": "img/art101_mh54_winck.jpg",
+   "credit": "圖：安潔莉卡．考夫曼《溫克爾曼肖像》，1764；Angelica Kauffmann；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Johann_Joachim_Winckelmann_(Angelika_Kaufmann).jpg"
+  },
+  "archer": {
+   "src": "img/art101_mh54_archer.jpg",
+   "credit": "圖：埃伊納島阿法埃亞神廟弓箭手（原作），慕尼黑古代雕塑館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Aphaia_pediment_Paris_W-XI_Glyptothek_Munich_81.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "你印象中雪白的古希臘雕像，當年其實塗滿了顏色。",
+   "say": "你印象中雪白的古希臘雕像，當年其實塗滿了顏色。",
+   "en": "Those snow-white ancient Greek statues? They were once covered in paint.",
+   "hl": [
+    "塗滿了顏色"
+   ],
+   "v": [
+    "word",
+    "原本是彩色的",
+    "They were painted"
+   ]
+  },
+  {
+   "zh": "大都會博物館這座約西元前530年的人面獅身像，到今天還留著紅、黑、藍的顏料。",
+   "say": "大都會博物館這座約西元前五三〇年的人面獅身像，到今天還留著紅、黑、藍的顏料。",
+   "en": "This sphinx at the Met, from around 530 BC, still has traces of red, black and blue.",
+   "hl": [
+    "紅、黑、藍"
+   ],
+   "v": [
+    "photo",
+    "sphinx",
+    "人面獅身像，約西元前530年，大都會藝術博物館",
+    "tall"
+   ]
+  },
+  {
+   "zh": "只是兩千多年的風吹日曬，大部分顏色都掉了。",
+   "say": "只是兩千多年的風吹日曬，大部分顏色都掉了。",
+   "en": "But over two thousand years, time and weather stripped most of the color away.",
+   "hl": [
+    "掉了"
+   ],
+   "v": [
+    "q",
+    "？",
+    "顏色去哪了？"
+   ]
+  },
+  {
+   "zh": "文藝復興的藝術家挖出這些褪色的雕像，自己的作品也跟著不上色。",
+   "say": "文藝復興的藝術家挖出這些褪色的雕像，自己的作品也跟著不上色。",
+   "en": "Renaissance artists dug up these faded statues and left their own stone unpainted too.",
+   "hl": [
+    "不上色"
+   ],
+   "v": [
+    "word",
+    "素白",
+    "Bare stone became the look"
+   ]
+  },
+  {
+   "zh": "18世紀，被稱為藝術史之父的溫克爾曼還寫：身體越白，就越美。",
+   "say": "十八世紀，被稱為藝術史之父的溫克爾曼還寫：身體越白，就越美。",
+   "en": "In the 18th century, Winckelmann, called the father of art history, wrote: the whiter the body, the more beautiful.",
+   "hl": [
+    "越白"
+   ],
+   "v": [
+    "photo",
+    "winck",
+    "溫克爾曼，安潔莉卡．考夫曼繪，1764",
+    "tall"
+   ]
+  },
+  {
+   "zh": "後來，德國考古學家Brinkmann 夫婦，用紫外線和貼著石面的側光照雕像。",
+   "say": "後來，德國考古學家Brinkmann 夫婦，用紫外線和貼著石面的側光照雕像。",
+   "en": "Then German archaeologists Vinzenz and Ulrike Brinkmann lit the statues with UV and low raking light.",
+   "hl": [
+    "紫外線"
+   ],
+   "v": [
+    "word",
+    "紫外線＋側光",
+    "UV and raking light"
+   ]
+  },
+  {
+   "zh": "塗過顏料的地方風化得比較慢，留下所謂的顏料幽靈。",
+   "say": "塗過顏料的地方風化得比較慢，留下所謂的顏料幽靈。",
+   "en": "Painted areas weathered more slowly, leaving 'paint ghosts' behind.",
+   "hl": [
+    "顏料幽靈"
+   ],
+   "v": [
+    "photo",
+    "archer",
+    "埃伊納島神廟的弓箭手（原作），慕尼黑古代雕塑館",
+    "tall"
+   ]
+  },
+  {
+   "zh": "他們照著痕跡做出全彩複製品，2003年在慕尼黑首展，叫做Gods in Color。",
+   "say": "他們照著痕跡做出全彩複製品，二〇〇三年在慕尼黑首展，叫做Gods in Color。",
+   "en": "They built full-color replicas from those traces. Gods in Color opened in Munich in 2003.",
+   "hl": [
+    "Gods in Color"
+   ],
+   "v": [
+    "year",
+    "2003",
+    "Gods in Color 慕尼黑首展"
+   ]
+  },
+  {
+   "zh": "這個展巡迴了二十年，超過300萬人看過。",
+   "say": "這個展巡迴了二十年，超過三百萬人看過。",
+   "en": "The show has toured for twenty years, seen by more than 3 million people.",
+   "hl": [
+    "300萬人"
+   ],
+   "v": [
+    "num",
+    300,
+    "",
+    "萬人",
+    "巡迴二十年的觀眾"
+   ]
+  },
+  {
+   "zh": "你比較喜歡雕像白色的樣子，還是彩色的？",
+   "say": "你比較喜歡雕像白色的樣子，還是彩色的？",
+   "en": "Do you prefer the statues white, or in color?",
+   "hl": [
+    "彩色"
+   ],
+   "v": [
+    "chips",
+    [
+     "白色",
+     "彩色"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

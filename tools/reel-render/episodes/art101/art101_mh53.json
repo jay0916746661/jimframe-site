@@ -1,0 +1,182 @@
+{
+ "id": "art101_mh53",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "薩莫色雷斯的勝利女神｜1863",
+ "images": {
+  "full": {
+   "src": "img/art101_mh53_full.jpg",
+   "credit": "圖：《薩莫色雷斯的勝利女神》，羅浮宮；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Nike_of_Samothrake_Louvre_Ma2369.jpg"
+  },
+  "prow": {
+   "src": "img/art101_mh53_full.jpg",
+   "credit": "圖：勝利女神腳下的船頭（局部），羅浮宮；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Nike_of_Samothrake_Louvre_Ma2369.jpg",
+   "crop": [
+    0,
+    1850,
+    1920,
+    1056
+   ]
+  },
+  "site": {
+   "src": "img/art101_mh53_site.jpg",
+   "credit": "圖：薩莫色雷斯島大神聖所遺址；Ivan Koev；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_the_Great_Gods_and_the_sea.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "羅浮宮的勝利女神沒有手臂，但她的右手，就放在附近的玻璃櫃裡。",
+   "say": "羅浮宮的勝利女神沒有手臂，但她的右手，就放在附近的玻璃櫃裡。",
+   "en": "The Winged Victory in the Louvre has no arms. But her right hand is in a glass case nearby.",
+   "hl": [
+    "玻璃櫃"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "《薩莫色雷斯的勝利女神》，羅浮宮",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1863年，法國外交官Charles Champoiseau在薩莫色雷斯島挖到她。",
+   "say": "一八六三年，法國外交官Charles Champoiseau在薩莫色雷斯島挖到她。",
+   "en": "In 1863, French diplomat Charles Champoiseau dug her up on the Greek island of Samothrace.",
+   "hl": [
+    "薩莫色雷斯島"
+   ],
+   "v": [
+    "year",
+    "1863",
+    "薩莫色雷斯島出土"
+   ]
+  },
+  {
+   "zh": "他帶回大約110塊碎片，但找不到頭，也找不到手臂。",
+   "say": "他帶回大約一百一十塊碎片，但找不到頭，也找不到手臂。",
+   "en": "He brought back about 110 fragments, but no head and no arms.",
+   "hl": [
+    "110塊碎片"
+   ],
+   "v": [
+    "num",
+    110,
+    "",
+    "塊",
+    "碎片，沒有頭和手臂"
+   ]
+  },
+  {
+   "zh": "1879年他回去再找，還是沒有，只帶回她腳下的船頭。",
+   "say": "一八七九年他回去再找，還是沒有，只帶回她腳下的船頭。",
+   "en": "In 1879 he went back. Still no head or arms, only the ship's prow she stands on.",
+   "hl": [
+    "船頭"
+   ],
+   "v": [
+    "photo",
+    "prow",
+    "她腳下的船頭",
+    "sq"
+   ]
+  },
+  {
+   "zh": "1875年，奧地利考古隊找到她的大拇指和一截無名指。",
+   "say": "一八七五年，奧地利考古隊找到她的大拇指和一截無名指。",
+   "en": "In 1875, an Austrian team found her thumb and part of a ring finger.",
+   "hl": [
+    "大拇指"
+   ],
+   "v": [
+    "word",
+    "大拇指",
+    "An Austrian team found the thumb"
+   ]
+  },
+  {
+   "zh": "1950年，紐約大學的考古隊又挖出她的手掌。",
+   "say": "一九五〇年，紐約大學的考古隊又挖出她的手掌。",
+   "en": "In 1950, a New York University dig turned up her palm.",
+   "hl": [
+    "手掌"
+   ],
+   "v": [
+    "year",
+    "1950",
+    "紐約大學考古隊挖出手掌"
+   ]
+  },
+  {
+   "zh": "羅浮宮館員Jean Charbonneaux在場，認定這就是她的手。",
+   "say": "羅浮宮館員Jean Charbonneaux在場，認定這就是她的手。",
+   "en": "Louvre curator Jean Charbonneaux was there, and judged it to be her hand.",
+   "hl": [
+    "她的手"
+   ],
+   "v": [
+    "photo",
+    "site",
+    "薩莫色雷斯島的大神聖所遺址",
+    "wide"
+   ]
+  },
+  {
+   "zh": "這隻手約27公分，沒有裝回去，而是放進階梯旁的玻璃櫃。",
+   "say": "這隻手約二十七公分，沒有裝回去，而是放進階梯旁的玻璃櫃。",
+   "en": "The hand, about 27 cm tall, wasn't put back on. It sits in a case by the staircase.",
+   "hl": [
+    "27公分"
+   ],
+   "v": [
+    "num",
+    27,
+    "",
+    "公分",
+    "右手放在羅浮宮的玻璃櫃"
+   ]
+  },
+  {
+   "zh": "他說，就算找到整條手臂，大概也不會裝上去，會破壞整體的美。",
+   "say": "他說，就算找到整條手臂，大概也不會裝上去，會破壞整體的美。",
+   "en": "He said even a whole arm probably wouldn't be attached. It would spoil the effect.",
+   "hl": [
+    "破壞整體的美"
+   ],
+   "v": [
+    "q",
+    "？",
+    "找到手臂，要裝回去嗎？"
+   ]
+  },
+  {
+   "zh": "你覺得手該裝回去，還是維持現在的樣子？",
+   "say": "你覺得手該裝回去，還是維持現在的樣子？",
+   "en": "Should the hand go back on, or should she stay as she is?",
+   "hl": [
+    "裝回去"
+   ],
+   "v": [
+    "chips",
+    [
+     "裝回去",
+     "維持現狀"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

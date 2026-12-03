@@ -1,0 +1,175 @@
+{
+ "id": "art101_mh56",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "范米格倫｜1945",
+ "images": {
+  "goring": {
+   "src": "img/art101_mh56_goring.jpg",
+   "credit": "圖：范米格倫作畫，荷蘭國家檔案館；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Han_van_Meegeren,_werkend_aan_%27Christus_temidden_van_de_schriftgeleerden%27,_om_te_bewijzen_dat_hij_de_Emma%C3%BCsgangers_van,_RP-F-2005-10.jpg"
+  },
+  "painting": {
+   "src": "img/art101_mh56_painting.jpg",
+   "credit": "圖：1945 年范米格倫在看守下作畫，荷蘭國家檔案館；Koos Raucamp；Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:HanVanMeegerenOct1945.jpg"
+  },
+  "vermeer": {
+   "src": "img/art101_mh56_vermeer.jpg",
+   "credit": "圖：維梅爾《倒牛奶的女僕》，阿姆斯特丹國家博物館；Johannes Vermeer；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "二戰後，有個荷蘭畫家為了不被當成通敵者，只好證明自己是騙子。",
+   "say": "二戰後，有個荷蘭畫家為了不被當成通敵者，只好證明自己是騙子。",
+   "en": "After WWII, a Dutch painter had to prove he was a fraud to avoid being judged a collaborator.",
+   "hl": [
+    "騙子"
+   ],
+   "v": [
+    "word",
+    "證明自己是騙子",
+    "Prove you're a fake"
+   ]
+  },
+  {
+   "zh": "他叫范米格倫，戰爭期間，他的一幅「維梅爾」賣到了納粹高官戈林手上。",
+   "say": "他叫范米格倫，戰爭期間，他的一幅維梅爾，賣到了納粹高官戈林手上。",
+   "en": "His name was Han van Meegeren. During the war, one of his 'Vermeers' ended up with Nazi leader Hermann Göring.",
+   "hl": [
+    "戈林"
+   ],
+   "v": [
+    "photo",
+    "goring",
+    "范米格倫",
+    "wide"
+   ]
+  },
+  {
+   "zh": "成交價是165萬荷蘭盾。",
+   "say": "成交價是一百六十五萬荷蘭盾。",
+   "en": "The price: 1.65 million guilders.",
+   "hl": [
+    "165萬荷蘭盾"
+   ],
+   "v": [
+    "num",
+    165,
+    "",
+    "萬荷蘭盾",
+    "賣給戈林的價格"
+   ]
+  },
+  {
+   "zh": "1945年5月，他被控把國寶賣給敵人而被捕，可能被判死刑。",
+   "say": "一九四五年五月，他被控把國寶賣給敵人而被捕，可能被判死刑。",
+   "en": "In May 1945 he was arrested for selling a national treasure to the enemy. He faced a possible death sentence.",
+   "hl": [
+    "死刑"
+   ],
+   "v": [
+    "year",
+    "1945",
+    "被控通敵，可能判死刑"
+   ]
+  },
+  {
+   "zh": "他招認：那幅畫不是維梅爾，是他自己畫的。",
+   "say": "他招認：那幅畫不是維梅爾，是他自己畫的。",
+   "en": "He confessed: the painting wasn't a Vermeer. He had painted it himself.",
+   "hl": [
+    "自己畫的"
+   ],
+   "v": [
+    "word",
+    "是我畫的",
+    "I painted it myself"
+   ]
+  },
+  {
+   "zh": "為了證明，他在警衛和見證人面前，再畫了一幅「維梅爾」。",
+   "say": "為了證明，他在警衛和見證人面前，再畫了一幅維梅爾。",
+   "en": "To prove it, he painted another 'Vermeer' under guard, in front of witnesses.",
+   "hl": [
+    "見證人"
+   ],
+   "v": [
+    "photo",
+    "painting",
+    "1945年，范米格倫在看守下作畫",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1947年開庭，通敵罪撤銷，改判偽造和詐欺，關1年。",
+   "say": "一九四七年開庭，通敵罪撤銷，改判偽造和詐欺，關一年。",
+   "en": "At his 1947 trial, the collaboration charge was dropped. He got one year for forgery and fraud.",
+   "hl": [
+    "偽造和詐欺"
+   ],
+   "v": [
+    "cmp",
+    "通敵",
+    "偽造＋詐欺",
+    "可能判死刑 vs 判刑 1 年"
+   ]
+  },
+  {
+   "zh": "騙過戈林這件事，反而讓荷蘭人把他當成英雄。",
+   "say": "騙過戈林這件事，反而讓荷蘭人把他當成英雄。",
+   "en": "Fooling Göring made him a hero to the Dutch.",
+   "hl": [
+    "英雄"
+   ],
+   "v": [
+    "photo",
+    "vermeer",
+    "真正的維梅爾：《倒牛奶的女僕》",
+    "tall"
+   ]
+  },
+  {
+   "zh": "判決後不到兩個月，他心臟病過世，一天牢都沒坐。",
+   "say": "判決後不到兩個月，他心臟病過世，一天牢都沒坐。",
+   "en": "Less than two months after the verdict, he died of a heart attack without serving a day.",
+   "hl": [
+    "一天牢都沒坐"
+   ],
+   "v": [
+    "word",
+    "一天牢都沒坐",
+    "He never served a day"
+   ]
+  },
+  {
+   "zh": "你覺得范米格倫比較像騙子，還是英雄？",
+   "say": "你覺得范米格倫比較像騙子，還是英雄？",
+   "en": "Was van Meegeren more of a fraud, or a hero?",
+   "hl": [
+    "英雄"
+   ],
+   "v": [
+    "chips",
+    [
+     "騙子",
+     "英雄"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

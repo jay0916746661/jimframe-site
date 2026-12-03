@@ -1,0 +1,177 @@
+{
+ "id": "art101_mh55",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "秦始皇兵馬俑｜1974",
+ "images": {
+  "pit": {
+   "src": "img/art101_mh55_pit.jpg",
+   "credit": "圖：兵馬俑一號坑；shankar s. from Dubai, united arab emira；Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:And_this_is_only_one_of_the_pits!_(34846848734).jpg"
+  },
+  "color": {
+   "src": "img/art101_mh55_color.jpg",
+   "credit": "圖：兵馬俑上殘留的顏料；Self-made；Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:TerraCotta_Color_and_Detail.JPG"
+  },
+  "hall": {
+   "src": "img/art101_mh55_hall.jpg",
+   "credit": "圖：秦始皇帝陵博物院一號坑；Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Terracotta_army_xian.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "今天看到的灰色兵馬俑，原本其實是彩色的。",
+   "say": "今天看到的灰色兵馬俑，原本其實是彩色的。",
+   "en": "The gray terracotta warriors you know were originally painted in color.",
+   "hl": [
+    "彩色"
+   ],
+   "v": [
+    "word",
+    "原本是彩色的",
+    "They were painted"
+   ]
+  },
+  {
+   "zh": "1974年3月，陝西的農民在打井時，挖出了陶片和一顆陶土人頭。",
+   "say": "一九七四年三月，陝西的農民在打井時，挖出了陶片和一顆陶土人頭。",
+   "en": "In March 1974, farmers digging a well in Shaanxi found pottery and a clay head.",
+   "hl": [
+    "打井"
+   ],
+   "v": [
+    "year",
+    "1974",
+    "陝西農民打井挖到"
+   ]
+  },
+  {
+   "zh": "底下是一支估計約8000人的地下軍團，每個都和真人一樣大。",
+   "say": "底下是一支估計約八千人的地下軍團，每個都和真人一樣大。",
+   "en": "Below lay an underground army of an estimated 8,000 life-size soldiers.",
+   "hl": [
+    "8000人"
+   ],
+   "v": [
+    "photo",
+    "pit",
+    "兵馬俑一號坑",
+    "wide"
+   ]
+  },
+  {
+   "zh": "它們原本塗著紅、綠、紫、黃等鮮豔的顏色。",
+   "say": "它們原本塗著紅、綠、紫、黃等鮮豔的顏色。",
+   "en": "They were once painted in bold red, green, purple and yellow.",
+   "hl": [
+    "鮮豔的顏色"
+   ],
+   "v": [
+    "photo",
+    "color",
+    "還留著顏料的兵馬俑",
+    "sq"
+   ]
+  },
+  {
+   "zh": "顏料底下，還先塗了一層漆打底。",
+   "say": "顏料底下，還先塗了一層漆打底。",
+   "en": "Under the paint was a base coat of lacquer.",
+   "hl": [
+    "漆"
+   ],
+   "v": [
+    "word",
+    "漆打底",
+    "A lacquer base coat"
+   ]
+  },
+  {
+   "zh": "可是埋了兩千多年，一出土，顏料15秒就開始變化。",
+   "say": "可是埋了兩千多年，一出土，顏料十五秒就開始變化。",
+   "en": "After two thousand years underground, the paint starts changing 15 seconds after exposure.",
+   "hl": [
+    "15秒"
+   ],
+   "v": [
+    "num",
+    15,
+    "",
+    "秒",
+    "出土後開始變化"
+   ]
+  },
+  {
+   "zh": "4分鐘內就脫水、起翹、剝落。",
+   "say": "四分鐘內就脫水、起翹、剝落。",
+   "en": "Within 4 minutes it dries out, curls up and flakes off.",
+   "hl": [
+    "剝落"
+   ],
+   "v": [
+    "num",
+    4,
+    "",
+    "分鐘",
+    "脫水、起翹、剝落"
+   ]
+  },
+  {
+   "zh": "早年在西安乾燥的空氣裡，很多顏色就這樣消失，只剩陶土的灰。",
+   "say": "早年在西安乾燥的空氣裡，很多顏色就這樣消失，只剩陶土的灰。",
+   "en": "In earlier digs, Xi'an's dry air destroyed much of the color, leaving bare gray clay.",
+   "hl": [
+    "陶土的灰"
+   ],
+   "v": [
+    "cmp",
+    "剛出土",
+    "幾分鐘後",
+    "彩色 vs 陶土的灰"
+   ]
+  },
+  {
+   "zh": "現在秦始皇帝陵博物院用抗皺縮劑加上加固劑，盡量把顏色留下來。",
+   "say": "現在秦始皇帝陵博物院用抗皺縮劑加上加固劑，盡量把顏色留下來。",
+   "en": "Today the museum treats them with anti-shrinkage agents and consolidants to keep the color.",
+   "hl": [
+    "加固劑"
+   ],
+   "v": [
+    "photo",
+    "hall",
+    "秦始皇帝陵博物院一號坑",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你比較想看彩色的兵馬俑，還是習慣現在的灰色？",
+   "say": "你比較想看彩色的兵馬俑，還是習慣現在的灰色？",
+   "en": "Would you rather see them in color, or are you used to the gray?",
+   "hl": [
+    "彩色"
+   ],
+   "v": [
+    "chips",
+    [
+     "彩色",
+     "灰色"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}
