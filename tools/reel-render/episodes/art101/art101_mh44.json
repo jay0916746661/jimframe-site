@@ -1,0 +1,188 @@
+{
+ "id": "art101_mh44",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "百駿圖｜1728",
+ "images": {
+  "full": {
+   "src": "img/art101_mh44_full.jpg",
+   "credit": "圖：郎世寧／百駿圖，國立故宮博物院；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Hundred_Steeds.jpg"
+  },
+  "herd": {
+   "src": "img/art101_mh44_full.jpg",
+   "credit": "圖：郎世寧／百駿圖（局部），國立故宮博物院；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Hundred_Steeds.jpg",
+   "crop": [
+    1500,
+    0,
+    2330,
+    469
+   ]
+  },
+  "horse": {
+   "src": "img/art101_mh44_horse.jpg",
+   "credit": "圖：郎世寧／乾隆皇帝騎馬像（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Qianlong_Emperor_in_Ceremonial_Armour_on_Horseback.jpg",
+   "crop": [
+    150,
+    1150,
+    1920,
+    2678
+   ]
+  },
+  "draft": {
+   "src": "img/art101_mh44_draft.jpg",
+   "credit": "圖：郎世寧／百駿圖白描稿（局部），大都會藝術博物館；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E9%83%8E%E4%B8%96%E5%AF%A7-%E7%99%BE%E9%A7%BF%E5%9C%96%E7%99%BD%E6%8F%8F%E7%A8%BF_%E5%8D%B7-One_Hundred_Horses_MET_DP355640.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "台北故宮這幅清朝名畫《百駿圖》，畫家是義大利人。",
+   "en": "This Qing masterpiece in Taipei, One Hundred Horses, was painted by an Italian.",
+   "hl": [
+    "義大利人"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "郎世寧《百駿圖》",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他叫郎世寧，1688年生於米蘭，是耶穌會傳教士。",
+   "say": "他叫郎世寧，一六八八年生於米蘭，是耶穌會傳教士。",
+   "en": "His name was Giuseppe Castiglione, born in Milan in 1688, a Jesuit missionary.",
+   "hl": [
+    "耶穌會"
+   ],
+   "v": [
+    "year",
+    "1688",
+    "生於米蘭"
+   ]
+  },
+  {
+   "zh": "1715年他到北京，被留在宮廷當畫家，一待就是50年。",
+   "say": "一七一五年他到北京，被留在宮廷當畫家，一待就是五十年。",
+   "en": "He reached Beijing in 1715 and served the court as a painter for 50 years.",
+   "hl": [
+    "50年"
+   ],
+   "v": [
+    "num",
+    50,
+    "",
+    "年",
+    "在清朝宮廷作畫"
+   ]
+  },
+  {
+   "zh": "1724年，雍正皇帝下令他畫《百駿圖》，1728年完成。",
+   "say": "一七二四年，雍正皇帝下令他畫百駿圖，一七二八年完成。",
+   "en": "In 1724 the Yongzheng Emperor ordered One Hundred Horses; it was finished in 1728.",
+   "hl": [
+    "百駿圖"
+   ],
+   "v": [
+    "year",
+    "1728",
+    "《百駿圖》完成"
+   ]
+  },
+  {
+   "zh": "將近8公尺長的絹上，畫了大約一百匹馬。",
+   "say": "將近八公尺長的絹上，畫了大約一百匹馬。",
+   "en": "Nearly 8 meters of silk, with about a hundred horses.",
+   "hl": [
+    "一百匹馬"
+   ],
+   "v": [
+    "photo",
+    "herd",
+    "河邊的馬群",
+    "wide"
+   ]
+  },
+  {
+   "zh": "西洋的部分：用明暗讓馬有體積，用透視讓風景有深度。",
+   "en": "The Western part: shading gives the horses volume, perspective gives the land depth.",
+   "hl": [
+    "明暗"
+   ],
+   "v": [
+    "photo",
+    "horse",
+    "郎世寧畫的乾隆騎馬像",
+    "sq"
+   ]
+  },
+  {
+   "zh": "但他把陰影放得很淡，不像歐洲巴洛克繪畫那麼強烈。",
+   "en": "But he kept the shadows soft, far gentler than European Baroque painting.",
+   "hl": [
+    "很淡"
+   ],
+   "v": [
+    "cmp",
+    "歐洲：強烈明暗",
+    "郎世寧：淡淡陰影",
+    "同樣用光影，濃淡不同"
+   ]
+  },
+  {
+   "zh": "中國的部分：絹本、長卷，還用了傳統的皴法。",
+   "en": "The Chinese part: silk, a handscroll, and traditional texture strokes.",
+   "hl": [
+    "皴法"
+   ],
+   "v": [
+    "word",
+    "絹本．長卷．皴法",
+    "Silk, handscroll, texture strokes"
+   ]
+  },
+  {
+   "zh": "正式畫之前，他先在紙上畫草稿，這份草稿今天在紐約大都會藝術博物館。",
+   "en": "Before painting, he made a draft on paper. It's now at the Met in New York.",
+   "hl": [
+    "草稿"
+   ],
+   "v": [
+    "photo",
+    "draft",
+    "紙本草稿．大都會藝術博物館",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你覺得《百駿圖》看起來比較像中國畫，還是西洋畫？",
+   "say": "你覺得百駿圖看起來比較像中國畫，還是西洋畫？",
+   "en": "Does One Hundred Horses look more like a Chinese painting, or a Western one?",
+   "hl": [
+    "中國畫"
+   ],
+   "v": [
+    "chips",
+    [
+     "中國畫",
+     "西洋畫"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

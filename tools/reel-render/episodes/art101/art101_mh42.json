@@ -1,0 +1,194 @@
+{
+ "id": "art101_mh42",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "肉形石｜清",
+ "images": {
+  "full": {
+   "src": "img/art101_mh42_full.jpg",
+   "credit": "圖：Chainwit.／肉形石，國立故宮博物院；Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Braised_pork_stone,_Taipei_National_Palace_Museum_(2025)_-_img_04.jpg"
+  },
+  "side": {
+   "src": "img/art101_mh42_side.jpg",
+   "credit": "圖：Gary Todd／肉形石，國立故宮博物院；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Meat-shaped_Stone_(Jasper)_(27228557209).jpg"
+  },
+  "layers": {
+   "src": "img/art101_mh42_full.jpg",
+   "credit": "圖：Chainwit.／肉形石（局部），國立故宮博物院；Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Braised_pork_stone,_Taipei_National_Palace_Museum_(2025)_-_img_04.jpg",
+   "crop": [
+    430,
+    385,
+    1280,
+    705
+   ]
+  },
+  "skin": {
+   "src": "img/art101_mh42_full.jpg",
+   "credit": "圖：Chainwit.／肉形石（局部），國立故宮博物院；Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Braised_pork_stone,_Taipei_National_Palace_Museum_(2025)_-_img_04.jpg",
+   "crop": [
+    320,
+    85,
+    1320,
+    405
+   ]
+  },
+  "aam": {
+   "src": "img/art101_mh42_aam.jpg",
+   "credit": "圖：Joy of Museums／舊金山亞洲藝術博物館；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Asian_Art_Museum_-_San_Francisco_-_Joy_of_Museums.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "台北故宮這塊東坡肉，看起來能吃，其實是一塊石頭。",
+   "en": "This piece of braised pork in Taipei's National Palace Museum looks edible. It's actually a stone.",
+   "hl": [
+    "石頭"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "清《肉形石》",
+    "sq"
+   ]
+  },
+  {
+   "zh": "它只有掌心大小，高不到7公分。",
+   "say": "它只有掌心大小，高不到七公分。",
+   "en": "It fits in your palm, less than 7 cm tall.",
+   "hl": [
+    "掌心大小"
+   ],
+   "v": [
+    "num",
+    7,
+    "",
+    "公分",
+    "高度不到"
+   ]
+  },
+  {
+   "zh": "清朝工匠用的，是一塊天然分層的石頭。",
+   "en": "A Qing dynasty carver made it from a naturally banded stone.",
+   "hl": [
+    "天然分層"
+   ],
+   "v": [
+    "photo",
+    "side",
+    "石頭本身的層次",
+    "sq"
+   ]
+  },
+  {
+   "zh": "這些層次是石頭慢慢累積出來的，剛好像肥肉和瘦肉。",
+   "en": "The layers built up over time and happen to look like fat and lean meat.",
+   "hl": [
+    "肥肉和瘦肉"
+   ],
+   "v": [
+    "photo",
+    "layers",
+    "肥瘦相間的層次",
+    "sq"
+   ]
+  },
+  {
+   "zh": "但那層醬色，是工匠染上去的：上面深、下面淺。",
+   "en": "But the soy-brown color was stained on: darker on top, lighter below.",
+   "hl": [
+    "染上去"
+   ],
+   "v": [
+    "word",
+    "染色",
+    "Stained by hand"
+   ]
+  },
+  {
+   "zh": "豬皮上的毛孔，也是工匠一個一個刻出來的。",
+   "en": "The pores on the pork skin were carved in, one by one.",
+   "hl": [
+    "毛孔"
+   ],
+   "v": [
+    "photo",
+    "skin",
+    "豬皮上的毛孔",
+    "sq"
+   ]
+  },
+  {
+   "zh": "層次是老天給的，顏色和毛孔是人做的。",
+   "en": "Nature made the layers. People made the color and the pores.",
+   "hl": [
+    "人做的"
+   ],
+   "v": [
+    "cmp",
+    "天然：層次",
+    "人工：染色＋毛孔",
+    "老天 vs 工匠"
+   ]
+  },
+  {
+   "zh": "2014年它到日本九州國立博物館展出兩週，吸引了8萬多人。",
+   "say": "二〇一四年它到日本九州國立博物館展出兩週，吸引了八萬多人。",
+   "en": "In 2014 it spent two weeks at Japan's Kyushu National Museum and drew over 80,000 visitors.",
+   "hl": [
+    "8萬多人"
+   ],
+   "v": [
+    "num",
+    8,
+    "",
+    "萬多人",
+    "2014．九州國立博物館．2 週"
+   ]
+  },
+  {
+   "zh": "2016年，它第一次到美國，在舊金山亞洲藝術博物館展出。",
+   "say": "二〇一六年，它第一次到美國，在舊金山亞洲藝術博物館展出。",
+   "en": "In 2016 it made its first trip to the US, at San Francisco's Asian Art Museum.",
+   "hl": [
+    "美國"
+   ],
+   "v": [
+    "photo",
+    "aam",
+    "舊金山亞洲藝術博物館",
+    "wide"
+   ]
+  },
+  {
+   "zh": "知道顏色是染的，你覺得它還算神作嗎？",
+   "en": "Now that you know the color is dyed, is it still a masterpiece?",
+   "hl": [
+    "神作"
+   ],
+   "v": [
+    "chips",
+    [
+     "還是神作",
+     "有點幻滅"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

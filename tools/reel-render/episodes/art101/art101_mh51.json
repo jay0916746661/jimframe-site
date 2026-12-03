@@ -1,0 +1,180 @@
+{
+ "id": "art101_mh51",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "拉奧孔群像｜1506 出土",
+ "images": {
+  "statue": {
+   "src": "img/art101_mh51_statue.jpg",
+   "credit": "圖：拉奧孔群像，梵蒂岡博物館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg"
+  },
+  "michelangelo": {
+   "src": "img/art101_mh51_michelangelo.jpg",
+   "credit": "圖：達尼埃萊・達・沃爾泰拉／米開朗基羅肖像（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_%C3%81ngel,_por_Daniele_da_Volterra_(detalle).jpg"
+  },
+  "arm": {
+   "src": "img/art101_mh51_statue.jpg",
+   "credit": "圖：拉奧孔群像（局部），梵蒂岡博物館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg",
+   "crop": [
+    182,
+    136,
+    749,
+    749
+   ]
+  }
+ },
+ "lines": [
+  {
+   "zh": "這尊古代雕像，曾經被裝錯手臂，一裝就是400多年。",
+   "say": "這尊古代雕像，曾經被裝錯手臂，一裝就是四百多年。",
+   "en": "This ancient statue wore the wrong arm for more than 400 years.",
+   "hl": [
+    "裝錯手臂"
+   ],
+   "v": [
+    "photo",
+    "statue",
+    "《拉奧孔》群像，梵蒂岡博物館",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1506年1月，羅馬一片葡萄園裡挖出了它，主角拉奧孔的右手臂不見了。",
+   "say": "一五〇六年一月，羅馬一片葡萄園裡挖出了它，主角拉奧孔的右手臂不見了。",
+   "en": "In January 1506, it was dug up in a vineyard in Rome. Laocoön's right arm was missing.",
+   "hl": [
+    "右手臂"
+   ],
+   "v": [
+    "year",
+    "1506",
+    "羅馬葡萄園出土"
+   ]
+  },
+  {
+   "zh": "教宗派米開朗基羅等人去看，他們認出這是古書裡記載過的名作。",
+   "say": "教宗派米開朗基羅等人去看，他們認出這是古書裡記載過的名作。",
+   "en": "The pope sent Michelangelo and others to see it. They recognized a masterpiece described in an ancient text.",
+   "hl": [
+    "米開朗基羅"
+   ],
+   "v": [
+    "photo",
+    "michelangelo",
+    "米開朗基羅",
+    "tall"
+   ]
+  },
+  {
+   "zh": "少掉的手臂該怎麼補？據說米開朗基羅認為，它應該往後彎。",
+   "say": "少掉的手臂該怎麼補？據說米開朗基羅認為，它應該往後彎。",
+   "en": "How to restore the missing arm? Michelangelo reportedly thought it bent back.",
+   "hl": [
+    "往後彎"
+   ],
+   "v": [
+    "q",
+    "？",
+    "手臂該伸直，還是往後彎？"
+   ]
+  },
+  {
+   "zh": "但最後選的，是一隻高高伸直的手臂。",
+   "say": "但最後選的，是一隻高高伸直的手臂。",
+   "en": "But the choice was an arm stretched straight up.",
+   "hl": [
+    "伸直"
+   ],
+   "v": [
+    "word",
+    "手臂裝錯了",
+    "The wrong arm"
+   ]
+  },
+  {
+   "zh": "幾百年來，大家看到的拉奧孔，都是這個伸直的版本。",
+   "say": "幾百年來，大家看到的拉奧孔，都是這個伸直的版本。",
+   "en": "For centuries, that straight-armed version was the Laocoön everyone knew.",
+   "hl": [
+    "伸直"
+   ],
+   "v": [
+    "num",
+    400,
+    "",
+    "多年",
+    "大家看到的都是伸直的手臂"
+   ]
+  },
+  {
+   "zh": "20世紀初，Ludwig Pollak在羅馬一家石匠作坊，發現一截彎曲的大理石手臂。",
+   "say": "二十世紀初，Ludwig Pollak在羅馬一家石匠作坊，發現一截彎曲的大理石手臂。",
+   "en": "In the early 1900s, Ludwig Pollak found a bent marble arm in a stonecutter's workshop in Rome.",
+   "hl": [
+    "石匠作坊"
+   ],
+   "v": [
+    "word",
+    "彎曲的手臂",
+    "A bent marble arm"
+   ]
+  },
+  {
+   "zh": "1906年，他把這截手臂捐給了梵蒂岡。",
+   "say": "一九〇六年，他把這截手臂捐給了梵蒂岡。",
+   "en": "In 1906, he donated it to the Vatican.",
+   "hl": [
+    "梵蒂岡"
+   ],
+   "v": [
+    "year",
+    "1906",
+    "Pollak 捐出手臂"
+   ]
+  },
+  {
+   "zh": "1950年代，它被裝回雕像上。米開朗基羅猜對了。",
+   "say": "一九五〇年代，它被裝回雕像上。米開朗基羅猜對了。",
+   "en": "In the 1950s, it was reattached. Michelangelo had been right.",
+   "hl": [
+    "猜對了"
+   ],
+   "v": [
+    "photo",
+    "arm",
+    "今天裝回去的彎曲手臂",
+    "sq"
+   ]
+  },
+  {
+   "zh": "你覺得哪個版本比較有張力：伸直，還是彎曲？",
+   "say": "你覺得哪個版本比較有張力：伸直，還是彎曲？",
+   "en": "Which version feels more powerful: straight, or bent?",
+   "hl": [
+    "彎曲"
+   ],
+   "v": [
+    "chips",
+    [
+     "伸直",
+     "彎曲"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

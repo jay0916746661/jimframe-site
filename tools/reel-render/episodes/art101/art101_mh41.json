@@ -1,0 +1,177 @@
+{
+ "id": "art101_mh41",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "富春山居圖｜1350",
+ "images": {
+  "full": {
+   "src": "img/art101_mh41_full.jpg",
+   "credit": "圖：黃公望／富春山居圖（無用師卷）局部，國立故宮博物院；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Huang_Gongwang._Dwelling_in_the_Fuchun_Mountains._detail._National_Palace_Museum,_Taipei.jpg"
+  },
+  "mid": {
+   "src": "img/art101_mh41_full.jpg",
+   "credit": "圖：黃公望／富春山居圖（無用師卷）局部，國立故宮博物院；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Huang_Gongwang._Dwelling_in_the_Fuchun_Mountains._detail._National_Palace_Museum,_Taipei.jpg",
+   "crop": [
+    0,
+    0,
+    1280,
+    702
+   ]
+  },
+  "remain": {
+   "src": "img/art101_mh41_remain.jpg",
+   "credit": "圖：黃公望／富春山居圖（剩山圖），浙江省博物館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwelling_in_the_Fuchun_Mountains_(first_half).JPG"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這幅元朝名畫斷成兩截，是因為收藏家太愛它，臨死前要燒了陪葬。",
+   "en": "This Yuan masterpiece is in two pieces because its owner loved it so much he wanted it burned with him.",
+   "hl": [
+    "燒了陪葬"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "黃公望《富春山居圖．無用師卷》",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1347年，元朝畫家黃公望開始畫富春江一帶的山水。",
+   "say": "一三四七年，元朝畫家黃公望開始畫富春江一帶的山水。",
+   "en": "In 1347, the Yuan painter Huang Gongwang began painting the Fuchun River landscape.",
+   "hl": [
+    "黃公望"
+   ],
+   "v": [
+    "year",
+    "1347",
+    "黃公望動筆"
+   ]
+  },
+  {
+   "zh": "他斷斷續續畫了三、四年，完成時已經80多歲。",
+   "say": "他斷斷續續畫了三、四年，完成時已經八十多歲。",
+   "en": "He worked on it on and off for three or four years, finishing in his eighties.",
+   "hl": [
+    "80多歲"
+   ],
+   "v": [
+    "photo",
+    "mid",
+    "《無用師卷》局部",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1650年，收藏家吳洪裕臨終前，下令把它燒了陪葬。",
+   "say": "一六五〇年，收藏家吳洪裕臨終前，下令把它燒了陪葬。",
+   "en": "In 1650, the dying collector Wu Hongyu ordered it burned to go with him.",
+   "hl": [
+    "吳洪裕"
+   ],
+   "v": [
+    "year",
+    "1650",
+    "吳洪裕臨終焚畫"
+   ]
+  },
+  {
+   "zh": "畫已經燒起來，是他的姪子從火裡把它搶了出來。",
+   "en": "It was already burning when his nephew rescued it from the fire.",
+   "hl": [
+    "姪子"
+   ],
+   "v": [
+    "word",
+    "從火裡搶出",
+    "Pulled from the fire"
+   ]
+  },
+  {
+   "zh": "但畫已經斷成兩段。前段只剩51.4公分，叫《剩山圖》。",
+   "say": "但畫已經斷成兩段。前段只剩五十一點四公分，叫剩山圖。",
+   "en": "But it had split in two. The front piece, just 51.4 cm, is called The Remaining Mountain.",
+   "hl": [
+    "剩山圖"
+   ],
+   "v": [
+    "photo",
+    "remain",
+    "《剩山圖》浙江省博物館",
+    "wide"
+   ]
+  },
+  {
+   "zh": "前段在杭州的浙江省博物館，後段《無用師卷》在台北故宮。",
+   "say": "前段在杭州的浙江省博物館，後段無用師卷在台北故宮。",
+   "en": "The front piece is in Hangzhou's Zhejiang Provincial Museum; the back, the Master Wuyong Scroll, is in Taipei.",
+   "hl": [
+    "無用師卷"
+   ],
+   "v": [
+    "cmp",
+    "《剩山圖》51.4 公分",
+    "《無用師卷》636.9 公分",
+    "杭州．浙江省博物館 vs 台北故宮"
+   ]
+  },
+  {
+   "zh": "2011年6月，兩段在台北故宮合璧展出。",
+   "say": "二〇一一年六月，兩段在台北故宮合璧展出。",
+   "en": "In June 2011, the two pieces were shown together at Taipei's National Palace Museum.",
+   "hl": [
+    "合璧"
+   ],
+   "v": [
+    "year",
+    "2011",
+    "台北故宮「山水合璧」特展"
+   ]
+  },
+  {
+   "zh": "這是它們分開三百多年後，第一次並排在一起。",
+   "en": "It was their first time side by side in more than three centuries.",
+   "hl": [
+    "三百多年"
+   ],
+   "v": [
+    "num",
+    361,
+    "",
+    "年",
+    "1650 斷開 → 2011 合璧"
+   ]
+  },
+  {
+   "zh": "如果是你最愛的畫，你會想帶走，還是留給後人？",
+   "en": "If it were your favorite painting, would you take it with you, or leave it behind?",
+   "hl": [
+    "留給後人"
+   ],
+   "v": [
+    "chips",
+    [
+     "帶走",
+     "留給後人"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

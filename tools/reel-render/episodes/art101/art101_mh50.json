@@ -1,0 +1,209 @@
+{
+ "id": "art101_mh50",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "拿破崙越過阿爾卑斯山｜1801",
+ "images": {
+  "david": {
+   "src": "img/art101_mh50_david.jpg",
+   "credit": "圖：大衛／拿破崙越過阿爾卑斯山，馬爾梅松城堡；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg"
+  },
+  "pass": {
+   "src": "img/art101_mh50_pass.jpg",
+   "credit": "圖：Photochrom Print Collection／大聖伯納德山口；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Bernard_Hospice_and_lake,_Valais,_Alps_of,_Switzerland-LCCN2001703325.jpg"
+  },
+  "horse": {
+   "src": "img/art101_mh50_david.jpg",
+   "credit": "圖：大衛／拿破崙越過阿爾卑斯山（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg",
+   "crop": [
+    390,
+    312,
+    1300,
+    1455
+   ]
+  },
+  "rocks": {
+   "src": "img/art101_mh50_david.jpg",
+   "credit": "圖：大衛／拿破崙越過阿爾卑斯山（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg",
+   "crop": [
+    0,
+    1900,
+    900,
+    2339
+   ]
+  },
+  "delaroche": {
+   "src": "img/art101_mh50_delaroche.jpg",
+   "credit": "圖：德拉羅什／拿破崙越過阿爾卑斯山，1850，沃克美術館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Delaroche_-_Napoleon_Crossing_the_Alps_-_Google_Art_Project_2.jpg"
+  },
+  "mule": {
+   "src": "img/art101_mh50_delaroche.jpg",
+   "credit": "圖：德拉羅什／拿破崙越過阿爾卑斯山（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Delaroche_-_Napoleon_Crossing_the_Alps_-_Google_Art_Project_2.jpg",
+   "crop": [
+    275,
+    1044,
+    1538,
+    2198
+   ]
+  }
+ },
+ "lines": [
+  {
+   "zh": "名畫裡，拿破崙騎著躍起的戰馬過山，但他真正騎的是一頭騾子。",
+   "say": "名畫裡，拿破崙騎著躍起的戰馬過山，但他真正騎的是一頭騾子。",
+   "en": "In the famous painting Napoleon crosses the Alps on a rearing warhorse. In reality, he rode a mule.",
+   "hl": [
+    "騾子"
+   ],
+   "v": [
+    "photo",
+    "david",
+    "大衛《拿破崙越過阿爾卑斯山》",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1800年5月，拿破崙帶兵翻越阿爾卑斯山的大聖伯納山口，進攻義大利北部。",
+   "say": "一八〇〇年五月，拿破崙帶兵翻越阿爾卑斯山的大聖伯納山口，進攻義大利北部。",
+   "en": "In May 1800, Napoleon led his army over the Great St Bernard Pass to invade northern Italy.",
+   "hl": [
+    "大聖伯納山口"
+   ],
+   "v": [
+    "photo",
+    "pass",
+    "今天的大聖伯納山口",
+    "wide"
+   ]
+  },
+  {
+   "zh": "西班牙國王卡洛斯四世，向畫家大衛訂了這幅畫。",
+   "say": "西班牙國王卡洛斯四世，向畫家大衛訂了這幅畫。",
+   "en": "King Charles IV of Spain commissioned the painting from Jacques-Louis David.",
+   "hl": [
+    "卡洛斯四世"
+   ],
+   "v": [
+    "year",
+    "1801",
+    "西班牙國王訂的畫"
+   ]
+  },
+  {
+   "zh": "拿破崙的要求是：把他畫成「冷靜地騎在烈馬上」。",
+   "say": "拿破崙的要求是：把他畫成「冷靜地騎在烈馬上」。",
+   "en": "Napoleon's request: paint him \"calm, on a fiery steed.\"",
+   "hl": [
+    "烈馬"
+   ],
+   "v": [
+    "word",
+    "冷靜，騎烈馬",
+    "Calm, on a fiery steed"
+   ]
+  },
+  {
+   "zh": "他卻不肯來當模特兒，大衛只好讓自己的兒子爬上梯子擺姿勢。",
+   "say": "他卻不肯來當模特兒，大衛只好讓自己的兒子爬上梯子擺姿勢。",
+   "en": "But he refused to sit, so David had his own son pose on a ladder.",
+   "hl": [
+    "梯子"
+   ],
+   "v": [
+    "photo",
+    "horse",
+    "躍起的戰馬",
+    "sq"
+   ]
+  },
+  {
+   "zh": "腳下的石頭刻著漢尼拔和查理曼的名字，他們也都帶兵翻過阿爾卑斯山。",
+   "say": "腳下的石頭刻著漢尼拔和查理曼的名字，他們也都帶兵翻過阿爾卑斯山。",
+   "en": "The rocks bear the names of Hannibal and Charlemagne, who also led armies over the Alps.",
+   "hl": [
+    "漢尼拔"
+   ],
+   "v": [
+    "photo",
+    "rocks",
+    "石頭上的名字",
+    "wide"
+   ]
+  },
+  {
+   "zh": "真實的過山，天氣晴朗，拿破崙騎的是騾子。",
+   "say": "真實的過山，天氣晴朗，拿破崙騎的是騾子。",
+   "en": "The real crossing: fine weather, and Napoleon on a mule.",
+   "hl": [
+    "騾子"
+   ],
+   "v": [
+    "cmp",
+    "躍起的戰馬",
+    "穩穩的騾子",
+    "畫裡 vs 真實"
+   ]
+  },
+  {
+   "zh": "1850年，德拉羅什畫了另一個版本：拿破崙騎著騾子，由當地嚮導牽著走。",
+   "say": "一八五〇年，德拉羅什畫了另一個版本：拿破崙騎著騾子，由當地嚮導牽著走。",
+   "en": "In 1850, Delaroche painted another version: Napoleon on a mule, led by a local guide.",
+   "hl": [
+    "嚮導"
+   ],
+   "v": [
+    "photo",
+    "delaroche",
+    "德拉羅什《拿破崙越過阿爾卑斯山》1850",
+    "tall"
+   ]
+  },
+  {
+   "zh": "同一趟路，一幅是宣傳，一幅是寫實。",
+   "say": "同一趟路，一幅是宣傳，一幅是寫實。",
+   "en": "Same journey: one is propaganda, the other is realism.",
+   "hl": [
+    "宣傳"
+   ],
+   "v": [
+    "photo",
+    "mule",
+    "德拉羅什版：嚮導牽著騾子",
+    "sq"
+   ]
+  },
+  {
+   "zh": "你比較想看哪一個拿破崙：騎戰馬的，還是騎騾子的？",
+   "say": "你比較想看哪一個拿破崙：騎戰馬的，還是騎騾子的？",
+   "en": "Which Napoleon would you rather see: on the warhorse, or on the mule?",
+   "hl": [
+    "騾子"
+   ],
+   "v": [
+    "chips",
+    [
+     "騎戰馬",
+     "騎騾子"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

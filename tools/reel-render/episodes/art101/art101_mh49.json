@@ -1,0 +1,187 @@
+{
+ "id": "art101_mh49",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "大宮女｜1814",
+ "images": {
+  "full": {
+   "src": "img/art101_mh49_full.jpg",
+   "credit": "圖：安格爾／大宮女，1814，羅浮宮；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean_Auguste_Dominique_Ingres,_La_Grande_Odalisque,_1814.jpg"
+  },
+  "back": {
+   "src": "img/art101_mh49_full.jpg",
+   "credit": "圖：安格爾／大宮女（局部），羅浮宮；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean_Auguste_Dominique_Ingres,_La_Grande_Odalisque,_1814.jpg",
+   "crop": [
+    213,
+    192,
+    1195,
+    939
+   ]
+  },
+  "ingres": {
+   "src": "img/art101_mh49_ingres.jpg",
+   "credit": "圖：安格爾／24 歲自畫像；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_Ingres_-_Autoportrait_%C3%A0_vingt-quatre_ans_-_Google_Art_Project.jpg"
+  },
+  "grisaille": {
+   "src": "img/art101_mh49_grisaille.jpg",
+   "credit": "圖：安格爾與工作室／灰色調大宮女，大都會藝術博物館；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Odalisque_in_Grisaille_MET_DT1999.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "羅浮宮這位躺著的美女，醫生量過：她的背多出了將近5節脊椎。",
+   "say": "羅浮宮這位躺著的美女，醫生量過：她的背多出了將近五節脊椎。",
+   "en": "Doctors measured this reclining beauty in the Louvre: her back is almost five vertebrae too long.",
+   "hl": [
+    "5節脊椎"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "安格爾《大宮女》1814，羅浮宮",
+    "wide"
+   ]
+  },
+  {
+   "zh": "這是安格爾1814年的作品，訂畫的是拿破崙的妹妹、那不勒斯王后。",
+   "say": "這是安格爾一八一四年的作品，訂畫的是拿破崙的妹妹、那不勒斯王后。",
+   "en": "Ingres painted it in 1814 for Napoleon's sister, the Queen of Naples.",
+   "hl": [
+    "拿破崙的妹妹"
+   ],
+   "v": [
+    "photo",
+    "ingres",
+    "畫家安格爾（24 歲自畫像）",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1819年它在巴黎沙龍展出，評論家幾乎一面倒地罵。",
+   "say": "一八一九年它在巴黎沙龍展出，評論家幾乎一面倒地罵。",
+   "en": "Shown at the 1819 Paris Salon, it met almost nothing but hostility from critics.",
+   "hl": [
+    "一面倒"
+   ],
+   "v": [
+    "year",
+    "1819",
+    "巴黎沙龍・一片罵聲"
+   ]
+  },
+  {
+   "zh": "他們嫌她的身體被拉得太長，解剖上根本不對。",
+   "say": "他們嫌她的身體被拉得太長，解剖上根本不對。",
+   "en": "They said her body was stretched out and anatomically wrong.",
+   "hl": [
+    "太長"
+   ],
+   "v": [
+    "photo",
+    "back",
+    "被拉長的背",
+    "wide"
+   ]
+  },
+  {
+   "zh": "最有名的一句吐槽是：她多了3節脊椎。",
+   "say": "最有名的一句吐槽是：她多了三節脊椎。",
+   "en": "The most famous jab: she has three vertebrae too many.",
+   "hl": [
+    "3節脊椎"
+   ],
+   "v": [
+    "word",
+    "多了三節脊椎",
+    "Three vertebrae too many"
+   ]
+  },
+  {
+   "zh": "2004年，巴黎的醫生找來9位高挑的年輕女性，擺出同樣的姿勢來量。",
+   "say": "二〇〇四年，巴黎的醫生找來九位高挑的年輕女性，擺出同樣的姿勢來量。",
+   "en": "In 2004, Paris doctors had nine tall young women strike the same pose, and measured them.",
+   "hl": [
+    "同樣的姿勢"
+   ],
+   "v": [
+    "year",
+    "2004",
+    "9 位模特兒擺同樣姿勢"
+   ]
+  },
+  {
+   "zh": "結果她的背和骨盆，加起來比真人長了快15公分。",
+   "say": "結果她的背和骨盆，加起來比真人長了快十五公分。",
+   "en": "Her back and pelvis together came out nearly 15 cm longer than the real women's.",
+   "hl": [
+    "15公分"
+   ],
+   "v": [
+    "num",
+    15,
+    "",
+    "公分",
+    "背＋骨盆比真人長"
+   ]
+  },
+  {
+   "zh": "換算下來，不是多3節，而是將近5節腰椎。",
+   "say": "換算下來，不是多三節，而是將近五節腰椎。",
+   "en": "That's not three extra vertebrae. It's nearly five lumbar vertebrae.",
+   "hl": [
+    "5節腰椎"
+   ],
+   "v": [
+    "cmp",
+    "評論家：3 節",
+    "醫生：近 5 節",
+    "1819 的吐槽 vs 2004 的測量"
+   ]
+  },
+  {
+   "zh": "研究者認為這可能是刻意的：拉長的骨盆，讓她更有感官美。",
+   "say": "研究者認為這可能是刻意的：拉長的骨盆，讓她更有感官美。",
+   "en": "The researchers think it may have been deliberate: the longer pelvis heightens her sensuous beauty.",
+   "hl": [
+    "刻意"
+   ],
+   "v": [
+    "photo",
+    "grisaille",
+    "安格爾與工作室的灰色版本，大都會藝術博物館",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你覺得這樣拉長，是畫錯了，還是畫得更美？",
+   "say": "你覺得這樣拉長，是畫錯了，還是畫得更美？",
+   "en": "Is the stretch a mistake, or does it make her more beautiful?",
+   "hl": [
+    "更美"
+   ],
+   "v": [
+    "chips",
+    [
+     "畫錯了",
+     "畫得更美"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

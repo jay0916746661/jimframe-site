@@ -1,0 +1,165 @@
+{
+ "id": "art101_mh43",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "毛公鼎｜西周晚期",
+ "images": {
+  "full": {
+   "src": "img/art101_mh43_full.jpg",
+   "credit": "圖：國立故宮博物院／毛公鼎；Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Ding_cauldron_of_Duke_Mao.jpg"
+  },
+  "rubbing": {
+   "src": "img/art101_mh43_rubbing.jpg",
+   "credit": "圖：陳介祺或其門人／毛公鼎銘文拓片；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Mao_Gong_ding_inscription.png"
+  },
+  "npm": {
+   "src": "img/art101_mh43_npm.jpg",
+   "credit": "圖：CEphoto, Uwe Aranas／國立故宮博物院；Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_National-Palace-Museum-02.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "故宮三寶裡唯一的「國寶」毛公鼎，差點被外國人買走。",
+   "en": "The Mao Gong Ding, the only official National Treasure among the museum's big three, nearly went abroad.",
+   "hl": [
+    "國寶"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "西周《毛公鼎》",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1843年，它在陝西岐山出土。",
+   "say": "一八四三年，它在陝西岐山出土。",
+   "en": "It was dug up in Qishan, Shaanxi, in 1843.",
+   "hl": [
+    "岐山"
+   ],
+   "v": [
+    "year",
+    "1843",
+    "陝西岐山出土"
+   ]
+  },
+  {
+   "zh": "鼎腹裡刻了將近500字，是現存銘文最長的青銅器。",
+   "say": "鼎腹裡刻了將近五百字，是現存銘文最長的青銅器。",
+   "en": "Nearly 500 characters are cast inside: the longest inscription on any surviving bronze.",
+   "hl": [
+    "500字"
+   ],
+   "v": [
+    "photo",
+    "rubbing",
+    "毛公鼎銘文拓片",
+    "tall"
+   ]
+  },
+  {
+   "zh": "之後它輾轉多人之手，美國、俄國、英國、日本都有人想收買。",
+   "en": "It changed hands many times, with buyers from America, Russia, Britain and Japan circling.",
+   "hl": [
+    "收買"
+   ],
+   "v": [
+    "word",
+    "美．俄．英．日",
+    "Buyers from four countries"
+   ]
+  },
+  {
+   "zh": "收藏家葉恭綽把鼎交給姪子葉公超，交代不准賣，將來要獻給國家。",
+   "en": "Collector Ye Gongchuo entrusted it to his nephew George Yeh: never sell it, give it to the nation.",
+   "hl": [
+    "獻給國家"
+   ],
+   "v": [
+    "word",
+    "不准賣",
+    "Never sell it"
+   ]
+  },
+  {
+   "zh": "抗戰期間，葉公超還因此被日軍抓去拷問。",
+   "en": "During the war with Japan, Yeh was detained and interrogated by Japanese forces.",
+   "hl": [
+    "拷問"
+   ],
+   "v": [
+    "q",
+    "？",
+    "鼎交出去了嗎？"
+   ]
+  },
+  {
+   "zh": "鼎保住了，但葉家後來經濟吃緊，只好拿去銀行抵押。",
+   "en": "The ding was saved, but money troubles later forced the family to pawn it to a bank.",
+   "hl": [
+    "抵押"
+   ],
+   "v": [
+    "word",
+    "銀行抵押",
+    "Pawned to a bank"
+   ]
+  },
+  {
+   "zh": "上海富商陳詠仁把它買下，1946年捐給政府。",
+   "say": "上海富商陳詠仁把它買下，一九四六年捐給政府。",
+   "en": "Shanghai businessman Chen Yongren bought it and gave it to the government in 1946.",
+   "hl": [
+    "陳詠仁"
+   ],
+   "v": [
+    "year",
+    "1946",
+    "陳詠仁捐給政府"
+   ]
+  },
+  {
+   "zh": "後來它隨故宮文物渡海來台，今天就在台北故宮。",
+   "en": "It later crossed to Taiwan with the palace collection, and is in Taipei today.",
+   "hl": [
+    "台北故宮"
+   ],
+   "v": [
+    "photo",
+    "npm",
+    "台北故宮",
+    "wide"
+   ]
+  },
+  {
+   "zh": "毛公鼎能留下來，你覺得最該感謝葉家，還是陳詠仁？",
+   "en": "Who deserves more thanks for keeping it: the Ye family, or Chen Yongren?",
+   "hl": [
+    "葉家"
+   ],
+   "v": [
+    "chips",
+    [
+     "葉家",
+     "陳詠仁"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}
