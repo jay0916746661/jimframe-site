@@ -31,12 +31,15 @@ def strip(html):
 
 
 def search(q, limit):
+    size = {"iiurlwidth": 1600}
+    if "|h=" in q:  # 長卷：用高度縮圖，例 "File:Xxx.jpg|h=1600"
+        q, h = q.split("|h=", 1); size = {"iiurlheight": int(h)}
     if q.startswith("File:"):
         p = {"titles": q}
     else:
         p = {"generator": "search", "gsrnamespace": 6, "gsrsearch": q + " filetype:bitmap", "gsrlimit": limit}
     p.update({"action": "query", "format": "json", "prop": "imageinfo",
-              "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1600})
+              "iiprop": "url|extmetadata|size|mime", **size})
     raw = get(API + "?" + urllib.parse.urlencode(p))
     if not raw:
         return []
