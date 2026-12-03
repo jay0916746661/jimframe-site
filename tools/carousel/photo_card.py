@@ -14,7 +14,8 @@
     {"type":"end","title":"結尾一句","question":"留言問題"}
   ]
 }
-用法：python3 tools/carousel/photo_card.py spec.json [輸出資料夾]
+用法：python3 tools/carousel/photo_card.py spec.json [輸出資料夾] [--queue]
+（spec 可加 "publish_at" 與 "caption"；--queue 會用 deck.py 的 queue 排進 IG 佇列；封面可不放照片）
 輸出：<輸出資料夾>/<id>_01.jpg …（1080×1350）
 """
 import asyncio, json, sys, pathlib
@@ -55,8 +56,12 @@ def foot(t, file_no, n, total):
 def html(t, spec, s, n, total):
     body = head(t, spec.get("tag", ""))
     if s["type"] == "cover":
-        body += card(t, s["photo"], s.get("credit", ""), 470)
-        body += (f"<div style='position:absolute;left:96px;right:96px;top:830px'>"
+        top = 830
+        if s.get("photo"):
+            body += card(t, s["photo"], s.get("credit", ""), 470)
+        else:
+            top = 380
+        body += (f"<div style='position:absolute;left:96px;right:96px;top:{top}px'>"
                  f"<div style='font:700 26px {SANS};color:{t['acc']};letter-spacing:4px'>{s.get('kicker','')}</div>"
                  f"<div style='font:900 72px/1.25 {SERIF};color:{t['fg']};margin-top:14px'>{s['title']}</div>"
                  f"<div style='font:400 34px/1.5 {SERIF};color:{t['fg']};opacity:.85;margin-top:18px'>{s.get('sub','')}</div></div>")
@@ -82,7 +87,7 @@ def html(t, spec, s, n, total):
             f"{body}</body></html>")
 
 
-async def render(spec_path, out_dir=None):
+async def render(spec_path, out_dir=None, queue_it=False):
     spec = json.loads(pathlib.Path(spec_path).read_text(encoding="utf-8"))
     t = THEME[spec["channel"]]
     root = pathlib.Path(__file__).resolve().parents[2]
@@ -104,8 +109,15 @@ async def render(spec_path, out_dir=None):
             files.append(f)
         await b.close()
     print(f"出圖 {len(files)} 張 → {out}")
+    if queue_it:
+        import importlib.util
+        sp = importlib.util.spec_from_file_location("deck", pathlib.Path(__file__).with_name("deck.py"))
+        deck = importlib.util.module_from_spec(sp); sp.loader.exec_module(deck)
+        deck.queue({"id": spec["id"], "publish_at": spec.get("publish_at"), "caption": spec.get("caption"),
+                    "title": spec["slides"][0].get("title", "")}, {"account": t["account"]}, files)
     return files
 
 
 if __name__ == "__main__":
-    asyncio.run(render(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None))
+    args = [a for a in sys.argv[1:] if a != "--queue"]
+    asyncio.run(render(args[0], args[1] if len(args) > 1 else None, "--queue" in sys.argv))
