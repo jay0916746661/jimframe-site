@@ -1,0 +1,37 @@
+name: Commons 找圖（手動）
+
+# 讀 spec.json（key → 搜尋字或 File: 標題），在 runner 上從 Wikimedia Commons 抓授權可用的候選圖，
+# 打包成 artifact 給 Claude 挑圖。只讀 Commons，不改 repo、不發文。
+
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "spec.json 路徑"
+        required: true
+      per:
+        description: "每個 key 每個搜尋字留幾張候選"
+        required: false
+        default: "4"
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/commons-fetch
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -u tools/commons-fetch/fetch.py "${{ inputs.spec }}" --out out --per "${{ inputs.per }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: commons-candidates
+          path: out
