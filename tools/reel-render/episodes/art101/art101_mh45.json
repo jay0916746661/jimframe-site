@@ -1,0 +1,170 @@
+{
+ "id": "art101_mh45",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "清明上河圖（清院本）｜1736",
+ "images": {
+  "full": {
+   "src": "img/art101_mh45_full.jpg",
+   "credit": "圖：清院本《清明上河圖》（局部），國立故宮博物院；Five artists from the Painting Academy a；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(Qing_Court_Version)_08a.jpg"
+  },
+  "song": {
+   "src": "img/art101_mh45_song.jpg",
+   "credit": "圖：張擇端《清明上河圖》（局部），北京故宮博物院；Zhang Zeduan；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg"
+  },
+  "stage": {
+   "src": "img/art101_mh45_stage.jpg",
+   "credit": "圖：清院本《清明上河圖》（局部），國立故宮博物院；Five artists from the Painting Academy a；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(Qing_Court_Version)_13.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "台北故宮那卷最有名的《清明上河圖》，不是張擇端畫的。",
+   "en": "The famous Qingming scroll in Taipei's Palace Museum? Zhang Zeduan didn't paint it.",
+   "hl": [
+    "不是張擇端"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "台北故宮《清明上河圖》清院本",
+    "wide"
+   ]
+  },
+  {
+   "zh": "張擇端的北宋原作，收藏在北京故宮。",
+   "en": "Zhang Zeduan's Northern Song original is in the Palace Museum in Beijing.",
+   "hl": [
+    "北京故宮"
+   ],
+   "v": [
+    "photo",
+    "song",
+    "張擇端《清明上河圖》北宋原作",
+    "wide"
+   ]
+  },
+  {
+   "zh": "台北這卷叫「清院本」，是清代宮廷畫院的5位畫家合畫的。",
+   "say": "台北這卷叫清院本，是清代宮廷畫院的五位畫家合畫的。",
+   "en": "Taipei's scroll is the Qing Court Version, painted by five court painters together.",
+   "hl": [
+    "5位畫家"
+   ],
+   "v": [
+    "num",
+    5,
+    "",
+    "位",
+    "清代宮廷畫家合畫"
+   ]
+  },
+  {
+   "zh": "陳枚、孫祜、金昆、戴洪、程志道，在1736年、乾隆元年完成。",
+   "say": "陳枚、孫祜、金昆、戴洪、程志道，在一七三六年、乾隆元年完成。",
+   "en": "Chen Mei, Sun Hu, Jin Kun, Dai Hong and Cheng Zhidao finished it in 1736, Qianlong's first year.",
+   "hl": [
+    "乾隆元年"
+   ],
+   "v": [
+    "year",
+    "1736",
+    "乾隆元年完成"
+   ]
+  },
+  {
+   "zh": "它長1152.8公分，是原作528公分的兩倍多。",
+   "say": "它長一千一百五十二點八公分，是原作五百二十八公分的兩倍多。",
+   "en": "It's 1,152.8 cm long, more than twice the original's 528 cm.",
+   "hl": [
+    "兩倍多"
+   ],
+   "v": [
+    "cmp",
+    "清院本 1152.8 公分",
+    "原作 528 公分",
+    "長度比一比"
+   ]
+  },
+  {
+   "zh": "畫裡有4000多個人，還有露天戲台、傀儡戲和街頭雜耍。",
+   "say": "畫裡有四千多個人，還有露天戲台、傀儡戲和街頭雜耍。",
+   "en": "It holds over 4,000 people, plus an open-air stage, a puppet show and street acrobats.",
+   "hl": [
+    "露天戲台"
+   ],
+   "v": [
+    "photo",
+    "stage",
+    "清院本的街景（局部）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "房子用西洋透視法來畫，還畫進了西式建築。",
+   "en": "The buildings follow Western perspective, and some are even Western-style.",
+   "hl": [
+    "西洋透視"
+   ],
+   "v": [
+    "word",
+    "西洋透視",
+    "Western perspective"
+   ]
+  },
+  {
+   "zh": "卷尾也不是市集，而是紅牆黃瓦裡的皇家園林。",
+   "en": "And the scroll doesn't end in a market, but in an imperial garden behind red walls.",
+   "hl": [
+    "皇家園林"
+   ],
+   "v": [
+    "word",
+    "皇家園林",
+    "An imperial garden"
+   ]
+  },
+  {
+   "zh": "故宮的資料說，它畫的街景更像明清之際的北京。",
+   "en": "The museum's records say its streets look more like late Ming, early Qing Beijing.",
+   "hl": [
+    "北京"
+   ],
+   "v": [
+    "cmp",
+    "北宋原作：汴京",
+    "清院本：明清之際的北京",
+    "同一個題目，不同的城市"
+   ]
+  },
+  {
+   "zh": "這兩卷，你比較想親眼看哪一卷？",
+   "en": "Which of the two scrolls would you rather see in person?",
+   "hl": [
+    "哪一卷"
+   ],
+   "v": [
+    "chips",
+    [
+     "北宋原作",
+     "清院本"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "art101_mh46",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "三峽祖師廟｜1947",
+ "images": {
+  "front": {
+   "src": "img/art101_mh46_front.jpg",
+   "credit": "圖：三峽長福巖清水祖師廟；S099；Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%B3%BD%E9%95%B7%E7%A6%8F%E5%B7%96%E6%B8%85%E6%B0%B4%E7%A5%96%E5%B8%AB%E5%BB%9F_20220929_HDR.jpg"
+  },
+  "pillars": {
+   "src": "img/art101_mh46_pillars.jpg",
+   "credit": "圖：三峽祖師廟的石柱；Benjiho；Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Sansia_IMG_1765.JPG"
+  },
+  "carving": {
+   "src": "img/art101_mh46_carving.jpg",
+   "credit": "圖：三峽祖師廟石雕；ResTpeTw（Wikitravel）；Wikimedia Commons（CC BY 2.5）",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanxia_4_070513.jpg"
+  },
+  "roof": {
+   "src": "img/art101_mh46_roof.jpg",
+   "credit": "圖：三峽祖師廟屋頂裝飾；D. Gordon E. Robertson；Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Roof_ornamentation,_Zushi_Temple.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "三峽祖師廟重建了36年，總指揮不是建築師，是一位畫家。",
+   "say": "三峽祖師廟重建了三十六年，總指揮不是建築師，是一位畫家。",
+   "en": "Sanxia's Zushi Temple was rebuilt over 36 years, led not by an architect but by a painter.",
+   "hl": [
+    "畫家"
+   ],
+   "v": [
+    "photo",
+    "front",
+    "三峽長福巖清水祖師廟",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他叫李梅樹，在東京美術學校學的是西畫。",
+   "en": "His name was Li Mei-shu, trained in Western painting at the Tokyo School of Fine Arts.",
+   "hl": [
+    "西畫"
+   ],
+   "v": [
+    "word",
+    "李梅樹",
+    "Li Mei-shu, 1902–1983"
+   ]
+  },
+  {
+   "zh": "1947年，廟因戰爭毀損又年久失修，他接下第三次重建。",
+   "say": "一九四七年，廟因戰爭毀損又年久失修，他接下第三次重建。",
+   "en": "In 1947, with the temple war-damaged and run down, he took charge of its third rebuild.",
+   "hl": [
+    "第三次重建"
+   ],
+   "v": [
+    "year",
+    "1947",
+    "第三次重建開始"
+   ]
+  },
+  {
+   "zh": "他一路主持到1983年過世，前後36年。",
+   "say": "他一路主持到一九八三年過世，前後三十六年。",
+   "en": "He led it until his death in 1983: 36 years in all.",
+   "hl": [
+    "36年"
+   ],
+   "v": [
+    "num",
+    36,
+    "",
+    "年",
+    "1947–1983"
+   ]
+  },
+  {
+   "zh": "他想把廟當藝術品做，請林玉山、郭雪湖、陳進等畫家畫稿。",
+   "en": "He treated the temple as artwork, asking painters like Lin Yu-shan, Kuo Hsueh-hu and Chen Chin for designs.",
+   "hl": [
+    "藝術品"
+   ],
+   "v": [
+    "photo",
+    "pillars",
+    "祖師廟的石柱",
+    "wide"
+   ]
+  },
+  {
+   "zh": "再由傳統匠師，把這些畫稿刻成石雕。",
+   "en": "Then traditional craftsmen carved those drawings into stone.",
+   "hl": [
+    "石雕"
+   ],
+   "v": [
+    "photo",
+    "carving",
+    "祖師廟石雕（局部）",
+    "sq"
+   ]
+  },
+  {
+   "zh": "一般廟的龍柱頂多兩三對，這裡全部完工會有156根柱子。",
+   "say": "一般廟的龍柱頂多兩三對，這裡全部完工會有一百五十六根柱子。",
+   "en": "Most temples have two or three pairs of dragon pillars. This one will have 156 pillars when finished.",
+   "hl": [
+    "156根"
+   ],
+   "v": [
+    "num",
+    156,
+    "",
+    "根",
+    "全部完工時的柱子數"
+   ]
+  },
+  {
+   "zh": "仔細找，雕刻裡還藏著邱比特、天使和美人魚。",
+   "en": "Look closely: Cupid, angels and a mermaid are hidden in the carvings.",
+   "hl": [
+    "邱比特"
+   ],
+   "v": [
+    "q",
+    "？",
+    "廟裡怎麼會有邱比特？"
+   ]
+  },
+  {
+   "zh": "李梅樹1983年過世，這座廟到今天都還沒完工。",
+   "say": "李梅樹一九八三年過世，這座廟到今天都還沒完工。",
+   "en": "Li died in 1983, and the temple still isn't finished today.",
+   "hl": [
+    "還沒完工"
+   ],
+   "v": [
+    "photo",
+    "roof",
+    "祖師廟的屋頂裝飾",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你覺得一座廟，算得上是藝術品嗎？",
+   "en": "Can a temple count as a work of art?",
+   "hl": [
+    "藝術品"
+   ],
+   "v": [
+    "chips",
+    [
+     "算",
+     "不算"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

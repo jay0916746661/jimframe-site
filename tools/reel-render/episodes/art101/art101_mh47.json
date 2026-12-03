@@ -1,0 +1,170 @@
+{
+ "id": "art101_mh47",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "石川欽一郎｜台北總督府 1916",
+ "images": {
+  "portrait": {
+   "src": "img/art101_mh47_portrait.jpg",
+   "credit": "圖：石川欽一郎肖像，彭瑞麟攝；彭瑞麟/台北亞圃廬寫真場；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Ishikawa_Kinichiro.jpg"
+  },
+  "other": {
+   "src": "img/art101_mh47_other.jpg",
+   "credit": "圖：石川欽一郎，絹本水彩；Ishikawa Kinichiro；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Watercolour_on_silk_by_Ishikawa_Kinichiro.jpg"
+  },
+  "school": {
+   "src": "img/art101_mh47_school.jpg",
+   "credit": "圖：石川欽一郎與學生彭瑞麟，1926；Peng Ruilin；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Ishikawa_Kinichir%C5%8D_and_Peng_Ruilin_1926.jpg"
+  },
+  "gov": {
+   "src": "img/art101_mh47_gov.jpg",
+   "credit": "圖：石川欽一郎，台北的帝國生命保險大樓；Ishikawa Kinichiro；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Imperial_Life_Insurance_Building_in_Taihoku_by_Ishikawa_Kinichir%C5%8D.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "教出台灣第一代西畫家的老師，來台灣時的身分是軍隊翻譯官。",
+   "en": "The teacher of Taiwan's first Western-style painters arrived as an army interpreter.",
+   "hl": [
+    "翻譯官"
+   ],
+   "v": [
+    "word",
+    "翻譯官",
+    "An army interpreter"
+   ]
+  },
+  {
+   "zh": "他叫石川欽一郎，英國水彩是自學的。",
+   "en": "His name was Ishikawa Kinichiro, and he taught himself English watercolor.",
+   "hl": [
+    "自學"
+   ],
+   "v": [
+    "photo",
+    "portrait",
+    "石川欽一郎",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1907年他來到台北，一邊當翻譯，一邊在國語學校兼課教美術。",
+   "say": "一九〇七年他來到台北，一邊當翻譯，一邊在國語學校兼課教美術。",
+   "en": "In 1907 he came to Taipei, interpreting while teaching art part-time at the National Language School.",
+   "hl": [
+    "兼課"
+   ],
+   "v": [
+    "year",
+    "1907",
+    "來台・國語學校兼課"
+   ]
+  },
+  {
+   "zh": "他把戶外寫生當成教學重心，帶學生走出教室。",
+   "en": "He made outdoor sketching the heart of his teaching, taking students out of the classroom.",
+   "hl": [
+    "戶外寫生"
+   ],
+   "v": [
+    "photo",
+    "other",
+    "石川欽一郎的台灣水彩",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1916年他回日本，1924年又被請回台北師範學校教水彩。",
+   "say": "一九一六年他回日本，一九二四年又被請回台北師範學校教水彩。",
+   "en": "He returned to Japan in 1916, then was invited back in 1924 to teach watercolor at Taipei Normal School.",
+   "hl": [
+    "台北師範學校"
+   ],
+   "v": [
+    "year",
+    "1924",
+    "回台北師範學校教水彩"
+   ]
+  },
+  {
+   "zh": "他還開暑假美術講習會，後來的名畫家藍蔭鼎也去上過。",
+   "en": "He also ran summer art workshops; future master Ran In-ting attended one.",
+   "hl": [
+    "藍蔭鼎"
+   ],
+   "v": [
+    "photo",
+    "school",
+    "石川欽一郎（左）與學生彭瑞麟",
+    "tall"
+   ]
+  },
+  {
+   "zh": "倪蔣懷、陳澄波、李石樵、李梅樹，都是他的學生。",
+   "en": "Ni Chiang-huai, Chen Cheng-po, Li Shih-chiao and Li Mei-shu were all his students.",
+   "hl": [
+    "李梅樹"
+   ],
+   "v": [
+    "word",
+    "倪蔣懷・陳澄波・李石樵・李梅樹",
+    "All his students"
+   ]
+  },
+  {
+   "zh": "他也畫台北，像這幅水彩畫的，是當年台北的帝國生命保險大樓。",
+   "en": "He painted Taipei too, like this watercolour of the Imperial Life Insurance Building in Taihoku.",
+   "hl": [
+    "台北"
+   ],
+   "v": [
+    "photo",
+    "gov",
+    "石川欽一郎筆下的台北",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他寫過，台灣的風景是「自然創造的傑作」。",
+   "en": "He once wrote that Taiwan's scenery was \"a masterpiece created by nature.\"",
+   "hl": [
+    "傑作"
+   ],
+   "v": [
+    "word",
+    "自然創造的傑作",
+    "A masterpiece made by nature"
+   ]
+  },
+  {
+   "zh": "你覺得好老師最重要的是哪一個？",
+   "en": "What matters most in a great teacher?",
+   "hl": [
+    "好老師"
+   ],
+   "v": [
+    "chips",
+    [
+     "自己會畫",
+     "懂得教人"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

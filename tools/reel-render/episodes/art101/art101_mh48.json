@@ -1,0 +1,174 @@
+{
+ "id": "art101_mh48",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "快雪時晴帖｜唐摹本",
+ "images": {
+  "full": {
+   "src": "img/art101_mh48_full.jpg",
+   "credit": "圖：王羲之《快雪時晴帖》（唐摹本），國立故宮博物院；After Wang Xizhi；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%99%89%E7%8E%8B%E7%BE%B2%E4%B9%8B%E5%BF%AB%E9%9B%AA%E6%99%82%E6%99%B4%E5%B8%96.png"
+  },
+  "letter": {
+   "src": "img/art101_mh48_letter.jpg",
+   "credit": "圖：《快雪時晴帖》（局部），國立故宮博物院；Wang Xizhi；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%BF%AB%E9%9B%AA%E6%99%82%E6%99%B4%E5%B8%96(%E5%B1%80%E9%83%A8).jpg"
+  },
+  "qianlong": {
+   "src": "img/art101_mh48_qianlong.jpg",
+   "credit": "圖：乾隆皇帝朝服像；Unidentified painter；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Qianlong_Emperor_in_Court_Dress.jpg"
+  },
+  "inscr": {
+   "src": "img/art101_mh48_inscr.jpg",
+   "credit": "圖：《快雪時晴帖》冊頁與題跋，國立故宮博物院；國立故宮博物院；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%99%89%E7%8E%8B%E7%BE%B2%E4%B9%8B%E5%BF%AB%E9%9B%AA%E6%99%82%E6%99%B4%E5%B8%96_%E5%86%8A.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "乾隆最寶貝的這件王羲之，其實是唐朝人描出來的。",
+   "en": "Qianlong's most treasured Wang Xizhi was actually traced by someone in the Tang dynasty.",
+   "hl": [
+    "描出來"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "王羲之《快雪時晴帖》全卷",
+    "wide"
+   ]
+  },
+  {
+   "zh": "《快雪時晴帖》是一封短信，只有28個字。",
+   "say": "快雪時晴帖是一封短信，只有二十八個字。",
+   "en": "Timely Clearing After Snowfall is a short letter, just 28 characters.",
+   "hl": [
+    "28個字"
+   ],
+   "v": [
+    "num",
+    28,
+    "",
+    "字",
+    "4 行的行書短信"
+   ]
+  },
+  {
+   "zh": "大意是：下完雪，天晴了，問候朋友好不好。",
+   "en": "Basically: the snow has stopped, the sky has cleared, and how are you?",
+   "hl": [
+    "天晴了"
+   ],
+   "v": [
+    "photo",
+    "letter",
+    "帖文本身（局部）",
+    "tall"
+   ]
+  },
+  {
+   "zh": "王羲之的真跡一件都沒留下，這件是唐代的摹本。",
+   "en": "None of Wang Xizhi's originals survive. This is a Tang-dynasty copy.",
+   "hl": [
+    "唐代"
+   ],
+   "v": [
+    "word",
+    "唐摹本",
+    "A Tang-dynasty tracing copy"
+   ]
+  },
+  {
+   "zh": "光學檢測顯示，它是「雙鉤填廓」：先描字的外框，再填墨。",
+   "en": "Optical tests show it was traced in outline first, then filled in with ink.",
+   "hl": [
+    "雙鉤填廓"
+   ],
+   "v": [
+    "cmp",
+    "王羲之真跡",
+    "唐代摹本",
+    "早已失傳 vs 今藏台北故宮"
+   ]
+  },
+  {
+   "zh": "乾隆把它和《中秋帖》、《伯遠帖》並列，稱為「三希」。",
+   "en": "Qianlong paired it with two other Jin letters and called them the Three Rarities.",
+   "hl": [
+    "三希"
+   ],
+   "v": [
+    "photo",
+    "qianlong",
+    "乾隆皇帝",
+    "tall"
+   ]
+  },
+  {
+   "zh": "還把放這三件的書房，取名「三希堂」。",
+   "en": "He even named the study that held them the Hall of Three Rarities.",
+   "hl": [
+    "三希堂"
+   ],
+   "v": [
+    "word",
+    "三希堂",
+    "Hall of Three Rarities"
+   ]
+  },
+  {
+   "zh": "從1746年起，他一輩子不斷在上面題字，當了太上皇還在題。",
+   "say": "從一七四六年起，他一輩子不斷在上面題字，當了太上皇還在題。",
+   "en": "From 1746 on, he kept writing on it all his life, even after he abdicated.",
+   "hl": [
+    "一輩子"
+   ],
+   "v": [
+    "year",
+    "1746",
+    "乾隆開始在帖上題跋"
+   ]
+  },
+  {
+   "zh": "一封28個字的短信，就這樣被皇帝的題跋和印章層層包圍。",
+   "say": "一封二十八個字的短信，就這樣被皇帝的題跋和印章層層包圍。",
+   "en": "And so a 28-character note ended up wrapped in an emperor's inscriptions and seals.",
+   "hl": [
+    "層層包圍"
+   ],
+   "v": [
+    "photo",
+    "inscr",
+    "乾隆的題跋（局部）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "皇帝在名作上題字，你覺得是加分還是破壞？",
+   "en": "An emperor writing on a masterpiece: improvement or damage?",
+   "hl": [
+    "加分"
+   ],
+   "v": [
+    "chips",
+    [
+     "加分",
+     "破壞"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}
