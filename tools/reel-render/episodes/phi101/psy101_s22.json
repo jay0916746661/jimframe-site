@@ -1,0 +1,118 @@
+{
+ "id": "psy101_s22",
+ "brand": "哲學101",
+ "tag": "馬斯洛｜1943",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "心理學最有名的那座金字塔，不是馬斯洛畫的。",
+   "say": "心理學最有名的那座金字塔，不是馬斯洛畫的。",
+   "en": "Psychology's most famous pyramid was not drawn by Maslow.",
+   "hl": [
+    "不是馬斯洛畫的"
+   ],
+   "v": [
+    "word",
+    "不是他畫的",
+    "He never drew it"
+   ]
+  },
+  {
+   "zh": "他在 1943 年寫下需求層次，那篇論文裡沒有任何金字塔。",
+   "say": "他在 一九四三 年寫下需求層次，那篇論文裡沒有任何金字塔。",
+   "en": "He described the hierarchy of needs in 1943 — with no pyramid in the paper.",
+   "hl": [
+    "沒有任何金字塔"
+   ],
+   "v": [
+    "year",
+    "1943",
+    "〈人類動機理論〉"
+   ]
+  },
+  {
+   "zh": "目前追得到最早的金字塔，出自 1960 年一位管理顧問的文章。",
+   "say": "目前追得到最早的金字塔，出自 一九六零 年一位管理顧問的文章。",
+   "en": "The earliest pyramid traced so far comes from a 1960 article by a management consultant.",
+   "hl": [
+    "管理顧問"
+   ],
+   "v": [
+    "cmp",
+    "以為：馬斯洛畫的",
+    "其實：管理顧問畫的",
+    "金字塔的來源"
+   ]
+  },
+  {
+   "zh": "馬斯洛還特別說，需求不用一層滿了才往上爬，它們會同時存在。",
+   "say": "馬斯洛還特別說，需求不用一層滿了才往上爬，它們會同時存在。",
+   "en": "Maslow said needs don't have to be filled one level at a time — they overlap.",
+   "hl": [
+    "同時存在"
+   ],
+   "v": [
+    "chips",
+    [
+     "吃飽",
+     "安全",
+     "被愛",
+     "被肯定",
+     "自我實現"
+    ],
+    "會同時存在"
+   ]
+  },
+  {
+   "zh": "所以就算還沒什麼都有，你也可以開始追求有意義的事。",
+   "say": "所以就算還沒什麼都有，你也可以開始追求有意義的事。",
+   "en": "So even before you have everything, you can start chasing what matters.",
+   "hl": [
+    "有意義的事"
+   ],
+   "v": [
+    "word",
+    "不用先爬完",
+    "No need to climb in order"
+   ]
+  },
+  {
+   "zh": "你現在最在意的，是哪一種需求？",
+   "say": "你現在最在意的，是哪一種需求？",
+   "en": "Which need matters most to you right now?",
+   "hl": [
+    "哪一種需求"
+   ],
+   "v": [
+    "q",
+    "？",
+    "留言告訴我"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "en": "Follow Philosophy 101 — one idea a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
+  }
+ ]
+}

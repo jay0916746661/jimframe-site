@@ -1,0 +1,112 @@
+{
+ "id": "psy101_s25",
+ "brand": "哲學101",
+ "tag": "巴特雷｜1932",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "一則鬼故事傳了幾手之後，鬼不見了。",
+   "say": "一則鬼故事傳了幾手之後，鬼不見了。",
+   "en": "A ghost story passed through a few people — and the ghosts disappeared.",
+   "hl": [
+    "鬼不見了"
+   ],
+   "v": [
+    "word",
+    "鬼不見了",
+    "The ghosts vanished"
+   ]
+  },
+  {
+   "zh": "劍橋的巴特雷，請學生接力重寫一個印第安傳說〈鬼魂之戰〉。",
+   "say": "劍橋的巴特雷，請學生接力重寫一個印第安傳說〈鬼魂之戰〉。",
+   "en": "At Cambridge, Frederic Bartlett had students retell a Native American tale, The War of the Ghosts.",
+   "hl": [
+    "巴特雷"
+   ],
+   "v": [
+    "year",
+    "1932",
+    "《記憶》出版"
+   ]
+  },
+  {
+   "zh": "傳到後面，獨木舟變成小船，鬼魂整個消失。",
+   "say": "傳到後面，獨木舟變成小船，鬼魂整個消失。",
+   "en": "By the end, canoes had become boats and the ghosts were gone.",
+   "hl": [
+    "消失"
+   ],
+   "v": [
+    "cmp",
+    "原版：獨木舟、鬼魂",
+    "傳幾手後：小船、沒有鬼",
+    "故事被改寫"
+   ]
+  },
+  {
+   "zh": "他說記憶不是錄影，而是每次回想，都重新蓋一次。",
+   "say": "他說記憶不是錄影，而是每次回想，都重新蓋一次。",
+   "en": "Memory isn't a recording, he said; each time we recall, we rebuild it.",
+   "hl": [
+    "重新蓋一次"
+   ],
+   "v": [
+    "word",
+    "重建",
+    "Reconstruction"
+   ]
+  },
+  {
+   "zh": "所以你和朋友記得的同一晚，可能是兩個版本，而且都沒說謊。",
+   "say": "所以你和朋友記得的同一晚，可能是兩個版本，而且都沒說謊。",
+   "en": "So you and a friend can remember the same night differently — and neither is lying.",
+   "hl": [
+    "兩個版本"
+   ],
+   "v": [
+    "word",
+    "兩個版本",
+    "Two versions"
+   ]
+  },
+  {
+   "zh": "你最確定的一段記憶，有沒有可能被改過？",
+   "say": "你最確定的一段記憶，有沒有可能被改過？",
+   "en": "Could your most certain memory have been rewritten?",
+   "hl": [
+    "被改過"
+   ],
+   "v": [
+    "q",
+    "？",
+    "留言告訴我"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "en": "Follow Philosophy 101 — one idea a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
+  }
+ ]
+}

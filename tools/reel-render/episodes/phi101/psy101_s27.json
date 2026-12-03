@@ -1,0 +1,113 @@
+{
+ "id": "psy101_s27",
+ "brand": "哲學101",
+ "tag": "羅芙特斯｜1974",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "只換掉問題裡的一個詞，人就記得看到了不存在的碎玻璃。",
+   "say": "只換掉問題裡的一個詞，人就記得看到了不存在的碎玻璃。",
+   "en": "Change one word in a question, and people remember broken glass that was never there.",
+   "hl": [
+    "碎玻璃"
+   ],
+   "v": [
+    "word",
+    "碎玻璃",
+    "Broken glass"
+   ]
+  },
+  {
+   "zh": "1974 年，羅芙特斯讓受試者看一段車禍影片。",
+   "say": "一九七四 年，羅芙特斯讓受試者看一段車禍影片。",
+   "en": "In 1974, Elizabeth Loftus showed people a film of a car crash.",
+   "hl": [
+    "羅芙特斯"
+   ],
+   "v": [
+    "year",
+    "1974",
+    "車禍影片實驗"
+   ]
+  },
+  {
+   "zh": "問「撞爛」的那組，估的車速比問「碰到」的高很多。",
+   "say": "問「撞爛」的那組，估的車速比問「碰到」的高很多。",
+   "en": "Those asked about cars that smashed guessed far higher speeds than those asked about contact.",
+   "hl": [
+    "撞爛"
+   ],
+   "v": [
+    "cmp",
+    "「碰到」：約 51 公里",
+    "「撞爛」：約 66 公里",
+    "估計的車速"
+   ]
+  },
+  {
+   "zh": "一週後，問「撞爛」的人，更多說看到碎玻璃。影片裡根本沒有。",
+   "say": "一週後，問「撞爛」的人，更多說看到碎玻璃。影片裡根本沒有。",
+   "en": "A week later, more of the smashed group said they saw broken glass. There was none.",
+   "hl": [
+    "根本沒有"
+   ],
+   "v": [
+    "cmp",
+    "問「撞到」：14%",
+    "問「撞爛」：32%",
+    "說看到碎玻璃"
+   ]
+  },
+  {
+   "zh": "記憶會被事後的問題改寫，這叫誤導資訊效應。",
+   "say": "記憶會被事後的問題改寫，這叫誤導資訊效應。",
+   "en": "Memory can be rewritten by later questions — the misinformation effect.",
+   "hl": [
+    "誤導資訊效應"
+   ],
+   "v": [
+    "word",
+    "誤導資訊效應",
+    "Misinformation effect"
+   ]
+  },
+  {
+   "zh": "下次跟人爭「明明就是這樣」之前，先想想這個實驗。",
+   "say": "下次跟人爭「明明就是這樣」之前，先想想這個實驗。",
+   "en": "Before you insist it happened that way, remember this experiment.",
+   "hl": [
+    "明明就是這樣"
+   ],
+   "v": [
+    "q",
+    "？",
+    "你的記憶被問句改過嗎？"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "en": "Follow Philosophy 101 — one idea a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
+  }
+ ]
+}

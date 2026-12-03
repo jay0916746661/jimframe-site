@@ -1,0 +1,113 @@
+{
+ "id": "psy101_s23",
+ "brand": "哲學101",
+ "tag": "羅傑斯｜1940s",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "第一個把心理治療錄下來、讓大家聽見的人，是羅傑斯。",
+   "say": "第一個把心理治療錄下來、讓大家聽見的人，是羅傑斯。",
+   "en": "The first person to record therapy sessions for others to hear was Carl Rogers.",
+   "hl": [
+    "羅傑斯"
+   ],
+   "v": [
+    "word",
+    "按下錄音鍵",
+    "Press record"
+   ]
+  },
+  {
+   "zh": "1940 年代，他把病人改叫「當事人」。",
+   "say": "一九四零 年代，他把病人改叫「當事人」。",
+   "en": "In the 1940s, he started calling patients clients.",
+   "hl": [
+    "當事人"
+   ],
+   "v": [
+    "cmp",
+    "以前：病人",
+    "羅傑斯：當事人",
+    "一個稱呼的改變"
+   ]
+  },
+  {
+   "zh": "他發現，讓人改變的不是被分析，而是被真正理解。",
+   "say": "他發現，讓人改變的不是被分析，而是被真正理解。",
+   "en": "He found people change not by being analyzed, but by being truly understood.",
+   "hl": [
+    "被真正理解"
+   ],
+   "v": [
+    "word",
+    "被理解",
+    "Being understood"
+   ]
+  },
+  {
+   "zh": "芝加哥的研究裡，當事人「現在的我」和「理想的我」，治療後明顯靠近了。",
+   "say": "芝加哥的研究裡，當事人「現在的我」和「理想的我」，治療後明顯靠近了。",
+   "en": "In his Chicago studies, clients' real self and ideal self moved closer after therapy.",
+   "hl": [
+    "明顯靠近"
+   ],
+   "v": [
+    "cmp",
+    "治療前：相關接近 0",
+    "治療後：約 0.34",
+    "現在的我 vs 理想的我"
+   ]
+  },
+  {
+   "zh": "他說無條件接納不是什麼都好，而是不因為一件事否定一個人。",
+   "say": "他說無條件接納不是什麼都好，而是不因為一件事否定一個人。",
+   "en": "Unconditional regard isn't approving everything — it's not rejecting a person for one act.",
+   "hl": [
+    "不否定一個人"
+   ],
+   "v": [
+    "word",
+    "人≠行為",
+    "Person ≠ behavior"
+   ]
+  },
+  {
+   "zh": "你上次覺得自己被真正聽懂，是什麼時候？",
+   "say": "你上次覺得自己被真正聽懂，是什麼時候？",
+   "en": "When did you last feel truly heard?",
+   "hl": [
+    "被真正聽懂"
+   ],
+   "v": [
+    "q",
+    "？",
+    "留言告訴我"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "en": "Follow Philosophy 101 — one idea a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
+  }
+ ]
+}

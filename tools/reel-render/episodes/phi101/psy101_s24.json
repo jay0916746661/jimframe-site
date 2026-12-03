@@ -1,0 +1,114 @@
+{
+ "id": "psy101_s24",
+ "brand": "哲學101",
+ "tag": "弗蘭克｜1946",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "他在集中營失去了父母和妻子，出來後用 9 天寫完一本書。",
+   "say": "他在集中營失去了父母和妻子，出來後用 9 天寫完一本書。",
+   "en": "He lost his parents and wife in the camps, then wrote a book in 9 days.",
+   "hl": [
+    "9 天"
+   ],
+   "v": [
+    "num",
+    9,
+    "",
+    "天",
+    "寫完一本書"
+   ]
+  },
+  {
+   "zh": "他叫弗蘭克，維也納的精神科醫師，那本書後來叫《活出意義來》。",
+   "say": "他叫弗蘭克，維也納的精神科醫師，那本書後來叫《活出意義來》。",
+   "en": "He was Viktor Frankl, a Viennese psychiatrist. The book became Man's Search for Meaning.",
+   "hl": [
+    "弗蘭克"
+   ],
+   "v": [
+    "year",
+    "1946",
+    "《活出意義來》"
+   ]
+  },
+  {
+   "zh": "他說，人的一切都可以被奪走，只剩最後一種自由。",
+   "say": "他說，人的一切都可以被奪走，只剩最後一種自由。",
+   "en": "Everything can be taken from a person, he wrote, but one last freedom.",
+   "hl": [
+    "最後一種自由"
+   ],
+   "v": [
+    "word",
+    "最後的自由",
+    "The last freedom"
+   ]
+  },
+  {
+   "zh": "就是在任何處境下，選擇用什麼態度去面對。",
+   "say": "就是在任何處境下，選擇用什麼態度去面對。",
+   "en": "To choose one's attitude in any given set of circumstances.",
+   "hl": [
+    "選擇態度"
+   ],
+   "v": [
+    "cmp",
+    "處境：無法選擇",
+    "態度：可以選擇",
+    "弗蘭克的核心"
+   ]
+  },
+  {
+   "zh": "他把這套方法叫做意義治療。",
+   "say": "他把這套方法叫做意義治療。",
+   "en": "He called his approach logotherapy.",
+   "hl": [
+    "意義治療"
+   ],
+   "v": [
+    "word",
+    "意義治療",
+    "Logotherapy"
+   ]
+  },
+  {
+   "zh": "你現在撐著的那件事，對你的意義是什麼？",
+   "say": "你現在撐著的那件事，對你的意義是什麼？",
+   "en": "What does the thing you're holding on through mean to you?",
+   "hl": [
+    "意義"
+   ],
+   "v": [
+    "q",
+    "？",
+    "留言告訴我"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "en": "Follow Philosophy 101 — one idea a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
+  }
+ ]
+}

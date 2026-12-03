@@ -1,0 +1,115 @@
+{
+ "id": "psy101_s28",
+ "brand": "哲學101",
+ "tag": "隱形大猩猩｜1999",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "一隻大猩猩走過畫面中央，一半的人沒看到。",
+   "say": "一隻大猩猩走過畫面中央，一半的人沒看到。",
+   "en": "A gorilla walks through the middle of the scene, and half the viewers miss it.",
+   "hl": [
+    "沒看到"
+   ],
+   "v": [
+    "word",
+    "沒看到",
+    "Didn't see it"
+   ]
+  },
+  {
+   "zh": "1999 年，西蒙斯和查布利斯請人數白衣隊傳了幾次球。",
+   "say": "一九九九 年，西蒙斯和查布利斯請人數白衣隊傳了幾次球。",
+   "en": "In 1999, Simons and Chabris asked people to count passes by the team in white.",
+   "hl": [
+    "數傳球"
+   ],
+   "v": [
+    "year",
+    "1999",
+    "隱形大猩猩實驗"
+   ]
+  },
+  {
+   "zh": "影片中間，一個穿猩猩裝的人走進來，捶胸，再走出去。",
+   "say": "影片中間，一個穿猩猩裝的人走進來，捶胸，再走出去。",
+   "en": "Midway, someone in a gorilla suit walks in, thumps their chest, and walks off.",
+   "hl": [
+    "捶胸"
+   ],
+   "v": [
+    "num",
+    9,
+    "約",
+    "秒",
+    "猩猩在畫面上"
+   ]
+  },
+  {
+   "zh": "大約一半的人，完全沒注意到牠。",
+   "say": "大約一半的人，完全沒注意到牠。",
+   "en": "About half the viewers never noticed it.",
+   "hl": [
+    "一半"
+   ],
+   "v": [
+    "num",
+    50,
+    "約",
+    "%",
+    "沒看到猩猩"
+   ]
+  },
+  {
+   "zh": "這叫不注意視盲：專心看一件事，其他的就直接消失。",
+   "say": "這叫不注意視盲：專心看一件事，其他的就直接消失。",
+   "en": "It's called inattentional blindness: focus on one thing, and the rest disappears.",
+   "hl": [
+    "不注意視盲"
+   ],
+   "v": [
+    "word",
+    "不注意視盲",
+    "Inattentional blindness"
+   ]
+  },
+  {
+   "zh": "邊走路邊滑手機的時候，你錯過了什麼？",
+   "say": "邊走路邊滑手機的時候，你錯過了什麼？",
+   "en": "What are you missing while you scroll on the move?",
+   "hl": [
+    "錯過了什麼"
+   ],
+   "v": [
+    "q",
+    "？",
+    "留言告訴我"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "en": "Follow Philosophy 101 — one idea a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
+  }
+ ]
+}

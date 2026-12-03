@@ -1,0 +1,114 @@
+{
+ "id": "psy101_s26",
+ "brand": "哲學101",
+ "tag": "米勒｜1956",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "人一次能記住幾樣東西？1956 年的答案是：七。",
+   "say": "人一次能記住幾樣東西？一九五六 年的答案是：七。",
+   "en": "How many things can we hold at once? In 1956 the answer was seven.",
+   "hl": [
+    "七"
+   ],
+   "v": [
+    "num",
+    7,
+    "",
+    "±2",
+    "神奇的數字"
+   ]
+  },
+  {
+   "zh": "心理學家米勒寫了一篇論文，叫〈神奇的數字七，加減二〉。",
+   "say": "心理學家米勒寫了一篇論文，叫〈神奇的數字七，加減二〉。",
+   "en": "George Miller wrote a paper called The Magical Number Seven, Plus or Minus Two.",
+   "hl": [
+    "米勒"
+   ],
+   "v": [
+    "year",
+    "1956",
+    "〈神奇的數字七〉"
+   ]
+  },
+  {
+   "zh": "後來的研究發現，真正能同時抓住的，可能只有四個左右。",
+   "say": "後來的研究發現，真正能同時抓住的，可能只有四個左右。",
+   "en": "Later research suggests we can really juggle only about four.",
+   "hl": [
+    "四個左右"
+   ],
+   "v": [
+    "cmp",
+    "1956：7±2",
+    "後來：約 4",
+    "工作記憶的容量"
+   ]
+  },
+  {
+   "zh": "米勒更重要的發現，是把零碎的東西打包成一塊，叫組塊。",
+   "say": "米勒更重要的發現，是把零碎的東西打包成一塊，叫組塊。",
+   "en": "His bigger insight was chunking: packing scraps into bigger pieces.",
+   "hl": [
+    "組塊"
+   ],
+   "v": [
+    "word",
+    "組塊",
+    "Chunking"
+   ]
+  },
+  {
+   "zh": "所以一串手機號碼，拆成三段就好記多了。",
+   "say": "所以一串手機號碼，拆成三段就好記多了。",
+   "en": "That's why a phone number is easier split into three chunks.",
+   "hl": [
+    "拆成三段"
+   ],
+   "v": [
+    "word",
+    "0912-345-678",
+    "Three chunks"
+   ]
+  },
+  {
+   "zh": "你今天的待辦清單，有沒有超過四件？",
+   "say": "你今天的待辦清單，有沒有超過四件？",
+   "en": "Does your to-do list today have more than four items?",
+   "hl": [
+    "超過四件"
+   ],
+   "v": [
+    "q",
+    "？",
+    "留言告訴我"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "en": "Follow Philosophy 101 — one idea a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
+  }
+ ]
+}

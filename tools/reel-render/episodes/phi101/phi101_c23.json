@@ -1,0 +1,112 @@
+{
+ "id": "phi101_c23",
+ "brand": "哲學101",
+ "tag": "自我對話｜克羅斯 2014",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "給朋友建議很清楚，換成自己就卡住？換一個字試試看。",
+   "say": "給朋友建議很清楚，換成自己就卡住？換一個字試試看。",
+   "en": "Clear when advising friends, stuck with yourself? Try changing one word.",
+   "hl": [
+    "換一個字"
+   ],
+   "v": [
+    "word",
+    "換一個字",
+    "Change one word"
+   ]
+  },
+  {
+   "zh": "2014 年，心理學家克羅斯請人上台演講前，先跟自己說話。",
+   "say": "二零一四 年，心理學家克羅斯請人上台演講前，先跟自己說話。",
+   "en": "In 2014, Ethan Kross had people talk to themselves before giving a speech.",
+   "hl": [
+    "克羅斯"
+   ],
+   "v": [
+    "year",
+    "2014",
+    "自我對話實驗"
+   ]
+  },
+  {
+   "zh": "用「我」對自己說話的人，比用「你」或自己名字的人更焦慮。",
+   "say": "用「我」對自己說話的人，比用「你」或自己名字的人更焦慮。",
+   "en": "Those who used I felt more anxious than those who used you or their own name.",
+   "hl": [
+    "更焦慮"
+   ],
+   "v": [
+    "cmp",
+    "「我好緊張」",
+    "「你可以的」",
+    "兩種自我對話"
+   ]
+  },
+  {
+   "zh": "評分的人也覺得，用第二人稱的那組，演講表現比較好。",
+   "say": "評分的人也覺得，用第二人稱的那組，演講表現比較好。",
+   "en": "Judges also rated the second-person group's speeches as better.",
+   "hl": [
+    "表現比較好"
+   ],
+   "v": [
+    "word",
+    "表現更好",
+    "Better performance"
+   ]
+  },
+  {
+   "zh": "就像退一步，幫自己當一次朋友。",
+   "say": "就像退一步，幫自己當一次朋友。",
+   "en": "It's like stepping back and being your own friend.",
+   "hl": [
+    "當一次朋友"
+   ],
+   "v": [
+    "word",
+    "幫自己當朋友",
+    "Be your own friend"
+   ]
+  },
+  {
+   "zh": "今晚試試看，用你的名字跟自己說一句話。",
+   "say": "今晚試試看，用你的名字跟自己說一句話。",
+   "en": "Tonight, try saying one sentence to yourself using your name.",
+   "hl": [
+    "你的名字"
+   ],
+   "v": [
+    "q",
+    "？",
+    "🏛 心理學館 C｜放到今天"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "en": "Follow Philosophy 101 — one idea a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
+  }
+ ]
+}

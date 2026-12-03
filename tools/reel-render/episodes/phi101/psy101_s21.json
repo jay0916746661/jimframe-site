@@ -1,0 +1,114 @@
+{
+ "id": "psy101_s21",
+ "brand": "哲學101",
+ "tag": "托爾曼｜1930",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "有群老鼠在迷宮裡白逛了十天，什麼獎勵都沒有。",
+   "say": "有群老鼠在迷宮裡白逛了十天，什麼獎勵都沒有。",
+   "en": "Some rats wandered a maze for ten days with no reward at all.",
+   "hl": [
+    "白逛了十天"
+   ],
+   "v": [
+    "word",
+    "白逛十天",
+    "Ten days, no reward"
+   ]
+  },
+  {
+   "zh": "1930 年，心理學家托爾曼想知道：沒有獎勵，牠們到底有沒有學？",
+   "say": "一九三零 年，心理學家托爾曼想知道：沒有獎勵，牠們到底有沒有學？",
+   "en": "In 1930, psychologist Edward Tolman asked: without reward, were they learning anything?",
+   "hl": [
+    "托爾曼"
+   ],
+   "v": [
+    "year",
+    "1930",
+    "托爾曼的迷宮實驗"
+   ]
+  },
+  {
+   "zh": "第 11 天，他在終點放上食物。",
+   "say": "第 11 天，他在終點放上食物。",
+   "en": "On day 11, he put food at the goal.",
+   "hl": [
+    "第 11 天"
+   ],
+   "v": [
+    "num",
+    11,
+    "第",
+    "天",
+    "終點開始放食物"
+   ]
+  },
+  {
+   "zh": "隔天，牠們走錯的次數突然大降，很快追上一直有獎勵的老鼠。",
+   "say": "隔天，牠們走錯的次數突然大降，很快追上一直有獎勵的老鼠。",
+   "en": "The next day their errors dropped sharply, catching up with rats rewarded all along.",
+   "hl": [
+    "大降"
+   ],
+   "v": [
+    "cmp",
+    "前十天：亂逛",
+    "第十二天：直奔終點",
+    "錯誤次數急降"
+   ]
+  },
+  {
+   "zh": "原來牠們早把路記在腦中，只是沒有理由表現出來。",
+   "say": "原來牠們早把路記在腦中，只是沒有理由表現出來。",
+   "en": "They had mapped the maze all along — they just had no reason to show it.",
+   "hl": [
+    "記在腦中"
+   ],
+   "v": [
+    "word",
+    "認知地圖",
+    "Cognitive map"
+   ]
+  },
+  {
+   "zh": "你沒有獎勵時看過的、走過的，也正悄悄存進你的地圖。",
+   "say": "你沒有獎勵時看過的、走過的，也正悄悄存進你的地圖。",
+   "en": "What you see and wander through without reward is quietly filling your own map.",
+   "hl": [
+    "你的地圖"
+   ],
+   "v": [
+    "q",
+    "？",
+    "沒有獎勵的時候，你在學什麼？"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "en": "Follow Philosophy 101 — one idea a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
+  }
+ ]
+}

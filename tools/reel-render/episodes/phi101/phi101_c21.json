@@ -1,0 +1,112 @@
+{
+ "id": "phi101_c21",
+ "brand": "哲學101",
+ "tag": "情緒｜葛羅斯 1998",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "有些人的崩潰看起來毫無預兆，其實早就滿了。",
+   "say": "有些人的崩潰看起來毫無預兆，其實早就滿了。",
+   "en": "Some breakdowns seem to come from nowhere. They were full long before.",
+   "hl": [
+    "早就滿了"
+   ],
+   "v": [
+    "word",
+    "早就滿了",
+    "Already full"
+   ]
+  },
+  {
+   "zh": "1998 年，心理學家葛羅斯請人看讓人不舒服的影片，其中一組要裝作沒事。",
+   "say": "一九九八 年，心理學家葛羅斯請人看讓人不舒服的影片，其中一組要裝作沒事。",
+   "en": "In 1998, James Gross showed people a disturbing film and asked one group to hide their feelings.",
+   "hl": [
+    "裝作沒事"
+   ],
+   "v": [
+    "year",
+    "1998",
+    "情緒壓抑實驗"
+   ]
+  },
+  {
+   "zh": "壓住表情的那組，外表很平靜，身體的壓力反應卻更高。",
+   "say": "壓住表情的那組，外表很平靜，身體的壓力反應卻更高。",
+   "en": "The suppressors looked calm, but their bodies showed more stress.",
+   "hl": [
+    "更高"
+   ],
+   "v": [
+    "cmp",
+    "外表：很平靜",
+    "身體：更緊繃",
+    "壓抑的代價"
+   ]
+  },
+  {
+   "zh": "情緒沒有消失，只是被你存起來。",
+   "say": "情緒沒有消失，只是被你存起來。",
+   "en": "The feeling didn't go away. You just stored it.",
+   "hl": [
+    "存起來"
+   ],
+   "v": [
+    "word",
+    "存起來",
+    "Stored, not gone"
+   ]
+  },
+  {
+   "zh": "後來的研究發現，把感受說成一個詞，像「我很委屈」，大腦的警報會降下來。",
+   "say": "後來的研究發現，把感受說成一個詞，像「我很委屈」，大腦的警報會降下來。",
+   "en": "Later studies found that putting a feeling into words calms the brain's alarm.",
+   "hl": [
+    "說成一個詞"
+   ],
+   "v": [
+    "word",
+    "說出來",
+    "Name it"
+   ]
+  },
+  {
+   "zh": "你今天有什麼，還沒說出口？",
+   "say": "你今天有什麼，還沒說出口？",
+   "en": "What haven't you said out loud today?",
+   "hl": [
+    "還沒說出口"
+   ],
+   "v": [
+    "q",
+    "？",
+    "🏛 心理學館 C｜放到今天"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "en": "Follow Philosophy 101 — one idea a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
+  }
+ ]
+}

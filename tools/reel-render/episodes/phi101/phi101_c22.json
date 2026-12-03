@@ -1,0 +1,112 @@
+{
+ "id": "phi101_c22",
+ "brand": "哲學101",
+ "tag": "人際｜喜歡差距 2018",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "你以為別人不太喜歡你？研究說，你多半想錯了。",
+   "say": "你以為別人不太喜歡你？研究說，你多半想錯了。",
+   "en": "Think people don't like you much? Research says you're probably wrong.",
+   "hl": [
+    "想錯了"
+   ],
+   "v": [
+    "word",
+    "你想錯了",
+    "You're probably wrong"
+   ]
+  },
+  {
+   "zh": "2018 年，一群美國心理學家讓陌生人兩兩聊天。",
+   "say": "二零一八 年，一群美國心理學家讓陌生人兩兩聊天。",
+   "en": "In 2018, psychologists paired up strangers for a conversation.",
+   "hl": [
+    "兩兩聊天"
+   ],
+   "v": [
+    "year",
+    "2018",
+    "喜歡差距研究"
+   ]
+  },
+  {
+   "zh": "聊完之後，大家都低估了對方有多喜歡自己。",
+   "say": "聊完之後，大家都低估了對方有多喜歡自己。",
+   "en": "Afterwards, people underestimated how much their partner liked them.",
+   "hl": [
+    "低估"
+   ],
+   "v": [
+    "cmp",
+    "你以為：普通",
+    "對方：其實滿喜歡你",
+    "聊完之後"
+   ]
+  },
+  {
+   "zh": "研究者叫它「喜歡差距」。",
+   "say": "研究者叫它「喜歡差距」。",
+   "en": "Researchers call it the liking gap.",
+   "hl": [
+    "喜歡差距"
+   ],
+   "v": [
+    "word",
+    "喜歡差距",
+    "The liking gap"
+   ]
+  },
+  {
+   "zh": "我們忙著挑自己哪句講錯，沒看到對方在笑。",
+   "say": "我們忙著挑自己哪句講錯，沒看到對方在笑。",
+   "en": "We're busy replaying our mistakes and miss the other person smiling.",
+   "hl": [
+    "對方在笑"
+   ],
+   "v": [
+    "word",
+    "你在挑錯，他在笑",
+    "They were smiling"
+   ]
+  },
+  {
+   "zh": "聊完天之後，先別急著檢討自己。",
+   "say": "聊完天之後，先別急著檢討自己。",
+   "en": "After a chat, don't rush to judge yourself.",
+   "hl": [
+    "別急著檢討"
+   ],
+   "v": [
+    "q",
+    "？",
+    "🏛 心理學館 C｜放到今天"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "en": "Follow Philosophy 101 — one idea a day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
+  }
+ ]
+}
