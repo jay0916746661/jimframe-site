@@ -1,0 +1,139 @@
+{
+ "id": "art101_rv03",
+ "brand": "藝術101",
+ "tag": "Vincent van Gogh｜1889",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "edge",
+  "voice": "zh-TW-YunJheNeural"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+   "credit": "畫作：Vincent van Gogh《The Starry Night》／Museum of Modern Art／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+   "credit": "畫作：Vincent van Gogh《The Starry Night》／Museum of Modern Art／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+   "credit": "畫作：Vincent van Gogh《The Starry Night》／Museum of Modern Art／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "梵谷畫下這片浪漫星空時，其實被關在精神療養院裡。",
+   "en": "When Van Gogh painted this romantic starry sky, he was inside a psychiatric asylum.",
+   "v": [
+    "year",
+    "1889",
+    "療養院病房窗景"
+   ],
+   "hl": [
+    "精神療養院"
+   ]
+  },
+  {
+   "zh": "1889 年，Vincent van Gogh 住在法國南部療養院畫出《The Starry Night》。",
+   "say": "一八八九年，Vincent van Gogh 住在法國南部療養院畫出《The Starry Night》。",
+   "en": "In 1889, Vincent van Gogh painted The Starry Night from an asylum in southern France.",
+   "v": [
+    "photo",
+    "p1",
+    "Museum of Modern Art 鎮館之寶",
+    "sq"
+   ],
+   "hl": [
+    "Vincent van Gogh"
+   ]
+  },
+  {
+   "zh": "病房窗戶原本裝有防墜鐵欄杆，他在畫布上刻意全部抹去。",
+   "en": "His window had iron bars to prevent falls, which he deliberately erased on canvas.",
+   "v": [
+    "word",
+    "抹去鐵窗",
+    "Erased the iron bars"
+   ],
+   "hl": [
+    "防墜鐵欄杆"
+   ]
+  },
+  {
+   "zh": "山腳下那座小鎮並不存在，尖頂教堂是他憑記憶加進去的荷蘭家鄉。",
+   "en": "The village below didn't exist; the church spire came from memories of his Dutch homeland.",
+   "v": [
+    "photo",
+    "p2",
+    "記憶拼貼的荷蘭尖頂教堂",
+    "sq"
+   ],
+   "hl": [
+    "荷蘭家鄉"
+   ]
+  },
+  {
+   "zh": "現實窗外只有田野與鐵窗，他卻拼貼出沒有欄杆的夜空與故鄉。",
+   "en": "Outside were only fields and bars, yet he painted a bar-free sky and homeland.",
+   "v": [
+    "cmp",
+    "鐵窗與田野",
+    "自由星空與故鄉",
+    "現實與畫布的取捨"
+   ],
+   "hl": [
+    "自由星空"
+   ]
+  },
+  {
+   "zh": "連梵谷自己寫信給弟弟時，都嫌這幅畫太過抽象、什麼都沒說。",
+   "en": "Even Van Gogh wrote to his brother that the painting was too abstract and said nothing.",
+   "v": [
+    "word",
+    "什麼都沒說",
+    "Van Gogh's own critique"
+   ],
+   "hl": [
+    "什麼都沒說"
+   ]
+  },
+  {
+   "zh": "生前被本人視為失敗作的風景，如今印遍全球馬克杯與手機殼。",
+   "en": "Once dismissed by its creator, it is now printed on mugs and phone cases worldwide.",
+   "v": [
+    "photo",
+    "p3",
+    "連接地面與夜空的巨大絲柏",
+    "sq"
+   ],
+   "hl": [
+    "馬克杯與手機殼"
+   ]
+  },
+  {
+   "zh": "你看這幅畫時，第一眼會先被漩渦星空吸引，還是左邊那棵黑樹？",
+   "en": "When you look at this painting, do you notice the swirling sky or the dark cypress first?",
+   "v": [
+    "chips",
+    [
+     "漩渦星空",
+     "左邊黑樹"
+    ],
+    "你的視線先停在哪？"
+   ],
+   "hl": [
+    "漩渦星空",
+    "黑樹"
+   ]
+  }
+ ]
+}

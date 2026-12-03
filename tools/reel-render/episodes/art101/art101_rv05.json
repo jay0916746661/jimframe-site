@@ -1,0 +1,138 @@
+{
+ "id": "art101_rv05",
+ "brand": "藝術101",
+ "tag": "Sandro Botticelli｜約 1485",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "edge",
+  "voice": "zh-TW-YunJheNeural"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+   "credit": "畫作：Sandro Botticelli《The Birth of Venus》／Uffizi Galleries／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+   "credit": "畫作：Sandro Botticelli《The Birth of Venus》／Uffizi Galleries／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+   "credit": "畫作：Sandro Botticelli《The Birth of Venus》／Uffizi Galleries／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "文藝復興大型名畫都畫在昂貴木板上，這幅巨作卻偷用便宜畫布。",
+   "en": "Large Renaissance masterpieces used pricey wood panels, yet this one used cheap canvas.",
+   "v": [
+    "q",
+    "？",
+    "打破文藝復興慣例"
+   ],
+   "hl": [
+    "便宜畫布"
+   ]
+  },
+  {
+   "zh": "Sandro Botticelli 創作《The Birth of Venus》，現藏於佛羅倫斯 Uffizi Galleries。",
+   "en": "Sandro Botticelli painted The Birth of Venus, now housed in the Uffizi Galleries.",
+   "v": [
+    "photo",
+    "p1",
+    "Uffizi Galleries 館藏巨作",
+    "sq"
+   ],
+   "hl": [
+    "Sandro Botticelli"
+   ]
+  },
+  {
+   "zh": "它也不是純油畫，而是加入蛋黃調合、乾燥快又清透的蛋彩畫。",
+   "en": "Nor is it pure oil—it uses egg-yolk tempera for fast drying and translucent color.",
+   "v": [
+    "word",
+    "蛋彩畫",
+    "Egg-yolk Tempera"
+   ],
+   "hl": [
+    "蛋彩畫"
+   ]
+  },
+  {
+   "zh": "仔細看維納斯的站姿，左腳幾乎懸空、脖子過長，真人站立一定往前摔。",
+   "en": "Look closely at Venus's pose: her left foot hovers and her neck stretches—impossible to balance.",
+   "v": [
+    "photo",
+    "p2",
+    "不合人體工學的站姿",
+    "sq"
+   ],
+   "hl": [
+    "一定往前摔"
+   ]
+  },
+  {
+   "zh": "大型木板畫笨重又易受潮，亞麻布輕便好捲收，更適合掛在別墅牆面。",
+   "en": "Heavy wood panels warped in damp air; linen canvas rolled easily for villa walls.",
+   "v": [
+    "cmp",
+    "厚重昂貴木板",
+    "輕便亞麻畫布",
+    "材質背後的實用考量"
+   ],
+   "hl": [
+    "亞麻布"
+   ]
+  },
+  {
+   "zh": "畫家為了追求線條的流動美感，直接犧牲了寫實物理結構。",
+   "en": "To achieve flowing linear beauty, Botticelli willingly sacrificed physical realism.",
+   "v": [
+    "word",
+    "線條美感",
+    "Flowing beauty over anatomy"
+   ],
+   "hl": [
+    "流動美感"
+   ]
+  },
+  {
+   "zh": "這幅當年掛在 Medici 家族私宅的神話畫作，如今成為佛羅倫斯藝術象徵。",
+   "en": "Once hung in a Medici private residence, this mythological work now defines Florence.",
+   "v": [
+    "photo",
+    "p3",
+    "佛羅倫斯人文主義象徵",
+    "sq"
+   ],
+   "hl": [
+    "Medici 家族"
+   ]
+  },
+  {
+   "zh": "你覺得這幅畫最不科學的細節，是她的站姿還是長到拖地的金髮？",
+   "en": "Which detail feels less realistic to you: her impossible stance or her floor-length hair?",
+   "v": [
+    "chips",
+    [
+     "懸空站姿",
+     "拖地金髮"
+    ],
+    "你先注意到哪一個？"
+   ],
+   "hl": [
+    "站姿",
+    "金髮"
+   ]
+  }
+ ]
+}

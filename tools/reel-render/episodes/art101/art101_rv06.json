@@ -1,0 +1,141 @@
+{
+ "id": "art101_rv06",
+ "brand": "藝術101",
+ "tag": "Jean-Honoré Fragonard｜約 1767",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "edge",
+  "voice": "zh-TW-YunJheNeural"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9_Fragonard_-_The_Swing_-_WGA08055.jpg",
+   "credit": "畫作：Jean-Honoré Fragonard《The Swing》／The Wallace Collection／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9_Fragonard_-_The_Swing_-_WGA08055.jpg",
+   "credit": "畫作：Jean-Honoré Fragonard《The Swing》／The Wallace Collection／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9_Fragonard_-_The_Swing_-_WGA08055.jpg",
+   "credit": "畫作：Jean-Honoré Fragonard《The Swing》／The Wallace Collection／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "別被粉紅蓬裙騙了，這幅唯美鞦韆畫其實是貴族偷情現場。",
+   "en": "Don't let the pink gown fool you—this idyllic swing scene is a secret affair.",
+   "v": [
+    "q",
+    "？",
+    "唯美童話背後的秘密"
+   ],
+   "hl": [
+    "偷情現場"
+   ]
+  },
+  {
+   "zh": "畫家 Jean-Honoré Fragonard 畫了《The Swing》，現藏於倫敦 The Wallace Collection。",
+   "en": "Jean-Honoré Fragonard painted The Swing, now in London's Wallace Collection.",
+   "v": [
+    "photo",
+    "p1",
+    "The Wallace Collection 館藏",
+    "sq"
+   ],
+   "hl": [
+    "Jean-Honoré Fragonard"
+   ]
+  },
+  {
+   "zh": "左下角花叢裡躺著 1 位年輕貴族，他付錢請畫家記錄自己偷看情婦的瞬間。",
+   "say": "左下角花叢裡躺著一位年輕貴族，他付錢請畫家記錄自己偷看情婦的瞬間。",
+   "en": "Lying in the lower-left bushes is 1 young nobleman who paid to capture this peek.",
+   "v": [
+    "num",
+    1,
+    "藏了",
+    "位情夫",
+    "左下角花叢裡的金主"
+   ],
+   "hl": [
+    "花叢裡",
+    "偷看情婦"
+   ]
+  },
+  {
+   "zh": "左腳飛向空中的高跟鞋，在當時繪畫暗語裡象徵失去理智與投入情慾。",
+   "en": "Her flying left shoe was a visual code in 18th-century art for losing control to passion.",
+   "v": [
+    "photo",
+    "p2",
+    "飛鞋與比「噓」的丘比特像",
+    "sq"
+   ],
+   "hl": [
+    "高跟鞋"
+   ]
+  },
+  {
+   "zh": "右後方老男人在陰影裡賣力推鞦韆，完全不知草叢裡還藏著第三人。",
+   "en": "The older man in the shadows pushes the swing, oblivious to the lover in the bushes.",
+   "v": [
+    "cmp",
+    "陰影推鞦韆者",
+    "花叢偷看情夫",
+    "畫面裡的三角關係"
+   ],
+   "hl": [
+    "第三人"
+   ]
+  },
+  {
+   "zh": "旁邊石雕丘比特直接把手指放嘴唇上，對著觀眾比出「噓」的手勢。",
+   "en": "A stone Cupid sculpture beside them presses a finger to his lips, shushing the viewer.",
+   "v": [
+    "word",
+    "噓！別說出去",
+    "Cupid's secret gesture"
+   ],
+   "hl": [
+    "丘比特"
+   ]
+  },
+  {
+   "zh": "這幅充滿洛可可暗號的畫作，在二十多年後便見證了貴族時代終結。",
+   "en": "Packed with Rococo visual codes, this work preceded the end of the aristocratic era by two decades.",
+   "v": [
+    "photo",
+    "p3",
+    "洛可可享樂美學縮影",
+    "sq"
+   ],
+   "hl": [
+    "洛可可"
+   ]
+  },
+  {
+   "zh": "你第一眼看這幅畫時，有注意到左下角草叢裡躺著一個人嗎？",
+   "en": "When you first looked at this painting, did you spot the man in the lower-left bushes?",
+   "v": [
+    "chips",
+    [
+     "有看到",
+     "沒注意到"
+    ],
+    "細節藏在左下角"
+   ],
+   "hl": [
+    "左下角草叢"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "art101_rv02",
+ "brand": "藝術101",
+ "tag": "Eugène Delacroix｜1830",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "edge",
+  "voice": "zh-TW-YunJheNeural"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg",
+   "credit": "畫作：Eugène Delacroix《Liberty Leading the People》／Musée du Louvre／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg",
+   "credit": "畫作：Eugène Delacroix《Liberty Leading the People》／Musée du Louvre／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg",
+   "credit": "畫作：Eugène Delacroix《Liberty Leading the People》／Musée du Louvre／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這幅名畫畫的根本不是 1789 年法國大革命。",
+   "say": "這幅名畫畫的根本不是一七八九年法國大革命。",
+   "en": "This famous painting isn't about the 1789 French Revolution at all.",
+   "v": [
+    "year",
+    "1830",
+    "不是 1789 年"
+   ],
+   "hl": [
+    "1789 年"
+   ]
+  },
+  {
+   "zh": "Eugène Delacroix 畫的《Liberty Leading the People》，背景是巴黎聖母院與市區。",
+   "en": "Eugène Delacroix painted Liberty Leading the People, set in Paris near Notre-Dame.",
+   "v": [
+    "photo",
+    "p1",
+    "Musée du Louvre 館藏",
+    "sq"
+   ],
+   "hl": [
+    "Eugène Delacroix"
+   ]
+  },
+  {
+   "zh": "畫裡的事件其實晚了整整 41 年，是反抗查理十世的七月革命。",
+   "say": "畫裡的事件其實晚了整整四十一年，是反抗查理十世的七月革命。",
+   "en": "The event depicted happened 41 years later: the July Revolution against Charles X.",
+   "v": [
+    "num",
+    41,
+    "晚了",
+    "年",
+    "1830 年七月革命"
+   ],
+   "hl": [
+    "41 年",
+    "七月革命"
+   ]
+  },
+  {
+   "zh": "看左邊男子戴的高禮帽與長褲，這是 19 世紀中產階級穿搭。",
+   "say": "看左邊男子戴的高禮帽與長褲，這是十九世紀中產階級穿搭。",
+   "en": "Notice the man's top hat and trousers on the left—19th-century bourgeois attire.",
+   "v": [
+    "photo",
+    "p2",
+    "高禮帽與長褲線索",
+    "sq"
+   ],
+   "hl": [
+    "高禮帽與長褲"
+   ]
+  },
+  {
+   "zh": "18 世紀大革命穿及膝馬褲，19 世紀市民才換上長褲上街。",
+   "say": "十八世紀大革命穿及膝馬褲，十九世紀市民才換上長褲上街。",
+   "en": "18th-century revolutionaries wore knee breeches; 19th-century citizens wore trousers.",
+   "v": [
+    "cmp",
+    "及膝馬褲",
+    "高禮帽長褲",
+    "跨世紀服裝破綻"
+   ],
+   "hl": [
+    "及膝馬褲"
+   ]
+  },
+  {
+   "zh": "展出後因太具煽動性，法國政府直接買下鎖進倉庫好幾年。",
+   "en": "Deemed too inflammatory after exhibition, the French government bought and locked it away.",
+   "v": [
+    "word",
+    "鎖進倉庫",
+    "Locked away by the state"
+   ],
+   "hl": [
+    "鎖進倉庫"
+   ]
+  },
+  {
+   "zh": "從歷史課本到樂團專輯封面，這幅畫至今仍是抗爭的視覺符號。",
+   "en": "From history textbooks to album covers, it remains an icon of protest today.",
+   "v": [
+    "photo",
+    "p3",
+    "啟發《悲慘世界》少年原型",
+    "sq"
+   ],
+   "hl": [
+    "歷史課本",
+    "專輯封面"
+   ]
+  },
+  {
+   "zh": "你第一次看到這幅畫，是在歷史課本還是專輯封面上？",
+   "en": "Where did you first see this painting—a history textbook or an album cover?",
+   "v": [
+    "chips",
+    [
+     "歷史課本",
+     "專輯封面"
+    ],
+    "你從哪裡認識它？"
+   ],
+   "hl": [
+    "歷史課本",
+    "專輯封面"
+   ]
+  }
+ ]
+}

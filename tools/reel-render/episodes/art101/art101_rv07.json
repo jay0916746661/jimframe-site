@@ -1,0 +1,142 @@
+{
+ "id": "art101_rv07",
+ "brand": "藝術101",
+ "tag": "Diego Velázquez｜1656",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "edge",
+  "voice": "zh-TW-YunJheNeural"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+   "credit": "畫作：Diego Velázquez《Las Meninas》／Museo Nacional del Prado／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+   "credit": "畫作：Diego Velázquez《Las Meninas》／Museo Nacional del Prado／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+   "credit": "畫作：Diego Velázquez《Las Meninas》／Museo Nacional del Prado／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這幅名畫真正的主角，根本不在畫布正前方。",
+   "en": "The true protagonists of this masterpiece aren't standing in the foreground at all.",
+   "v": [
+    "q",
+    "？",
+    "主角在畫布外面"
+   ],
+   "hl": [
+    "不在畫布正前方"
+   ]
+  },
+  {
+   "zh": "Diego Velázquez 畫了《Las Meninas》，現為馬德里 Museo Nacional del Prado 鎮館之寶。",
+   "en": "Diego Velázquez painted Las Meninas, a signature masterpiece at Madrid's Prado Museum.",
+   "v": [
+    "photo",
+    "p1",
+    "Museo Nacional del Prado 鎮館之寶",
+    "sq"
+   ],
+   "hl": [
+    "Diego Velázquez"
+   ]
+  },
+  {
+   "zh": "放大背景正中央那面鏡子，裡面映出西班牙國王與王后的 2 道身影。",
+   "say": "放大背景正中央那面鏡子，裡面映出西班牙國王與王后的兩道身影。",
+   "en": "Zoom into the central background mirror to see 2 figures: the King and Queen of Spain.",
+   "v": [
+    "num",
+    2,
+    "鏡中",
+    "位皇室",
+    "國王 Philip IV 與王后"
+   ],
+   "hl": [
+    "鏡子",
+    "國王與王后"
+   ]
+  },
+  {
+   "zh": "畫家胸口繪有聖地牙哥騎士團紅十字徽章，象徵他躋身貴族階級。",
+   "en": "The red cross of the Order of Santiago on his chest marks his rise to nobility.",
+   "v": [
+    "photo",
+    "p2",
+    "畫家自畫像與騎士團徽章",
+    "sq"
+   ],
+   "hl": [
+    "騎士團徽章"
+   ]
+  },
+  {
+   "zh": "大家以為主角是白裙小公主，其實畫家正在畫的是站在畫外的皇室夫婦。",
+   "en": "Many assume the princess is the subject, yet the painter is depicting the royal couple outside.",
+   "v": [
+    "cmp",
+    "畫面裡的小公主",
+    "畫布外的國王王后",
+    "視角大反轉"
+   ],
+   "hl": [
+    "皇室夫婦"
+   ]
+  },
+  {
+   "zh": "小公主與畫家全都轉頭盯著畫外，直接打破了第四面牆。",
+   "en": "The princess and painter gaze straight out of the frame, breaking the fourth wall.",
+   "v": [
+    "word",
+    "打破第四面牆",
+    "Breaking the fourth wall"
+   ],
+   "hl": [
+    "第四面牆"
+   ]
+  },
+  {
+   "zh": "當你站在美術館這幅畫前面時，你的站位剛好就是國王與王后的位置。",
+   "en": "When you stand before this painting in the museum, you occupy the exact spot of the King and Queen.",
+   "v": [
+    "photo",
+    "p3",
+    "觀眾與皇室重疊的視角",
+    "sq"
+   ],
+   "hl": [
+    "國王與王后的位置"
+   ]
+  },
+  {
+   "zh": "如果畫家面前那塊超大畫布轉過來，你覺得上面畫的是國王還是小公主？",
+   "en": "If that giant canvas turned around, do you think it shows the King or the Princess?",
+   "v": [
+    "chips",
+    [
+     "國王王后",
+     "小公主"
+    ],
+    "你猜畫布正面畫誰？"
+   ],
+   "hl": [
+    "國王",
+    "小公主"
+   ]
+  }
+ ]
+}

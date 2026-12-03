@@ -1,0 +1,142 @@
+{
+ "id": "art101_rv01",
+ "brand": "藝術101",
+ "tag": "Johannes Vermeer｜約 1665",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "edge",
+  "voice": "zh-TW-YunJheNeural"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1665_Girl_with_a_Pearl_Earring.jpg",
+   "credit": "畫作：Johannes Vermeer《Girl with a Pearl Earring》／Mauritshuis／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1665_Girl_with_a_Pearl_Earring.jpg",
+   "credit": "畫作：Johannes Vermeer《Girl with a Pearl Earring》／Mauritshuis／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1665_Girl_with_a_Pearl_Earring.jpg",
+   "credit": "畫作：Johannes Vermeer《Girl with a Pearl Earring》／Mauritshuis／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這幅世界名畫裡的珍珠耳環，連耳鉤都沒有。",
+   "en": "The pearl earring in this masterpiece doesn't even have a hook.",
+   "v": [
+    "q",
+    "？",
+    "根本沒有真耳環"
+   ],
+   "hl": [
+    "連耳鉤都沒有"
+   ]
+  },
+  {
+   "zh": "畫家 Johannes Vermeer 畫了《Girl with a Pearl Earring》，現藏於海牙 Mauritshuis。",
+   "en": "Johannes Vermeer painted Girl with a Pearl Earring, now at the Mauritshuis.",
+   "v": [
+    "photo",
+    "p1",
+    "Mauritshuis 館藏名作",
+    "sq"
+   ],
+   "hl": [
+    "Johannes Vermeer"
+   ]
+  },
+  {
+   "zh": "他只用了 2 筆白光，就騙過所有人的眼睛。",
+   "say": "他只用了兩筆白光，就騙過所有人的眼睛。",
+   "en": "He used just 2 brushstrokes of white light to fool everyone's eyes.",
+   "v": [
+    "num",
+    2,
+    "",
+    "筆",
+    "極簡反光筆觸"
+   ],
+   "hl": [
+    "2 筆白光"
+   ]
+  },
+  {
+   "zh": "這不是千金肖像畫，而是不特定模特兒的臉孔習作。",
+   "en": "This isn't a portrait of a noblewoman, but a character study.",
+   "v": [
+    "photo",
+    "p2",
+    "荷蘭黃金時代臉孔習作",
+    "sq"
+   ],
+   "hl": [
+    "臉孔習作"
+   ]
+  },
+  {
+   "zh": "以前大家以為是天價珠寶，其實只是沒有輪廓線的色塊。",
+   "en": "Once thought to be priceless jewelry, it's really just unoutlined patches of paint.",
+   "v": [
+    "cmp",
+    "天價珠寶",
+    "兩道顏料",
+    "近看與遠看的真相"
+   ],
+   "hl": [
+    "色塊"
+   ]
+  },
+  {
+   "zh": "左上高光造出立體感，下方微光則反射自白色領口。",
+   "en": "Top-left highlight adds volume; the faint glow below reflects her white collar.",
+   "v": [
+    "word",
+    "兩道顏料",
+    "Two strokes of paint"
+   ],
+   "hl": [
+    "白色領口"
+   ]
+  },
+  {
+   "zh": "下次看古典油畫退後 2 步，你會看見大腦如何自動腦補形狀。",
+   "say": "下次看古典油畫退後兩步，你會看見大腦如何自動腦補形狀。",
+   "en": "Step back 2 paces at your next museum visit to see how your brain fills in shapes.",
+   "v": [
+    "photo",
+    "p3",
+    "退後兩步看光影魔術",
+    "sq"
+   ],
+   "hl": [
+    "自動腦補"
+   ]
+  },
+  {
+   "zh": "如果這不是珍珠，你覺得她耳朵上掛的比較像玻璃還是銀飾？",
+   "en": "If it's not a pearl, does it look more like glass or silver to you?",
+   "v": [
+    "chips",
+    [
+     "玻璃",
+     "銀飾"
+    ],
+    "你覺得像哪一種？"
+   ],
+   "hl": [
+    "玻璃",
+    "銀飾"
+   ]
+  }
+ ]
+}

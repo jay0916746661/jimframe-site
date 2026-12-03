@@ -1,0 +1,140 @@
+{
+ "id": "art101_rv04",
+ "brand": "藝術101",
+ "tag": "葛飾北齋｜約 1831",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "edge",
+  "voice": "zh-TW-YunJheNeural"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg",
+   "credit": "畫作：葛飾北齋《Under the Wave off Kanagawa》／Metropolitan Museum of Art／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg",
+   "credit": "畫作：葛飾北齋《Under the Wave off Kanagawa》／Metropolitan Museum of Art／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg",
+   "credit": "畫作：葛飾北齋《Under the Wave off Kanagawa》／Metropolitan Museum of Art／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "大家都叫它日本大海浪，但這幅畫真正的主角其實是山。",
+   "en": "Everyone calls it the Great Wave, yet the true protagonist is the mountain.",
+   "v": [
+    "q",
+    "？",
+    "巨浪只是配角"
+   ],
+   "hl": [
+    "真正的主角"
+   ]
+  },
+  {
+   "zh": "葛飾北齋創作《Under the Wave off Kanagawa》，屬於《富嶽三十六景》系列。",
+   "en": "Katsushika Hokusai created Under the Wave off Kanagawa for Thirty-six Views of Mount Fuji.",
+   "v": [
+    "photo",
+    "p1",
+    "《富嶽三十六景》系列",
+    "sq"
+   ],
+   "hl": [
+    "富嶽三十六景"
+   ]
+  },
+  {
+   "zh": "浪花底下其實還藏了 3 艘木造押送船，數十名船夫正死命低頭躲浪。",
+   "say": "浪花底下其實還藏了三艘木造押送船，數十名船夫正死命低頭躲浪。",
+   "en": "Hidden beneath the foam are 3 wooden boats with dozens of rowers ducking the swell.",
+   "v": [
+    "num",
+    3,
+    "藏了",
+    "艘船",
+    "浪濤裡的船夫"
+   ],
+   "hl": [
+    "3 艘"
+   ]
+  },
+  {
+   "zh": "畫家故意把海浪畫成巨獸，用圓弧浪花精準框住遠方平靜的富士山。",
+   "en": "Hokusai shaped the wave like a beast, framing the calm Mount Fuji in the distance.",
+   "v": [
+    "photo",
+    "p2",
+    "動與靜的幾何構圖",
+    "sq"
+   ],
+   "hl": [
+    "富士山"
+   ]
+  },
+  {
+   "zh": "這不是天價孤品油畫，江戶時代印製數千張，價格只跟兩碗麵差不多。",
+   "en": "Not a pricey one-off oil painting—thousands were printed in Edo for the price of two bowls of noodles.",
+   "v": [
+    "cmp",
+    "天價真跡",
+    "兩碗麵價格",
+    "平民買得起的版畫"
+   ],
+   "hl": [
+    "兩碗麵"
+   ]
+  },
+  {
+   "zh": "畫面深邃的藍色來自歐洲引進的普魯士藍，不易褪色也改變了浮世繪。",
+   "en": "Its deep blue came from imported Prussian blue pigment, revolutionizing ukiyo-e.",
+   "v": [
+    "word",
+    "普魯士藍",
+    "Prussian blue pigment"
+   ],
+   "hl": [
+    "普魯士藍"
+   ]
+  },
+  {
+   "zh": "下次看到這張經典海浪圖，別忘了往浪花中心找那座小小的富士山。",
+   "en": "Next time you see this iconic wave, look inside its curve for tiny Mount Fuji.",
+   "v": [
+    "photo",
+    "p3",
+    "Metropolitan Museum of Art 館藏",
+    "sq"
+   ],
+   "hl": [
+    "小小的富士山"
+   ]
+  },
+  {
+   "zh": "你以前看這幅畫時，有發現浪底下的三艘船嗎？",
+   "en": "Before today, had you ever noticed the three boats beneath the wave?",
+   "v": [
+    "chips",
+    [
+     "有發現",
+     "完全沒看到"
+    ],
+    "考考你的眼力"
+   ],
+   "hl": [
+    "三艘船"
+   ]
+  }
+ ]
+}
