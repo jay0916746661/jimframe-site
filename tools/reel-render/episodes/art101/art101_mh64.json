@@ -1,0 +1,193 @@
+{
+ "id": "art101_mh64",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "梵谷《雨中的橋（仿廣重）》｜1887",
+ "images": {
+  "vg": {
+   "src": "img/art101_mh64_vg.jpg",
+   "credit": "圖：梵谷《雨中的橋（仿廣重）》1887，梵谷美術館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Brug_in_de_regen-_naar_Hiroshige_-_Google_Art_Project.jpg"
+  },
+  "hiro": {
+   "src": "img/art101_mh64_hiro.jpg",
+   "credit": "圖：歌川廣重《名所江戶百景．大橋驟雨》1857；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Hiroshige_Atake_sous_une_averse_soudaine.jpg"
+  },
+  "crowd": {
+   "src": "img/art101_mh64_hiro.jpg",
+   "credit": "圖：歌川廣重《大橋驟雨》（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Hiroshige_Atake_sous_une_averse_soudaine.jpg",
+   "crop": [
+    91,
+    717,
+    735,
+    502
+   ]
+  },
+  "border": {
+   "src": "img/art101_mh64_vg.jpg",
+   "credit": "圖：梵谷《雨中的橋》邊框（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Brug_in_de_regen-_naar_Hiroshige_-_Google_Art_Project.jpg",
+   "crop": [
+    0,
+    648,
+    576,
+    1296
+   ]
+  }
+ },
+ "lines": [
+  {
+   "zh": "梵谷這幅雨中的橋，其實是照著一張日本浮世繪臨摹的。",
+   "say": "梵谷這幅雨中的橋，其實是照著一張日本浮世繪臨摹的。",
+   "en": "Van Gogh's bridge in the rain is actually a copy of a Japanese woodblock print.",
+   "hl": [
+    "日本浮世繪"
+   ],
+   "v": [
+    "photo",
+    "vg",
+    "梵谷《雨中的橋（仿廣重）》1887，梵谷美術館",
+    "tall"
+   ]
+  },
+  {
+   "zh": "原作是歌川廣重1857年的《名所江戶百景．大橋驟雨》。",
+   "say": "原作是歌川廣重一八五七年的《名所江戶百景．大橋驟雨》。",
+   "en": "The original is Hiroshige's 1857 print from One Hundred Famous Views of Edo.",
+   "hl": [
+    "歌川廣重"
+   ],
+   "v": [
+    "year",
+    "1857",
+    "歌川廣重《名所江戶百景》"
+   ]
+  },
+  {
+   "zh": "畫的是江戶隅田川上的新大橋，夏天傍晚突然落下的大雨。",
+   "say": "畫的是江戶隅田川上的新大橋，夏天傍晚突然落下的大雨。",
+   "en": "It shows the Shin-Ōhashi bridge over Edo's Sumida River in a sudden summer evening downpour.",
+   "hl": [
+    "大雨"
+   ],
+   "v": [
+    "photo",
+    "hiro",
+    "歌川廣重《大橋驟雨》1857",
+    "tall"
+   ]
+  },
+  {
+   "zh": "橋上的人縮著身子趕路，河上還有人撐著木筏。",
+   "say": "橋上的人縮著身子趕路，河上還有人撐著木筏。",
+   "en": "People hunch and hurry across the bridge, while a man poles a raft down the river.",
+   "hl": [
+    "撐著木筏"
+   ],
+   "v": [
+    "photo",
+    "crowd",
+    "橋上躲雨的行人（局部）",
+    "sq"
+   ]
+  },
+  {
+   "zh": "隔年，1858年，廣重就過世了。",
+   "say": "隔年，一八五八年，廣重就過世了。",
+   "en": "The next year, in 1858, Hiroshige died.",
+   "hl": [
+    "1858年"
+   ],
+   "v": [
+    "year",
+    "1858",
+    "廣重過世"
+   ]
+  },
+  {
+   "zh": "1886到1888年住在巴黎時，梵谷向畫商買了600多張日本版畫。",
+   "say": "一八八六到一八八八年住在巴黎時，梵谷向畫商買了六百多張日本版畫。",
+   "en": "Living in Paris from 1886 to 1888, Van Gogh bought over 600 Japanese prints from a dealer.",
+   "hl": [
+    "600多張"
+   ],
+   "v": [
+    "num",
+    600,
+    "",
+    "多張",
+    "梵谷在巴黎買的日本版畫"
+   ]
+  },
+  {
+   "zh": "1887年，他用油畫臨摹了廣重這張，顏色比原作更鮮豔。",
+   "say": "一八八七年，他用油畫臨摹了廣重這張，顏色比原作更鮮豔。",
+   "en": "In 1887, he copied it in oil, with colors more intense than the original.",
+   "hl": [
+    "更鮮豔"
+   ],
+   "v": [
+    "cmp",
+    "廣重 1857",
+    "梵谷 1887",
+    "木版畫 vs 油畫"
+   ]
+  },
+  {
+   "zh": "為了保持原作的比例，他在四周加了一圈邊框。",
+   "say": "為了保持原作的比例，他在四周加了一圈邊框。",
+   "en": "To keep the proportions of the original print, he added a border around it.",
+   "hl": [
+    "邊框"
+   ],
+   "v": [
+    "photo",
+    "border",
+    "梵谷加的邊框（局部）",
+    "tall"
+   ]
+  },
+  {
+   "zh": "邊框裡的日文字，是他從別的版畫上抄來的，用紅綠兩色寫。",
+   "say": "邊框裡的日文字，是他從別的版畫上抄來的，用紅綠兩色寫。",
+   "en": "He filled the border with Japanese characters copied from other prints, in red and green.",
+   "hl": [
+    "抄來的"
+   ],
+   "v": [
+    "word",
+    "抄來的字",
+    "Characters copied from other prints"
+   ]
+  },
+  {
+   "zh": "你比較喜歡廣重的原作，還是梵谷的版本？",
+   "say": "你比較喜歡廣重的原作，還是梵谷的版本？",
+   "en": "Which do you prefer: Hiroshige's original, or Van Gogh's version?",
+   "hl": [
+    "梵谷的版本"
+   ],
+   "v": [
+    "chips",
+    [
+     "廣重原作",
+     "梵谷版本"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

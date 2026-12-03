@@ -1,0 +1,175 @@
+{
+ "id": "art101_mh63",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "梵谷《紅色葡萄園》｜1888",
+ "images": {
+  "vineyard": {
+   "src": "img/art101_mh63_vineyard.jpg",
+   "credit": "圖：梵谷《紅色葡萄園》1888，普希金博物館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_vineyards.jpg"
+  },
+  "selfp": {
+   "src": "img/art101_mh63_selfp.jpg",
+   "credit": "圖：梵谷自畫像（示意）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg"
+  },
+  "tanguy": {
+   "src": "img/art101_mh63_tanguy.jpg",
+   "credit": "圖：梵谷《唐吉老爹》1887；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Portrait_of_Pere_Tanguy_1887-8.JPG"
+  }
+ },
+ "lines": [
+  {
+   "zh": "「梵谷一輩子只賣出一幅畫」，這句話只對了一半。",
+   "say": "「梵谷一輩子只賣出一幅畫」，這句話只對了一半。",
+   "en": "\"Van Gogh only ever sold one painting.\" That's only half true.",
+   "hl": [
+    "一半"
+   ],
+   "v": [
+    "word",
+    "只賣出一幅？",
+    "Only one sale?"
+   ]
+  },
+  {
+   "zh": "大家說的那一幅，是1888年在阿爾勒畫的《紅色葡萄園》。",
+   "say": "大家說的那一幅，是一八八八年在阿爾勒畫的《紅色葡萄園》。",
+   "en": "The painting people mean is The Red Vineyard, painted in Arles in 1888.",
+   "hl": [
+    "紅色葡萄園"
+   ],
+   "v": [
+    "photo",
+    "vineyard",
+    "梵谷《紅色葡萄園》1888，普希金博物館",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1890年，比利時畫家Anna Boch買下了它。",
+   "say": "一八九〇年，比利時畫家Anna Boch買下了它。",
+   "en": "In 1890, the Belgian painter Anna Boch bought it.",
+   "hl": [
+    "Anna Boch"
+   ],
+   "v": [
+    "word",
+    "Anna Boch",
+    "A Belgian painter bought it"
+   ]
+  },
+  {
+   "zh": "價格是400法郎，這是梵谷唯一一幅確定賣出的畫。",
+   "say": "價格是四百法郎，這是梵谷唯一一幅確定賣出的畫。",
+   "en": "The price was 400 francs. It's the only painting Van Gogh is certain to have sold.",
+   "hl": [
+    "確定賣出"
+   ],
+   "v": [
+    "num",
+    400,
+    "",
+    "法郎",
+    "《紅色葡萄園》的售價"
+   ]
+  },
+  {
+   "zh": "但1888年，弟弟西奧寫給倫敦畫商的信裡，提到對方買了一幅梵谷自畫像。",
+   "say": "但一八八八年，弟弟西奧寫給倫敦畫商的信裡，提到對方買了一幅梵谷自畫像。",
+   "en": "But in 1888, his brother Theo wrote to London dealers about a Van Gogh self-portrait they had bought.",
+   "hl": [
+    "自畫像"
+   ],
+   "v": [
+    "year",
+    "1888",
+    "西奧寫給倫敦畫商的信"
+   ]
+  },
+  {
+   "zh": "這幅自畫像到今天都找不到，信的原件也下落不明。",
+   "say": "這幅自畫像到今天都找不到，信的原件也下落不明。",
+   "en": "That self-portrait has never been found, and the original letter is missing too.",
+   "hl": [
+    "找不到"
+   ],
+   "v": [
+    "photo",
+    "selfp",
+    "梵谷自畫像（示意，不是信中那幅）",
+    "tall"
+   ]
+  },
+  {
+   "zh": "在巴黎時，他還用一幅燻鯡魚靜物，換到了一條地毯。",
+   "say": "在巴黎時，他還用一幅燻鯡魚靜物，換到了一條地毯。",
+   "en": "In Paris, he also traded a still life of smoked herrings for a carpet.",
+   "hl": [
+    "地毯"
+   ],
+   "v": [
+    "cmp",
+    "燻鯡魚靜物",
+    "地毯",
+    "以畫換物"
+   ]
+  },
+  {
+   "zh": "他也替顏料商唐吉老爹的朋友畫肖像，收了20法郎。",
+   "say": "他也替顏料商唐吉老爹的朋友畫肖像，收了二十法郎。",
+   "en": "He also painted a portrait of a friend of his paint dealer, Père Tanguy, for 20 francs.",
+   "hl": [
+    "20法郎"
+   ],
+   "v": [
+    "photo",
+    "tanguy",
+    "梵谷《唐吉老爹》1887",
+    "tall"
+   ]
+  },
+  {
+   "zh": "所以更準確的說法是：確定賣出的畫只有一幅，但他不是完全沒賣過。",
+   "say": "所以更準確的說法是：確定賣出的畫只有一幅，但他不是完全沒賣過。",
+   "en": "So the accurate version: only one sale is certain, but he didn't sell nothing at all.",
+   "hl": [
+    "不是完全沒賣過"
+   ],
+   "v": [
+    "word",
+    "不是完全沒賣過",
+    "Not zero sales"
+   ]
+  },
+  {
+   "zh": "你覺得「梵谷只賣出一幅畫」，比較像迷思還是事實？",
+   "say": "你覺得「梵谷只賣出一幅畫」，比較像迷思還是事實？",
+   "en": "Is \"Van Gogh sold only one painting\" more myth, or fact?",
+   "hl": [
+    "迷思"
+   ],
+   "v": [
+    "chips",
+    [
+     "迷思",
+     "事實"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

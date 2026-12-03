@@ -1,0 +1,167 @@
+{
+ "id": "art101_mh61",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "康丁斯基《回顧》｜1913",
+ "images": {
+  "rider": {
+   "src": "img/art101_mh61_rider.jpg",
+   "credit": "圖：康丁斯基《藍騎士》1903，布爾勒基金會；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky,_1903,_The_Blue_Rider_(Der_Blaue_Reiter),_oil_on_canvas,_52.1_x_54.6_cm,_Stiftung_Sammlung_E.G._B%C3%BChrle,_Zurich.jpg"
+  },
+  "comp7": {
+   "src": "img/art101_mh61_comp7.jpg",
+   "credit": "圖：康丁斯基《構成第七號》1913，特列季亞科夫畫廊；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1913_-_Composition_7.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "據康丁斯基自己說，讓他走向抽象畫的，是一幅放錯方向的畫。",
+   "say": "據康丁斯基自己說，讓他走向抽象畫的，是一幅放錯方向的畫。",
+   "en": "By Kandinsky's own account, what pushed him toward abstraction was a painting set the wrong way round.",
+   "hl": [
+    "放錯方向"
+   ],
+   "v": [
+    "word",
+    "放錯方向的畫",
+    "A painting on its side"
+   ]
+  },
+  {
+   "zh": "1896年，他婉拒大學教職，從莫斯科到慕尼黑學畫。",
+   "say": "一八九六年，他婉拒大學教職，從莫斯科到慕尼黑學畫。",
+   "en": "In 1896, he turned down a university teaching post and left Moscow to study painting in Munich.",
+   "hl": [
+    "慕尼黑"
+   ],
+   "v": [
+    "year",
+    "1896",
+    "婉拒教職，到慕尼黑學畫"
+   ]
+  },
+  {
+   "zh": "早年他的畫，還看得出人、馬和風景。",
+   "say": "早年他的畫，還看得出人、馬和風景。",
+   "en": "His early pictures still showed riders, horses and landscapes.",
+   "hl": [
+    "人、馬"
+   ],
+   "v": [
+    "photo",
+    "rider",
+    "康丁斯基《藍騎士》1903",
+    "sq"
+   ]
+  },
+  {
+   "zh": "某天傍晚，他畫完寫生，回到畫室。",
+   "say": "某天傍晚，他畫完寫生，回到畫室。",
+   "en": "One evening at dusk, he came back to his studio after painting a study.",
+   "hl": [
+    "傍晚"
+   ],
+   "v": [
+    "word",
+    "傍晚回到畫室",
+    "Back in the studio at dusk"
+   ]
+  },
+  {
+   "zh": "一進門，他看到一幅美得說不出來的畫，像從裡面發著光。",
+   "say": "一進門，他看到一幅美得說不出來的畫，像從裡面發著光。",
+   "en": "He saw an indescribably beautiful picture, glowing from within.",
+   "hl": [
+    "美得說不出來"
+   ],
+   "v": [
+    "word",
+    "美得說不出來",
+    "Indescribably beautiful"
+   ]
+  },
+  {
+   "zh": "畫裡認不出任何東西，只有形狀和顏色。",
+   "say": "畫裡認不出任何東西，只有形狀和顏色。",
+   "en": "He couldn't make out any objects in it. Only forms and colors.",
+   "hl": [
+    "形狀和顏色"
+   ],
+   "v": [
+    "photo",
+    "comp7",
+    "只有形狀和顏色（示意：《構成第七號》1913）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "走近一看，那是他自己的畫，只是側著靠在牆上。",
+   "say": "走近一看，那是他自己的畫，只是側著靠在牆上。",
+   "en": "Up close, it was one of his own paintings, leaning on its side against the wall.",
+   "hl": [
+    "自己的畫"
+   ],
+   "v": [
+    "cmp",
+    "正著擺",
+    "側著擺",
+    "同一幅畫，看到的完全不同"
+   ]
+  },
+  {
+   "zh": "隔天白天他再把畫側放，卻還是認得出畫裡的東西。",
+   "say": "隔天白天他再把畫側放，卻還是認得出畫裡的東西。",
+   "en": "The next day, in daylight, he turned it on its side again, but could still recognize the objects.",
+   "hl": [
+    "認得出"
+   ],
+   "v": [
+    "q",
+    "？",
+    "白天再看一次，魔力還在嗎？"
+   ]
+  },
+  {
+   "zh": "1913年，他在《回顧》裡寫下結論：畫裡的物體，反而傷害了他的畫。",
+   "say": "一九一三年，他在《回顧》裡寫下結論：畫裡的物體，反而傷害了他的畫。",
+   "en": "In 1913, in his Reminiscences, he drew the conclusion: objects were harming his paintings.",
+   "hl": [
+    "物體"
+   ],
+   "v": [
+    "year",
+    "1913",
+    "寫進《回顧》"
+   ]
+  },
+  {
+   "zh": "你看抽象畫時，會先找它畫的是什麼，還是直接看顏色？",
+   "say": "你看抽象畫時，會先找它畫的是什麼，還是直接看顏色？",
+   "en": "When you look at abstract art, do you hunt for what it depicts, or just take in the colors?",
+   "hl": [
+    "直接看顏色"
+   ],
+   "v": [
+    "chips",
+    [
+     "找它畫什麼",
+     "直接看顏色"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "id": "art101_mh62",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "梵谷《向日葵》｜1888",
+ "images": {
+  "tokyo": {
+   "src": "img/art101_mh62_tokyo.jpg",
+   "credit": "圖：梵谷《向日葵》1888，SOMPO美術館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_Vase_with_Fifteen_Sunflowers.jpg"
+  },
+  "flowers": {
+   "src": "img/art101_mh62_tokyo.jpg",
+   "credit": "圖：梵谷《向日葵》（局部），SOMPO美術館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_Vase_with_Fifteen_Sunflowers.jpg",
+   "crop": [
+    52,
+    34,
+    423,
+    341
+   ]
+  },
+  "six": {
+   "src": "img/art101_mh62_six.jpg",
+   "credit": "圖：梵谷《花瓶裡的五朵向日葵》1888（1945 年燒毀）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Still_Life_-_Vase_with_Five_Sunflowers_(destroyed)_(JH_1560)_-_My_Dream.jpg"
+  },
+  "museum": {
+   "src": "img/art101_mh62_museum.jpg",
+   "credit": "圖：東京新宿 SOMPO美術館；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Sompo_Museum_of_Art_2024-01-25.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "梵谷的《向日葵》，有一幅在日本毀於空襲，另一幅被日本公司用天價買下。",
+   "say": "梵谷的《向日葵》，有一幅在日本毀於空襲，另一幅被日本公司用天價買下。",
+   "en": "One of Van Gogh's Sunflowers burned in an air raid in Japan. Another was bought by a Japanese company for a record price.",
+   "hl": [
+    "天價"
+   ],
+   "v": [
+    "photo",
+    "tokyo",
+    "梵谷《向日葵》，SOMPO美術館",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1888到1889年，梵谷在法國阿爾勒，畫了7幅花瓶裡的向日葵。",
+   "say": "一八八八到一八八九年，梵谷在法國阿爾勒，畫了七幅花瓶裡的向日葵。",
+   "en": "In 1888 and 1889, in Arles, France, Van Gogh painted seven pictures of sunflowers in a vase.",
+   "hl": [
+    "7幅"
+   ],
+   "v": [
+    "num",
+    7,
+    "",
+    "幅",
+    "花瓶向日葵，1888–1889"
+   ]
+  },
+  {
+   "zh": "其中一幅，被大阪的實業家山本顧彌太買下。",
+   "say": "其中一幅，被大阪的實業家山本顧彌太買下。",
+   "en": "One of them was bought by Koyata Yamamoto, an Osaka businessman.",
+   "hl": [
+    "山本顧彌太"
+   ],
+   "v": [
+    "photo",
+    "six",
+    "被山本顧彌太買下的那一幅（舊照）",
+    "sq"
+   ]
+  },
+  {
+   "zh": "這是日本收藏家買下的第一幅梵谷。",
+   "say": "這是日本收藏家買下的第一幅梵谷。",
+   "en": "It was the first Van Gogh ever bought by a Japanese collector.",
+   "hl": [
+    "第一幅"
+   ],
+   "v": [
+    "word",
+    "第一幅",
+    "Japan's first Van Gogh"
+   ]
+  },
+  {
+   "zh": "它掛在蘆屋的山本家，在日本只公開展出過14天。",
+   "say": "它掛在蘆屋的山本家，在日本只公開展出過十四天。",
+   "en": "It hung in Yamamoto's home in Ashiya, and was shown to the public in Japan for only 14 days.",
+   "hl": [
+    "14天"
+   ],
+   "v": [
+    "num",
+    14,
+    "",
+    "天",
+    "在日本公開展出的總天數"
+   ]
+  },
+  {
+   "zh": "1945年8月6日，美軍空襲蘆屋，山本家起火，這幅畫就這樣燒毀了。",
+   "say": "一九四五年八月六日，美軍空襲蘆屋，山本家起火，這幅畫就這樣燒毀了。",
+   "en": "On August 6, 1945, US bombers hit Ashiya. Yamamoto's house caught fire, and the painting burned.",
+   "hl": [
+    "燒毀"
+   ],
+   "v": [
+    "year",
+    "1945",
+    "8月6日・蘆屋空襲"
+   ]
+  },
+  {
+   "zh": "1987年，日本的安田火災海上保險，在倫敦佳士得拍下另一幅《向日葵》。",
+   "say": "一九八七年，日本的安田火災海上保險，在倫敦佳士得拍下另一幅《向日葵》。",
+   "en": "In 1987, Japan's Yasuda Fire and Marine Insurance bought another Sunflowers at Christie's in London.",
+   "hl": [
+    "安田火災"
+   ],
+   "v": [
+    "photo",
+    "flowers",
+    "1987年被拍下的這一幅（局部）",
+    "sq"
+   ]
+  },
+  {
+   "zh": "含手續費將近2500萬英鎊，是當時拍賣史上最貴的藝術品。",
+   "say": "含手續費將近兩千五百萬英鎊，是當時拍賣史上最貴的藝術品。",
+   "en": "With fees, nearly 25 million pounds: then the most expensive artwork ever sold at auction.",
+   "hl": [
+    "最貴"
+   ],
+   "v": [
+    "num",
+    2500,
+    "",
+    "萬英鎊",
+    "1987年・含手續費（約4000萬美元）"
+   ]
+  },
+  {
+   "zh": "它今天掛在東京新宿的SOMPO美術館。",
+   "say": "它今天掛在東京新宿的SOMPO美術館。",
+   "en": "Today it hangs in the SOMPO Museum of Art in Shinjuku, Tokyo.",
+   "hl": [
+    "SOMPO美術館"
+   ],
+   "v": [
+    "photo",
+    "museum",
+    "東京新宿・SOMPO美術館",
+    "wide"
+   ]
+  },
+  {
+   "zh": "一幅毀於戰火，一幅賣出天價，你對哪個故事印象比較深？",
+   "say": "一幅毀於戰火，一幅賣出天價，你對哪個故事印象比較深？",
+   "en": "One lost to war, one sold for a fortune. Which story stays with you more?",
+   "hl": [
+    "印象"
+   ],
+   "v": [
+    "chips",
+    [
+     "毀於戰火那幅",
+     "天價那幅"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}
