@@ -1,0 +1,1157 @@
+[
+ {
+  "id": "art101_rv01",
+  "brand": "藝術101",
+  "tag": "Johannes Vermeer｜約 1665",
+  "accent": [
+   "#f2e3c6",
+   "#c79a5b"
+  ],
+  "tts": {
+   "engine": "edge",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  "look": {
+   "key": 60,
+   "bpm": 84,
+   "mode": "major"
+  },
+  "images": {
+   "p1": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1665_Girl_with_a_Pearl_Earring.jpg",
+    "crop": null,
+    "credit": "畫作：Johannes Vermeer《Girl with a Pearl Earring》／Mauritshuis／Wikimedia Commons（公有領域）"
+   },
+   "p2": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1665_Girl_with_a_Pearl_Earring.jpg",
+    "crop": null,
+    "credit": "畫作：Johannes Vermeer《Girl with a Pearl Earring》／Mauritshuis／Wikimedia Commons（公有領域）"
+   },
+   "p3": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1665_Girl_with_a_Pearl_Earring.jpg",
+    "crop": null,
+    "credit": "畫作：Johannes Vermeer《Girl with a Pearl Earring》／Mauritshuis／Wikimedia Commons（公有領域）"
+   }
+  },
+  "lines": [
+   {
+    "zh": "這幅世界名畫裡的珍珠耳環，連耳鉤都沒有。",
+    "en": "The pearl earring in this masterpiece doesn't even have a hook.",
+    "v": [
+     "q",
+     "？",
+     "根本沒有真耳環"
+    ],
+    "hl": [
+     "連耳鉤都沒有"
+    ]
+   },
+   {
+    "zh": "畫家 Johannes Vermeer 畫了《Girl with a Pearl Earring》，現藏於海牙 Mauritshuis。",
+    "en": "Johannes Vermeer painted Girl with a Pearl Earring, now at the Mauritshuis.",
+    "v": [
+     "photo",
+     "p1",
+     "Mauritshuis 館藏名作",
+     "sq"
+    ],
+    "hl": [
+     "Johannes Vermeer"
+    ]
+   },
+   {
+    "zh": "他只用了 2 筆白光，就騙過所有人的眼睛。",
+    "say": "他只用了兩筆白光，就騙過所有人的眼睛。",
+    "en": "He used just 2 brushstrokes of white light to fool everyone's eyes.",
+    "v": [
+     "num",
+     2,
+     "",
+     "筆",
+     "極簡反光筆觸"
+    ],
+    "hl": [
+     "2 筆白光"
+    ]
+   },
+   {
+    "zh": "這不是千金肖像畫，而是不特定模特兒的臉孔習作。",
+    "en": "This isn't a portrait of a noblewoman, but a character study.",
+    "v": [
+     "photo",
+     "p2",
+     "荷蘭黃金時代臉孔習作",
+     "sq"
+    ],
+    "hl": [
+     "臉孔習作"
+    ]
+   },
+   {
+    "zh": "以前大家以為是天價珠寶，其實只是沒有輪廓線的色塊。",
+    "en": "Once thought to be priceless jewelry, it's really just unoutlined patches of paint.",
+    "v": [
+     "cmp",
+     "天價珠寶",
+     "兩道顏料",
+     "近看與遠看的真相"
+    ],
+    "hl": [
+     "色塊"
+    ]
+   },
+   {
+    "zh": "左上高光造出立體感，下方微光則反射自白色領口。",
+    "en": "Top-left highlight adds volume; the faint glow below reflects her white collar.",
+    "v": [
+     "word",
+     "兩道顏料",
+     "Two strokes of paint"
+    ],
+    "hl": [
+     "白色領口"
+    ]
+   },
+   {
+    "zh": "下次看古典油畫退後 2 步，你會看見大腦如何自動腦補形狀。",
+    "say": "下次看古典油畫退後兩步，你會看見大腦如何自動腦補形狀。",
+    "en": "Step back 2 paces at your next museum visit to see how your brain fills in shapes.",
+    "v": [
+     "photo",
+     "p3",
+     "退後兩步看光影魔術",
+     "sq"
+    ],
+    "hl": [
+     "自動腦補"
+    ]
+   },
+   {
+    "zh": "如果這不是珍珠，你覺得她耳朵上掛的比較像玻璃還是銀飾？",
+    "en": "If it's not a pearl, does it look more like glass or silver to you?",
+    "v": [
+     "chips",
+     [
+      "玻璃",
+      "銀飾"
+     ],
+     "你覺得像哪一種？"
+    ],
+    "hl": [
+     "玻璃",
+     "銀飾"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "art101_rv02",
+  "brand": "藝術101",
+  "tag": "Eugène Delacroix｜1830",
+  "accent": [
+   "#f2e3c6",
+   "#c79a5b"
+  ],
+  "tts": {
+   "engine": "edge",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  "look": {
+   "key": 60,
+   "bpm": 84,
+   "mode": "major"
+  },
+  "images": {
+   "p1": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg",
+    "crop": null,
+    "credit": "畫作：Eugène Delacroix《Liberty Leading the People》／Musée du Louvre／Wikimedia Commons（公有領域）"
+   },
+   "p2": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg",
+    "crop": null,
+    "credit": "畫作：Eugène Delacroix《Liberty Leading the People》／Musée du Louvre／Wikimedia Commons（公有領域）"
+   },
+   "p3": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg",
+    "crop": null,
+    "credit": "畫作：Eugène Delacroix《Liberty Leading the People》／Musée du Louvre／Wikimedia Commons（公有領域）"
+   }
+  },
+  "lines": [
+   {
+    "zh": "這幅名畫畫的根本不是 1789 年法國大革命。",
+    "say": "這幅名畫畫的根本不是一七八九年法國大革命。",
+    "en": "This famous painting isn't about the 1789 French Revolution at all.",
+    "v": [
+     "year",
+     "1830",
+     "不是 1789 年"
+    ],
+    "hl": [
+     "1789 年"
+    ]
+   },
+   {
+    "zh": "Eugène Delacroix 畫的《Liberty Leading the People》，背景是巴黎聖母院與市區。",
+    "en": "Eugène Delacroix painted Liberty Leading the People, set in Paris near Notre-Dame.",
+    "v": [
+     "photo",
+     "p1",
+     "Musée du Louvre 館藏",
+     "sq"
+    ],
+    "hl": [
+     "Eugène Delacroix"
+    ]
+   },
+   {
+    "zh": "畫裡的事件其實晚了整整 41 年，是反抗查理十世的七月革命。",
+    "say": "畫裡的事件其實晚了整整四十一年，是反抗查理十世的七月革命。",
+    "en": "The event depicted happened 41 years later: the July Revolution against Charles X.",
+    "v": [
+     "num",
+     41,
+     "晚了",
+     "年",
+     "1830 年七月革命"
+    ],
+    "hl": [
+     "41 年",
+     "七月革命"
+    ]
+   },
+   {
+    "zh": "看左邊男子戴的高禮帽與長褲，這是 19 世紀中產階級穿搭。",
+    "say": "看左邊男子戴的高禮帽與長褲，這是十九世紀中產階級穿搭。",
+    "en": "Notice the man's top hat and trousers on the left—19th-century bourgeois attire.",
+    "v": [
+     "photo",
+     "p2",
+     "高禮帽與長褲線索",
+     "sq"
+    ],
+    "hl": [
+     "高禮帽與長褲"
+    ]
+   },
+   {
+    "zh": "18 世紀大革命穿及膝馬褲，19 世紀市民才換上長褲上街。",
+    "say": "十八世紀大革命穿及膝馬褲，十九世紀市民才換上長褲上街。",
+    "en": "18th-century revolutionaries wore knee breeches; 19th-century citizens wore trousers.",
+    "v": [
+     "cmp",
+     "及膝馬褲",
+     "高禮帽長褲",
+     "跨世紀服裝破綻"
+    ],
+    "hl": [
+     "及膝馬褲"
+    ]
+   },
+   {
+    "zh": "展出後因太具煽動性，法國政府直接買下鎖進倉庫好幾年。",
+    "en": "Deemed too inflammatory after exhibition, the French government bought and locked it away.",
+    "v": [
+     "word",
+     "鎖進倉庫",
+     "Locked away by the state"
+    ],
+    "hl": [
+     "鎖進倉庫"
+    ]
+   },
+   {
+    "zh": "從歷史課本到樂團專輯封面，這幅畫至今仍是抗爭的視覺符號。",
+    "en": "From history textbooks to album covers, it remains an icon of protest today.",
+    "v": [
+     "photo",
+     "p3",
+     "啟發《悲慘世界》少年原型",
+     "sq"
+    ],
+    "hl": [
+     "歷史課本",
+     "專輯封面"
+    ]
+   },
+   {
+    "zh": "你第一次看到這幅畫，是在歷史課本還是專輯封面上？",
+    "en": "Where did you first see this painting—a history textbook or an album cover?",
+    "v": [
+     "chips",
+     [
+      "歷史課本",
+      "專輯封面"
+     ],
+     "你從哪裡認識它？"
+    ],
+    "hl": [
+     "歷史課本",
+     "專輯封面"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "art101_rv03",
+  "brand": "藝術101",
+  "tag": "Vincent van Gogh｜1889",
+  "accent": [
+   "#f2e3c6",
+   "#c79a5b"
+  ],
+  "tts": {
+   "engine": "edge",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  "look": {
+   "key": 60,
+   "bpm": 84,
+   "mode": "major"
+  },
+  "images": {
+   "p1": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "crop": null,
+    "credit": "畫作：Vincent van Gogh《The Starry Night》／Museum of Modern Art／Wikimedia Commons（公有領域）"
+   },
+   "p2": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "crop": null,
+    "credit": "畫作：Vincent van Gogh《The Starry Night》／Museum of Modern Art／Wikimedia Commons（公有領域）"
+   },
+   "p3": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "crop": null,
+    "credit": "畫作：Vincent van Gogh《The Starry Night》／Museum of Modern Art／Wikimedia Commons（公有領域）"
+   }
+  },
+  "lines": [
+   {
+    "zh": "梵谷畫下這片浪漫星空時，其實被關在精神療養院裡。",
+    "en": "When Van Gogh painted this romantic starry sky, he was inside a psychiatric asylum.",
+    "v": [
+     "year",
+     "1889",
+     "療養院病房窗景"
+    ],
+    "hl": [
+     "精神療養院"
+    ]
+   },
+   {
+    "zh": "1889 年，Vincent van Gogh 住在法國南部療養院畫出《The Starry Night》。",
+    "say": "一八八九年，Vincent van Gogh 住在法國南部療養院畫出《The Starry Night》。",
+    "en": "In 1889, Vincent van Gogh painted The Starry Night from an asylum in southern France.",
+    "v": [
+     "photo",
+     "p1",
+     "Museum of Modern Art 鎮館之寶",
+     "sq"
+    ],
+    "hl": [
+     "Vincent van Gogh"
+    ]
+   },
+   {
+    "zh": "病房窗戶原本裝有防墜鐵欄杆，他在畫布上刻意全部抹去。",
+    "en": "His window had iron bars to prevent falls, which he deliberately erased on canvas.",
+    "v": [
+     "word",
+     "抹去鐵窗",
+     "Erased the iron bars"
+    ],
+    "hl": [
+     "防墜鐵欄杆"
+    ]
+   },
+   {
+    "zh": "山腳下那座小鎮並不存在，尖頂教堂是他憑記憶加進去的荷蘭家鄉。",
+    "en": "The village below didn't exist; the church spire came from memories of his Dutch homeland.",
+    "v": [
+     "photo",
+     "p2",
+     "記憶拼貼的荷蘭尖頂教堂",
+     "sq"
+    ],
+    "hl": [
+     "荷蘭家鄉"
+    ]
+   },
+   {
+    "zh": "現實窗外只有田野與鐵窗，他卻拼貼出沒有欄杆的夜空與故鄉。",
+    "en": "Outside were only fields and bars, yet he painted a bar-free sky and homeland.",
+    "v": [
+     "cmp",
+     "鐵窗與田野",
+     "自由星空與故鄉",
+     "現實與畫布的取捨"
+    ],
+    "hl": [
+     "自由星空"
+    ]
+   },
+   {
+    "zh": "連梵谷自己寫信給弟弟時，都嫌這幅畫太過抽象、什麼都沒說。",
+    "en": "Even Van Gogh wrote to his brother that the painting was too abstract and said nothing.",
+    "v": [
+     "word",
+     "什麼都沒說",
+     "Van Gogh's own critique"
+    ],
+    "hl": [
+     "什麼都沒說"
+    ]
+   },
+   {
+    "zh": "生前被本人視為失敗作的風景，如今印遍全球馬克杯與手機殼。",
+    "en": "Once dismissed by its creator, it is now printed on mugs and phone cases worldwide.",
+    "v": [
+     "photo",
+     "p3",
+     "連接地面與夜空的巨大絲柏",
+     "sq"
+    ],
+    "hl": [
+     "馬克杯與手機殼"
+    ]
+   },
+   {
+    "zh": "你看這幅畫時，第一眼會先被漩渦星空吸引，還是左邊那棵黑樹？",
+    "en": "When you look at this painting, do you notice the swirling sky or the dark cypress first?",
+    "v": [
+     "chips",
+     [
+      "漩渦星空",
+      "左邊黑樹"
+     ],
+     "你的視線先停在哪？"
+    ],
+    "hl": [
+     "漩渦星空",
+     "黑樹"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "art101_rv04",
+  "brand": "藝術101",
+  "tag": "葛飾北齋｜約 1831",
+  "accent": [
+   "#f2e3c6",
+   "#c79a5b"
+  ],
+  "tts": {
+   "engine": "edge",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  "look": {
+   "key": 60,
+   "bpm": 84,
+   "mode": "major"
+  },
+  "images": {
+   "p1": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg",
+    "crop": null,
+    "credit": "畫作：葛飾北齋《Under the Wave off Kanagawa》／Metropolitan Museum of Art／Wikimedia Commons（公有領域）"
+   },
+   "p2": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg",
+    "crop": null,
+    "credit": "畫作：葛飾北齋《Under the Wave off Kanagawa》／Metropolitan Museum of Art／Wikimedia Commons（公有領域）"
+   },
+   "p3": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg",
+    "crop": null,
+    "credit": "畫作：葛飾北齋《Under the Wave off Kanagawa》／Metropolitan Museum of Art／Wikimedia Commons（公有領域）"
+   }
+  },
+  "lines": [
+   {
+    "zh": "大家都叫它日本大海浪，但這幅畫真正的主角其實是山。",
+    "en": "Everyone calls it the Great Wave, yet the true protagonist is the mountain.",
+    "v": [
+     "q",
+     "？",
+     "巨浪只是配角"
+    ],
+    "hl": [
+     "真正的主角"
+    ]
+   },
+   {
+    "zh": "葛飾北齋創作《Under the Wave off Kanagawa》，屬於《富嶽三十六景》系列。",
+    "en": "Katsushika Hokusai created Under the Wave off Kanagawa for Thirty-six Views of Mount Fuji.",
+    "v": [
+     "photo",
+     "p1",
+     "《富嶽三十六景》系列",
+     "sq"
+    ],
+    "hl": [
+     "富嶽三十六景"
+    ]
+   },
+   {
+    "zh": "浪花底下其實還藏了 3 艘木造押送船，數十名船夫正死命低頭躲浪。",
+    "say": "浪花底下其實還藏了三艘木造押送船，數十名船夫正死命低頭躲浪。",
+    "en": "Hidden beneath the foam are 3 wooden boats with dozens of rowers ducking the swell.",
+    "v": [
+     "num",
+     3,
+     "藏了",
+     "艘船",
+     "浪濤裡的船夫"
+    ],
+    "hl": [
+     "3 艘"
+    ]
+   },
+   {
+    "zh": "畫家故意把海浪畫成巨獸，用圓弧浪花精準框住遠方平靜的富士山。",
+    "en": "Hokusai shaped the wave like a beast, framing the calm Mount Fuji in the distance.",
+    "v": [
+     "photo",
+     "p2",
+     "動與靜的幾何構圖",
+     "sq"
+    ],
+    "hl": [
+     "富士山"
+    ]
+   },
+   {
+    "zh": "這不是天價孤品油畫，江戶時代印製數千張，價格只跟兩碗麵差不多。",
+    "en": "Not a pricey one-off oil painting—thousands were printed in Edo for the price of two bowls of noodles.",
+    "v": [
+     "cmp",
+     "天價真跡",
+     "兩碗麵價格",
+     "平民買得起的版畫"
+    ],
+    "hl": [
+     "兩碗麵"
+    ]
+   },
+   {
+    "zh": "畫面深邃的藍色來自歐洲引進的普魯士藍，不易褪色也改變了浮世繪。",
+    "en": "Its deep blue came from imported Prussian blue pigment, revolutionizing ukiyo-e.",
+    "v": [
+     "word",
+     "普魯士藍",
+     "Prussian blue pigment"
+    ],
+    "hl": [
+     "普魯士藍"
+    ]
+   },
+   {
+    "zh": "下次看到這張經典海浪圖，別忘了往浪花中心找那座小小的富士山。",
+    "en": "Next time you see this iconic wave, look inside its curve for tiny Mount Fuji.",
+    "v": [
+     "photo",
+     "p3",
+     "Metropolitan Museum of Art 館藏",
+     "sq"
+    ],
+    "hl": [
+     "小小的富士山"
+    ]
+   },
+   {
+    "zh": "你以前看這幅畫時，有發現浪底下的三艘船嗎？",
+    "en": "Before today, had you ever noticed the three boats beneath the wave?",
+    "v": [
+     "chips",
+     [
+      "有發現",
+      "完全沒看到"
+     ],
+     "考考你的眼力"
+    ],
+    "hl": [
+     "三艘船"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "art101_rv05",
+  "brand": "藝術101",
+  "tag": "Sandro Botticelli｜約 1485",
+  "accent": [
+   "#f2e3c6",
+   "#c79a5b"
+  ],
+  "tts": {
+   "engine": "edge",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  "look": {
+   "key": 60,
+   "bpm": 84,
+   "mode": "major"
+  },
+  "images": {
+   "p1": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+    "crop": null,
+    "credit": "畫作：Sandro Botticelli《The Birth of Venus》／Uffizi Galleries／Wikimedia Commons（公有領域）"
+   },
+   "p2": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+    "crop": null,
+    "credit": "畫作：Sandro Botticelli《The Birth of Venus》／Uffizi Galleries／Wikimedia Commons（公有領域）"
+   },
+   "p3": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+    "crop": null,
+    "credit": "畫作：Sandro Botticelli《The Birth of Venus》／Uffizi Galleries／Wikimedia Commons（公有領域）"
+   }
+  },
+  "lines": [
+   {
+    "zh": "文藝復興大型名畫都畫在昂貴木板上，這幅巨作卻偷用便宜畫布。",
+    "en": "Large Renaissance masterpieces used pricey wood panels, yet this one used cheap canvas.",
+    "v": [
+     "q",
+     "？",
+     "打破文藝復興慣例"
+    ],
+    "hl": [
+     "便宜畫布"
+    ]
+   },
+   {
+    "zh": "Sandro Botticelli 創作《The Birth of Venus》，現藏於佛羅倫斯 Uffizi Galleries。",
+    "en": "Sandro Botticelli painted The Birth of Venus, now housed in the Uffizi Galleries.",
+    "v": [
+     "photo",
+     "p1",
+     "Uffizi Galleries 館藏巨作",
+     "sq"
+    ],
+    "hl": [
+     "Sandro Botticelli"
+    ]
+   },
+   {
+    "zh": "它也不是純油畫，而是加入蛋黃調合、乾燥快又清透的蛋彩畫。",
+    "en": "Nor is it pure oil—it uses egg-yolk tempera for fast drying and translucent color.",
+    "v": [
+     "word",
+     "蛋彩畫",
+     "Egg-yolk Tempera"
+    ],
+    "hl": [
+     "蛋彩畫"
+    ]
+   },
+   {
+    "zh": "仔細看維納斯的站姿，左腳幾乎懸空、脖子過長，真人站立一定往前摔。",
+    "en": "Look closely at Venus's pose: her left foot hovers and her neck stretches—impossible to balance.",
+    "v": [
+     "photo",
+     "p2",
+     "不合人體工學的站姿",
+     "sq"
+    ],
+    "hl": [
+     "一定往前摔"
+    ]
+   },
+   {
+    "zh": "大型木板畫笨重又易受潮，亞麻布輕便好捲收，更適合掛在別墅牆面。",
+    "en": "Heavy wood panels warped in damp air; linen canvas rolled easily for villa walls.",
+    "v": [
+     "cmp",
+     "厚重昂貴木板",
+     "輕便亞麻畫布",
+     "材質背後的實用考量"
+    ],
+    "hl": [
+     "亞麻布"
+    ]
+   },
+   {
+    "zh": "畫家為了追求線條的流動美感，直接犧牲了寫實物理結構。",
+    "en": "To achieve flowing linear beauty, Botticelli willingly sacrificed physical realism.",
+    "v": [
+     "word",
+     "線條美感",
+     "Flowing beauty over anatomy"
+    ],
+    "hl": [
+     "流動美感"
+    ]
+   },
+   {
+    "zh": "這幅當年掛在 Medici 家族私宅的神話畫作，如今成為佛羅倫斯藝術象徵。",
+    "en": "Once hung in a Medici private residence, this mythological work now defines Florence.",
+    "v": [
+     "photo",
+     "p3",
+     "佛羅倫斯人文主義象徵",
+     "sq"
+    ],
+    "hl": [
+     "Medici 家族"
+    ]
+   },
+   {
+    "zh": "你覺得這幅畫最不科學的細節，是她的站姿還是長到拖地的金髮？",
+    "en": "Which detail feels less realistic to you: her impossible stance or her floor-length hair?",
+    "v": [
+     "chips",
+     [
+      "懸空站姿",
+      "拖地金髮"
+     ],
+     "你先注意到哪一個？"
+    ],
+    "hl": [
+     "站姿",
+     "金髮"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "art101_rv06",
+  "brand": "藝術101",
+  "tag": "Jean-Honoré Fragonard｜約 1767",
+  "accent": [
+   "#f2e3c6",
+   "#c79a5b"
+  ],
+  "tts": {
+   "engine": "edge",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  "look": {
+   "key": 60,
+   "bpm": 84,
+   "mode": "major"
+  },
+  "images": {
+   "p1": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9_Fragonard_-_The_Swing_-_WGA08055.jpg",
+    "crop": null,
+    "credit": "畫作：Jean-Honoré Fragonard《The Swing》／The Wallace Collection／Wikimedia Commons（公有領域）"
+   },
+   "p2": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9_Fragonard_-_The_Swing_-_WGA08055.jpg",
+    "crop": null,
+    "credit": "畫作：Jean-Honoré Fragonard《The Swing》／The Wallace Collection／Wikimedia Commons（公有領域）"
+   },
+   "p3": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9_Fragonard_-_The_Swing_-_WGA08055.jpg",
+    "crop": null,
+    "credit": "畫作：Jean-Honoré Fragonard《The Swing》／The Wallace Collection／Wikimedia Commons（公有領域）"
+   }
+  },
+  "lines": [
+   {
+    "zh": "別被粉紅蓬裙騙了，這幅唯美鞦韆畫其實是貴族偷情現場。",
+    "en": "Don't let the pink gown fool you—this idyllic swing scene is a secret affair.",
+    "v": [
+     "q",
+     "？",
+     "唯美童話背後的秘密"
+    ],
+    "hl": [
+     "偷情現場"
+    ]
+   },
+   {
+    "zh": "畫家 Jean-Honoré Fragonard 畫了《The Swing》，現藏於倫敦 The Wallace Collection。",
+    "en": "Jean-Honoré Fragonard painted The Swing, now in London's Wallace Collection.",
+    "v": [
+     "photo",
+     "p1",
+     "The Wallace Collection 館藏",
+     "sq"
+    ],
+    "hl": [
+     "Jean-Honoré Fragonard"
+    ]
+   },
+   {
+    "zh": "左下角花叢裡躺著 1 位年輕貴族，他付錢請畫家記錄自己偷看情婦的瞬間。",
+    "say": "左下角花叢裡躺著一位年輕貴族，他付錢請畫家記錄自己偷看情婦的瞬間。",
+    "en": "Lying in the lower-left bushes is 1 young nobleman who paid to capture this peek.",
+    "v": [
+     "num",
+     1,
+     "藏了",
+     "位情夫",
+     "左下角花叢裡的金主"
+    ],
+    "hl": [
+     "花叢裡",
+     "偷看情婦"
+    ]
+   },
+   {
+    "zh": "左腳飛向空中的高跟鞋，在當時繪畫暗語裡象徵失去理智與投入情慾。",
+    "en": "Her flying left shoe was a visual code in 18th-century art for losing control to passion.",
+    "v": [
+     "photo",
+     "p2",
+     "飛鞋與比「噓」的丘比特像",
+     "sq"
+    ],
+    "hl": [
+     "高跟鞋"
+    ]
+   },
+   {
+    "zh": "右後方老男人在陰影裡賣力推鞦韆，完全不知草叢裡還藏著第三人。",
+    "en": "The older man in the shadows pushes the swing, oblivious to the lover in the bushes.",
+    "v": [
+     "cmp",
+     "陰影推鞦韆者",
+     "花叢偷看情夫",
+     "畫面裡的三角關係"
+    ],
+    "hl": [
+     "第三人"
+    ]
+   },
+   {
+    "zh": "旁邊石雕丘比特直接把手指放嘴唇上，對著觀眾比出「噓」的手勢。",
+    "en": "A stone Cupid sculpture beside them presses a finger to his lips, shushing the viewer.",
+    "v": [
+     "word",
+     "噓！別說出去",
+     "Cupid's secret gesture"
+    ],
+    "hl": [
+     "丘比特"
+    ]
+   },
+   {
+    "zh": "這幅充滿洛可可暗號的畫作，在二十多年後便見證了貴族時代終結。",
+    "en": "Packed with Rococo visual codes, this work preceded the end of the aristocratic era by two decades.",
+    "v": [
+     "photo",
+     "p3",
+     "洛可可享樂美學縮影",
+     "sq"
+    ],
+    "hl": [
+     "洛可可"
+    ]
+   },
+   {
+    "zh": "你第一眼看這幅畫時，有注意到左下角草叢裡躺著一個人嗎？",
+    "en": "When you first looked at this painting, did you spot the man in the lower-left bushes?",
+    "v": [
+     "chips",
+     [
+      "有看到",
+      "沒注意到"
+     ],
+     "細節藏在左下角"
+    ],
+    "hl": [
+     "左下角草叢"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "art101_rv07",
+  "brand": "藝術101",
+  "tag": "Diego Velázquez｜1656",
+  "accent": [
+   "#f2e3c6",
+   "#c79a5b"
+  ],
+  "tts": {
+   "engine": "edge",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  "look": {
+   "key": 60,
+   "bpm": 84,
+   "mode": "major"
+  },
+  "images": {
+   "p1": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+    "crop": null,
+    "credit": "畫作：Diego Velázquez《Las Meninas》／Museo Nacional del Prado／Wikimedia Commons（公有領域）"
+   },
+   "p2": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+    "crop": null,
+    "credit": "畫作：Diego Velázquez《Las Meninas》／Museo Nacional del Prado／Wikimedia Commons（公有領域）"
+   },
+   "p3": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+    "crop": null,
+    "credit": "畫作：Diego Velázquez《Las Meninas》／Museo Nacional del Prado／Wikimedia Commons（公有領域）"
+   }
+  },
+  "lines": [
+   {
+    "zh": "這幅名畫真正的主角，根本不在畫布正前方。",
+    "en": "The true protagonists of this masterpiece aren't standing in the foreground at all.",
+    "v": [
+     "q",
+     "？",
+     "主角在畫布外面"
+    ],
+    "hl": [
+     "不在畫布正前方"
+    ]
+   },
+   {
+    "zh": "Diego Velázquez 畫了《Las Meninas》，現為馬德里 Museo Nacional del Prado 鎮館之寶。",
+    "en": "Diego Velázquez painted Las Meninas, a signature masterpiece at Madrid's Prado Museum.",
+    "v": [
+     "photo",
+     "p1",
+     "Museo Nacional del Prado 鎮館之寶",
+     "sq"
+    ],
+    "hl": [
+     "Diego Velázquez"
+    ]
+   },
+   {
+    "zh": "放大背景正中央那面鏡子，裡面映出西班牙國王與王后的 2 道身影。",
+    "say": "放大背景正中央那面鏡子，裡面映出西班牙國王與王后的兩道身影。",
+    "en": "Zoom into the central background mirror to see 2 figures: the King and Queen of Spain.",
+    "v": [
+     "num",
+     2,
+     "鏡中",
+     "位皇室",
+     "國王 Philip IV 與王后"
+    ],
+    "hl": [
+     "鏡子",
+     "國王與王后"
+    ]
+   },
+   {
+    "zh": "畫家胸口繪有聖地牙哥騎士團紅十字徽章，象徵他躋身貴族階級。",
+    "en": "The red cross of the Order of Santiago on his chest marks his rise to nobility.",
+    "v": [
+     "photo",
+     "p2",
+     "畫家自畫像與騎士團徽章",
+     "sq"
+    ],
+    "hl": [
+     "騎士團徽章"
+    ]
+   },
+   {
+    "zh": "大家以為主角是白裙小公主，其實畫家正在畫的是站在畫外的皇室夫婦。",
+    "en": "Many assume the princess is the subject, yet the painter is depicting the royal couple outside.",
+    "v": [
+     "cmp",
+     "畫面裡的小公主",
+     "畫布外的國王王后",
+     "視角大反轉"
+    ],
+    "hl": [
+     "皇室夫婦"
+    ]
+   },
+   {
+    "zh": "小公主與畫家全都轉頭盯著畫外，直接打破了第四面牆。",
+    "en": "The princess and painter gaze straight out of the frame, breaking the fourth wall.",
+    "v": [
+     "word",
+     "打破第四面牆",
+     "Breaking the fourth wall"
+    ],
+    "hl": [
+     "第四面牆"
+    ]
+   },
+   {
+    "zh": "當你站在美術館這幅畫前面時，你的站位剛好就是國王與王后的位置。",
+    "en": "When you stand before this painting in the museum, you occupy the exact spot of the King and Queen.",
+    "v": [
+     "photo",
+     "p3",
+     "觀眾與皇室重疊的視角",
+     "sq"
+    ],
+    "hl": [
+     "國王與王后的位置"
+    ]
+   },
+   {
+    "zh": "如果畫家面前那塊超大畫布轉過來，你覺得上面畫的是國王還是小公主？",
+    "en": "If that giant canvas turned around, do you think it shows the King or the Princess?",
+    "v": [
+     "chips",
+     [
+      "國王王后",
+      "小公主"
+     ],
+     "你猜畫布正面畫誰？"
+    ],
+    "hl": [
+     "國王",
+     "小公主"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "art101_rv08",
+  "brand": "藝術101",
+  "tag": "Grant Wood｜1930",
+  "accent": [
+   "#f2e3c6",
+   "#c79a5b"
+  ],
+  "tts": {
+   "engine": "edge",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  "look": {
+   "key": 60,
+   "bpm": 84,
+   "mode": "major"
+  },
+  "images": {
+   "p1": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg",
+    "crop": null,
+    "credit": "畫作：Grant Wood《American Gothic》／Art Institute of Chicago／Wikimedia Commons（公有領域）"
+   },
+   "p2": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg",
+    "crop": null,
+    "credit": "畫作：Grant Wood《American Gothic》／Art Institute of Chicago／Wikimedia Commons（公有領域）"
+   },
+   "p3": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg",
+    "crop": null,
+    "credit": "畫作：Grant Wood《American Gothic》／Art Institute of Chicago／Wikimedia Commons（公有領域）"
+   }
+  },
+  "lines": [
+   {
+    "zh": "這對拿著草叉的農夫不是老夫妻，畫家設定他們其實是父女。",
+    "en": "This pitchfork-holding pair aren't spouses—the artist envisioned them as father and daughter.",
+    "v": [
+     "year",
+     "1930",
+     "百年身世大誤會"
+    ],
+    "hl": [
+     "父女"
+    ]
+   },
+   {
+    "zh": "Grant Wood 於 1930 年畫下《American Gothic》，現藏於 Art Institute of Chicago。",
+    "say": "Grant Wood 於一九三零年畫下《American Gothic》，現藏於 Art Institute of Chicago。",
+    "en": "Grant Wood painted American Gothic in 1930, now in the Art Institute of Chicago.",
+    "v": [
+     "photo",
+     "p1",
+     "Art Institute of Chicago 館藏",
+     "sq"
+    ],
+    "hl": [
+     "Grant Wood"
+    ]
+   },
+   {
+    "zh": "現實中這 2 位模特兒根本不是農夫，分別是畫家的親妹妹與家庭牙醫。",
+    "say": "現實中這兩位模特兒根本不是農夫，分別是畫家的親妹妹與家庭牙醫。",
+    "en": "In reality, these 2 models weren't farmers—they were the artist's sister and family dentist.",
+    "v": [
+     "num",
+     2,
+     "現實是",
+     "位親友",
+     "親妹妹與家庭牙醫"
+    ],
+    "hl": [
+     "親妹妹",
+     "家庭牙醫"
+    ]
+   },
+   {
+    "zh": "畫家在愛荷華州看到一棟哥德式尖窗木屋，才找親友穿上十九世紀舊衣擺拍。",
+    "en": "Inspired by an Iowa house with a Gothic window, he dressed them in 19th-century clothes.",
+    "v": [
+     "photo",
+     "p2",
+     "背景裡的哥德式尖頂窗",
+     "sq"
+    ],
+    "hl": [
+     "哥德式尖窗"
+    ]
+   },
+   {
+    "zh": "大家百年來都誤認成老夫老妻，其實角色是農夫與未婚女兒。",
+    "en": "Mistaken for an old married couple for decades, they depict a farmer and his unmarried daughter.",
+    "v": [
+     "cmp",
+     "以為是夫妻",
+     "設定是父女",
+     "角色關係大反轉"
+    ],
+    "hl": [
+     "未婚女兒"
+    ]
+   },
+   {
+    "zh": "畫作靈感起點不是人物，而是背後那扇哥德式尖頂窗戶。",
+    "en": "The inspiration wasn't the people at all, but the Gothic-style pointed window behind them.",
+    "v": [
+     "word",
+     "一扇窗戶",
+     "Inspired by a Gothic window"
+    ],
+    "hl": [
+     "一扇窗戶"
+    ]
+   },
+   {
+    "zh": "這對嚴肅父女的站姿，後來也成為影集海報與全球迷因的二創模板。",
+    "en": "Their stern pose later became a global meme template for TV posters and satire.",
+    "v": [
+     "photo",
+     "p3",
+     "全球迷因二創經典模板",
+     "sq"
+    ],
+    "hl": [
+     "二創模板"
+    ]
+   },
+   {
+    "zh": "你覺得這對父女的表情看起來像在生氣，還是單純不想拍照？",
+    "en": "Do you think this father and daughter look angry, or just reluctant to pose?",
+    "v": [
+     "chips",
+     [
+      "像在生氣",
+      "不想拍照"
+     ],
+     "你怎麼解讀這張臉？"
+    ],
+    "hl": [
+     "在生氣",
+     "不想拍照"
+    ]
+   }
+  ]
+ }
+]
