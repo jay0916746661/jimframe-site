@@ -1,0 +1,168 @@
+{
+ "id": "art101_mh60",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "紐約市 I｜1941",
+ "images": {
+  "nyc": {
+   "src": "img/art101_mh60_nyc.jpg",
+   "credit": "圖：1940 年代的紐約，美國國家檔案館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_-_New_York_City_-_NARA_-_68145634.jpg"
+  },
+  "portrait": {
+   "src": "img/art101_mh60_portrait.jpg",
+   "credit": "圖：蒙德里安肖像；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan.jpg"
+  },
+  "k20": {
+   "src": "img/art101_mh60_k20.jpg",
+   "credit": "圖：杜塞道夫 K20 美術館；Raimond Spekking；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:K20_-_Geb%C3%A4ude_der_Kunstsammlung_Nordrhein-Westfalen,_D%C3%BCsseldorf-5635.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這幅蒙德里安，可能被掛反了70多年。",
+   "say": "這幅蒙德里安，可能被掛反了七十多年。",
+   "en": "This Mondrian may have hung upside down for over 70 years.",
+   "hl": [
+    "掛反"
+   ],
+   "v": [
+    "word",
+    "掛反了？",
+    "Upside down?"
+   ]
+  },
+  {
+   "zh": "蒙德里安1940年搬到紐約，隔年畫了《紐約市 I》。",
+   "say": "蒙德里安一九四〇年搬到紐約，隔年畫了紐約市一。",
+   "en": "Mondrian moved to New York in 1940 and painted New York City I the next year.",
+   "hl": [
+    "紐約市 I"
+   ],
+   "v": [
+    "photo",
+    "nyc",
+    "1940 年代的紐約",
+    "wide"
+   ]
+  },
+  {
+   "zh": "畫上紅黃藍的線條是用膠帶貼的，而且沒有簽名。",
+   "en": "Its red, yellow and blue lines are adhesive tape, and it isn't signed.",
+   "hl": [
+    "膠帶"
+   ],
+   "v": [
+    "photo",
+    "portrait",
+    "蒙德里安",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1944年他過世時，這幅畫被認為還沒完成。",
+   "say": "一九四四年他過世時，這幅畫被認為還沒完成。",
+   "en": "When he died in 1944, the work was considered unfinished.",
+   "hl": [
+    "沒完成"
+   ],
+   "v": [
+    "year",
+    "1944",
+    "蒙德里安過世"
+   ]
+  },
+  {
+   "zh": "展出以來，線條最密的那一邊一直朝下。",
+   "en": "Ever since it was first shown, its densest lines have been at the bottom.",
+   "hl": [
+    "朝下"
+   ],
+   "v": [
+    "word",
+    "密的朝下",
+    "Densest lines at the bottom"
+   ]
+  },
+  {
+   "zh": "1980年，它進了德國杜塞道夫的美術館。",
+   "say": "一九八〇年，它進了德國杜塞道夫的美術館。",
+   "en": "In 1980, it went to a museum in Düsseldorf, Germany.",
+   "hl": [
+    "杜塞道夫"
+   ],
+   "v": [
+    "photo",
+    "k20",
+    "杜塞道夫 Kunstsammlung NRW（K20）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "2022年，策展人看到一張1944年他工作室的照片。",
+   "say": "二〇二二年，策展人看到一張一九四四年他工作室的照片。",
+   "en": "In 2022, a curator looked at a 1944 photo of his studio.",
+   "hl": [
+    "工作室的照片"
+   ],
+   "v": [
+    "year",
+    "2022",
+    "策展人 Susanne Meyer-Büser"
+   ]
+  },
+  {
+   "zh": "照片裡，這幅畫在畫架上，方向正好相反。",
+   "en": "In it, the painting sits on the easel the other way up.",
+   "hl": [
+    "相反"
+   ],
+   "v": [
+    "cmp",
+    "密的在上",
+    "密的在下",
+    "1944 工作室照片 vs 美術館掛法"
+   ]
+  },
+  {
+   "zh": "但膠帶已經鬆到快掉，美術館決定不轉回來。",
+   "en": "But the tape is barely holding, so the museum decided not to flip it.",
+   "hl": [
+    "不轉回來"
+   ],
+   "v": [
+    "q",
+    "？",
+    "轉回來，膠帶會掉嗎？"
+   ]
+  },
+  {
+   "zh": "如果是你，會把它轉回來嗎？",
+   "en": "If it were up to you, would you flip it back?",
+   "hl": [
+    "轉回來"
+   ],
+   "v": [
+    "chips",
+    [
+     "轉回來",
+     "維持原樣"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

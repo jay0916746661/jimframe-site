@@ -1,0 +1,179 @@
+{
+ "id": "art101_mh57",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "根特祭壇畫｜1432",
+ "images": {
+  "full": {
+   "src": "img/art101_mh57_full.jpg",
+   "credit": "圖：范艾克兄弟《根特祭壇畫》（展開），聖巴夫主教座堂；Jan van Eyck / Presumably Hubert van Eyc；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Lamgods_open.jpg"
+  },
+  "john": {
+   "src": "img/art101_mh57_john.jpg",
+   "credit": "圖：《根特祭壇畫》外側的施洗約翰（局部）；Jan van Eyck / Hubert van Eyck；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Ghent_Altarpiece_(closed,_after_restoration).jpg",
+   "crop": [
+    521,
+    1646,
+    412,
+    1042
+   ]
+  },
+  "cathedral": {
+   "src": "img/art101_mh57_cathedral.jpg",
+   "credit": "圖：根特聖巴夫主教座堂；FrDr；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Sint-Baafskathedraal_Gent_100.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "根特這幅名畫的左下角，現在掛的其實是複製品。",
+   "en": "The lower-left panel of this famous altarpiece in Ghent is actually a copy.",
+   "hl": [
+    "複製品"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "《根特祭壇畫》全開",
+    "wide"
+   ]
+  },
+  {
+   "zh": "它是范艾克兄弟的《根特祭壇畫》，1432年完成。",
+   "say": "它是范艾克兄弟的《根特祭壇畫》，一四三二年完成。",
+   "en": "It's the Ghent Altarpiece by the van Eyck brothers, completed in 1432.",
+   "hl": [
+    "根特祭壇畫"
+   ],
+   "v": [
+    "year",
+    "1432",
+    "根特・聖巴夫主教座堂"
+   ]
+  },
+  {
+   "zh": "據說它被偷過7次，拿破崙的軍隊和納粹都搶過它。",
+   "say": "據說它被偷過七次，拿破崙的軍隊和納粹都搶過它。",
+   "en": "It has reportedly been stolen seven times, by Napoleon's troops and the Nazis among others.",
+   "hl": [
+    "7次"
+   ],
+   "v": [
+    "num",
+    7,
+    "",
+    "次",
+    "據說被偷過"
+   ]
+  },
+  {
+   "zh": "1934年4月10日夜裡，左下角的《公正的法官》被人偷走。",
+   "say": "一九三四年四月十日夜裡，左下角的公正的法官被人偷走。",
+   "en": "On the night of April 10, 1934, the lower-left panel, The Just Judges, was stolen.",
+   "hl": [
+    "公正的法官"
+   ],
+   "v": [
+    "year",
+    "1934",
+    "4月10日夜裡・《公正的法官》失竊"
+   ]
+  },
+  {
+   "zh": "小偷寫信給根特主教，勒索100萬比利時法郎。",
+   "say": "小偷寫信給根特主教，勒索一百萬比利時法郎。",
+   "en": "The thief wrote to the Bishop of Ghent, demanding one million Belgian francs.",
+   "hl": [
+    "勒索"
+   ],
+   "v": [
+    "num",
+    100,
+    "",
+    "萬比利時法郎",
+    "寫給主教的勒索信"
+   ]
+  },
+  {
+   "zh": "為了表示誠意，他先還回畫板背面的施洗約翰。",
+   "en": "As a show of good faith, he returned the John the Baptist panel from its back.",
+   "hl": [
+    "施洗約翰"
+   ],
+   "v": [
+    "photo",
+    "john",
+    "還回來的施洗約翰",
+    "tall"
+   ]
+  },
+  {
+   "zh": "同年11月，被認為是小偷的Goedertier臨終前說，只有他知道畫在哪。",
+   "say": "同年十一月，被認為是小偷的Goedertier臨終前說，只有他知道畫在哪。",
+   "en": "That November, Goedertier, believed to be the thief, said on his deathbed that only he knew where it was.",
+   "hl": [
+    "只有他知道"
+   ],
+   "v": [
+    "q",
+    "？",
+    "畫到底藏在哪？"
+   ]
+  },
+  {
+   "zh": "他沒說出地點，《公正的法官》到今天還下落不明。",
+   "en": "He never revealed the spot. The Just Judges is still missing today.",
+   "hl": [
+    "下落不明"
+   ],
+   "v": [
+    "photo",
+    "cathedral",
+    "根特聖巴夫主教座堂",
+    "tall"
+   ]
+  },
+  {
+   "zh": "現在那一塊，是修復師Van der Veken從1939年起畫的複製品。",
+   "say": "現在那一塊，是修復師Van der Veken從一九三九年起畫的複製品。",
+   "en": "The panel there now is a copy that restorer Jef Van der Veken began painting in 1939.",
+   "hl": [
+    "複製品"
+   ],
+   "v": [
+    "cmp",
+    "1934 原作失竊",
+    "1939 起畫複製品",
+    "《公正的法官》：原作 vs 複製品"
+   ]
+  },
+  {
+   "zh": "你覺得《公正的法官》還找得回來嗎？",
+   "en": "Do you think The Just Judges will ever be found?",
+   "hl": [
+    "找得回來"
+   ],
+   "v": [
+    "chips",
+    [
+     "找得回來",
+     "找不回來"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

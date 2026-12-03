@@ -1,0 +1,184 @@
+{
+ "id": "art101_mh58",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "阿黛兒·布洛赫-鮑爾肖像 I｜1907",
+ "images": {
+  "full": {
+   "src": "img/art101_mh58_full.jpg",
+   "credit": "圖：克林姆《阿黛兒·布洛赫-鮑爾肖像 I》，Neue Galerie；Gustav Klimt；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_046.jpg"
+  },
+  "face": {
+   "src": "img/art101_mh58_full.jpg",
+   "credit": "圖：克林姆《阿黛兒·布洛赫-鮑爾肖像 I》（局部）；Gustav Klimt；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_046.jpg",
+   "crop": [
+    640,
+    0,
+    540,
+    560
+   ]
+  },
+  "belvedere": {
+   "src": "img/art101_mh58_belvedere.jpg",
+   "credit": "圖：維也納美景宮；Isiwal；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Wien_Oberes_Belvedere_Ostseite.jpg"
+  },
+  "neue": {
+   "src": "img/art101_mh58_neue.jpg",
+   "credit": "圖：紐約 Neue Galerie；Eden, Janine and Jim from New York City；Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Neue_Galerie_New_York_(51333722560).jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "奧地利掛了幾十年的這幅金色肖像，其實是納粹搶來的。",
+   "en": "This golden portrait hung in Austria for decades. It had been stolen by the Nazis.",
+   "hl": [
+    "納粹搶來的"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "克林姆《阿黛兒·布洛赫-鮑爾肖像 I》",
+    "tall"
+   ]
+  },
+  {
+   "zh": "這是克林姆1907年完成的《阿黛兒·布洛赫-鮑爾肖像 I》。",
+   "say": "這是克林姆一九〇七年完成的阿黛兒．布洛赫-鮑爾肖像一。",
+   "en": "This is Klimt's Portrait of Adele Bloch-Bauer I, finished in 1907.",
+   "hl": [
+    "克林姆"
+   ],
+   "v": [
+    "year",
+    "1907",
+    "克林姆完成這幅肖像"
+   ]
+  },
+  {
+   "zh": "1938年，納粹從布洛赫-鮑爾家奪走這幅畫和另外4幅克林姆。",
+   "say": "一九三八年，納粹從布洛赫-鮑爾家奪走這幅畫和另外四幅克林姆。",
+   "en": "In 1938, the Nazis seized it and four other Klimts from the Bloch-Bauer home.",
+   "hl": [
+    "奪走"
+   ],
+   "v": [
+    "num",
+    5,
+    "",
+    "幅克林姆",
+    "1938 年被納粹奪走"
+   ]
+  },
+  {
+   "zh": "畫被改了名字，用來掩蓋畫中人的猶太身分。",
+   "en": "It was renamed to hide that the sitter was Jewish.",
+   "hl": [
+    "改了名字"
+   ],
+   "v": [
+    "photo",
+    "face",
+    "被改名成《Woman in Gold》",
+    "sq"
+   ]
+  },
+  {
+   "zh": "之後幾十年，它大多掛在維也納的美景宮。",
+   "en": "For decades after, it hung mostly in Vienna's Belvedere.",
+   "hl": [
+    "美景宮"
+   ],
+   "v": [
+    "photo",
+    "belvedere",
+    "維也納美景宮",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1998年起，阿黛兒的姪女瑪麗亞·阿特曼開始追討。",
+   "say": "一九九八年起，阿黛兒的姪女瑪麗亞．阿特曼開始追討。",
+   "en": "From 1998, Adele's niece Maria Altmann fought to get it back.",
+   "hl": [
+    "瑪麗亞·阿特曼"
+   ],
+   "v": [
+    "year",
+    "1998",
+    "姪女瑪麗亞·阿特曼開始追討"
+   ]
+  },
+  {
+   "zh": "官司打到美國最高法院，2006年奧地利仲裁庭判畫要歸還。",
+   "say": "官司打到美國最高法院，二〇〇六年奧地利仲裁庭判畫要歸還。",
+   "en": "The case reached the US Supreme Court. In 2006, an Austrian arbitration panel ordered the return.",
+   "hl": [
+    "歸還"
+   ],
+   "v": [
+    "cmp",
+    "奧地利",
+    "阿特曼",
+    "2006 年仲裁：畫要還給繼承人"
+   ]
+  },
+  {
+   "zh": "同年，Ronald Lauder據報以1億3500萬美元買下它。",
+   "say": "同年，Ronald Lauder據報以一億三千五百萬美元買下它。",
+   "en": "That year, Ronald Lauder reportedly bought it for 135 million dollars.",
+   "hl": [
+    "1億3500萬美元"
+   ],
+   "v": [
+    "num",
+    135,
+    "",
+    "百萬美元",
+    "2006 年據報成交價"
+   ]
+  },
+  {
+   "zh": "現在它在紐約的Neue Galerie常設展出。",
+   "en": "Today it's on permanent view at the Neue Galerie in New York.",
+   "hl": [
+    "紐約"
+   ],
+   "v": [
+    "photo",
+    "neue",
+    "紐約 Neue Galerie",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你覺得被搶走的名畫，該還給家族，還是留在美術館？",
+   "en": "Should looted masterpieces go back to the family, or stay in the museum?",
+   "hl": [
+    "還給家族"
+   ],
+   "v": [
+    "chips",
+    [
+     "還給家族",
+     "留在美術館"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

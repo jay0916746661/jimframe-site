@@ -1,0 +1,186 @@
+{
+ "id": "art101_mh59",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "X夫人｜1884",
+ "images": {
+  "full": {
+   "src": "img/art101_mh59_full.jpg",
+   "credit": "圖：薩金特《X夫人》，大都會藝術博物館；John Singer Sargent；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Madame_X_(Madame_Pierre_Gautreau),_John_Singer_Sargent,_1884_(unfree_frame_crop).jpg"
+  },
+  "toast": {
+   "src": "img/art101_mh59_toast.jpg",
+   "credit": "圖：薩金特《戈特羅夫人舉杯》；John Singer Sargent；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Madame_Gautreau_Drinking_a_Toast.jpg"
+  },
+  "face": {
+   "src": "img/art101_mh59_full.jpg",
+   "credit": "圖：薩金特《X夫人》（局部）；John Singer Sargent；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Madame_X_(Madame_Pierre_Gautreau),_John_Singer_Sargent,_1884_(unfree_frame_crop).jpg",
+   "crop": [
+    630,
+    420,
+    530,
+    630
+   ]
+  },
+  "shoulder": {
+   "src": "img/art101_mh59_full.jpg",
+   "credit": "圖：薩金特《X夫人》（局部）；John Singer Sargent；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Madame_X_(Madame_Pierre_Gautreau),_John_Singer_Sargent,_1884_(unfree_frame_crop).jpg",
+   "crop": [
+    500,
+    895,
+    550,
+    685
+   ]
+  }
+ },
+ "lines": [
+  {
+   "zh": "這幅肖像在1884年鬧出醜聞，問題出在一條肩帶。",
+   "say": "這幅肖像在一八八四年鬧出醜聞，問題出在一條肩帶。",
+   "en": "This portrait caused a scandal in 1884, all because of one shoulder strap.",
+   "hl": [
+    "肩帶"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "薩金特《X夫人》",
+    "tall"
+   ]
+  },
+  {
+   "zh": "畫中人戈特羅夫人生於路易斯安那，在巴黎以外貌出名。",
+   "en": "The sitter, Madame Gautreau, was born in Louisiana and famous in Paris for her looks.",
+   "hl": [
+    "戈特羅夫人"
+   ],
+   "v": [
+    "photo",
+    "toast",
+    "薩金特畫的另一幅戈特羅夫人",
+    "sq"
+   ]
+  },
+  {
+   "zh": "1884年，薩金特把這幅畫送進巴黎沙龍展。",
+   "say": "一八八四年，薩金特把這幅畫送進巴黎沙龍展。",
+   "en": "In 1884, Sargent showed the painting at the Paris Salon.",
+   "hl": [
+    "巴黎沙龍"
+   ],
+   "v": [
+    "year",
+    "1884",
+    "巴黎沙龍展"
+   ]
+  },
+  {
+   "zh": "當時畫裡，她右肩的寶石肩帶是滑落的。",
+   "en": "In that version, the jeweled strap on her right shoulder had slipped down.",
+   "hl": [
+    "滑落"
+   ],
+   "v": [
+    "word",
+    "肩帶滑落",
+    "The strap slipped off her shoulder"
+   ]
+  },
+  {
+   "zh": "展場前議論不斷，嘲笑多過讚美。",
+   "en": "Crowds buzzed in front of it. Ridicule outweighed praise.",
+   "hl": [
+    "嘲笑"
+   ],
+   "v": [
+    "photo",
+    "face",
+    "她刻意化妝的蒼白側臉",
+    "sq"
+   ]
+  },
+  {
+   "zh": "她和母親都求薩金特把畫撤下。",
+   "en": "She and her mother begged Sargent to withdraw it.",
+   "hl": [
+    "撤下"
+   ],
+   "v": [
+    "q",
+    "？",
+    "撤，還是不撤？"
+   ]
+  },
+  {
+   "zh": "他沒有撤，但展覽結束後，把肩帶改畫回肩上。",
+   "en": "He refused. But after the Salon, he repainted the strap back on her shoulder.",
+   "hl": [
+    "改畫回肩上"
+   ],
+   "v": [
+    "photo",
+    "shoulder",
+    "今天看到的右肩",
+    "sq"
+   ]
+  },
+  {
+   "zh": "1886年春天，他搬到英國，從此在那裡生活。",
+   "say": "一八八六年春天，他搬到英國，從此在那裡生活。",
+   "en": "In spring 1886, he moved to England for the rest of his life.",
+   "hl": [
+    "搬到英國"
+   ],
+   "v": [
+    "year",
+    "1886",
+    "離開巴黎・搬到英國"
+   ]
+  },
+  {
+   "zh": "這幅畫他留了30多年，1916年賣給大都會時，要求隱去她的名字。",
+   "say": "這幅畫他留了三十多年，一九一六年賣給大都會時，要求隱去她的名字。",
+   "en": "He kept it over 30 years. Selling it to the Met in 1916, he asked them to disguise her name.",
+   "hl": [
+    "隱去她的名字"
+   ],
+   "v": [
+    "num",
+    30,
+    "",
+    "多年",
+    "畫一直留在他身邊"
+   ]
+  },
+  {
+   "zh": "你覺得肩帶滑落，真的有那麼嚴重嗎？",
+   "en": "Was a slipping strap really such a big deal?",
+   "hl": [
+    "肩帶滑落"
+   ],
+   "v": [
+    "chips",
+    [
+     "很嚴重",
+     "沒什麼"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}
