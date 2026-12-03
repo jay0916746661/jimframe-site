@@ -1,0 +1,151 @@
+{
+ "id": "car_e18",
+ "brand": "汽車的故事",
+ "tag": "Autobahn｜1932",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e18_p1.jpg",
+   "credit": "照片：Giuseppe Moro／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p2": {
+   "src": "img/e18_p2.jpg",
+   "credit": "照片：Q140185287／Wikimedia Commons（CC0）"
+  },
+  "p3": {
+   "src": "img/e18_p3.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（CC0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "德國第一段汽車專用高速道路，比納粹上台還早。",
+   "en": "Germany's first car-only highway predates the Nazis.",
+   "hl": [
+    "比納粹上台還早"
+   ],
+   "v": [
+    "word",
+    "比納粹還早",
+    "Before the Nazis"
+   ]
+  },
+  {
+   "zh": "1932 年，科隆到波昂的汽車專用道路開通。",
+   "en": "In 1932, the Cologne–Bonn road opened.",
+   "hl": [
+    "科隆到波昂"
+   ],
+   "v": [
+    "year",
+    "1932",
+    "Köln – Bonn"
+   ],
+   "say": "一九三二年，科隆到波昂的汽車專用道路開通。"
+  },
+  {
+   "zh": "剪綵的是當時的科隆市長 Konrad Adenauer。",
+   "en": "It was opened by Cologne's mayor, Konrad Adenauer.",
+   "hl": [
+    "Konrad Adenauer"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Konrad Adenauer（1959）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他後來成為西德第一任總理。",
+   "en": "He later became West Germany's first chancellor.",
+   "hl": [
+    "第一任總理"
+   ],
+   "v": [
+    "q",
+    "？",
+    "後來的總理"
+   ]
+  },
+  {
+   "zh": "更早在 1921 年，柏林就有一條叫 AVUS 的汽車專用路。",
+   "en": "Earlier, in 1921, Berlin had the car-only AVUS.",
+   "hl": [
+    "AVUS"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "AVUS, Berlin・1921",
+    "wide"
+   ],
+   "say": "更早在一九二一年，柏林就有一條叫 AVUS 的汽車專用路。"
+  },
+  {
+   "zh": "1933 年納粹上台後，把高速公路當成宣傳重點。",
+   "en": "After 1933, the Nazis made highways a propaganda showcase.",
+   "hl": [
+    "宣傳重點"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "1935 年的帝國高速公路工程",
+    "wide"
+   ],
+   "say": "一九三三年納粹上台後，把高速公路當成宣傳重點。"
+  },
+  {
+   "zh": "所以很多人以為，高速公路是希特勒發明的。",
+   "en": "So many think Hitler invented the Autobahn.",
+   "hl": [
+    "以為"
+   ],
+   "v": [
+    "cmp",
+    "常見印象",
+    "實際上更早",
+    "高速公路的起點"
+   ]
+  },
+  {
+   "zh": "今天德國高速公路上，有些路段仍然沒有速限。",
+   "en": "Today some stretches still have no speed limit.",
+   "hl": [
+    "沒有速限"
+   ],
+   "v": [
+    "word",
+    "部分路段無速限",
+    "No limit, in places"
+   ]
+  },
+  {
+   "zh": "沒有速限的路，你敢開嗎？",
+   "en": "Would you drive a road with no limit?",
+   "hl": [
+    "你敢開嗎"
+   ],
+   "v": [
+    "chips",
+    [
+     "會怕",
+     "想試試"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

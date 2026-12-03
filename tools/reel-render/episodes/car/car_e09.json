@@ -1,0 +1,150 @@
+{
+ "id": "car_e09",
+ "brand": "汽車的故事",
+ "tag": "Rolls-Royce｜1904",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e09_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e09_p2.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p3": {
+   "src": "img/e09_p3.jpg",
+   "credit": "照片：Terry Whalebone／Wikimedia Commons（CC BY 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "勞斯萊斯，是從一頓午餐開始的。",
+   "en": "Rolls-Royce began with a lunch.",
+   "hl": [
+    "一頓午餐"
+   ],
+   "v": [
+    "word",
+    "一頓午餐",
+    "It began with lunch"
+   ]
+  },
+  {
+   "zh": "1904 年 5 月 4 日，英國曼徹斯特的 Midland Hotel。",
+   "en": "4 May 1904, the Midland Hotel, Manchester.",
+   "hl": [
+    "1904 年"
+   ],
+   "v": [
+    "year",
+    "1904",
+    "Midland Hotel, Manchester"
+   ],
+   "say": "一九零四年五月四日，英國曼徹斯特的 Midland Hotel。"
+  },
+  {
+   "zh": "一邊是賣車的貴族之子 Charles Rolls。",
+   "en": "On one side, Charles Rolls, an aristocrat's son who sold cars.",
+   "hl": [
+    "Charles Rolls"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Charles Rolls（1896）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "另一邊是做電機起家的工程師 Henry Royce。",
+   "en": "On the other, Henry Royce, an engineer from electrical work.",
+   "hl": [
+    "Henry Royce"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Henry Royce（右）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "Rolls 試開了 Royce 自己造的車，決定要賣它。",
+   "en": "Rolls drove Royce's own car and agreed to sell it.",
+   "hl": [
+    "決定要賣它"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Royce 10 hp",
+    "wide"
+   ]
+  },
+  {
+   "zh": "Royce 負責造車，Rolls 負責賣。",
+   "en": "Royce built them. Rolls sold them.",
+   "hl": [
+    "負責賣"
+   ],
+   "v": [
+    "cmp",
+    "Royce 造車",
+    "Rolls 賣車",
+    "兩個人的分工"
+   ]
+  },
+  {
+   "zh": "1910 年，Rolls 駕駛飛機失事過世，年僅 32 歲。",
+   "en": "In 1910 Rolls died in a plane crash, aged 32.",
+   "hl": [
+    "32 歲"
+   ],
+   "v": [
+    "year",
+    "1910",
+    "Charles Rolls 過世"
+   ],
+   "say": "一九一零年，Rolls 駕駛飛機失事過世，年僅三十二歲。"
+  },
+  {
+   "zh": "兩人合作只有短短幾年，名字卻並排了一百多年。",
+   "en": "A few years together; names side by side for a century.",
+   "hl": [
+    "一百多年"
+   ],
+   "v": [
+    "word",
+    "Rolls ＋ Royce",
+    "Side by side"
+   ]
+  },
+  {
+   "zh": "你知道勞斯萊斯車頭那個小女神叫什麼嗎？",
+   "en": "Do you know the name of the figure on the hood?",
+   "hl": [
+    "小女神"
+   ],
+   "v": [
+    "chips",
+    [
+     "知道",
+     "不知道"
+    ],
+    "答案留言區見"
+   ]
+  }
+ ]
+}

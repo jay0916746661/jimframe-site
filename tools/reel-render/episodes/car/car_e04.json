@@ -1,0 +1,155 @@
+{
+ "id": "car_e04",
+ "brand": "汽車的故事",
+ "tag": "紅旗法｜1865",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e04_p1.jpg",
+   "credit": "照片：Martinvl／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p2": {
+   "src": "img/e04_p2.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e04_p3.jpg",
+   "credit": "照片：Peter Trimming／Wikimedia Commons（CC BY-SA 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "以前在英國開車，前面一定要有人拿紅旗走路。",
+   "en": "In Britain, someone once had to walk ahead of you with a red flag.",
+   "hl": [
+    "紅旗"
+   ],
+   "v": [
+    "word",
+    "紅旗走在前面",
+    "A red flag, walking ahead"
+   ]
+  },
+  {
+   "zh": "1865 年，英國通過 Locomotive Act，大家都叫它紅旗法。",
+   "en": "In 1865, Britain passed the Locomotive Act, the 'Red Flag Act'.",
+   "hl": [
+    "紅旗法"
+   ],
+   "v": [
+    "year",
+    "1865",
+    "Locomotive Act"
+   ],
+   "say": "一八六五年，英國通過 Locomotive Act，大家都叫它紅旗法。"
+  },
+  {
+   "zh": "規定車前 60 碼，要有一個人舉著紅旗開路。",
+   "en": "A person with a red flag had to walk 60 yards ahead.",
+   "hl": [
+    "60 碼"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "舉紅旗開路",
+    "wide"
+   ],
+   "say": "規定車前六十碼，要有一個人舉著紅旗開路。"
+  },
+  {
+   "zh": "市區時速上限 2 英里，鄉下 4 英里。",
+   "en": "Speed limit: 2 mph in towns, 4 mph in the country.",
+   "hl": [
+    "2 英里"
+   ],
+   "v": [
+    "cmp",
+    "市區 2 英里",
+    "鄉下 4 英里",
+    "大約 3 和 6 公里"
+   ],
+   "say": "市區時速上限兩英里，鄉下四英里。"
+  },
+  {
+   "zh": "這條法原本是管蒸汽拖車的，汽車出現後也一起被管。",
+   "en": "It was written for steam engines, then applied to cars too.",
+   "hl": [
+    "蒸汽拖車"
+   ],
+   "v": [
+    "q",
+    "？",
+    "汽車也得照辦"
+   ]
+  },
+  {
+   "zh": "1896 年，限制終於放寬，速限提高到 14 英里。",
+   "en": "In 1896 the rules eased: 14 mph.",
+   "hl": [
+    "14 英里"
+   ],
+   "v": [
+    "num",
+    14,
+    "",
+    "mph",
+    "1896 年的新速限"
+   ],
+   "say": "一八九六年，限制終於放寬，速限提高到十四英里。"
+  },
+  {
+   "zh": "車主們開心到，從倫敦開到布萊頓慶祝。",
+   "en": "Owners celebrated with a drive from London to Brighton.",
+   "hl": [
+    "倫敦開到布萊頓"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "1896 年的慶祝之旅",
+    "wide"
+   ]
+  },
+  {
+   "zh": "這場活動到今天，每年 11 月都還在辦。",
+   "en": "It still runs every November.",
+   "hl": [
+    "到今天"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "London to Brighton Veteran Car Run",
+    "wide"
+   ],
+   "say": "這場活動到今天，每年十一月都還在辦。"
+  },
+  {
+   "zh": "如果開車前面要有人走路，你還會買車嗎？",
+   "en": "If someone had to walk ahead of you, would you still buy a car?",
+   "hl": [
+    "還會買車"
+   ],
+   "v": [
+    "chips",
+    [
+     "會",
+     "不會"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

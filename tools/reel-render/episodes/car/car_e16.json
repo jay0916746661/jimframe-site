@@ -1,0 +1,146 @@
+{
+ "id": "car_e16",
+ "brand": "汽車的故事",
+ "tag": "紅綠燈｜1868",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e16_p1.jpg",
+   "credit": "照片：Richard Mayne KCB (1796-1868), Commissio／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e16_p3.jpg",
+   "credit": "照片：AGA／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "世界上第一座紅綠燈，裝好不到一個月就爆炸了。",
+   "en": "The first traffic light exploded within a month.",
+   "hl": [
+    "爆炸"
+   ],
+   "v": [
+    "word",
+    "裝好就爆炸",
+    "It exploded"
+   ]
+  },
+  {
+   "zh": "1868 年 12 月，倫敦國會大廈外，出現一座號誌。",
+   "en": "December 1868, outside Parliament in London.",
+   "hl": [
+    "國會大廈"
+   ],
+   "v": [
+    "year",
+    "1868",
+    "倫敦 Westminster"
+   ],
+   "say": "一八六八年十二月，倫敦國會大廈外，出現一座號誌。"
+  },
+  {
+   "zh": "它是鐵路號誌工程師 John Peake Knight 設計的。",
+   "en": "It was designed by railway engineer John Peake Knight.",
+   "hl": [
+    "John Peake Knight"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "1868 年的警方公告",
+    "tall"
+   ]
+  },
+  {
+   "zh": "白天用手臂指示，晚上點煤氣燈，紅色停、綠色走。",
+   "en": "Arms by day, gas lamps by night: red stop, green go.",
+   "hl": [
+    "紅色停"
+   ],
+   "v": [
+    "cmp",
+    "紅＝停",
+    "綠＝走",
+    "跟今天一樣"
+   ]
+  },
+  {
+   "zh": "1869 年 1 月，煤氣外洩爆炸，操作的警察受了傷。",
+   "en": "In January 1869, gas leaked and exploded, injuring the officer.",
+   "hl": [
+    "受了傷"
+   ],
+   "v": [
+    "q",
+    "！",
+    "煤氣爆炸"
+   ],
+   "say": "一八六九年一月，煤氣外洩爆炸，操作的警察受了傷。"
+  },
+  {
+   "zh": "那時路上還沒有汽車，它管的是馬車和行人。",
+   "en": "There were no cars yet. It managed horses and people.",
+   "hl": [
+    "馬車"
+   ],
+   "v": [
+    "word",
+    "管的是馬車",
+    "It was for horses"
+   ]
+  },
+  {
+   "zh": "電動紅綠燈，要到 1914 年的美國克里夫蘭才出現。",
+   "en": "Electric signals arrived in Cleveland in 1914.",
+   "hl": [
+    "1914 年"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "1926 年的號誌・斯德哥爾摩",
+    "tall"
+   ],
+   "say": "電動紅綠燈，要到一九一四年的美國克里夫蘭才出現。"
+  },
+  {
+   "zh": "從煤氣燈到 LED，紅停綠走這個規則一直沒變。",
+   "en": "From gas to LED, red still means stop.",
+   "hl": [
+    "一直沒變"
+   ],
+   "v": [
+    "year",
+    "1914",
+    "電動紅綠燈"
+   ]
+  },
+  {
+   "zh": "等紅燈的時候，你都在做什麼？",
+   "en": "What do you do at red lights?",
+   "hl": [
+    "等紅燈"
+   ],
+   "v": [
+    "chips",
+    [
+     "發呆",
+     "聽歌"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

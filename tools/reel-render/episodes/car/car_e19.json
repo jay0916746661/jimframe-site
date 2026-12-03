@@ -1,0 +1,145 @@
+{
+ "id": "car_e19",
+ "brand": "汽車的故事",
+ "tag": "Motorola｜1930",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e19_p1.jpg",
+   "credit": "照片：Autovox - IRI - Voxmobil (costruttore/ p／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p3": {
+   "src": "img/e19_p3.jpg",
+   "credit": "照片：Avicente05／Wikimedia Commons（CC BY-SA 4.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "Motorola 這個名字，原本是為汽車收音機取的。",
+   "en": "Motorola was named for a car radio.",
+   "hl": [
+    "汽車收音機"
+   ],
+   "v": [
+    "word",
+    "Motor ＋ ola",
+    "Named for a car radio"
+   ]
+  },
+  {
+   "zh": "1930 年，Galvin 公司推出汽車收音機。",
+   "en": "In 1930, the Galvin company launched a car radio.",
+   "hl": [
+    "1930 年"
+   ],
+   "v": [
+    "year",
+    "1930",
+    "汽車收音機上市"
+   ],
+   "say": "一九三零年，Galvin 公司推出汽車收音機。"
+  },
+  {
+   "zh": "創辦人是 Paul Galvin。",
+   "en": "Its founder was Paul Galvin.",
+   "hl": [
+    "Paul Galvin"
+   ],
+   "v": [
+    "word",
+    "Paul Galvin",
+    "Founder"
+   ]
+  },
+  {
+   "zh": "名字把 Motor 和當時流行的 ola 結尾湊在一起，意思是車上的聲音。",
+   "en": "Motor plus the popular '-ola': sound in motion.",
+   "hl": [
+    "Motor"
+   ],
+   "v": [
+    "cmp",
+    "Motor",
+    "-ola",
+    "合在一起＝Motorola"
+   ]
+  },
+  {
+   "zh": "當時有人擔心：開車聽廣播，會讓司機分心。",
+   "en": "Some worried radios would distract drivers.",
+   "hl": [
+    "分心"
+   ],
+   "v": [
+    "q",
+    "？",
+    "開車能聽廣播嗎"
+   ]
+  },
+  {
+   "zh": "收音機越賣越好，1947 年公司乾脆改名叫 Motorola。",
+   "en": "It sold so well the company became Motorola in 1947.",
+   "hl": [
+    "1947 年"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "早期的汽車收音機",
+    "wide"
+   ],
+   "say": "收音機越賣越好，一九四七年公司乾脆改名叫 Motorola。"
+  },
+  {
+   "zh": "後來，這家公司做出了第一支量產手機。",
+   "en": "Later, it made the first commercial handheld cellphone.",
+   "hl": [
+    "第一支量產手機"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Motorola DynaTAC",
+    "tall"
+   ]
+  },
+  {
+   "zh": "從車上的收音機，到手上的電話。",
+   "en": "From the dashboard to your hand.",
+   "hl": [
+    "手上的電話"
+   ],
+   "v": [
+    "word",
+    "從車上到手上",
+    "Dashboard to hand"
+   ]
+  },
+  {
+   "zh": "開車時你最常聽什麼？",
+   "en": "What do you listen to while driving?",
+   "hl": [
+    "最常聽什麼"
+   ],
+   "v": [
+    "chips",
+    [
+     "音樂",
+     "Podcast"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "car_e08",
+ "brand": "汽車的故事",
+ "tag": "Mercedes｜1900",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e08_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p2": {
+   "src": "img/e08_p2.jpg",
+   "credit": "照片：Henri de Rothschild／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e08_p3.jpg",
+   "credit": "照片：Mercedes-Benz-Werkphoto／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "賓士車上的 Mercedes，是一個小女孩的名字。",
+   "en": "'Mercedes' was a little girl's name.",
+   "hl": [
+    "小女孩"
+   ],
+   "v": [
+    "word",
+    "Mercedes",
+    "A girl's name"
+   ]
+  },
+  {
+   "zh": "她叫 Mercédès Jellinek。",
+   "en": "Her name was Mercédès Jellinek.",
+   "hl": [
+    "Mercédès"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Mercédès Jellinek",
+    "tall"
+   ]
+  },
+  {
+   "zh": "她的爸爸 Emil Jellinek 是商人，也是賽車迷。",
+   "en": "Her father Emil Jellinek was a businessman and racing fan.",
+   "hl": [
+    "賽車迷"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Emil Jellinek",
+    "tall"
+   ]
+  },
+  {
+   "zh": "他參加比賽時，常用女兒的名字當化名。",
+   "en": "He raced under his daughter's name.",
+   "hl": [
+    "化名"
+   ],
+   "v": [
+    "q",
+    "？",
+    "為什麼用女兒的名字"
+   ]
+  },
+  {
+   "zh": "1900 年，他向 Daimler 公司訂了 36 台新車。",
+   "en": "In 1900, he ordered 36 new cars from Daimler.",
+   "hl": [
+    "36 台"
+   ],
+   "v": [
+    "num",
+    36,
+    "",
+    "台",
+    "一次訂下的車"
+   ],
+   "say": "一九零零年，他向 Daimler 公司訂了三十六台新車。"
+  },
+  {
+   "zh": "條件之一：這款車要叫 Mercedes。",
+   "en": "One condition: call it Mercedes.",
+   "hl": [
+    "Mercedes"
+   ],
+   "v": [
+    "word",
+    "要叫 Mercedes",
+    "Name it Mercedes"
+   ]
+  },
+  {
+   "zh": "1901 年的 Mercedes 35 HP，常被稱為第一台現代汽車。",
+   "en": "The 1901 Mercedes 35 HP is often called the first modern car.",
+   "hl": [
+    "第一台現代汽車"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Mercedes 35 HP・1901",
+    "wide"
+   ],
+   "say": "一九零一年的 Mercedes 三十五 HP，常被稱為第一台現代汽車。"
+  },
+  {
+   "zh": "1926 年 Daimler 和 Benz 合併，才有了 Mercedes-Benz。",
+   "en": "In 1926 Daimler and Benz merged: Mercedes-Benz.",
+   "hl": [
+    "Mercedes-Benz"
+   ],
+   "v": [
+    "year",
+    "1926",
+    "Daimler ＋ Benz"
+   ],
+   "say": "一九二六年 Daimler 和 Benz 合併，才有了 Mercedes-Benz。"
+  },
+  {
+   "zh": "如果車用你的名字命名，你希望它是什麼車？",
+   "en": "If a car carried your name, what kind would it be?",
+   "hl": [
+    "你的名字"
+   ],
+   "v": [
+    "chips",
+    [
+     "跑車",
+     "休旅車"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

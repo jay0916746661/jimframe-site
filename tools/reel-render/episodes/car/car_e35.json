@@ -1,0 +1,150 @@
+{
+ "id": "car_e35",
+ "brand": "汽車的故事",
+ "tag": "Prius｜1997",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e35_p1.jpg",
+   "credit": "照片：Tokumeigakarinoaoshima／Wikimedia Commons（CC0）"
+  },
+  "p2": {
+   "src": "img/e35_p2.jpg",
+   "credit": "照片：IFCAR／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e35_p3.jpg",
+   "credit": "照片：Jason Riedy／Wikimedia Commons（CC BY 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "世界第一台大量生產的油電車，1997 年就在日本上市了。",
+   "en": "The first mass-produced hybrid went on sale in Japan in 1997.",
+   "hl": [
+    "1997 年"
+   ],
+   "v": [
+    "year",
+    "1997",
+    "第一台量產油電車"
+   ],
+   "say": "世界第一台大量生產的油電車，一九九七年就在日本上市了。"
+  },
+  {
+   "zh": "它叫 Toyota Prius。",
+   "en": "The Toyota Prius.",
+   "hl": [
+    "Prius"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Toyota Prius・1997",
+    "wide"
+   ]
+  },
+  {
+   "zh": "Prius 是拉丁文，意思是「在前面」。",
+   "en": "Prius is Latin for 'ahead' or 'before'.",
+   "hl": [
+    "在前面"
+   ],
+   "v": [
+    "word",
+    "Prius",
+    "Latin: before"
+   ]
+  },
+  {
+   "zh": "上市的時間，差不多就在京都議定書通過的同一時候。",
+   "en": "It launched around the time the Kyoto Protocol was adopted.",
+   "hl": [
+    "京都議定書"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "京都議定書通過時用的木槌",
+    "wide"
+   ]
+  },
+  {
+   "zh": "它會依路況切換引擎和馬達，煞車時還能回收電力。",
+   "en": "It switches between engine and motor, and recovers energy when braking.",
+   "hl": [
+    "回收電力"
+   ],
+   "v": [
+    "cmp",
+    "引擎",
+    "馬達",
+    "看路況輪流上場"
+   ]
+  },
+  {
+   "zh": "第二代 Prius 在美國大受歡迎，變成環保的代名詞。",
+   "en": "The second-gen Prius became a green icon in America.",
+   "hl": [
+    "環保的代名詞"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "第二代 Prius",
+    "wide"
+   ]
+  },
+  {
+   "zh": "一開始很多人笑它慢、長得怪。",
+   "en": "At first people mocked it as slow and odd-looking.",
+   "hl": [
+    "長得怪"
+   ],
+   "v": [
+    "q",
+    "？",
+    "被笑的油電車"
+   ]
+  },
+  {
+   "zh": "今天，油電車已經是路上最普通的車之一。",
+   "en": "Today hybrids are some of the most ordinary cars on the road.",
+   "hl": [
+    "最普通"
+   ],
+   "v": [
+    "word",
+    "從怪車到日常",
+    "From odd to ordinary"
+   ]
+  },
+  {
+   "zh": "下一台車，你會選油電、純電，還是汽油？",
+   "en": "Your next car: hybrid, electric, or gas?",
+   "hl": [
+    "油電"
+   ],
+   "v": [
+    "chips",
+    [
+     "油電",
+     "純電",
+     "汽油"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

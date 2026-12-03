@@ -1,0 +1,147 @@
+{
+ "id": "car_e39",
+ "brand": "汽車的故事",
+ "tag": "停車費｜1935",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e39_p1.jpg",
+   "credit": "照片：Infrogmation of New Orleans／Wikimedia Commons（CC BY 2.0）"
+  },
+  "p3": {
+   "src": "img/e39_p3.jpg",
+   "credit": "照片：El Gran Dee／Wikimedia Commons（CC BY 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "停車要投錢，這件事從 1935 年開始。",
+   "en": "Paying to park began in 1935.",
+   "hl": [
+    "1935 年"
+   ],
+   "v": [
+    "year",
+    "1935",
+    "第一個停車計時器"
+   ],
+   "say": "停車要投錢，這件事從一九三五年開始。"
+  },
+  {
+   "zh": "美國奧克拉荷馬市，市中心的車多到停不下去。",
+   "en": "Downtown Oklahoma City was jammed with parked cars.",
+   "hl": [
+    "停不下去"
+   ],
+   "v": [
+    "word",
+    "停不下去",
+    "No place to park"
+   ]
+  },
+  {
+   "zh": "記者出身的 Carl Magee，想出了投幣停車計時器。",
+   "en": "Former newspaperman Carl Magee came up with the coin parking meter.",
+   "hl": [
+    "Carl Magee"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Park-O-Meter",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1935 年 7 月 16 日，第一批計時器上路，一小時 5 分錢。",
+   "en": "On 16 July 1935, the first meters went in: a nickel an hour.",
+   "hl": [
+    "5 分錢"
+   ],
+   "v": [
+    "num",
+    5,
+    "",
+    "¢／小時",
+    "第一批的收費"
+   ],
+   "say": "一九三五年七月十六日，第一批計時器上路，一小時五分錢。"
+  },
+  {
+   "zh": "很多人氣炸，覺得路是大家的，憑什麼收錢。",
+   "en": "Many were furious: streets are public, why pay?",
+   "hl": [
+    "憑什麼收錢"
+   ],
+   "v": [
+    "q",
+    "？",
+    "路是大家的"
+   ]
+  },
+  {
+   "zh": "據說一個月後，第一張停車罰單開給了一位牧師。",
+   "en": "Reportedly, the first ticket a month later went to a minister.",
+   "hl": [
+    "一位牧師"
+   ],
+   "v": [
+    "word",
+    "第一張罰單",
+    "The first ticket"
+   ]
+  },
+  {
+   "zh": "但店家發現，車位開始流動，客人反而變多了。",
+   "en": "But shops found spaces turned over, bringing more customers.",
+   "hl": [
+    "流動"
+   ],
+   "v": [
+    "cmp",
+    "一停一整天",
+    "輪流停",
+    "店家的觀察"
+   ]
+  },
+  {
+   "zh": "很快地，美國各地的城市都裝上了它。",
+   "en": "Soon cities everywhere installed them.",
+   "hl": [
+    "各地"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "停車計時器",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你最討厭找車位，還是繳停車費？",
+   "en": "What's worse: finding a spot, or paying for it?",
+   "hl": [
+    "找車位"
+   ],
+   "v": [
+    "chips",
+    [
+     "找車位",
+     "繳停車費"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "car_e28",
+ "brand": "汽車的故事",
+ "tag": "Mini｜1959",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e28_p1.jpg",
+   "credit": "照片：Birmingham Museums Trust／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p2": {
+   "src": "img/e28_p2.jpg",
+   "credit": "照片：DeFacto／Wikimedia Commons（CC BY-SA 2.5）"
+  },
+  "p3": {
+   "src": "img/e28_p3.jpg",
+   "credit": "照片：DeFacto／Wikimedia Commons（CC BY-SA 4.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "Mini 的誕生，跟一場石油危機有關。",
+   "en": "The Mini was born from a fuel crisis.",
+   "hl": [
+    "石油危機"
+   ],
+   "v": [
+    "word",
+    "因為缺油",
+    "Born from a fuel crisis"
+   ]
+  },
+  {
+   "zh": "1956 年蘇伊士運河危機，英國開始實施汽油配給。",
+   "en": "The 1956 Suez Crisis brought petrol rationing to Britain.",
+   "hl": [
+    "汽油配給"
+   ],
+   "v": [
+    "year",
+    "1956",
+    "Suez Crisis"
+   ],
+   "say": "一九五六年蘇伊士運河危機，英國開始實施汽油配給。"
+  },
+  {
+   "zh": "BMC 找來工程師 Alec Issigonis，要他做一台省油的小車。",
+   "en": "BMC asked engineer Alec Issigonis for a small, frugal car.",
+   "hl": [
+    "Alec Issigonis"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Alec Issigonis",
+    "tall"
+   ]
+  },
+  {
+   "zh": "他把引擎橫著放，車身大約 8 成的空間留給乘客和行李。",
+   "en": "He mounted the engine sideways, leaving about 80% for people and luggage.",
+   "hl": [
+    "8 成"
+   ],
+   "v": [
+    "num",
+    80,
+    "",
+    "%",
+    "留給乘客和行李"
+   ],
+   "say": "他把引擎橫著放，車身大約八成的空間留給乘客和行李。"
+  },
+  {
+   "zh": "輪子只有 10 吋，被推到車身的四個角落。",
+   "en": "Tiny 10-inch wheels, pushed to the corners.",
+   "hl": [
+    "10 吋"
+   ],
+   "v": [
+    "cmp",
+    "一般車輪",
+    "10 吋小輪",
+    "Mini 的四個角"
+   ],
+   "say": "輪子只有十吋，被推到車身的四個角落。"
+  },
+  {
+   "zh": "1959 年上市，車長只有大約 3 公尺。",
+   "en": "Launched in 1959, about 3 meters long.",
+   "hl": [
+    "3 公尺"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Mini・1959",
+    "wide"
+   ],
+   "say": "一九五九年上市，車長只有大約三公尺。"
+  },
+  {
+   "zh": "小小一台，後來還拿下蒙地卡羅拉力賽冠軍。",
+   "en": "Tiny as it was, it won the Monte Carlo Rally.",
+   "hl": [
+    "冠軍"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Mini Cooper S",
+    "wide"
+   ]
+  },
+  {
+   "zh": "省油的小車，最後成了英國的代表。",
+   "en": "A frugal little car became a British icon.",
+   "hl": [
+    "英國的代表"
+   ],
+   "v": [
+    "year",
+    "1964",
+    "蒙地卡羅拉力賽"
+   ]
+  },
+  {
+   "zh": "你喜歡小車，還是大車？",
+   "en": "Small cars or big ones?",
+   "hl": [
+    "小車"
+   ],
+   "v": [
+    "chips",
+    [
+     "小車",
+     "大車"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

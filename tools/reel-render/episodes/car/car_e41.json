@@ -1,0 +1,151 @@
+{
+ "id": "car_e41",
+ "brand": "汽車的故事",
+ "tag": "Ferrari｜1923",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e41_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e41_p2.jpg",
+   "credit": "照片：Rahil Rupawala／Wikimedia Commons（CC BY 2.0）"
+  },
+  "p3": {
+   "src": "img/e41_p3.jpg",
+   "credit": "照片：Valder137／Wikimedia Commons（CC BY 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "Ferrari 的躍馬，原本畫在一架戰鬥機上。",
+   "en": "Ferrari's prancing horse was first painted on a warplane.",
+   "hl": [
+    "戰鬥機"
+   ],
+   "v": [
+    "word",
+    "畫在戰鬥機上",
+    "Painted on a warplane"
+   ]
+  },
+  {
+   "zh": "第一次世界大戰，義大利王牌飛行員 Francesco Baracca 用一匹躍馬當標誌。",
+   "en": "In WWI, Italian ace Francesco Baracca used a prancing horse.",
+   "hl": [
+    "Francesco Baracca"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Francesco Baracca",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1918 年，他在戰鬥中陣亡。",
+   "en": "He was killed in action in 1918.",
+   "hl": [
+    "陣亡"
+   ],
+   "v": [
+    "year",
+    "1918",
+    "Baracca 陣亡"
+   ],
+   "say": "一九一八年，他在戰鬥中陣亡。"
+  },
+  {
+   "zh": "1923 年，年輕的 Enzo Ferrari 在一場比賽中奪勝。",
+   "en": "In 1923, young Enzo Ferrari won a race.",
+   "hl": [
+    "1923 年"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "1921 Alfa Romeo G1（Museo Enzo Ferrari）",
+    "wide"
+   ],
+   "say": "一九二三年，年輕的 Enzo Ferrari 在一場比賽中奪勝。"
+  },
+  {
+   "zh": "據說 Baracca 的母親對他說：把這匹馬放在你的車上，會帶來好運。",
+   "en": "Legend: Baracca's mother told him the horse would bring luck.",
+   "hl": [
+    "帶來好運"
+   ],
+   "v": [
+    "q",
+    "？",
+    "一位母親的祝福"
+   ]
+  },
+  {
+   "zh": "Enzo 加上了家鄉 Modena 的代表色：黃色底。",
+   "en": "Enzo added the yellow of his hometown, Modena.",
+   "hl": [
+    "黃色"
+   ],
+   "v": [
+    "cmp",
+    "Baracca 的黑馬",
+    "加上黃色底",
+    "躍馬的兩個來源"
+   ]
+  },
+  {
+   "zh": "1932 年，躍馬第一次出現在 Scuderia Ferrari 的賽車上。",
+   "en": "In 1932 it first appeared on Scuderia Ferrari race cars.",
+   "hl": [
+    "1932 年"
+   ],
+   "v": [
+    "year",
+    "1932",
+    "躍馬上車"
+   ],
+   "say": "一九三二年，躍馬第一次出現在 Scuderia Ferrari 的賽車上。"
+  },
+  {
+   "zh": "今天，它是全世界最好認的車標之一。",
+   "en": "Today it's one of the world's best-known car badges.",
+   "hl": [
+    "最好認"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Ferrari",
+    "sq"
+   ]
+  },
+  {
+   "zh": "你最喜歡哪個車標？",
+   "en": "Which car badge do you like best?",
+   "hl": [
+    "車標"
+   ],
+   "v": [
+    "chips",
+    [
+     "躍馬",
+     "其他"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

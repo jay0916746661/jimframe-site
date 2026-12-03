@@ -1,0 +1,151 @@
+{
+ "id": "car_e24",
+ "brand": "汽車的故事",
+ "tag": "Toyota｜1937",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e24_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e24_p2.jpg",
+   "credit": "照片：Daderot／Wikimedia Commons（CC0）"
+  },
+  "p3": {
+   "src": "img/e24_p3.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（CC BY-SA 3.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "Toyota 最早，是做織布機的。",
+   "en": "Toyota started out making looms.",
+   "hl": [
+    "織布機"
+   ],
+   "v": [
+    "word",
+    "從織布機開始",
+    "It started with looms"
+   ]
+  },
+  {
+   "zh": "豐田佐吉發明了自動織布機，線一斷，機器就自己停下來。",
+   "en": "Sakichi Toyoda's loom stopped itself when a thread broke.",
+   "hl": [
+    "自己停下來"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "豐田佐吉",
+    "tall"
+   ]
+  },
+  {
+   "zh": "這樣一個人就能顧好多台機器。",
+   "en": "So one worker could watch many machines.",
+   "hl": [
+    "好多台"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "豐田自動織布機",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1929 年，織布機的專利權賣給了英國的 Platt Brothers。",
+   "en": "In 1929, the loom rights were sold to Britain's Platt Brothers.",
+   "hl": [
+    "1929 年"
+   ],
+   "v": [
+    "year",
+    "1929",
+    "專利賣到英國"
+   ],
+   "say": "一九二九年，織布機的專利權賣給了英國的 Platt Brothers。"
+  },
+  {
+   "zh": "據說這筆錢，成了兒子豐田喜一郎研究汽車的資金。",
+   "en": "That money reportedly helped his son Kiichiro start on cars.",
+   "hl": [
+    "研究汽車"
+   ],
+   "v": [
+    "q",
+    "？",
+    "織布機的錢拿去造車"
+   ]
+  },
+  {
+   "zh": "1937 年，豐田汽車工業正式成立。",
+   "en": "In 1937, Toyota Motor Co. was founded.",
+   "hl": [
+    "1937 年"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Toyota AA",
+    "wide"
+   ],
+   "say": "一九三七年，豐田汽車工業正式成立。"
+  },
+  {
+   "zh": "名字從 Toyoda 改成 Toyota，常見說法之一是：片假名寫起來剛好 8 畫。",
+   "en": "Toyoda became Toyota; one story: it's 8 strokes in katakana.",
+   "hl": [
+    "8 畫"
+   ],
+   "v": [
+    "word",
+    "トヨタ・8 畫",
+    "Eight strokes"
+   ],
+   "say": "名字從 Toyoda 改成 Toyota，常見說法之一是：片假名寫起來剛好八畫。"
+  },
+  {
+   "zh": "一出問題就停下來，後來成了豐田生產方式的核心。",
+   "en": "Stop when something's wrong: the core of the Toyota Production System.",
+   "hl": [
+    "停下來"
+   ],
+   "v": [
+    "cmp",
+    "出錯照跑",
+    "出錯就停",
+    "從織布機學來的"
+   ]
+  },
+  {
+   "zh": "你開過或坐過 Toyota 嗎？",
+   "en": "Have you driven or ridden in a Toyota?",
+   "hl": [
+    "Toyota"
+   ],
+   "v": [
+    "chips",
+    [
+     "有",
+     "沒有"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

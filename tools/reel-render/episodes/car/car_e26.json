@@ -1,0 +1,150 @@
+{
+ "id": "car_e26",
+ "brand": "汽車的故事",
+ "tag": "2CV｜1948",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e26_p1.jpg",
+   "credit": "照片：skinnylawyer from Los Angeles, Californi／Wikimedia Commons（CC BY-SA 2.0）"
+  },
+  "p3": {
+   "src": "img/e26_p3.jpg",
+   "credit": "照片：HReuter／Wikimedia Commons（CC BY-SA 4.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這台車的要求之一：載一籃雞蛋開過田地，蛋不能破。",
+   "en": "One brief: cross a plowed field with eggs and break none.",
+   "hl": [
+    "雞蛋"
+   ],
+   "v": [
+    "word",
+    "雞蛋不能破",
+    "Don't break the eggs"
+   ]
+  },
+  {
+   "zh": "1930 年代，Citroën 的 Pierre-Jules Boulanger 想做一台農民的車。",
+   "en": "In the 1930s, Citroën's Pierre-Jules Boulanger wanted a car for farmers.",
+   "hl": [
+    "農民的車"
+   ],
+   "v": [
+    "word",
+    "農民的車",
+    "A car for farmers"
+   ],
+   "say": "一九三零年代，Citroën 的 Pierre-Jules Boulanger 想做一台農民的車。"
+  },
+  {
+   "zh": "常見的說法是：要能載兩個人和 50 公斤的貨。",
+   "en": "The usual story: two people and 50 kg of goods.",
+   "hl": [
+    "50 公斤"
+   ],
+   "v": [
+    "num",
+    50,
+    "",
+    "kg",
+    "要能載的貨物"
+   ],
+   "say": "常見的說法是：要能載兩個人和五十公斤的貨。"
+  },
+  {
+   "zh": "據說還要戴著帽子坐進去，頭也不會碰到車頂。",
+   "en": "Reportedly, even with a hat on, your head shouldn't hit the roof.",
+   "hl": [
+    "戴著帽子"
+   ],
+   "v": [
+    "q",
+    "？",
+    "連帽子都考慮到了"
+   ]
+  },
+  {
+   "zh": "原型車快完成時，第二次世界大戰爆發了。",
+   "en": "Prototypes were nearly ready when WWII broke out.",
+   "hl": [
+    "大戰爆發"
+   ],
+   "v": [
+    "year",
+    "1939",
+    "計畫中斷"
+   ]
+  },
+  {
+   "zh": "據說工廠把原型車藏了起來，不讓德軍拿走。",
+   "en": "The factory reportedly hid the prototypes from the Germans.",
+   "hl": [
+    "藏了起來"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Citroën TPV 原型車・1936",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1948 年巴黎車展，2CV 終於亮相。",
+   "en": "At the 1948 Paris show, the 2CV finally debuted.",
+   "hl": [
+    "1948 年"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Citroën 2CV",
+    "wide"
+   ],
+   "say": "一九四八年巴黎車展，二CV 終於亮相。"
+  },
+  {
+   "zh": "到 1990 年停產，它做了大約 380 萬台。",
+   "en": "By 1990, about 3.8 million were built.",
+   "hl": [
+    "380 萬台"
+   ],
+   "v": [
+    "num",
+    380,
+    "",
+    "萬台",
+    "總產量"
+   ],
+   "say": "到一九九零年停產，它做了大約三百八十萬台。"
+  },
+  {
+   "zh": "雞蛋測試，你覺得你的車會過嗎？",
+   "en": "Would your car pass the egg test?",
+   "hl": [
+    "雞蛋測試"
+   ],
+   "v": [
+    "chips",
+    [
+     "會過",
+     "一定破"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "car_e12",
+ "brand": "汽車的故事",
+ "tag": "Ford｜1914",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e12_p1.jpg",
+   "credit": "照片：Detroit Publishing Company／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e12_p2.jpg",
+   "credit": "照片：Ford company／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e12_p3.jpg",
+   "credit": "照片：Paul VanDerWerf from Brunswick, Maine, U／Wikimedia Commons（CC BY 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "1914 年，福特突然把工人的日薪拉高到 5 美元。",
+   "en": "In 1914, Ford raised pay to $5 a day.",
+   "hl": [
+    "5 美元"
+   ],
+   "v": [
+    "num",
+    5,
+    "$",
+    "／天",
+    "1914 年的福特日薪"
+   ],
+   "say": "一九一四年，福特突然把工人的日薪拉高到五美元。"
+  },
+  {
+   "zh": "差不多是當時汽車工人行情的兩倍。",
+   "en": "About double the going rate.",
+   "hl": [
+    "兩倍"
+   ],
+   "v": [
+    "cmp",
+    "行情約 2.34 美元",
+    "福特 5 美元",
+    "一天的工資"
+   ]
+  },
+  {
+   "zh": "原因很現實：生產線太單調，工人一直離職。",
+   "en": "The reason: the line was dull and workers kept quitting.",
+   "hl": [
+    "一直離職"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "1913 年的福特生產線",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1913 年，福特工廠的人員流動率高達 370%。",
+   "en": "In 1913, Ford's turnover hit 370%.",
+   "hl": [
+    "370%"
+   ],
+   "v": [
+    "num",
+    370,
+    "",
+    "%",
+    "1913 年的流動率"
+   ],
+   "say": "一九一三年，福特工廠的人員流動率高達百分之三百七十。"
+  },
+  {
+   "zh": "消息公布後，大批人潮擠到工廠門口應徵。",
+   "en": "After the news, crowds rushed the factory gates.",
+   "hl": [
+    "大批人潮"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "福特工廠的換班人潮・1910 年代",
+    "wide"
+   ]
+  },
+  {
+   "zh": "同時，一天的工時也從 9 小時縮短成 8 小時。",
+   "en": "The workday also dropped from 9 hours to 8.",
+   "hl": [
+    "8 小時"
+   ],
+   "v": [
+    "cmp",
+    "9 小時",
+    "8 小時",
+    "一天的工時"
+   ],
+   "say": "同時，一天的工時也從九小時縮短成八小時。"
+  },
+  {
+   "zh": "不過 5 美元有條件，要通過公司的審查才拿得到。",
+   "en": "But the $5 had conditions; workers had to qualify.",
+   "hl": [
+    "有條件"
+   ],
+   "v": [
+    "word",
+    "有條件的 5 美元",
+    "Conditions apply"
+   ],
+   "say": "不過五美元有條件，要通過公司的審查才拿得到。"
+  },
+  {
+   "zh": "工人賺多了，也買得起自己做的 T 型車。",
+   "en": "Better pay meant workers could buy the Model T.",
+   "hl": [
+    "買得起"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Ford Model T",
+    "wide"
+   ]
+  },
+  {
+   "zh": "薪水翻倍但工作很單調，你會做嗎？",
+   "en": "Double pay for dull work: would you take it?",
+   "hl": [
+    "你會做嗎"
+   ],
+   "v": [
+    "chips",
+    [
+     "會",
+     "不會"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

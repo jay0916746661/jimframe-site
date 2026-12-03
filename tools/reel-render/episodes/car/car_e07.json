@@ -1,0 +1,155 @@
+{
+ "id": "car_e07",
+ "brand": "汽車的故事",
+ "tag": "電動車｜1900",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e07_p1.jpg",
+   "credit": "照片：Baker Electric Vehicle Company (Clevelan／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e07_p2.jpg",
+   "credit": "照片：Webster &amp; Stevens／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e07_p3.jpg",
+   "credit": "照片：Note: Image is available at [1] on the P／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "1900 年的美國，最多的車不是汽油車。",
+   "en": "In 1900 America, most cars weren't gas cars.",
+   "hl": [
+    "不是汽油車"
+   ],
+   "v": [
+    "year",
+    "1900",
+    "美國汽車的三方混戰"
+   ],
+   "say": "一九零零年的美國，最多的車不是汽油車。"
+  },
+  {
+   "zh": "那一年美國做的車，40% 是蒸汽車，38% 是電動車。",
+   "en": "That year: 40% steam, 38% electric.",
+   "hl": [
+    "38%"
+   ],
+   "v": [
+    "num",
+    38,
+    "",
+    "%",
+    "1900 年美國生產的電動車"
+   ],
+   "say": "那一年美國做的車，百分之四十是蒸汽車，百分之三十八是電動車。"
+  },
+  {
+   "zh": "汽油車只有 22%，排第三。",
+   "en": "Gasoline: just 22%. Third place.",
+   "hl": [
+    "22%"
+   ],
+   "v": [
+    "cmp",
+    "電動 38%",
+    "汽油 22%",
+    "1900 年美國生產的汽車"
+   ],
+   "say": "汽油車只有百分之二十二，排第三。"
+  },
+  {
+   "zh": "電動車安靜、沒有臭味，也不用手搖曲柄發動。",
+   "en": "Electrics were quiet, clean, no hand crank.",
+   "hl": [
+    "不用手搖"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Baker Electric",
+    "wide"
+   ]
+  },
+  {
+   "zh": "但它跑不遠，充一次電只能開幾十公里。",
+   "en": "But range was short: a few dozen kilometers.",
+   "hl": [
+    "跑不遠"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "1917 年的電動車",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1901 年德州挖到大油田，汽油變便宜了。",
+   "en": "In 1901, a huge Texas oil strike made gas cheap.",
+   "hl": [
+    "大油田"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Spindletop・1901",
+    "tall"
+   ],
+   "say": "一九零一年德州挖到大油田，汽油變便宜了。"
+  },
+  {
+   "zh": "1912 年電動啟動器出現，汽油車最後一個缺點也沒了。",
+   "en": "In 1912, the electric starter removed gas cars' last flaw.",
+   "hl": [
+    "電動啟動器"
+   ],
+   "v": [
+    "year",
+    "1912",
+    "不用再手搖"
+   ],
+   "say": "一九一二年電動啟動器出現，汽油車最後一個缺點也沒了。"
+  },
+  {
+   "zh": "再加上 T 型車越賣越便宜，電動車就慢慢消失了。",
+   "en": "With cheaper Model Ts, electrics faded away.",
+   "hl": [
+    "消失"
+   ],
+   "v": [
+    "word",
+    "電動車退場",
+    "Electric fades out"
+   ]
+  },
+  {
+   "zh": "如果當年電動車贏了，世界會不一樣嗎？",
+   "en": "If electric had won back then, would the world be different?",
+   "hl": [
+    "電動車贏了"
+   ],
+   "v": [
+    "chips",
+    [
+     "會",
+     "差不多"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

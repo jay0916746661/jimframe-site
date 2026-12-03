@@ -1,0 +1,158 @@
+{
+ "id": "car_e33",
+ "brand": "汽車的故事",
+ "tag": "Mustang｜1964",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e33_p1.jpg",
+   "credit": "照片：Ermell／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p2": {
+   "src": "img/e33_p2.jpg",
+   "credit": "照片：MercurySable99／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p3": {
+   "src": "img/e33_p3.jpg",
+   "credit": "照片：The World of the Ford Mustang／Wikimedia Commons（CC BY-SA 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "一台新車上市第一天，接到大約 2 萬 2 千張訂單。",
+   "en": "On day one, a new car took about 22,000 orders.",
+   "hl": [
+    "2 萬 2 千張"
+   ],
+   "v": [
+    "num",
+    22000,
+    "",
+    "張",
+    "上市第一天的訂單"
+   ],
+   "say": "一台新車上市第一天，接到大約兩萬兩千張訂單。"
+  },
+  {
+   "zh": "1964 年 4 月 17 日，福特在紐約世界博覽會發表 Mustang。",
+   "en": "17 April 1964: Ford unveiled the Mustang at the New York World's Fair.",
+   "hl": [
+    "Mustang"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Ford Mustang",
+    "wide"
+   ],
+   "say": "一九六四年四月十七日，福特在紐約世界博覽會發表 Mustang。"
+  },
+  {
+   "zh": "起價只要 2368 美元。",
+   "en": "Base price: $2,368.",
+   "hl": [
+    "2368 美元"
+   ],
+   "v": [
+    "num",
+    2368,
+    "$",
+    "",
+    "起價"
+   ],
+   "say": "起價只要兩千三百六十八美元。"
+  },
+  {
+   "zh": "福特原本預估，一年賣 10 萬台就很好。",
+   "en": "Ford hoped for 100,000 a year.",
+   "hl": [
+    "10 萬台"
+   ],
+   "v": [
+    "cmp",
+    "預估 10 萬台",
+    "實際 41 萬台",
+    "第一年的銷量"
+   ],
+   "say": "福特原本預估，一年賣十萬台就很好。"
+  },
+  {
+   "zh": "結果第一年就賣出超過 41 萬台。",
+   "en": "It sold over 410,000 in its first year.",
+   "hl": [
+    "41 萬台"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Ford Mustang",
+    "wide"
+   ],
+   "say": "結果第一年就賣出超過四十一萬台。"
+  },
+  {
+   "zh": "負責推動這個計畫的，是 Lee Iacocca。",
+   "en": "The project was driven by Lee Iacocca.",
+   "hl": [
+    "Lee Iacocca"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Lee Iacocca（2009）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "長車頭、短車尾，開創了 pony car 這種車型。",
+   "en": "Long hood, short deck: it started the 'pony car'.",
+   "hl": [
+    "pony car"
+   ],
+   "v": [
+    "word",
+    "pony car",
+    "A new kind of car"
+   ]
+  },
+  {
+   "zh": "60 年後，Mustang 到今天還在賣。",
+   "en": "Sixty years later, it's still on sale.",
+   "hl": [
+    "還在賣"
+   ],
+   "v": [
+    "year",
+    "1964",
+    "到今天還在賣"
+   ],
+   "say": "六十年後，Mustang 到今天還在賣。"
+  },
+  {
+   "zh": "Mustang 你喜歡老款，還是新款？",
+   "en": "Classic Mustang or new?",
+   "hl": [
+    "老款"
+   ],
+   "v": [
+    "chips",
+    [
+     "老款",
+     "新款"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

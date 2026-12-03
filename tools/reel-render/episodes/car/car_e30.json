@@ -1,0 +1,155 @@
+{
+ "id": "car_e30",
+ "brand": "汽車的故事",
+ "tag": "Jeep｜1940",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e30_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e30_p2.jpg",
+   "credit": "照片：Spurzem - Lothar Spurzem／Wikimedia Commons（CC BY-SA 2.0 de）"
+  },
+  "p3": {
+   "src": "img/e30_p3.jpg",
+   "credit": "照片：Signal Corps Archive／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "美國陸軍只給 49 天，要一台全新的車。",
+   "en": "The U.S. Army gave 49 days for a brand-new vehicle.",
+   "hl": [
+    "49 天"
+   ],
+   "v": [
+    "num",
+    49,
+    "",
+    "天",
+    "交出原型車的期限"
+   ],
+   "say": "美國陸軍只給四十九天，要一台全新的車。"
+  },
+  {
+   "zh": "1940 年，美軍要一台輕型偵察車，要求很多，時間很少。",
+   "en": "1940: the Army wanted a light recon car. Many demands, little time.",
+   "hl": [
+    "時間很少"
+   ],
+   "v": [
+    "year",
+    "1940",
+    "美軍招標"
+   ],
+   "say": "一九四零年，美軍要一台輕型偵察車，要求很多，時間很少。"
+  },
+  {
+   "zh": "小廠 American Bantam 趕在期限內交出原型車。",
+   "en": "Small American Bantam delivered a prototype in time.",
+   "hl": [
+    "American Bantam"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Bantam BRC",
+    "wide"
+   ]
+  },
+  {
+   "zh": "但 Bantam 產能太小，軍方讓 Willys 和 Ford 也一起做。",
+   "en": "But Bantam was too small; Willys and Ford built it too.",
+   "hl": [
+    "Willys 和 Ford"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Willys MB",
+    "wide"
+   ]
+  },
+  {
+   "zh": "戰爭期間，總共做了大約 64 萬台。",
+   "en": "About 640,000 were built in the war.",
+   "hl": [
+    "64 萬台"
+   ],
+   "v": [
+    "num",
+    64,
+    "",
+    "萬台",
+    "二戰期間的產量"
+   ],
+   "say": "戰爭期間，總共做了大約六十四萬台。"
+  },
+  {
+   "zh": "Jeep 這個名字怎麼來的，到今天還沒有定論。",
+   "en": "Where 'Jeep' came from is still debated.",
+   "hl": [
+    "沒有定論"
+   ],
+   "v": [
+    "q",
+    "？",
+    "Jeep 是什麼意思"
+   ]
+  },
+  {
+   "zh": "一說是 GP 念快了，一說來自卡通角色 Eugene the Jeep。",
+   "en": "Maybe 'GP' said fast; maybe the cartoon character Eugene the Jeep.",
+   "hl": [
+    "GP"
+   ],
+   "v": [
+    "cmp",
+    "GP 念快了",
+    "卡通角色",
+    "兩種說法"
+   ]
+  },
+  {
+   "zh": "戰後，它變成了一個民用越野車品牌。",
+   "en": "After the war, it became a civilian brand.",
+   "hl": [
+    "民用"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "二戰中的 Jeep・1944",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你覺得 Jeep 的名字是哪一個來的？",
+   "en": "Which origin do you believe?",
+   "hl": [
+    "哪一個"
+   ],
+   "v": [
+    "chips",
+    [
+     "GP",
+     "卡通角色"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

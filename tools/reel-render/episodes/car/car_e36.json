@@ -1,0 +1,150 @@
+{
+ "id": "car_e36",
+ "brand": "汽車的故事",
+ "tag": "Dagen H｜1967",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e36_p1.jpg",
+   "credit": "照片：Jacob Forsell／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e36_p2.jpg",
+   "credit": "照片：ingen uppgift／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e36_p3.jpg",
+   "credit": "照片：User Damast on sv.wikipedia／Wikimedia Commons（CC BY-SA 3.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "1967 年 9 月 3 日清晨，瑞典全國的車，同時換到另一邊開。",
+   "en": "At dawn on 3 Sept 1967, all of Sweden switched sides of the road.",
+   "hl": [
+    "換到另一邊"
+   ],
+   "v": [
+    "year",
+    "1967",
+    "9 月 3 日"
+   ],
+   "say": "一九六七年九月三日清晨，瑞典全國的車，同時換到另一邊開。"
+  },
+  {
+   "zh": "這一天叫 Dagen H，H 代表 Högertrafik，右側通行。",
+   "en": "It's called Dagen H: H for Högertrafik, right-hand traffic.",
+   "hl": [
+    "Dagen H"
+   ],
+   "v": [
+    "word",
+    "Dagen H",
+    "H = Högertrafik"
+   ]
+  },
+  {
+   "zh": "在那之前，瑞典靠左行駛，但大部分車的方向盤也在左邊。",
+   "en": "Sweden drove on the left, yet most cars were left-hand drive.",
+   "hl": [
+    "方向盤也在左邊"
+   ],
+   "v": [
+    "cmp",
+    "靠左開",
+    "方向盤在左",
+    "很彆扭的組合"
+   ]
+  },
+  {
+   "zh": "鄰國都靠右開，邊境來來往往很危險。",
+   "en": "Neighbors drove on the right; border crossings were risky.",
+   "hl": [
+    "鄰國"
+   ],
+   "v": [
+    "q",
+    "？",
+    "為什麼要換"
+   ]
+  },
+  {
+   "zh": "切換當天凌晨，大部分車輛禁止上路好幾個小時。",
+   "en": "Most traffic was banned for hours that morning.",
+   "hl": [
+    "禁止上路"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Dagen H・斯德哥爾摩",
+    "wide"
+   ]
+  },
+  {
+   "zh": "號誌、路標、公車站，都得在短時間內換好。",
+   "en": "Signs, signals and bus stops had to change fast.",
+   "hl": [
+    "換好"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Dagen H・Essingeleden",
+    "wide"
+   ]
+  },
+  {
+   "zh": "據說換邊之後一段時間，事故反而變少，因為大家都開得特別小心。",
+   "en": "Accidents reportedly dropped for a while: everyone drove carefully.",
+   "hl": [
+    "事故反而變少"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Dagen H 的標誌",
+    "sq"
+   ]
+  },
+  {
+   "zh": "今天全世界大約 3 分之 1 的人口，生活在靠左行駛的地方。",
+   "en": "About a third of the world lives where traffic keeps left.",
+   "hl": [
+    "3 分之 1"
+   ],
+   "v": [
+    "word",
+    "約 3 分之 1 靠左",
+    "About a third keep left"
+   ],
+   "say": "今天全世界大約三分之一的人口，生活在靠左行駛的地方。"
+  },
+  {
+   "zh": "你敢在靠左行駛的國家開車嗎？",
+   "en": "Would you drive where traffic keeps left?",
+   "hl": [
+    "靠左"
+   ],
+   "v": [
+    "chips",
+    [
+     "敢",
+     "不敢"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "car_e17",
+ "brand": "汽車的故事",
+ "tag": "Route 66｜1926",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e17_p1.jpg",
+   "credit": "照片：Morten Haan／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p2": {
+   "src": "img/e17_p2.jpg",
+   "credit": "照片：Dorothea Lange / Adam Cuerden／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e17_p3.jpg",
+   "credit": "照片：inkknife_2000 (7.5 million views +)／Wikimedia Commons（CC BY-SA 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "美國最有名的公路，早就不是正式國道了。",
+   "en": "America's most famous highway isn't an official one anymore.",
+   "hl": [
+    "不是正式國道"
+   ],
+   "v": [
+    "word",
+    "早就除名",
+    "No longer official"
+   ]
+  },
+  {
+   "zh": "1926 年，66 號公路成立，從芝加哥通到 Santa Monica。",
+   "en": "In 1926, Route 66 ran from Chicago to Santa Monica.",
+   "hl": [
+    "66 號公路"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "US Route 66",
+    "sq"
+   ],
+   "say": "一九二六年，六十六號公路成立，從芝加哥通到 Santa Monica。"
+  },
+  {
+   "zh": "全長大約 3940 公里，穿過 8 個州。",
+   "en": "About 3,940 km across 8 states.",
+   "hl": [
+    "3940 公里"
+   ],
+   "v": [
+    "num",
+    3940,
+    "",
+    "km",
+    "全長"
+   ],
+   "say": "全長大約三千九百四十公里，穿過八個州。"
+  },
+  {
+   "zh": "1930 年代沙塵暴，很多家庭沿著它一路往西走。",
+   "en": "In the 1930s Dust Bowl, families fled west along it.",
+   "hl": [
+    "往西走"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "1930 年代往西的家庭",
+    "wide"
+   ],
+   "say": "一九三零年代沙塵暴，很多家庭沿著它一路往西走。"
+  },
+  {
+   "zh": "John Steinbeck 在小說裡，叫它 the Mother Road。",
+   "en": "John Steinbeck called it 'the Mother Road'.",
+   "hl": [
+    "the Mother Road"
+   ],
+   "v": [
+    "word",
+    "the Mother Road",
+    "The Grapes of Wrath"
+   ]
+  },
+  {
+   "zh": "後來，州際高速公路一段一段取代了它。",
+   "en": "Later, interstates replaced it piece by piece.",
+   "hl": [
+    "取代"
+   ],
+   "v": [
+    "cmp",
+    "66 號公路",
+    "州際公路",
+    "一段一段被換掉"
+   ]
+  },
+  {
+   "zh": "1985 年，它正式從美國國道系統除名。",
+   "en": "In 1985, it was removed from the U.S. highway system.",
+   "hl": [
+    "1985 年"
+   ],
+   "v": [
+    "year",
+    "1985",
+    "正式除名"
+   ],
+   "say": "一九八五年，它正式從美國國道系統除名。"
+  },
+  {
+   "zh": "但很多路段還在，變成了公路旅行的朝聖路線。",
+   "en": "Much survives as a road-trip pilgrimage.",
+   "hl": [
+    "朝聖"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Historic Route 66",
+    "wide"
+   ]
+  },
+  {
+   "zh": "如果能開一趟 66 號公路，你會想去嗎？",
+   "en": "Would you drive Route 66?",
+   "hl": [
+    "你會想去嗎"
+   ],
+   "v": [
+    "chips",
+    [
+     "想去",
+     "太遠了"
+    ],
+    "留言告訴我"
+   ],
+   "say": "如果能開一趟六十六號公路，你會想去嗎？"
+  }
+ ]
+}

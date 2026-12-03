@@ -1,0 +1,150 @@
+{
+ "id": "car_e29",
+ "brand": "汽車的故事",
+ "tag": "Land Rover｜1948",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e29_p1.jpg",
+   "credit": "照片：Dr Neil Clifton／Wikimedia Commons（CC BY-SA 2.0）"
+  },
+  "p2": {
+   "src": "img/e29_p2.jpg",
+   "credit": "照片：JoachimKohler-HB／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p3": {
+   "src": "img/e29_p3.jpg",
+   "credit": "照片：DeFacto／Wikimedia Commons（CC BY-SA 4.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "Land Rover 的第一張設計圖，據說是畫在沙灘上的。",
+   "en": "Land Rover's first sketch was reportedly drawn in sand.",
+   "hl": [
+    "沙灘上"
+   ],
+   "v": [
+    "word",
+    "畫在沙灘上",
+    "Drawn in the sand"
+   ]
+  },
+  {
+   "zh": "1947 年，Rover 的 Maurice Wilks 在威爾斯的 Red Wharf Bay。",
+   "en": "1947: Rover's Maurice Wilks at Red Wharf Bay, Wales.",
+   "hl": [
+    "Red Wharf Bay"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Red Wharf Bay",
+    "wide"
+   ],
+   "say": "一九四七年，Rover 的 Maurice Wilks 在威爾斯的 Red Wharf Bay。"
+  },
+  {
+   "zh": "據說他在沙上畫出車的樣子，給哥哥 Spencer 看。",
+   "en": "Legend says he sketched it in the sand for brother Spencer.",
+   "hl": [
+    "沙上"
+   ],
+   "v": [
+    "q",
+    "？",
+    "沙灘上的草圖"
+   ]
+  },
+  {
+   "zh": "他的靈感，來自自己農場用的二戰軍用 Jeep。",
+   "en": "His inspiration: the wartime Jeep on his farm.",
+   "hl": [
+    "Jeep"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Willys Jeep",
+    "wide"
+   ]
+  },
+  {
+   "zh": "戰後鋼材配給，鋁比較好取得，所以車身用鋁合金。",
+   "en": "Steel was rationed; aluminium was easier, so the body used it.",
+   "hl": [
+    "鋁合金"
+   ],
+   "v": [
+    "cmp",
+    "鋼：配給",
+    "鋁：好取得",
+    "戰後的選擇"
+   ]
+  },
+  {
+   "zh": "1948 年阿姆斯特丹車展，Land Rover 正式亮相。",
+   "en": "It debuted at the 1948 Amsterdam Motor Show.",
+   "hl": [
+    "1948 年"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Land Rover Series I",
+    "wide"
+   ],
+   "say": "一九四八年阿姆斯特丹車展，Land Rover 正式亮相。"
+  },
+  {
+   "zh": "它原本只是撐過戰後缺料的過渡車款。",
+   "en": "It was meant as a stopgap through shortages.",
+   "hl": [
+    "過渡"
+   ],
+   "v": [
+    "year",
+    "1948",
+    "Amsterdam Motor Show"
+   ]
+  },
+  {
+   "zh": "結果賣得比 Rover 本業還好，自己變成了一個品牌。",
+   "en": "It outsold Rover's cars and became a brand of its own.",
+   "hl": [
+    "一個品牌"
+   ],
+   "v": [
+    "word",
+    "過渡變主角",
+    "The stopgap became the star"
+   ]
+  },
+  {
+   "zh": "只能選一台車去荒野，你會選什麼？",
+   "en": "One car for the wild: what's yours?",
+   "hl": [
+    "荒野"
+   ],
+   "v": [
+    "chips",
+    [
+     "越野車",
+     "不去荒野"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

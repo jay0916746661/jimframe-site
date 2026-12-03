@@ -1,0 +1,153 @@
+{
+ "id": "car_e31",
+ "brand": "汽車的故事",
+ "tag": "尾翼｜1948",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e31_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e31_p2.jpg",
+   "credit": "照片：Jeremy from Sydney, Australia／Wikimedia Commons（CC BY 2.0）"
+  },
+  "p3": {
+   "src": "img/e31_p3.jpg",
+   "credit": "照片：Sicnag／Wikimedia Commons（CC BY 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "1950 年代美國車屁股上的尾翼，靈感來自戰鬥機。",
+   "en": "The tail fins of 1950s American cars came from a fighter plane.",
+   "hl": [
+    "戰鬥機"
+   ],
+   "v": [
+    "word",
+    "車屁股上的戰鬥機",
+    "A fighter plane, on a car"
+   ],
+   "say": "一九五零年代美國車屁股上的尾翼，靈感來自戰鬥機。"
+  },
+  {
+   "zh": "通用汽車的設計主管 Harley Earl，看到了 P-38 戰鬥機。",
+   "en": "GM design chief Harley Earl saw the P-38 fighter.",
+   "hl": [
+    "P-38"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Lockheed P-38",
+    "wide"
+   ],
+   "say": "通用汽車的設計主管 Harley Earl，看到了 P三十八戰鬥機。"
+  },
+  {
+   "zh": "雙機身、尾巴兩片直立的垂直尾翼，讓他印象深刻。",
+   "en": "Twin booms and upright tails stuck with him.",
+   "hl": [
+    "垂直尾翼"
+   ],
+   "v": [
+    "q",
+    "？",
+    "車子也能有尾翼嗎"
+   ]
+  },
+  {
+   "zh": "1948 年的凱迪拉克，車尾長出了兩片小小的尾翼。",
+   "en": "The 1948 Cadillac grew two small fins.",
+   "hl": [
+    "1948 年"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "1948 Cadillac",
+    "wide"
+   ],
+   "say": "一九四八年的凱迪拉克，車尾長出了兩片小小的尾翼。"
+  },
+  {
+   "zh": "之後各家車廠，開始比誰的尾翼更大更誇張。",
+   "en": "Rivals then competed for bigger fins.",
+   "hl": [
+    "更大"
+   ],
+   "v": [
+    "cmp",
+    "1948：小小一片",
+    "1959：越長越高",
+    "尾翼競賽"
+   ]
+  },
+  {
+   "zh": "1959 年的 Cadillac，被很多人看作尾翼的巔峰。",
+   "en": "The 1959 Cadillac is seen as peak fin.",
+   "hl": [
+    "巔峰"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "1959 Cadillac",
+    "wide"
+   ],
+   "say": "一九五九年的 Cadillac，被很多人看作尾翼的巔峰。"
+  },
+  {
+   "zh": "太空競賽的年代，大家也愛火箭一樣的造型。",
+   "en": "In the space race, rocket shapes were in.",
+   "hl": [
+    "火箭"
+   ],
+   "v": [
+    "year",
+    "1959",
+    "尾翼最高峰"
+   ]
+  },
+  {
+   "zh": "1960 年代之後，尾翼一年比一年小，最後消失了。",
+   "en": "After the 1960s, fins shrank and vanished.",
+   "hl": [
+    "消失"
+   ],
+   "v": [
+    "word",
+    "尾翼退場",
+    "The fins fade"
+   ],
+   "say": "一九六零年代之後，尾翼一年比一年小，最後消失了。"
+  },
+  {
+   "zh": "你覺得尾翼帥，還是太浮誇？",
+   "en": "Fins: cool or too much?",
+   "hl": [
+    "太浮誇"
+   ],
+   "v": [
+    "chips",
+    [
+     "帥",
+     "太浮誇"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

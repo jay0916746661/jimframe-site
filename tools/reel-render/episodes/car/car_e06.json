@@ -1,0 +1,153 @@
+{
+ "id": "car_e06",
+ "brand": "汽車的故事",
+ "tag": "時速 100｜1899",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e06_p1.jpg",
+   "credit": "照片：Le Petit Parisien／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e06_p2.jpg",
+   "credit": "照片：Jules Beau／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e06_p3.jpg",
+   "credit": "照片：Mgiallu／Wikimedia Commons（CC BY-SA 4.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "第一台時速破 100 公里的車，是電動車。",
+   "en": "The first car to top 100 km/h was electric.",
+   "hl": [
+    "電動車"
+   ],
+   "v": [
+    "num",
+    100,
+    "",
+    "km/h",
+    "第一次破百"
+   ],
+   "say": "第一台時速破一百公里的車，是電動車。"
+  },
+  {
+   "zh": "1899 年，比利時車手 Camille Jenatzy，坐進一台子彈形狀的車。",
+   "en": "In 1899, Belgian driver Camille Jenatzy got into a bullet-shaped car.",
+   "hl": [
+    "子彈形狀"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Camille Jenatzy",
+    "tall"
+   ],
+   "say": "一八九九年，比利時車手 Camille Jenatzy，坐進一台子彈形狀的車。"
+  },
+  {
+   "zh": "車名叫 La Jamais Contente，意思是永不滿足。",
+   "en": "Its name: La Jamais Contente, 'never satisfied'.",
+   "hl": [
+    "永不滿足"
+   ],
+   "v": [
+    "word",
+    "La Jamais Contente",
+    "Never satisfied"
+   ]
+  },
+  {
+   "zh": "它在巴黎近郊，跑出時速大約 105 公里。",
+   "en": "Near Paris, it hit about 105 km/h.",
+   "hl": [
+    "105 公里"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "La Jamais Contente・1899",
+    "wide"
+   ],
+   "say": "它在巴黎近郊，跑出時速大約一百零五公里。"
+  },
+  {
+   "zh": "那個年代，大部分的人還在坐馬車。",
+   "en": "Most people still rode in horse carriages.",
+   "hl": [
+    "馬車"
+   ],
+   "v": [
+    "cmp",
+    "馬車",
+    "105 km/h",
+    "1899 年的路上"
+   ]
+  },
+  {
+   "zh": "車身用輕合金打造，裡面裝了兩顆電動馬達。",
+   "en": "A light-alloy body, two electric motors.",
+   "hl": [
+    "兩顆電動馬達"
+   ],
+   "v": [
+    "year",
+    "1899",
+    "4 月 29 日，Achères"
+   ]
+  },
+  {
+   "zh": "這台車的複製品，今天還能在法國看到。",
+   "en": "A replica can still be seen in France.",
+   "hl": [
+    "複製品"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "La Jamais Contente",
+    "wide"
+   ]
+  },
+  {
+   "zh": "一百多年後，電動車又回到了速度的最前線。",
+   "en": "Over a century later, electric is back at the front.",
+   "hl": [
+    "又回到"
+   ],
+   "v": [
+    "word",
+    "電動又回來了",
+    "Electric is back"
+   ]
+  },
+  {
+   "zh": "未來最快的車，你覺得會是電動車嗎？",
+   "en": "Will the fastest cars be electric?",
+   "hl": [
+    "電動車"
+   ],
+   "v": [
+    "chips",
+    [
+     "會",
+     "不會"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "car_e11",
+ "brand": "汽車的故事",
+ "tag": "黑色｜1914",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e11_p1.jpg",
+   "credit": "照片：Fred Hartsook／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e11_p2.jpg",
+   "credit": "照片：Asurnipal／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p3": {
+   "src": "img/e11_p3.jpg",
+   "credit": "照片：CapCase／Wikimedia Commons（CC BY 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "任何顏色都可以，只要它是黑色。",
+   "en": "Any color, so long as it's black.",
+   "hl": [
+    "黑色"
+   ],
+   "v": [
+    "word",
+    "只要是黑色",
+    "So long as it's black"
+   ]
+  },
+  {
+   "zh": "亨利・福特在 1922 年的自傳裡，寫下了這句話。",
+   "en": "Henry Ford wrote that in his 1922 autobiography.",
+   "hl": [
+    "1922 年"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Henry Ford",
+    "tall"
+   ],
+   "say": "亨利・福特在一九二二年的自傳裡，寫下了這句話。"
+  },
+  {
+   "zh": "但 T 型車剛上市時，其實有紅、灰、綠等不同顏色。",
+   "en": "But early Model Ts came in red, gray, green and more.",
+   "hl": [
+    "不同顏色"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "早期 T 型車",
+    "wide"
+   ]
+  },
+  {
+   "zh": "大約從 1914 年起，福特幾乎只做黑色。",
+   "en": "From about 1914, Ford made almost only black.",
+   "hl": [
+    "只做黑色"
+   ],
+   "v": [
+    "year",
+    "1914",
+    "只剩黑色"
+   ],
+   "say": "大約從一九一四年起，福特幾乎只做黑色。"
+  },
+  {
+   "zh": "常見的說法是：當時有一種黑漆特別快乾、又耐用。",
+   "en": "A common explanation: one black paint dried fast and lasted.",
+   "hl": [
+    "特別快乾"
+   ],
+   "v": [
+    "q",
+    "？",
+    "為什麼是黑色"
+   ]
+  },
+  {
+   "zh": "生產線越跑越快，等油漆乾就成了瓶頸。",
+   "en": "As the line sped up, waiting for paint became the bottleneck.",
+   "hl": [
+    "瓶頸"
+   ],
+   "v": [
+    "cmp",
+    "生產線變快",
+    "等漆乾",
+    "工廠最怕卡在這裡"
+   ]
+  },
+  {
+   "zh": "1926 年，福特才重新推出有顏色的車。",
+   "en": "In 1926, Ford brought colors back.",
+   "hl": [
+    "1926 年"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "黑色 T 型車",
+    "wide"
+   ],
+   "say": "一九二六年，福特才重新推出有顏色的車。"
+  },
+  {
+   "zh": "那時對手早就用顏色和款式，搶走不少客人。",
+   "en": "By then rivals had used colors and styles to win buyers.",
+   "hl": [
+    "搶走"
+   ],
+   "v": [
+    "word",
+    "顏色也是賣點",
+    "Color sells"
+   ]
+  },
+  {
+   "zh": "你的車是什麼顏色？",
+   "en": "What color is your car?",
+   "hl": [
+    "什麼顏色"
+   ],
+   "v": [
+    "chips",
+    [
+     "黑白灰",
+     "有顏色"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

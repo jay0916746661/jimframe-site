@@ -1,0 +1,158 @@
+{
+ "id": "car_e10",
+ "brand": "汽車的故事",
+ "tag": "生產線｜1913",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e10_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e10_p2.jpg",
+   "credit": "照片：Ford Motor Company／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e10_p3.jpg",
+   "credit": "照片：Bernard L. Johnson／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "組一台車，原本要 12 個半小時，後來只要 93 分鐘。",
+   "en": "Building a car took 12.5 hours. Then 93 minutes.",
+   "hl": [
+    "93 分鐘"
+   ],
+   "v": [
+    "cmp",
+    "12.5 小時",
+    "93 分鐘",
+    "T 型車底盤的組裝時間"
+   ],
+   "say": "組一台車，原本要十二個半小時，後來只要九十三分鐘。"
+  },
+  {
+   "zh": "1913 年，福特在 Highland Park 工廠啟用移動式生產線。",
+   "en": "In 1913 Ford started a moving assembly line at Highland Park.",
+   "hl": [
+    "移動式生產線"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Highland Park Plant",
+    "wide"
+   ],
+   "say": "一九一三年，福特在 Highland Park 工廠啟用移動式生產線。"
+  },
+  {
+   "zh": "工人不動，車子自己慢慢移過來。",
+   "en": "Workers stay put. The car comes to them.",
+   "hl": [
+    "車子自己"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Ford 生產線",
+    "wide"
+   ]
+  },
+  {
+   "zh": "每個人只做一個步驟，一做就是一整天。",
+   "en": "Each worker does one step, all day long.",
+   "hl": [
+    "一個步驟"
+   ],
+   "v": [
+    "word",
+    "一人一步驟",
+    "One worker, one step"
+   ]
+  },
+  {
+   "zh": "1908 年 T 型車上市時，賣 850 美元。",
+   "en": "In 1908 the Model T cost $850.",
+   "hl": [
+    "850 美元"
+   ],
+   "v": [
+    "num",
+    850,
+    "$",
+    "",
+    "1908 年的售價"
+   ],
+   "say": "一九零八年 T 型車上市時，賣八百五十美元。"
+  },
+  {
+   "zh": "到 1920 年代，最便宜的款式降到 300 美元以下。",
+   "en": "By the 1920s, the cheapest was under $300.",
+   "hl": [
+    "300 美元以下"
+   ],
+   "v": [
+    "num",
+    260,
+    "$",
+    "",
+    "1925 年最便宜的款式"
+   ],
+   "say": "到一九二零年代，最便宜的款式降到三百美元以下。"
+  },
+  {
+   "zh": "到 1927 年停產，總共做了超過 1500 萬台。",
+   "en": "By 1927, over 15 million were made.",
+   "hl": [
+    "1500 萬台"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Ford Model T",
+    "wide"
+   ],
+   "say": "到一九二七年停產，總共做了超過一千五百萬台。"
+  },
+  {
+   "zh": "汽車從有錢人的玩具，變成一般家庭買得起的東西。",
+   "en": "Cars went from rich men's toys to family goods.",
+   "hl": [
+    "買得起"
+   ],
+   "v": [
+    "cmp",
+    "有錢人的玩具",
+    "家家戶戶",
+    "T 型車改變的事"
+   ]
+  },
+  {
+   "zh": "人人都買得起車，你覺得是好事嗎？",
+   "en": "Cars for everyone: a good thing?",
+   "hl": [
+    "好事"
+   ],
+   "v": [
+    "chips",
+    [
+     "好事",
+     "不一定"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

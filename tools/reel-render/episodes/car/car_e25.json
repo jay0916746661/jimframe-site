@@ -1,0 +1,154 @@
+{
+ "id": "car_e25",
+ "brand": "汽車的故事",
+ "tag": "金龜車｜1938",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e25_p1.jpg",
+   "credit": "照片：Bull-Doser／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e25_p2.jpg",
+   "credit": "照片：Jjkujk／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p3": {
+   "src": "img/e25_p3.jpg",
+   "credit": "照片：dave_7 from Lethbridge, Canada／Wikimedia Commons（CC BY 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這台車從 1938 年做到 2003 年，一共做了 2100 多萬台。",
+   "en": "Made from 1938 to 2003: more than 21 million.",
+   "hl": [
+    "2100 多萬台"
+   ],
+   "v": [
+    "num",
+    2152,
+    "",
+    "萬台",
+    "原版金龜車總產量"
+   ],
+   "say": "這台車從一九三八年做到二零零三年，一共做了兩千一百多萬台。"
+  },
+  {
+   "zh": "它就是福斯金龜車，Volkswagen 的意思是國民車。",
+   "en": "The Volkswagen Beetle. 'Volkswagen' means people's car.",
+   "hl": [
+    "國民車"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Volkswagen Beetle",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1930 年代，納粹政府推動國民車計畫，由 Ferdinand Porsche 設計。",
+   "en": "In the 1930s the Nazi regime backed it, designed by Ferdinand Porsche.",
+   "hl": [
+    "Ferdinand Porsche"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "KdF-Wagen",
+    "wide"
+   ],
+   "say": "一九三零年代，納粹政府推動國民車計畫，由 Ferdinand Porsche 設計。"
+  },
+  {
+   "zh": "很多德國人按月存錢準備買車。",
+   "en": "Many Germans saved monthly to buy one.",
+   "hl": [
+    "存錢"
+   ],
+   "v": [
+    "word",
+    "按月存錢",
+    "Saving up, month by month"
+   ]
+  },
+  {
+   "zh": "但戰爭爆發，一般民眾幾乎沒有人拿到車。",
+   "en": "Then war came. Almost no civilians got a car.",
+   "hl": [
+    "沒有人拿到車"
+   ],
+   "v": [
+    "q",
+    "？",
+    "錢存了，車呢"
+   ]
+  },
+  {
+   "zh": "戰後，英國陸軍接管工廠，讓生產重新開始。",
+   "en": "After the war, the British Army restarted the factory.",
+   "hl": [
+    "英國陸軍"
+   ],
+   "v": [
+    "year",
+    "1945",
+    "工廠重新開工"
+   ]
+  },
+  {
+   "zh": "1960 年代，它在美國成了嬉皮文化的象徵。",
+   "en": "In the 1960s it became a hippie icon in America.",
+   "hl": [
+    "嬉皮"
+   ],
+   "v": [
+    "cmp",
+    "國民車計畫",
+    "嬉皮象徵",
+    "同一台車，兩種形象"
+   ],
+   "say": "一九六零年代，它在美國成了嬉皮文化的象徵。"
+  },
+  {
+   "zh": "2003 年，最後一台原版金龜車在墨西哥下線。",
+   "en": "In 2003 the last original Beetle left a Mexican factory.",
+   "hl": [
+    "2003 年"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Volkswagen Beetle",
+    "wide"
+   ],
+   "say": "二零零三年，最後一台原版金龜車在墨西哥下線。"
+  },
+  {
+   "zh": "金龜車你覺得可愛，還是醜得可愛？",
+   "en": "Is the Beetle cute, or cute-ugly?",
+   "hl": [
+    "可愛"
+   ],
+   "v": [
+    "chips",
+    [
+     "可愛",
+     "醜得可愛"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

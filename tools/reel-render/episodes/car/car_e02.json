@@ -1,0 +1,155 @@
+{
+ "id": "car_e02",
+ "brand": "汽車的故事",
+ "tag": "Benz｜1886",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e02_p1.jpg",
+   "credit": "照片：Supplied by Benz to William Worby Beaumo／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e02_p2.jpg",
+   "credit": "照片：Aschroet／Wikimedia Commons（CC0）"
+  },
+  "p3": {
+   "src": "img/e02_p3.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "世界上第一台汽車，有一個專利號碼：37435。",
+   "en": "The first car has a patent number: 37435.",
+   "hl": [
+    "37435"
+   ],
+   "v": [
+    "word",
+    "DRP 37435",
+    "German patent no. 37435"
+   ],
+   "say": "世界上第一台汽車，有一個專利號碼：三七四三五。"
+  },
+  {
+   "zh": "1886 年 1 月 29 日，卡爾・賓士替他的三輪車申請了這張專利。",
+   "en": "On 29 Jan 1886, Karl Benz filed a patent for his three-wheeler.",
+   "hl": [
+    "1886 年"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Karl Benz",
+    "tall"
+   ],
+   "say": "一八八六年一月二十九日，卡爾・賓士替他的三輪車申請了這張專利。"
+  },
+  {
+   "zh": "它叫 Benz Patent-Motorwagen，只有 3 個輪子。",
+   "en": "It was the Benz Patent-Motorwagen. Three wheels.",
+   "hl": [
+    "3 個輪子"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Benz Patent-Motorwagen",
+    "wide"
+   ],
+   "say": "它叫 Benz Patent-Motorwagen，只有三個輪子。"
+  },
+  {
+   "zh": "引擎不到 1 匹馬力，最高時速大約 16 公里。",
+   "en": "Under 1 horsepower, top speed about 16 km/h.",
+   "hl": [
+    "16 公里"
+   ],
+   "v": [
+    "num",
+    16,
+    "",
+    "km/h",
+    "最高時速，跟騎腳踏車差不多"
+   ],
+   "say": "引擎不到一匹馬力，最高時速大約十六公里。"
+  },
+  {
+   "zh": "為什麼是三輪？因為當時的前輪轉向，他還不滿意。",
+   "en": "Why three wheels? He wasn't happy with four-wheel steering yet.",
+   "hl": [
+    "三輪"
+   ],
+   "v": [
+    "q",
+    "？",
+    "為什麼只有 3 個輪子"
+   ]
+  },
+  {
+   "zh": "專利名稱寫的是：用引擎驅動的車輛。",
+   "en": "The patent: a vehicle powered by an engine.",
+   "hl": [
+    "用引擎驅動"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Benz Patent-Motorwagen",
+    "wide"
+   ]
+  },
+  {
+   "zh": "一開始，幾乎沒有人想買。",
+   "en": "At first, almost nobody wanted one.",
+   "hl": [
+    "沒有人想買"
+   ],
+   "v": [
+    "word",
+    "沒人想買",
+    "Nobody wanted one"
+   ]
+  },
+  {
+   "zh": "直到 2 年後，他太太開著它回娘家，事情才改變。",
+   "en": "Until his wife drove it to her mother's two years later.",
+   "hl": [
+    "他太太"
+   ],
+   "v": [
+    "year",
+    "1888",
+    "Bertha Benz 的長途試駕"
+   ],
+   "say": "直到兩年後，他太太開著它回娘家，事情才改變。"
+  },
+  {
+   "zh": "時速 16 公里的車，你會想坐坐看嗎？",
+   "en": "Would you ride a car that tops out at 16 km/h?",
+   "hl": [
+    "16 公里"
+   ],
+   "v": [
+    "chips",
+    [
+     "想試試",
+     "走路就好"
+    ],
+    "留言告訴我"
+   ],
+   "say": "時速十六公里的車，你會想坐坐看嗎？"
+  }
+ ]
+}

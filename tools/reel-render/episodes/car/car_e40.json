@@ -1,0 +1,152 @@
+{
+ "id": "car_e40",
+ "brand": "汽車的故事",
+ "tag": "Paris–Rouen｜1894",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e40_p1.jpg",
+   "credit": "照片：Image signed by T.Belack ? Artist name l／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e40_p2.jpg",
+   "credit": "照片：\"La France Automobile\" (in Histoire de l／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e40_p3.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "史上第一場汽車比賽，第一個抵達的人沒有拿到冠軍。",
+   "en": "In the first motoring contest, the first to arrive didn't win.",
+   "hl": [
+    "沒有拿到冠軍"
+   ],
+   "v": [
+    "word",
+    "第一名不是冠軍",
+    "First, but not the winner"
+   ]
+  },
+  {
+   "zh": "1894 年，法國報紙 Le Petit Journal 辦了巴黎到盧昂的比賽。",
+   "en": "In 1894, Le Petit Journal held a Paris–Rouen contest.",
+   "hl": [
+    "Le Petit Journal"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Le Petit Journal・1894",
+    "tall"
+   ],
+   "say": "一八九四年，法國報紙 Le Petit Journal 辦了巴黎到盧昂的比賽。"
+  },
+  {
+   "zh": "全程大約 126 公里。",
+   "en": "About 126 km.",
+   "hl": [
+    "126 公里"
+   ],
+   "v": [
+    "num",
+    126,
+    "",
+    "km",
+    "巴黎到盧昂"
+   ],
+   "say": "全程大約一百二十六公里。"
+  },
+  {
+   "zh": "第一個到終點的，是 de Dion 伯爵的蒸汽車。",
+   "en": "First to arrive: Count de Dion's steam vehicle.",
+   "hl": [
+    "蒸汽車"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "de Dion 的蒸汽車",
+    "wide"
+   ]
+  },
+  {
+   "zh": "但這場比賽看的不只速度，還有安全、好操作、不貴。",
+   "en": "But it judged safety, ease of use and cost, not just speed.",
+   "hl": [
+    "不只速度"
+   ],
+   "v": [
+    "cmp",
+    "跑最快",
+    "最好用",
+    "評審看的是哪個"
+   ]
+  },
+  {
+   "zh": "評審認為，他的車要另外一個人專門燒鍋爐。",
+   "en": "Judges noted his machine needed a stoker.",
+   "hl": [
+    "燒鍋爐"
+   ],
+   "v": [
+    "q",
+    "？",
+    "要兩個人才開得動"
+   ]
+  },
+  {
+   "zh": "首獎最後由 Peugeot 和 Panhard et Levassor 共同拿下。",
+   "en": "First prize was shared by Peugeot and Panhard et Levassor.",
+   "hl": [
+    "共同拿下"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Peugeot・Paris–Rouen 1894",
+    "wide"
+   ]
+  },
+  {
+   "zh": "兩家都用汽油引擎，汽油車第一次在比賽裡贏了蒸汽車。",
+   "en": "Both used gas engines. Gasoline beat steam.",
+   "hl": [
+    "汽油引擎"
+   ],
+   "v": [
+    "year",
+    "1894",
+    "汽油車贏了"
+   ]
+  },
+  {
+   "zh": "你覺得冠軍該看速度，還是看好不好用？",
+   "en": "Should the winner be fastest, or most usable?",
+   "hl": [
+    "好不好用"
+   ],
+   "v": [
+    "chips",
+    [
+     "看速度",
+     "看好用"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "car_e37",
+ "brand": "汽車的故事",
+ "tag": "Le Mans｜1966",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e37_p1.jpg",
+   "credit": "照片：Rainer W. Schlegelmilch／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e37_p2.jpg",
+   "credit": "照片：Hugo van Gelderen / Anefo (originally up／Wikimedia Commons（CC0）"
+  },
+  "p3": {
+   "src": "img/e37_p3.jpg",
+   "credit": "照片：Kevin Decherf from Nantes, France／Wikimedia Commons（CC BY-SA 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "福特想買下 Ferrari，被拒絕之後，決定在賽道上報仇。",
+   "en": "Ford tried to buy Ferrari, was refused, and sought revenge on track.",
+   "hl": [
+    "報仇"
+   ],
+   "v": [
+    "word",
+    "買不到就打敗它",
+    "Can't buy it? Beat it."
+   ]
+  },
+  {
+   "zh": "1963 年，雙方談收購，最後 Enzo Ferrari 喊停。",
+   "en": "In 1963 talks collapsed when Enzo Ferrari walked away.",
+   "hl": [
+    "喊停"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Enzo Ferrari",
+    "tall"
+   ],
+   "say": "一九六三年，雙方談收購，最後 Enzo Ferrari 喊停。"
+  },
+  {
+   "zh": "常見的說法是：他不肯讓福特管他的賽車部門。",
+   "en": "The usual account: he wouldn't give up control of racing.",
+   "hl": [
+    "賽車部門"
+   ],
+   "v": [
+    "q",
+    "？",
+    "談不攏的關鍵"
+   ]
+  },
+  {
+   "zh": "Henry Ford II 決定：要在勒芒 24 小時耐力賽打敗 Ferrari。",
+   "en": "Henry Ford II resolved to beat Ferrari at Le Mans.",
+   "hl": [
+    "勒芒"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Henry Ford II",
+    "tall"
+   ],
+   "say": "Henry Ford II 決定：要在勒芒二十四小時耐力賽打敗 Ferrari。"
+  },
+  {
+   "zh": "福特投入大筆資金開發 GT40，前兩年都沒能奪冠。",
+   "en": "Ford poured money into the GT40; two years without a win.",
+   "hl": [
+    "GT40"
+   ],
+   "v": [
+    "word",
+    "連輸兩年",
+    "Two years of failure"
+   ],
+   "say": "福特投入大筆資金開發 GT四十，前兩年都沒能奪冠。"
+  },
+  {
+   "zh": "1966 年，GT40 包辦了勒芒前三名。",
+   "en": "In 1966, GT40s finished 1-2-3 at Le Mans.",
+   "hl": [
+    "前三名"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Ford GT40・1966",
+    "wide"
+   ],
+   "say": "一九六六年，GT四十包辦了勒芒前三名。"
+  },
+  {
+   "zh": "之後連續 4 年，勒芒冠軍都是 GT40。",
+   "en": "GT40s won Le Mans four years running.",
+   "hl": [
+    "4 年"
+   ],
+   "v": [
+    "num",
+    4,
+    "",
+    "連霸",
+    "1966–1969 勒芒冠軍"
+   ],
+   "say": "之後連續四年，勒芒冠軍都是 GT四十。"
+  },
+  {
+   "zh": "這段故事，後來還被拍成了電影。",
+   "en": "The story was later made into a film.",
+   "hl": [
+    "電影"
+   ],
+   "v": [
+    "year",
+    "1966",
+    "Le Mans 24 Hours"
+   ]
+  },
+  {
+   "zh": "你站 Ford，還是 Ferrari？",
+   "en": "Team Ford or Team Ferrari?",
+   "hl": [
+    "Ford"
+   ],
+   "v": [
+    "chips",
+    [
+     "Ford",
+     "Ferrari"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

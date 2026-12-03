@@ -1,0 +1,151 @@
+{
+ "id": "car_e20",
+ "brand": "汽車的故事",
+ "tag": "定速巡航｜1948",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e20_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e20_p2.jpg",
+   "credit": "照片：Santeri Viinamäki／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p3": {
+   "src": "img/e20_p3.jpg",
+   "credit": "照片：Lars-Göran Lindgren Sweden／Wikimedia Commons（CC BY-SA 3.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "定速巡航，是一位看不見的工程師發明的。",
+   "en": "Cruise control was invented by a blind engineer.",
+   "hl": [
+    "看不見"
+   ],
+   "v": [
+    "word",
+    "看不見的發明家",
+    "The blind inventor"
+   ]
+  },
+  {
+   "zh": "Ralph Teetor 5 歲時意外失明。",
+   "en": "Ralph Teetor lost his sight at five.",
+   "hl": [
+    "5 歲"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Ralph Teetor",
+    "tall"
+   ],
+   "say": "Ralph Teetor 五歲時意外失明。"
+  },
+  {
+   "zh": "據說他常坐律師朋友的車，對方一講話就減速，一停嘴就加速。",
+   "en": "Legend: his lawyer friend slowed when talking, sped up when he stopped.",
+   "hl": [
+    "一講話就減速"
+   ],
+   "v": [
+    "cmp",
+    "講話＝減速",
+    "停嘴＝加速",
+    "據說的靈感來源"
+   ]
+  },
+  {
+   "zh": "他被晃到受不了，決定做一個讓車維持速度的裝置。",
+   "en": "Fed up with the jerking, he built a speed-holding device.",
+   "hl": [
+    "維持速度"
+   ],
+   "v": [
+    "q",
+    "？",
+    "能不能讓車自己維持速度"
+   ]
+  },
+  {
+   "zh": "1948 年他申請專利，後來取名 Speedostat。",
+   "en": "He filed a patent in 1948. It became the Speedostat.",
+   "hl": [
+    "Speedostat"
+   ],
+   "v": [
+    "word",
+    "Speedostat",
+    "Patent filed 1948"
+   ],
+   "say": "一九四八年他申請專利，後來取名 Speedostat。"
+  },
+  {
+   "zh": "1958 年，Chrysler 把它裝進豪華車，叫 Auto-Pilot。",
+   "en": "In 1958 Chrysler offered it as 'Auto-Pilot'.",
+   "hl": [
+    "Auto-Pilot"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "1958 Chrysler Imperial",
+    "wide"
+   ],
+   "say": "一九五八年，Chrysler 把它裝進豪華車，叫 Auto-Pilot。"
+  },
+  {
+   "zh": "一個不能開車的人，讓所有開車的人都輕鬆了。",
+   "en": "A man who couldn't drive made driving easier for everyone.",
+   "hl": [
+    "不能開車的人"
+   ],
+   "v": [
+    "word",
+    "他不能開車",
+    "He couldn't drive"
+   ]
+  },
+  {
+   "zh": "今天的自動駕駛輔助，都能看到它的影子。",
+   "en": "Today's driver-assist traces back to it.",
+   "hl": [
+    "自動駕駛輔助"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "今天的定速巡航撥桿",
+    "wide"
+   ]
+  },
+  {
+   "zh": "長途開車，你會開定速嗎？",
+   "en": "Do you use cruise control on long drives?",
+   "hl": [
+    "定速"
+   ],
+   "v": [
+    "chips",
+    [
+     "會",
+     "不會"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

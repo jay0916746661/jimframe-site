@@ -1,0 +1,153 @@
+{
+ "id": "car_e23",
+ "brand": "汽車的故事",
+ "tag": "Michelin｜1900",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e23_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e23_p2.jpg",
+   "credit": "照片：Agence de presse Meurisse／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e23_p3.jpg",
+   "credit": "照片：O'Galop／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "米其林指南，原本是輪胎公司送的免費小冊子。",
+   "en": "The Michelin Guide began as a free tire-company booklet.",
+   "hl": [
+    "免費"
+   ],
+   "v": [
+    "word",
+    "免費小冊子",
+    "A free booklet"
+   ]
+  },
+  {
+   "zh": "1900 年，Michelin 兄弟印出第一本指南。",
+   "en": "In 1900, the Michelin brothers printed the first guide.",
+   "hl": [
+    "1900 年"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Guide Michelin・1900",
+    "tall"
+   ],
+   "say": "一九零零年，Michelin 兄弟印出第一本指南。"
+  },
+  {
+   "zh": "那時全法國的汽車，還不到 3000 台。",
+   "en": "France had fewer than 3,000 cars.",
+   "hl": [
+    "3000 台"
+   ],
+   "v": [
+    "num",
+    3000,
+    "",
+    "台",
+    "1900 年法國的汽車"
+   ],
+   "say": "那時全法國的汽車，還不到三千台。"
+  },
+  {
+   "zh": "書裡教你換輪胎、找加油的地方、修車廠和旅館。",
+   "en": "It showed how to change tires, where to refuel, repair, and stay.",
+   "hl": [
+    "換輪胎"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "André Michelin",
+    "tall"
+   ]
+  },
+  {
+   "zh": "目的很簡單：大家開越多車，輪胎就賣越多。",
+   "en": "Simple: more driving, more tires sold.",
+   "hl": [
+    "賣越多"
+   ],
+   "v": [
+    "cmp",
+    "開越多",
+    "輪胎賣越多",
+    "指南的生意經"
+   ]
+  },
+  {
+   "zh": "據說，André Michelin 看到指南被拿去墊桌腳。",
+   "en": "Legend says André Michelin saw a guide propping up a table.",
+   "hl": [
+    "墊桌腳"
+   ],
+   "v": [
+    "q",
+    "？",
+    "免費的東西不被珍惜"
+   ]
+  },
+  {
+   "zh": "1920 年起，指南開始收費。",
+   "en": "From 1920, the guide cost money.",
+   "hl": [
+    "收費"
+   ],
+   "v": [
+    "year",
+    "1920",
+    "開始收費"
+   ],
+   "say": "一九二零年起，指南開始收費。"
+  },
+  {
+   "zh": "後來它開始替餐廳評星，變成美食界最重要的一本書。",
+   "en": "Later it began awarding stars to restaurants.",
+   "hl": [
+    "評星"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Michelin 的早期海報",
+    "tall"
+   ]
+  },
+  {
+   "zh": "你吃過米其林星級餐廳嗎？",
+   "en": "Have you eaten at a Michelin-starred restaurant?",
+   "hl": [
+    "星級餐廳"
+   ],
+   "v": [
+    "chips",
+    [
+     "吃過",
+     "還沒"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

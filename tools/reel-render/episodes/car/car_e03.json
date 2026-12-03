@@ -1,0 +1,151 @@
+{
+ "id": "car_e03",
+ "brand": "汽車的故事",
+ "tag": "Cugnot｜1769",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e03_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（CC BY-SA 3.0）"
+  },
+  "p2": {
+   "src": "img/e03_p2.jpg",
+   "credit": "照片：Joe deSousa／Wikimedia Commons（CC0）"
+  },
+  "p3": {
+   "src": "img/e03_p3.jpg",
+   "credit": "照片：Chatsam／Wikimedia Commons（CC BY-SA 4.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "史上第一台自己會走的車，比走路還慢。",
+   "en": "The first self-propelled vehicle was slower than walking.",
+   "hl": [
+    "比走路還慢"
+   ],
+   "v": [
+    "year",
+    "1769",
+    "第一台自己會走的車"
+   ]
+  },
+  {
+   "zh": "1769 年，法國軍官 Nicolas-Joseph Cugnot 造了一台蒸汽車。",
+   "en": "In 1769, French officer Nicolas-Joseph Cugnot built a steam vehicle.",
+   "hl": [
+    "蒸汽車"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Cugnot 的蒸汽車",
+    "wide"
+   ],
+   "say": "一七六九年，法國軍官 Nicolas-Joseph Cugnot 造了一台蒸汽車。"
+  },
+  {
+   "zh": "它是用來拖大砲的，前面掛著一個大鍋爐。",
+   "en": "It was meant to haul cannons, with a big boiler up front.",
+   "hl": [
+    "拖大砲"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Fardier à vapeur",
+    "wide"
+   ]
+  },
+  {
+   "zh": "時速大約 4 公里，比人走路還慢。",
+   "en": "About 4 km/h. Slower than a person walking.",
+   "hl": [
+    "4 公里"
+   ],
+   "v": [
+    "num",
+    4,
+    "",
+    "km/h",
+    "大約的時速"
+   ],
+   "say": "時速大約四公里，比人走路還慢。"
+  },
+  {
+   "zh": "而且每跑十幾分鐘，就得停下來重新燒水。",
+   "en": "And every 15 minutes or so, it stopped to build steam again.",
+   "hl": [
+    "燒水"
+   ],
+   "v": [
+    "word",
+    "停車燒水",
+    "Stop. Build steam. Go."
+   ]
+  },
+  {
+   "zh": "據說在一次試車中，它轉彎失控，撞倒了一面牆。",
+   "en": "Legend says it lost control and knocked down a wall.",
+   "hl": [
+    "撞倒了一面牆"
+   ],
+   "v": [
+    "q",
+    "！",
+    "據說的第一場車禍"
+   ]
+  },
+  {
+   "zh": "這場車禍有沒有真的發生，到今天還沒有定論。",
+   "en": "Whether that crash really happened is still debated.",
+   "hl": [
+    "還沒有定論"
+   ],
+   "v": [
+    "word",
+    "還沒有定論",
+    "Still debated"
+   ]
+  },
+  {
+   "zh": "但這台車本身還在，就放在巴黎的博物館裡。",
+   "en": "But the machine survives, in a Paris museum.",
+   "hl": [
+    "巴黎"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Musée des Arts et Métiers, Paris",
+    "wide"
+   ]
+  },
+  {
+   "zh": "比走路還慢的車，你覺得它算汽車嗎？",
+   "en": "Slower than walking. Does it count as a car?",
+   "hl": [
+    "算汽車"
+   ],
+   "v": [
+    "chips",
+    [
+     "算",
+     "不算"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

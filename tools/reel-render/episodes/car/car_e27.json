@@ -1,0 +1,158 @@
+{
+ "id": "car_e27",
+ "brand": "汽車的故事",
+ "tag": "Fiat 500｜1957",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e27_p1.jpg",
+   "credit": "照片：DILIN／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p2": {
+   "src": "img/e27_p2.jpg",
+   "credit": "照片：Original: Eric Koch for Anefo / Derivati／Wikimedia Commons（CC BY 4.0）"
+  },
+  "p3": {
+   "src": "img/e27_p3.jpg",
+   "credit": "照片：Lothar Spurzem／Wikimedia Commons（CC BY-SA 2.0 de）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "一台長度不到 3 公尺的車，讓很多義大利家庭第一次有車。",
+   "en": "A car under 3 meters long gave many Italian families their first car.",
+   "hl": [
+    "不到 3 公尺"
+   ],
+   "v": [
+    "word",
+    "不到 3 公尺",
+    "Under 3 meters"
+   ],
+   "say": "一台長度不到三公尺的車，讓很多義大利家庭第一次有車。"
+  },
+  {
+   "zh": "1957 年，Fiat 推出 Nuova 500。",
+   "en": "In 1957, Fiat launched the Nuova 500.",
+   "hl": [
+    "Nuova 500"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Fiat Nuova 500",
+    "wide"
+   ],
+   "say": "一九五七年，Fiat 推出 Nuova 五百。"
+  },
+  {
+   "zh": "設計師是 Dante Giacosa。",
+   "en": "Its designer: Dante Giacosa.",
+   "hl": [
+    "Dante Giacosa"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Dante Giacosa",
+    "tall"
+   ]
+  },
+  {
+   "zh": "引擎放在後面，排氣量只有 479cc，大約 13 匹馬力。",
+   "en": "Rear engine, just 479cc, about 13 horsepower.",
+   "hl": [
+    "13 匹馬力"
+   ],
+   "v": [
+    "num",
+    13,
+    "",
+    "匹馬力",
+    "第一代的馬力"
+   ],
+   "say": "引擎放在後面，排氣量只有四百七十九CC，大約十三匹馬力。"
+  },
+  {
+   "zh": "比一台機車大不了多少，卻能把一家人裝進去。",
+   "en": "Barely bigger than a scooter, but it fit a family.",
+   "hl": [
+    "一家人"
+   ],
+   "v": [
+    "cmp",
+    "機車",
+    "一家人一台車",
+    "戰後義大利的升級"
+   ]
+  },
+  {
+   "zh": "到 1975 年停產，大約做了 389 萬台。",
+   "en": "By 1975, about 3.89 million were made.",
+   "hl": [
+    "389 萬台"
+   ],
+   "v": [
+    "num",
+    389,
+    "",
+    "萬台",
+    "總產量"
+   ],
+   "say": "到一九七五年停產，大約做了三百八十九萬台。"
+  },
+  {
+   "zh": "2007 年，Fiat 推出新的 500，外型向老款致敬。",
+   "en": "In 2007, a new 500 paid tribute to the original.",
+   "hl": [
+    "2007 年"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Fiat 500・2007",
+    "wide"
+   ],
+   "say": "二零零七年，Fiat 推出新的五百，外型向老款致敬。"
+  },
+  {
+   "zh": "50 年後，同一個名字又紅了一次。",
+   "en": "Fifty years on, the same name hit again.",
+   "hl": [
+    "又紅了"
+   ],
+   "v": [
+    "year",
+    "2007",
+    "Fiat 500 回來了"
+   ],
+   "say": "五十年後，同一個名字又紅了一次。"
+  },
+  {
+   "zh": "小小一台車，你會想開嗎？",
+   "en": "Would you drive one this small?",
+   "hl": [
+    "小小一台車"
+   ],
+   "v": [
+    "chips",
+    [
+     "會",
+     "太小了"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "car_e05",
+ "brand": "汽車的故事",
+ "tag": "超速罰單｜1896",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e05_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e05_p2.jpg",
+   "credit": "照片：Nigel Chadwick／Wikimedia Commons（CC BY-SA 2.0）"
+  },
+  "p3": {
+   "src": "img/e05_p3.jpg",
+   "credit": "照片：MOHADASE／Wikimedia Commons（CC BY-SA 4.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "世界上第一張超速罰單，車速大約只有 13 公里。",
+   "en": "The first speeding fine: about 13 km/h.",
+   "hl": [
+    "13 公里"
+   ],
+   "v": [
+    "num",
+    13,
+    "",
+    "km/h",
+    "據說的車速"
+   ],
+   "say": "世界上第一張超速罰單，車速大約只有十三公里。"
+  },
+  {
+   "zh": "1896 年 1 月 28 日，英國肯特郡的 Paddock Wood。",
+   "en": "28 Jan 1896, Paddock Wood, Kent, England.",
+   "hl": [
+    "1896 年"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Paddock Wood, Kent",
+    "wide"
+   ],
+   "say": "一八九六年一月二十八日，英國肯特郡的 Paddock Wood。"
+  },
+  {
+   "zh": "Walter Arnold 開著一台 Benz 汽車經過小鎮。",
+   "en": "Walter Arnold drove a Benz through the village.",
+   "hl": [
+    "Walter Arnold"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "同型的 Benz",
+    "wide"
+   ]
+  },
+  {
+   "zh": "當時市區速限 2 英里，據說他開到 8 英里。",
+   "en": "The town limit was 2 mph. He reportedly did 8.",
+   "hl": [
+    "8 英里"
+   ],
+   "v": [
+    "cmp",
+    "速限 2 英里",
+    "他開 8 英里",
+    "超過 4 倍"
+   ],
+   "say": "當時市區速限兩英里，據說他開到八英里。"
+  },
+  {
+   "zh": "據說，警察是騎腳踏車追上他的。",
+   "en": "Legend says a policeman chased him on a bicycle.",
+   "hl": [
+    "腳踏車"
+   ],
+   "v": [
+    "q",
+    "？",
+    "腳踏車追汽車"
+   ]
+  },
+  {
+   "zh": "法院判他超速罰 1 先令，再加上其他違規和費用。",
+   "en": "Fined 1 shilling for speeding, plus other counts and costs.",
+   "hl": [
+    "1 先令"
+   ],
+   "v": [
+    "word",
+    "罰 1 先令",
+    "Fined one shilling"
+   ],
+   "say": "法院判他超速罰一先令，再加上其他違規和費用。"
+  },
+  {
+   "zh": "他本身就是賣車的，有人懷疑這是一場宣傳。",
+   "en": "He sold cars. Some suspect it was a publicity stunt.",
+   "hl": [
+    "宣傳"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Arnold Motor Carriage",
+    "wide"
+   ]
+  },
+  {
+   "zh": "幾個月後，他就推出了自己品牌的汽車。",
+   "en": "Months later, he launched his own car brand.",
+   "hl": [
+    "自己品牌"
+   ],
+   "v": [
+    "year",
+    "1896",
+    "Arnold Motor Carriage"
+   ]
+  },
+  {
+   "zh": "你被開過超速罰單嗎？",
+   "en": "Ever had a speeding ticket?",
+   "hl": [
+    "超速罰單"
+   ],
+   "v": [
+    "chips",
+    [
+     "有",
+     "從來沒有"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

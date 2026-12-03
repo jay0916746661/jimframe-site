@@ -1,0 +1,149 @@
+{
+ "id": "car_e14",
+ "brand": "汽車的故事",
+ "tag": "啟動器｜1912",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e14_p1.jpg",
+   "credit": "照片：Ben Shahn／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e14_p2.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e14_p3.jpg",
+   "credit": "照片：William Creswell from Bremerton, Washing／Wikimedia Commons（CC BY 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "以前發動汽車，可能會讓你斷手。",
+   "en": "Starting a car could once break your arm.",
+   "hl": [
+    "斷手"
+   ],
+   "v": [
+    "word",
+    "發動會斷手",
+    "Starting could break your arm"
+   ]
+  },
+  {
+   "zh": "早期汽油車，要站在車頭用力搖曲柄。",
+   "en": "Early cars were started with a hand crank.",
+   "hl": [
+    "搖曲柄"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "手搖發動",
+    "wide"
+   ]
+  },
+  {
+   "zh": "引擎一回彈，曲柄就可能打傷手臂。",
+   "en": "If the engine kicked back, the crank could hit your arm.",
+   "hl": [
+    "回彈"
+   ],
+   "v": [
+    "q",
+    "？",
+    "曲柄回彈"
+   ]
+  },
+  {
+   "zh": "據說凱迪拉克的老闆，有朋友就因為發車受了重傷。",
+   "en": "Legend says Cadillac's boss lost a friend to a crank injury.",
+   "hl": [
+    "受了重傷"
+   ],
+   "v": [
+    "word",
+    "據說的那場意外",
+    "The story behind it"
+   ]
+  },
+  {
+   "zh": "他決定：要做出不用手搖的車。",
+   "en": "He decided: no more hand cranks.",
+   "hl": [
+    "不用手搖"
+   ],
+   "v": [
+    "cmp",
+    "手搖曲柄",
+    "按鈕發動",
+    "凱迪拉克的目標"
+   ]
+  },
+  {
+   "zh": "工程師 Charles Kettering 做出了電動啟動器。",
+   "en": "Engineer Charles Kettering built the electric starter.",
+   "hl": [
+    "Charles Kettering"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Charles Kettering",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1912 年的凱迪拉克，成了最早量產裝上它的車。",
+   "en": "The 1912 Cadillac was among the first cars to have it.",
+   "hl": [
+    "1912 年"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "1912 Cadillac",
+    "wide"
+   ],
+   "say": "一九一二年的凱迪拉克，成了最早量產裝上它的車。"
+  },
+  {
+   "zh": "從此發車不用力氣，更多人敢自己開車。",
+   "en": "Starting took no strength. More people could drive.",
+   "hl": [
+    "更多人"
+   ],
+   "v": [
+    "year",
+    "1912",
+    "汽車變好開的一年"
+   ]
+  },
+  {
+   "zh": "你看過手搖發動的車嗎？",
+   "en": "Have you seen a car started by hand crank?",
+   "hl": [
+    "手搖發動"
+   ],
+   "v": [
+    "chips",
+    [
+     "看過",
+     "沒看過"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

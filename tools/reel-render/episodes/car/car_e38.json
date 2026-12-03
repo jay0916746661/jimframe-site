@@ -1,0 +1,150 @@
+{
+ "id": "car_e38",
+ "brand": "汽車的故事",
+ "tag": "Taxi｜1897",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e38_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e38_p2.jpg",
+   "credit": "照片：Kienzle/Argo (fabrikant)／Wikimedia Commons（CC BY-SA 3.0）"
+  },
+  "p3": {
+   "src": "img/e38_p3.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "世界第一台汽油計程車，1897 年出現在德國斯圖加特。",
+   "en": "The first gasoline taxi appeared in Stuttgart in 1897.",
+   "hl": [
+    "1897 年"
+   ],
+   "v": [
+    "year",
+    "1897",
+    "Stuttgart"
+   ],
+   "say": "世界第一台汽油計程車，一八九七年出現在德國斯圖加特。"
+  },
+  {
+   "zh": "商人 Friedrich Greiner，買了一台 Daimler 的車載客收錢。",
+   "en": "Businessman Friedrich Greiner bought a Daimler to carry paying passengers.",
+   "hl": [
+    "Friedrich Greiner"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Daimler-Motoren-Gesellschaft 早期廣告",
+    "tall"
+   ]
+  },
+  {
+   "zh": "車上裝著計費表，按距離算錢。",
+   "en": "It had a meter that charged by distance.",
+   "hl": [
+    "計費表"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "計費表",
+    "sq"
+   ]
+  },
+  {
+   "zh": "這種計費表叫 Taxameter，1891 年由 Wilhelm Bruhn 發明。",
+   "en": "The Taxameter was invented by Wilhelm Bruhn in 1891.",
+   "hl": [
+    "Taxameter"
+   ],
+   "v": [
+    "word",
+    "Taxameter",
+    "Wilhelm Bruhn, 1891"
+   ],
+   "say": "這種計費表叫 Taxameter，一八九一年由 Wilhelm Bruhn 發明。"
+  },
+  {
+   "zh": "英文的 taxi，就是從 taximeter 這個字來的。",
+   "en": "The word 'taxi' comes from 'taximeter'.",
+   "hl": [
+    "taxi"
+   ],
+   "v": [
+    "cmp",
+    "taximeter",
+    "taxi",
+    "名字是從錶來的"
+   ]
+  },
+  {
+   "zh": "在那之前，坐馬車常常要先跟車夫討價還價。",
+   "en": "Before that, carriage fares were often haggled.",
+   "hl": [
+    "討價還價"
+   ],
+   "v": [
+    "q",
+    "？",
+    "車資怎麼算"
+   ]
+  },
+  {
+   "zh": "有了計費表，價格變得透明，大家才放心搭。",
+   "en": "With a meter, prices were clear, and people trusted it.",
+   "hl": [
+    "透明"
+   ],
+   "v": [
+    "word",
+    "車資變透明",
+    "Fair, visible fares"
+   ]
+  },
+  {
+   "zh": "後來美國的計程車漆成黃色，讓人遠遠就看得到。",
+   "en": "Later, American cabs went yellow to be seen from afar.",
+   "hl": [
+    "黃色"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "黃色計程車・西雅圖，約 1920",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你比較常搭計程車，還是用叫車 App？",
+   "en": "Taxi or ride-hailing app?",
+   "hl": [
+    "計程車"
+   ],
+   "v": [
+    "chips",
+    [
+     "計程車",
+     "叫車 App"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

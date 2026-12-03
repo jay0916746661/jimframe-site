@@ -1,0 +1,148 @@
+{
+ "id": "car_e21",
+ "brand": "汽車的故事",
+ "tag": "安全帶｜1959",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p2": {
+   "src": "img/e21_p2.jpg",
+   "credit": "照片：Palauenc05／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p3": {
+   "src": "img/e21_p3.jpg",
+   "credit": "照片：State Farm／Wikimedia Commons（CC BY 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "Volvo 發明了救命的安全帶，然後把專利開放給所有車廠。",
+   "en": "Volvo invented a life-saving belt, then opened the patent to all.",
+   "hl": [
+    "開放"
+   ],
+   "v": [
+    "word",
+    "把專利送出去",
+    "Opened the patent"
+   ]
+  },
+  {
+   "zh": "1959 年，Volvo 工程師 Nils Bohlin 設計出三點式安全帶。",
+   "en": "In 1959, Volvo engineer Nils Bohlin designed the three-point belt.",
+   "hl": [
+    "三點式"
+   ],
+   "v": [
+    "year",
+    "1959",
+    "Nils Bohlin・Volvo"
+   ],
+   "say": "一九五九年，Volvo 工程師 Nils Bohlin 設計出三點式安全帶。"
+  },
+  {
+   "zh": "以前常見的是兩點式，只綁在腰上。",
+   "en": "Before, belts often went only across the lap.",
+   "hl": [
+    "只綁在腰上"
+   ],
+   "v": [
+    "cmp",
+    "兩點：只綁腰",
+    "三點：腰＋胸",
+    "差一條帶子"
+   ]
+  },
+  {
+   "zh": "撞擊時，上半身還是會往前甩。",
+   "en": "In a crash, the upper body still flew forward.",
+   "hl": [
+    "往前甩"
+   ],
+   "v": [
+    "q",
+    "！",
+    "上半身往前甩"
+   ]
+  },
+  {
+   "zh": "他的設計，一隻手就能扣上。",
+   "en": "His design buckles with one hand.",
+   "hl": [
+    "一隻手"
+   ],
+   "v": [
+    "word",
+    "一隻手就能扣",
+    "One hand to buckle"
+   ]
+  },
+  {
+   "zh": "1959 年的 Volvo，成了最早標配它的車之一。",
+   "en": "1959 Volvos were among the first with it as standard.",
+   "hl": [
+    "標配"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "1959 年的 Volvo",
+    "wide"
+   ],
+   "say": "一九五九年的 Volvo，成了最早標配它的車之一。"
+  },
+  {
+   "zh": "Volvo 估計，它已經救了超過 100 萬條人命。",
+   "en": "Volvo estimates it has saved over a million lives.",
+   "hl": [
+    "100 萬"
+   ],
+   "v": [
+    "num",
+    100,
+    "",
+    "萬條人命",
+    "Volvo 的估計"
+   ],
+   "say": "Volvo 估計，它已經救了超過一百萬條人命。"
+  },
+  {
+   "zh": "今天每台車都有它，但不少人坐後座還是不繫。",
+   "en": "Every car has one, yet many skip it in the back.",
+   "hl": [
+    "後座"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "三點式安全帶",
+    "wide"
+   ]
+  },
+  {
+   "zh": "坐後座的時候，你會繫安全帶嗎？",
+   "en": "Do you buckle up in the back seat?",
+   "hl": [
+    "後座"
+   ],
+   "v": [
+    "chips",
+    [
+     "一定會",
+     "偶爾"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

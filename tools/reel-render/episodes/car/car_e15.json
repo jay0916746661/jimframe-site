@@ -1,0 +1,153 @@
+{
+ "id": "car_e15",
+ "brand": "汽車的故事",
+ "tag": "後照鏡｜1911",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e15_p1.jpg",
+   "credit": "照片：Michael Barera／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p2": {
+   "src": "img/e15_p2.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e15_p3.jpg",
+   "credit": "照片：Lawrence Heyd Smith／Wikimedia Commons（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "第一屆印第安納波利斯 500 的冠軍車上，裝了一面鏡子。",
+   "en": "The first Indy 500 winner carried a mirror.",
+   "hl": [
+    "一面鏡子"
+   ],
+   "v": [
+    "word",
+    "一面鏡子",
+    "One mirror"
+   ],
+   "say": "第一屆印第安納波利斯五百的冠軍車上，裝了一面鏡子。"
+  },
+  {
+   "zh": "1911 年，Ray Harroun 開著 Marmon Wasp 參賽。",
+   "en": "In 1911, Ray Harroun drove the Marmon Wasp.",
+   "hl": [
+    "Marmon Wasp"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Marmon Wasp",
+    "wide"
+   ],
+   "say": "一九一一年，Ray Harroun 開著 Marmon Wasp 參賽。"
+  },
+  {
+   "zh": "當時賽車多半坐兩個人，旁邊那位幫忙看後方。",
+   "en": "Race cars usually carried two; the second watched behind.",
+   "hl": [
+    "坐兩個人"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "1911 年的比賽",
+    "wide"
+   ]
+  },
+  {
+   "zh": "Harroun 選擇一個人開，改在車上裝一面鏡子。",
+   "en": "Harroun drove alone, with a mirror instead.",
+   "hl": [
+    "一個人開"
+   ],
+   "v": [
+    "cmp",
+    "兩個人",
+    "一個人＋鏡子",
+    "Harroun 的做法"
+   ]
+  },
+  {
+   "zh": "很多人認為，這是汽車後照鏡最早的例子之一。",
+   "en": "It's often cited as one of the first rearview mirrors.",
+   "hl": [
+    "最早的例子"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Ray Harroun",
+    "tall"
+   ]
+  },
+  {
+   "zh": "他最後以平均時速大約 120 公里奪冠。",
+   "en": "He won averaging about 120 km/h.",
+   "hl": [
+    "120 公里"
+   ],
+   "v": [
+    "num",
+    120,
+    "",
+    "km/h",
+    "平均時速"
+   ],
+   "say": "他最後以平均時速大約一百二十公里奪冠。"
+  },
+  {
+   "zh": "據說他自己後來說，鏡子震得太厲害，幾乎看不清。",
+   "en": "He reportedly said the mirror shook too much to see.",
+   "hl": [
+    "看不清"
+   ],
+   "v": [
+    "q",
+    "？",
+    "那鏡子到底有沒有用"
+   ]
+  },
+  {
+   "zh": "但從那之後，鏡子慢慢成了每台車的必備。",
+   "en": "Still, mirrors slowly became standard.",
+   "hl": [
+    "必備"
+   ],
+   "v": [
+    "year",
+    "1911",
+    "鏡子上車"
+   ]
+  },
+  {
+   "zh": "開車時你最常看哪一面鏡子？",
+   "en": "Which mirror do you check most?",
+   "hl": [
+    "哪一面鏡子"
+   ],
+   "v": [
+    "chips",
+    [
+     "車內",
+     "左右"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

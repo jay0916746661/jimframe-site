@@ -1,0 +1,158 @@
+{
+ "id": "car_e34",
+ "brand": "汽車的故事",
+ "tag": "Porsche｜1964",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e34_p1.jpg",
+   "credit": "照片：Clemens Vasters from Viersen, Germany, G／Wikimedia Commons（CC BY 2.0）"
+  },
+  "p2": {
+   "src": "img/e34_p2.jpg",
+   "credit": "照片：Jérémy Toma／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "p3": {
+   "src": "img/e34_p3.jpg",
+   "credit": "照片：David Villarreal Fernández／Wikimedia Commons（CC BY-SA 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "保時捷 911，原本叫 901。",
+   "en": "The Porsche 911 was first called 901.",
+   "hl": [
+    "901"
+   ],
+   "v": [
+    "word",
+    "901 → 911",
+    "It was the 901"
+   ],
+   "say": "保時捷九一一，原本叫九零一。"
+  },
+  {
+   "zh": "1963 年法蘭克福車展，Porsche 發表接替 356 的新車 901。",
+   "en": "At Frankfurt in 1963, Porsche showed the 901 to replace the 356.",
+   "hl": [
+    "1963 年"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "Porsche 901 Nr. 57",
+    "wide"
+   ],
+   "say": "一九六三年法蘭克福車展，Porsche 發表接替三五六的新車九零一。"
+  },
+  {
+   "zh": "1964 年秋天，Peugeot 跳出來反對。",
+   "en": "In autumn 1964, Peugeot objected.",
+   "hl": [
+    "Peugeot"
+   ],
+   "v": [
+    "year",
+    "1964",
+    "Peugeot 的來信"
+   ],
+   "say": "一九六四年秋天，Peugeot 跳出來反對。"
+  },
+  {
+   "zh": "理由是：中間是 0 的三位數車名，Peugeot 早就在用。",
+   "en": "Its claim: three-digit names with a 0 in the middle were theirs.",
+   "hl": [
+    "中間是 0"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Peugeot 的三位數車名",
+    "wide"
+   ],
+   "say": "理由是：中間是零的三位數車名，Peugeot 早就在用。"
+  },
+  {
+   "zh": "Porsche 乾脆把中間的 0 改成 1。",
+   "en": "Porsche simply changed the 0 to a 1.",
+   "hl": [
+    "改成 1"
+   ],
+   "v": [
+    "cmp",
+    "901",
+    "911",
+    "只改一個數字"
+   ],
+   "say": "Porsche 乾脆把中間的零改成一。"
+  },
+  {
+   "zh": "改名之前，901 只做了 82 台。",
+   "en": "Only 82 cars were built as 901s.",
+   "hl": [
+    "82 台"
+   ],
+   "v": [
+    "num",
+    82,
+    "",
+    "台",
+    "叫做 901 的車"
+   ],
+   "say": "改名之前，九零一只做了八十二台。"
+  },
+  {
+   "zh": "911 一路做到今天，成了保時捷最有名的車。",
+   "en": "The 911 is still built today, Porsche's most famous car.",
+   "hl": [
+    "最有名"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "今天的 Porsche 911",
+    "wide"
+   ],
+   "say": "九一一一路做到今天，成了保時捷最有名的車。"
+  },
+  {
+   "zh": "所以那 82 台 901，現在都是收藏家的寶貝。",
+   "en": "Those 82 early cars are now collector treasures.",
+   "hl": [
+    "收藏家"
+   ],
+   "v": [
+    "q",
+    "？",
+    "還剩幾台"
+   ],
+   "say": "所以那八十二台九零一，現在都是收藏家的寶貝。"
+  },
+  {
+   "zh": "如果你是保時捷，會改名還是硬槓？",
+   "en": "If you were Porsche: rename or fight?",
+   "hl": [
+    "改名"
+   ],
+   "v": [
+    "chips",
+    [
+     "改名",
+     "硬槓"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

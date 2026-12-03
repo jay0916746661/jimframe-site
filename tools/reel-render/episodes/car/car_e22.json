@@ -1,0 +1,152 @@
+{
+ "id": "car_e22",
+ "brand": "汽車的故事",
+ "tag": "輪胎｜1888",
+ "accent": [
+  "#e9eef3",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {
+  "p1": {
+   "src": "img/e22_p1.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p2": {
+   "src": "img/e22_p2.jpg",
+   "credit": "照片：作者不詳／Wikimedia Commons（公有領域）"
+  },
+  "p3": {
+   "src": "img/e22_p3.jpg",
+   "credit": "照片：JLDAUSSY／Wikimedia Commons（CC BY-SA 4.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "汽車的充氣輪胎，跟一台小孩的三輪車有關。",
+   "en": "The car's air-filled tire traces back to a child's tricycle.",
+   "hl": [
+    "三輪車"
+   ],
+   "v": [
+    "word",
+    "一台三輪車",
+    "A child's tricycle"
+   ]
+  },
+  {
+   "zh": "1888 年，獸醫 John Boyd Dunlop 想讓兒子騎車不要那麼顛。",
+   "en": "In 1888, vet John Boyd Dunlop wanted a smoother ride for his son.",
+   "hl": [
+    "John Boyd Dunlop"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "John Boyd Dunlop",
+    "tall"
+   ],
+   "say": "一八八八年，獸醫 John Boyd Dunlop 想讓兒子騎車不要那麼顛。"
+  },
+  {
+   "zh": "他把橡膠管充氣，包在輪子外面。",
+   "en": "He wrapped an inflated rubber tube around the wheel.",
+   "hl": [
+    "充氣"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "Dunlop 的兒子與第一台充氣輪胎腳踏車",
+    "wide"
+   ]
+  },
+  {
+   "zh": "後來才發現，40 多年前就有人申請過類似專利。",
+   "en": "Then it turned out someone had patented it 40-odd years earlier.",
+   "hl": [
+    "40 多年前"
+   ],
+   "v": [
+    "q",
+    "？",
+    "誰先發明"
+   ],
+   "say": "後來才發現，四十多年前就有人申請過類似專利。"
+  },
+  {
+   "zh": "那人叫 Robert William Thomson，只是當時沒有流行起來。",
+   "en": "Robert William Thomson. It just never caught on.",
+   "hl": [
+    "Robert William Thomson"
+   ],
+   "v": [
+    "cmp",
+    "Thomson 先申請",
+    "Dunlop 帶起風潮",
+    "誰才算發明者"
+   ]
+  },
+  {
+   "zh": "真正讓充氣輪胎普及的，是當時的腳踏車熱潮。",
+   "en": "The bicycle boom made it popular.",
+   "hl": [
+    "腳踏車熱潮"
+   ],
+   "v": [
+    "word",
+    "腳踏車熱潮",
+    "The bicycle boom"
+   ]
+  },
+  {
+   "zh": "1895 年，Michelin 兄弟讓充氣輪胎上了賽車。",
+   "en": "In 1895, the Michelin brothers put pneumatic tires on a race car.",
+   "hl": [
+    "Michelin"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "Michelin House 的瓷磚畫：1895",
+    "wide"
+   ],
+   "say": "一八九五年，Michelin 兄弟讓充氣輪胎上了賽車。"
+  },
+  {
+   "zh": "從此坐車，不用再被硬輪子震到頭暈。",
+   "en": "No more rattling on solid wheels.",
+   "hl": [
+    "硬輪子"
+   ],
+   "v": [
+    "cmp",
+    "實心輪",
+    "充氣輪",
+    "坐起來差很多"
+   ]
+  },
+  {
+   "zh": "你上次檢查胎壓是什麼時候？",
+   "en": "When did you last check your tire pressure?",
+   "hl": [
+    "胎壓"
+   ],
+   "v": [
+    "chips",
+    [
+     "最近",
+     "忘了"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}
