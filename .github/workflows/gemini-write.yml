@@ -89,7 +89,7 @@ jobs:
           git config user.email "gemini-writer@users.noreply.github.com"
           git sparse-checkout add /drafts/
           git add -- drafts
-          bad=$(git diff --cached --name-only | grep -v '^drafts/' || true)
+          bad=$(git -c core.quotepath=off diff --cached --name-only | grep -v '^drafts/' || true)
           if [ -n "$bad" ]; then echo "拒絕提交 drafts 以外的檔案：$bad"; exit 1; fi
           if git diff --cached --quiet; then echo "沒有新草稿"; exit 0; fi
           git commit -q -m "Gemini 草稿：${{ inputs.channel }} ${{ inputs.kind }} $(TZ=Asia/Taipei date +%F)"
