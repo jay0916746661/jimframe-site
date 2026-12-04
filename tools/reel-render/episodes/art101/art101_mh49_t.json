@@ -1,0 +1,49 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#ffd6d0",
+  "#e0483e"
+ ],
+ "tts": {
+  "engine": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 118,
+  "mode": "minor",
+  "music_db": 6
+ },
+ "tag": "大宮女｜1814",
+ "images": {},
+ "id": "art101_mh49_t",
+ "lines": [
+  {
+   "zh": "羅浮宮這位美女，背多了幾節？",
+   "en": "How many extra vertebrae does she have?",
+   "hl": [
+    "幾節"
+   ],
+   "v": [
+    "q",
+    "？",
+    "她的背多了幾節？"
+   ]
+  },
+  {
+   "zh": "醫生量過：將近5節。",
+   "en": "Doctors measured: almost five.",
+   "hl": [
+    "5節"
+   ],
+   "v": [
+    "num",
+    5,
+    "",
+    "節",
+    "2004 年醫生實測"
+   ],
+   "say": "醫生量過：將近五節。"
+  }
+ ]
+}
