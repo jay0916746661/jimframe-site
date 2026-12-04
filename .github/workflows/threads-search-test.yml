@@ -1,0 +1,39 @@
+name: Threads 搜尋權限測試
+
+on:
+  workflow_dispatch:
+    inputs:
+      account:
+        description: "用哪個帳號的 token"
+        default: "coffeestory101"
+      query:
+        description: "搜尋關鍵字"
+        default: "咖啡"
+  push:
+    branches: [main]
+    paths:
+      - tools/threads-poster/search_test.py
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools/threads-poster
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: 搜尋測試（只讀）
+        env:
+          THREADS_TOKENS: ${{ secrets.THREADS_TOKENS }}
+          THREADS_TOKENS_EXTRA: ${{ secrets.THREADS_TOKENS_EXTRA }}
+          THREADS_TOKENS_DRINK: ${{ secrets.THREADS_TOKENS_DRINK }}
+          THREADS_TOKENS_PERFUME: ${{ secrets.THREADS_TOKENS_PERFUME }}
+        run: |
+          cd tools/threads-poster
+          python search_test.py "${{ github.event.inputs.account || 'coffeestory101' }}" "${{ github.event.inputs.query || '咖啡' }}"
