@@ -29,7 +29,7 @@ HERE = pathlib.Path(__file__).parent
 QUEUE = HERE / "ig_queue.csv"
 STATUS = HERE / "ig_status.txt"
 LATE = timedelta(hours=3)
-FIELDS = ["id", "account", "publish_at", "type", "media", "caption", "status", "post_id", "note", "retry", "trial", "collab"]
+FIELDS = ["id", "account", "publish_at", "type", "media", "caption", "status", "post_id", "note", "retry", "trial"]
 STORY_LOG = HERE / "ig_story_log.csv"
 STORY_ON = True          # 正式 Reel 發出後自動跟一則限動
 STORY_SKIP = set()       # 不跟限動的帳號（填 ig_queue.csv 的 account）
@@ -70,6 +70,20 @@ def wait_ready(cid, tok, tries=40):
     raise RuntimeError("素材處理超過 10 分鐘")
 
 
+COLLAB = pathlib.Path(__file__).with_name("collab.csv")
+
+
+def collab_for(qid):
+    """協作者另放 collab.csv（id,collab），不動 ig_queue.csv 的欄位。collab 可多個，用空白或逗號分開。"""
+    if not COLLAB.exists():
+        return []
+    with COLLAB.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if (r.get("id") or "").strip() == qid:
+                return [u.strip().lstrip("@") for u in (r.get("collab") or "").replace(",", " ").split() if u.strip()]
+    return []
+
+
 def publish(row, igid, tok):
     urls = [meta.live_url(BASE + m) for m in row["media"].split()]
     cap = row["caption"]
@@ -84,7 +98,7 @@ def publish(row, igid, tok):
             extra["trial_params"] = {"graduation_strategy": trial if trial == "SS_PERFORMANCE" else "MANUAL"}
         else:
             extra["share_to_feed"] = "true"
-        collab = [u.strip().lstrip("@") for u in (row.get("collab") or "").replace(",", " ").split() if u.strip()]
+        collab = collab_for(row["id"])
         if collab:
             # 協作貼文：對方帳號要在 IG App 按「接受」才會出現在對方格子裡（最多 3 個）
             extra["collaborators"] = json.dumps(collab[:3])
@@ -156,7 +170,7 @@ def read():
     with QUEUE.open(encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     for r in rows:
-        for k in ("retry", "trial", "collab"):
+        for k in ("retry", "trial"):
             r[k] = (r.get(k) or "").strip()
     return rows
 
