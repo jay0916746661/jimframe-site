@@ -1,0 +1,137 @@
+{
+ "id": "collab_coffee_jazz",
+ "brand": "咖啡101",
+ "tag": "Jazz 喫茶｜1933",
+ "accent": [
+  "#e9b384",
+  "#b5562c"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 92,
+  "mode": "major"
+ },
+ "images": {
+  "chigusa": {
+   "src": "chigusa.jpg",
+   "credit": "照片：橫濱 Chigusa／Syced（CC0）"
+  },
+  "ramble": {
+   "src": "ramble.jpg",
+   "credit": "照片：日本老喫茶店（示意）／Eugene Ormandy（CC BY-SA 4.0）"
+  },
+  "trane": {
+   "src": "coltrane1963.jpg",
+   "credit": "照片：John Coltrane, 1963／Hugo van Gelderen, Anefo（CC0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "日本有一種咖啡館，進去以後不能聊天。",
+   "en": "In Japan, there are cafés where you're not allowed to talk.",
+   "hl": [
+    "不能聊天"
+   ],
+   "v": [
+    "q",
+    "？",
+    "不能聊天的咖啡館"
+   ]
+  },
+  {
+   "zh": "它叫 Jazz 喫茶，橫濱的 Chigusa 在 1933 年就開了。",
+   "say": "它叫 Jazz 喫茶，橫濱的 Chigusa 在一九三三年就開了。",
+   "en": "It's called a jazz kissa. Chigusa in Yokohama opened in 1933.",
+   "hl": [
+    "Jazz 喫茶"
+   ],
+   "v": [
+    "photo",
+    "chigusa",
+    "橫濱 Chigusa",
+    "wide"
+   ]
+  },
+  {
+   "zh": "那個年代，進口唱片太貴，一般人買不起。",
+   "en": "Back then, imported records were too expensive for most people.",
+   "hl": [
+    "買不起"
+   ],
+   "v": [
+    "word",
+    "買不起",
+    "Records cost too much"
+   ]
+  },
+  {
+   "zh": "點一杯咖啡，就能坐一下午，聽老闆整面牆的唱片。",
+   "en": "One coffee bought you an afternoon with the owner's record wall.",
+   "hl": [
+    "一杯咖啡"
+   ],
+   "v": [
+    "photo",
+    "ramble",
+    "老喫茶店的門口（示意）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "想聽哪張，寫在紙條上交給老闆。",
+   "en": "Want a record? Write it on a slip and hand it over.",
+   "hl": [
+    "紙條"
+   ],
+   "v": [
+    "word",
+    "寫紙條點歌",
+    "Requests on paper"
+   ]
+  },
+  {
+   "zh": "咖啡不是主角，它是你的入場券。",
+   "en": "The coffee isn't the point. It's your ticket in.",
+   "hl": [
+    "入場券"
+   ],
+   "v": [
+    "cmp",
+    "咖啡",
+    "入場券",
+    "在 Jazz 喫茶"
+   ]
+  },
+  {
+   "zh": "Coltrane 的新唱片，很多樂迷就是在這種店裡第一次聽到。",
+   "en": "Many fans first heard Coltrane's new records in places like this.",
+   "hl": [
+    "Coltrane"
+   ],
+   "v": [
+    "photo",
+    "trane",
+    "John Coltrane, 1963",
+    "wide"
+   ]
+  },
+  {
+   "zh": "如果是你，願意為了一張唱片，安靜坐一個下午嗎？",
+   "en": "Would you sit in silence all afternoon for one record?",
+   "hl": [
+    "安靜"
+   ],
+   "v": [
+    "chips",
+    [
+     "願意",
+     "我會想聊天"
+    ],
+    "留言告訴我們"
+   ]
+  }
+ ]
+}

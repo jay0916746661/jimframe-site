@@ -1,0 +1,140 @@
+{
+ "id": "collab_sd_jazz",
+ "brand": "Social Dance 101",
+ "tag": "Swing｜1926",
+ "accent": [
+  "#ff4fd8",
+  "#6c7bff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 112,
+  "mode": "minor"
+ },
+ "images": {
+  "savoy": {
+   "src": "savoy1936.jpg",
+   "credit": "照片：1936 年 Savoy Ballroom／佚名（公有領域）"
+  },
+  "dizzy": {
+   "src": "gillespie1947.jpg",
+   "credit": "照片：William P. Gottlieb／美國國會圖書館（公有領域）"
+  },
+  "puente": {
+   "src": "puente.jpg",
+   "credit": "照片：Tito Puente／Kingkongphoto（CC BY-SA 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "爵士樂一開始，是拿來跳的。",
+   "en": "Jazz was made for dancing first.",
+   "hl": [
+    "拿來跳的"
+   ],
+   "v": [
+    "word",
+    "拿來跳的",
+    "Made for dancing"
+   ]
+  },
+  {
+   "zh": "1926 年，紐約哈林區的 Savoy Ballroom 開幕。",
+   "say": "一九二六年，紐約哈林區的 Savoy Ballroom 開幕。",
+   "en": "1926: the Savoy Ballroom opens in Harlem.",
+   "hl": [
+    "Savoy Ballroom"
+   ],
+   "v": [
+    "year",
+    "1926",
+    "Savoy Ballroom 開幕"
+   ]
+  },
+  {
+   "zh": "台上大樂隊一路搖擺，台下的人跳出了 Lindy Hop。",
+   "en": "The big band swung, and the crowd invented the Lindy Hop.",
+   "hl": [
+    "Lindy Hop"
+   ],
+   "v": [
+    "photo",
+    "savoy",
+    "1936 年的 Savoy 舞池",
+    "wide"
+   ]
+  },
+  {
+   "zh": "傳說這個名字，來自 1927 年飛越大西洋的林白。",
+   "say": "傳說這個名字，來自一九二七年飛越大西洋的林白。",
+   "en": "Legend says it's named after Lindbergh's 1927 flight.",
+   "hl": [
+    "林白"
+   ],
+   "v": [
+    "q",
+    "？",
+    "Lindy＝林白？"
+   ]
+  },
+  {
+   "zh": "到了 1940 年代，Bebop 越吹越快，舞者跟不上了。",
+   "say": "到了一九四零年代，Bebop 越吹越快，舞者跟不上了。",
+   "en": "In the '40s, bebop got too fast to dance to.",
+   "hl": [
+    "Bebop"
+   ],
+   "v": [
+    "photo",
+    "dizzy",
+    "Bebop 代表人物 Dizzy Gillespie",
+    "wide"
+   ]
+  },
+  {
+   "zh": "爵士從舞池，走進了只能坐著聽的俱樂部。",
+   "en": "Jazz moved from the dance floor to the listening room.",
+   "hl": [
+    "坐著聽"
+   ],
+   "v": [
+    "cmp",
+    "在舞池跳",
+    "坐著聽",
+    "爵士的轉彎"
+   ]
+  },
+  {
+   "zh": "舞者沒有消失，他們跟著拉丁爵士，跳起了 Mambo。",
+   "en": "Dancers didn't vanish. They followed Latin jazz into the mambo.",
+   "hl": [
+    "Mambo"
+   ],
+   "v": [
+    "photo",
+    "puente",
+    "曼波之王 Tito Puente",
+    "tall"
+   ]
+  },
+  {
+   "zh": "如果是你，聽到搖擺樂會站起來跳，還是坐著聽？",
+   "en": "Swing comes on: do you dance or sit and listen?",
+   "hl": [
+    "跳",
+    "坐著聽"
+   ],
+   "v": [
+    "chips",
+    [
+     "站起來跳",
+     "坐著聽"
+    ],
+    "留言告訴我們"
+   ]
+  }
+ ]
+}

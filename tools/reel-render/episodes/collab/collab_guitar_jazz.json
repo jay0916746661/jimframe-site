@@ -1,0 +1,147 @@
+{
+ "id": "collab_guitar_jazz",
+ "brand": "六弦101",
+ "tag": "ES-150｜1936",
+ "accent": [
+  "#ffb35c",
+  "#e5484d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 52,
+  "bpm": 104,
+  "mode": "minor"
+ },
+ "images": {
+  "band": {
+   "src": "basie1941.jpg",
+   "credit": "照片：William P. Gottlieb, 約 1941／美國國會圖書館（公有領域）"
+  },
+  "es150": {
+   "src": "es150ad.jpg",
+   "credit": "照片：Gibson 1939–40 年廣告（公有領域）"
+  },
+  "cc": {
+   "src": "christian1939.jpg",
+   "credit": "照片：Charlie Christian, 1939／Charles B. Nadell, DownBeat（公有領域）"
+  },
+  "bg": {
+   "src": "goodman_christian.jpg",
+   "credit": "照片：Benny Goodman 與 Charlie Christian, 1941／Metronome（公有領域）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "在大樂隊裡，吉他手原本是聽不見的那個人。",
+   "en": "In a big band, the guitarist used to be the one nobody could hear.",
+   "hl": [
+    "聽不見"
+   ],
+   "v": [
+    "word",
+    "聽不見",
+    "The inaudible one"
+   ]
+  },
+  {
+   "zh": "十幾支管樂一起吹，木吉他只能在後面刷和弦打拍子。",
+   "en": "A dozen horns up front; the guitar just strummed time in the back.",
+   "hl": [
+    "刷和弦"
+   ],
+   "v": [
+    "photo",
+    "band",
+    "1940 年代初的大樂隊",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1936 年，Gibson 推出 ES-150，琴身裝上拾音器，插上音箱就能被聽見。",
+   "say": "一九三六年，Gibson 推出 ES-150，琴身裝上拾音器，插上音箱就能被聽見。",
+   "en": "1936: Gibson's ES-150 adds a pickup. Plug in, and you're heard.",
+   "hl": [
+    "ES-150"
+   ],
+   "v": [
+    "photo",
+    "es150",
+    "Gibson ES-150 當年的廣告",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1939 年，23 歲的 Charlie Christian 加入 Benny Goodman 的樂團。",
+   "say": "一九三九年，二十三歲的 Charlie Christian 加入 Benny Goodman 的樂團。",
+   "en": "1939: 23-year-old Charlie Christian joins Benny Goodman.",
+   "hl": [
+    "Charlie Christian"
+   ],
+   "v": [
+    "photo",
+    "cc",
+    "Charlie Christian, 1939",
+    "tall"
+   ]
+  },
+  {
+   "zh": "他讓吉他像薩克斯風一樣，一個音一個音地 solo。",
+   "en": "He soloed note by note, like a saxophone.",
+   "hl": [
+    "像薩克斯風"
+   ],
+   "v": [
+    "cmp",
+    "刷和弦",
+    "單音 solo",
+    "吉他的新位置"
+   ]
+  },
+  {
+   "zh": "1942 年，他因肺結核過世，只有 25 歲。",
+   "say": "一九四二年，他因肺結核過世，只有二十五歲。",
+   "en": "He died of tuberculosis in 1942. He was 25.",
+   "hl": [
+    "25 歲"
+   ],
+   "v": [
+    "num",
+    25,
+    "",
+    "歲",
+    "Charlie Christian 過世時"
+   ]
+  },
+  {
+   "zh": "那顆拾音器，後來就被叫做 Charlie Christian pickup。",
+   "en": "That pickup is still called the Charlie Christian pickup.",
+   "hl": [
+    "Charlie Christian pickup"
+   ],
+   "v": [
+    "photo",
+    "bg",
+    "和 Benny Goodman, 1941",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你最先愛上的，是電吉他還是木吉他的聲音？",
+   "en": "Which sound got you first: electric or acoustic?",
+   "hl": [
+    "電吉他",
+    "木吉他"
+   ],
+   "v": [
+    "chips",
+    [
+     "電吉他",
+     "木吉他"
+    ],
+    "留言告訴我們"
+   ]
+  }
+ ]
+}

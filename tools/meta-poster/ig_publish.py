@@ -17,6 +17,7 @@ python ig_publish.py --check   只檢查權限與帳號，寫 ig_status.txt
   不想跟限動的帳號寫進 STORY_SKIP；整個關掉把 STORY_ON 改成 False。輪播與試用 Reel 不跟。
 - media 是 repo 內的相對路徑，用 GitHub Pages 網址給 IG 抓（push 後約 1–2 分鐘才生效）。
 """
+import json
 import csv, sys, time, pathlib
 from datetime import datetime, timedelta, timezone
 
@@ -28,7 +29,7 @@ HERE = pathlib.Path(__file__).parent
 QUEUE = HERE / "ig_queue.csv"
 STATUS = HERE / "ig_status.txt"
 LATE = timedelta(hours=3)
-FIELDS = ["id", "account", "publish_at", "type", "media", "caption", "status", "post_id", "note", "retry", "trial"]
+FIELDS = ["id", "account", "publish_at", "type", "media", "caption", "status", "post_id", "note", "retry", "trial", "collab"]
 STORY_LOG = HERE / "ig_story_log.csv"
 STORY_ON = True          # 正式 Reel 發出後自動跟一則限動
 STORY_SKIP = set()       # 不跟限動的帳號（填 ig_queue.csv 的 account）
@@ -83,6 +84,10 @@ def publish(row, igid, tok):
             extra["trial_params"] = {"graduation_strategy": trial if trial == "SS_PERFORMANCE" else "MANUAL"}
         else:
             extra["share_to_feed"] = "true"
+        collab = [u.strip().lstrip("@") for u in (row.get("collab") or "").replace(",", " ").split() if u.strip()]
+        if collab:
+            # 協作貼文：對方帳號要在 IG App 按「接受」才會出現在對方格子裡（最多 3 個）
+            extra["collaborators"] = json.dumps(collab[:3])
         c = meta.post(f"{igid}/media", tok, media_type="REELS", video_url=urls[0], caption=cap, **extra)
         wait_ready(c["id"], tok)
         cid = c["id"]
@@ -151,7 +156,7 @@ def read():
     with QUEUE.open(encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     for r in rows:
-        for k in ("retry", "trial"):
+        for k in ("retry", "trial", "collab"):
             r[k] = (r.get(k) or "").strip()
     return rows
 
