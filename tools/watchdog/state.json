@@ -1,4 +1,5 @@
 {
+ "bad:IG:ig-rent-q04-c:失敗": "2026-12-04",
  "bad:IG:perfume-b01-t:失敗": "2026-12-02",
  "bad:IG:zhinv-01-c:失敗": "2026-12-03",
  "degraded:jazz101tw": "2026-12-03",
@@ -40,8 +41,17 @@
  "run:47019800619": "2026-12-03",
  "run:47019805632": "2026-12-03",
  "run:47019809506": "2026-12-03",
+ "run:47068272823": "2026-12-04",
  "run:47121417795": "2026-12-03",
  "run:47121452424": "2026-12-03",
  "run:47128046786": "2026-12-03",
- "stock:love.manual.tw:crit": "2026-11-29"
+ "run:47134561554": "2026-12-04",
+ "run:47139499451": "2026-12-04",
+ "stock:love.manual.tw:crit": "2026-11-29",
+ "stuck:Threads:weekendmap-long-1203-1": "2026-12-04",
+ "stuck:Threads:weekendmap-long-1203-2": "2026-12-04",
+ "stuck:Threads:weekendmap-long-1203-3": "2026-12-04",
+ "stuck:Threads:weekendmap-long-1203-4": "2026-12-04",
+ "stuck:Threads:weekendmap-long-1203-5": "2026-12-04",
+ "stuck:YT:2026-12-04": "2026-12-04"
 }
