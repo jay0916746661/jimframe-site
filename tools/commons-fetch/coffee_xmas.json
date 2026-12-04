@@ -1,0 +1,18 @@
+{
+ "pike_place": ["Original Starbucks Pike Place Market", "Starbucks 1912 Pike Place"],
+ "beans_scoop": ["coffee beans scoop", "coffee beans burlap bag"],
+ "poinsettia": ["Poinsettia Euphorbia pulcherrima"],
+ "seattle_winter": ["Pike Place Market sign night", "Seattle Christmas lights"],
+ "bach_portrait": ["File:Johann Sebastian Bach.jpg", "Bach Haussmann 1748"],
+ "zimmermann": ["Zimmermannsches Kaffeehaus Leipzig", "Katharinenstrasse Leipzig Kupferstich"],
+ "leipzig_church": ["Thomaskirche Leipzig", "Nikolaikirche Leipzig Innenraum"],
+ "oratorio_ms": ["Weihnachtsoratorium Autograph", "BWV 248 manuscript"],
+ "eth_ceremony": ["Ethiopian coffee ceremony", "jebena buna"],
+ "eth_genna": ["Ethiopian Christmas Lalibela", "Genna Ethiopia church"],
+ "magi": ["Adoration of the Magi Ethiopian painting", "Three Magi mosaic Ravenna"],
+ "harvest": ["coffee cherry picking", "coffee harvest Guatemala", "coffee harvest Ethiopia"],
+ "cherries": ["ripe coffee cherries branch"],
+ "lucia": ["Lucia procession Sweden", "Luciatåg"],
+ "lussekatt": ["Lussekatt saffron bun", "Lussekatter"],
+ "fika": ["fika coffee Sweden", "kanelbulle coffee"]
+}
