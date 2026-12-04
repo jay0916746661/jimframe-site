@@ -1,0 +1,85 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#ffd6d0",
+  "#e0483e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 124,
+  "mode": "minor"
+ },
+ "tag": "X夫人｜1884",
+ "images": {
+  "shoulder": {
+   "src": "img/art101_mh59_full.jpg",
+   "credit": "圖：薩金特《X夫人》（局部）；John Singer Sargent；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Madame_X_(Madame_Pierre_Gautreau),_John_Singer_Sargent,_1884_(unfree_frame_crop).jpg",
+   "crop": [
+    500,
+    895,
+    550,
+    685
+   ]
+  }
+ },
+ "id": "art101_mh59_t",
+ "lines": [
+  {
+   "zh": "一條肩帶，能掀起一場醜聞嗎？",
+   "en": "Can one strap cause a scandal?",
+   "hl": [
+    "肩帶"
+   ],
+   "v": [
+    "photo",
+    "shoulder",
+    "右肩的肩帶",
+    "sq"
+   ]
+  },
+  {
+   "zh": "1884年的巴黎：能。",
+   "en": "Paris, 1884: yes.",
+   "hl": [
+    "能"
+   ],
+   "v": [
+    "year",
+    "1884",
+    "巴黎沙龍・醜聞"
+   ],
+   "say": "一八八四年的巴黎：能。"
+  },
+  {
+   "zh": "展場前議論不斷，嘲笑多過讚美。",
+   "en": "Crowds mocked more than they praised.",
+   "hl": [
+    "嘲笑"
+   ],
+   "v": [
+    "word",
+    "嘲笑多過讚美",
+    "More mockery than praise"
+   ]
+  },
+  {
+   "zh": "你覺得呢？",
+   "en": "What do you think?",
+   "hl": [
+    "你"
+   ],
+   "v": [
+    "chips",
+    [
+     "太誇張",
+     "真的嚴重"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

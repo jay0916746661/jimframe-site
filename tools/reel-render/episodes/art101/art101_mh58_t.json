@@ -1,0 +1,127 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#e6fff4",
+  "#1fbf8f"
+ ],
+ "tts": {
+  "engine": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 100,
+  "mode": "minor"
+ },
+ "tag": "阿黛兒·布洛赫-鮑爾肖像 I｜1907",
+ "images": {
+  "full": {
+   "src": "img/art101_mh58_full.jpg",
+   "credit": "圖：克林姆《阿黛兒·布洛赫-鮑爾肖像 I》，Neue Galerie；Gustav Klimt；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_046.jpg"
+  },
+  "face": {
+   "src": "img/art101_mh58_full.jpg",
+   "credit": "圖：克林姆《阿黛兒·布洛赫-鮑爾肖像 I》（局部）；Gustav Klimt；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_046.jpg",
+   "crop": [
+    640,
+    0,
+    540,
+    560
+   ]
+  },
+  "belvedere": {
+   "src": "img/art101_mh58_belvedere.jpg",
+   "credit": "圖：維也納美景宮；Isiwal；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Wien_Oberes_Belvedere_Ostseite.jpg"
+  },
+  "neue": {
+   "src": "img/art101_mh58_neue.jpg",
+   "credit": "圖：紐約 Neue Galerie；Eden, Janine and Jim from New York City；Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Neue_Galerie_New_York_(51333722560).jpg"
+  }
+ },
+ "id": "art101_mh58_t",
+ "lines": [
+  {
+   "zh": "一幅被納粹搶走的名畫，在國家美術館掛了幾十年。",
+   "en": "A painting looted by the Nazis hung in a state museum for decades.",
+   "hl": [
+    "納粹"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "克林姆 1907",
+    "tall"
+   ]
+  },
+  {
+   "zh": "它該還給原本的家族，還是留給全國人看？",
+   "en": "Return it to the family, or keep it for the public?",
+   "hl": [
+    "家族"
+   ],
+   "v": [
+    "cmp",
+    "還給家族",
+    "留給國家",
+    "你站哪邊？"
+   ]
+  },
+  {
+   "zh": "它在維也納美景宮掛了幾十年。",
+   "en": "It hung in Vienna’s Belvedere for decades.",
+   "hl": [
+    "美景宮"
+   ],
+   "v": [
+    "photo",
+    "belvedere",
+    "維也納美景宮",
+    "wide"
+   ]
+  },
+  {
+   "zh": "姪女瑪麗亞·阿特曼告到美國最高法院。",
+   "en": "The niece, Maria Altmann, took it to the US Supreme Court.",
+   "hl": [
+    "最高法院"
+   ],
+   "v": [
+    "word",
+    "打到最高法院",
+    "All the way to the Supreme Court"
+   ]
+  },
+  {
+   "zh": "2006年，仲裁庭判：還給家族。",
+   "en": "2006: the panel ruled it must be returned.",
+   "hl": [
+    "還給家族"
+   ],
+   "v": [
+    "year",
+    "2006",
+    "仲裁：歸還"
+   ],
+   "say": "二〇〇六年，仲裁庭判：還給家族。"
+  },
+  {
+   "zh": "如果你是法官，你怎麼判？",
+   "en": "If you were the judge?",
+   "hl": [
+    "法官"
+   ],
+   "v": [
+    "chips",
+    [
+     "還給家族",
+     "留在美術館"
+    ],
+    "留言投票"
+   ]
+  }
+ ]
+}

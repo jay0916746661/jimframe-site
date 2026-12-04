@@ -1,0 +1,58 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#ffffff",
+  "#9aa3ad"
+ ],
+ "tts": {
+  "engine": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 62,
+  "mode": "minor"
+ },
+ "tag": "根特祭壇畫｜1432",
+ "images": {},
+ "id": "art101_mh57_t",
+ "lines": [
+  {
+   "zh": "1934年4月10日夜裡，一塊畫板被偷了。",
+   "en": "April 10, 1934. A panel vanished in the night.",
+   "hl": [
+    "被偷"
+   ],
+   "v": [
+    "year",
+    "1934",
+    "4 月 10 日夜裡"
+   ],
+   "say": "一九三四年四月十日夜裡，一塊畫板被偷了。"
+  },
+  {
+   "zh": "小偷臨死前說：只有他知道畫在哪。",
+   "en": "The thief said on his deathbed: only he knew where it was.",
+   "hl": [
+    "只有他知道"
+   ],
+   "v": [
+    "word",
+    "只有他知道",
+    "Only he knew"
+   ]
+  },
+  {
+   "zh": "他沒說出口。到今天，還下落不明。",
+   "en": "He never said. It is still missing.",
+   "hl": [
+    "下落不明"
+   ],
+   "v": [
+    "q",
+    "？",
+    "《公正的法官》在哪裡？"
+   ]
+  }
+ ]
+}

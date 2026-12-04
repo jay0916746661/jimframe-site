@@ -1,0 +1,64 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#ffffff",
+  "#9aa3ad"
+ ],
+ "tts": {
+  "engine": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 118,
+  "mode": "minor",
+  "music_db": 6
+ },
+ "tag": "百駿圖｜1728",
+ "images": {},
+ "id": "art101_mh44_t",
+ "lines": [
+  {
+   "zh": "一張畫，大約一百匹馬。",
+   "en": "One painting. About a hundred horses.",
+   "hl": [
+    "一百匹馬"
+   ],
+   "v": [
+    "num",
+    100,
+    "",
+    "匹",
+    "郎世寧《百駿圖》"
+   ]
+  },
+  {
+   "zh": "畫家是義大利人，畫給中國皇帝。",
+   "en": "An Italian painter, for a Chinese emperor.",
+   "hl": [
+    "義大利人"
+   ],
+   "v": [
+    "cmp",
+    "義大利人",
+    "中國皇帝",
+    "郎世寧・1728"
+   ]
+  },
+  {
+   "zh": "你數得完嗎？",
+   "en": "Can you count them all?",
+   "hl": [
+    "數得完"
+   ],
+   "v": [
+    "chips",
+    [
+     "數得完",
+     "放棄"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

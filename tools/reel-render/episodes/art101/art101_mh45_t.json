@@ -1,0 +1,92 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#ffffff",
+  "#9aa3ad"
+ ],
+ "tts": {
+  "engine": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 124,
+  "mode": "minor"
+ },
+ "tag": "清明上河圖（清院本）｜1736",
+ "images": {},
+ "id": "art101_mh45_t",
+ "lines": [
+  {
+   "zh": "大家都以為，台北故宮的《清明上河圖》是張擇端畫的。",
+   "en": "Everyone thinks Taipei’s Qingming scroll is Zhang Zeduan’s.",
+   "hl": [
+    "張擇端"
+   ],
+   "v": [
+    "word",
+    "張擇端畫的？",
+    "Zhang Zeduan’s?"
+   ]
+  },
+  {
+   "zh": "其實是清朝宮廷的5位畫家合畫的，叫「清院本」。",
+   "en": "It’s the Qing Court Version, by five court painters.",
+   "hl": [
+    "清院本"
+   ],
+   "v": [
+    "num",
+    5,
+    "",
+    "位",
+    "宮廷畫家合畫"
+   ],
+   "say": "其實是清朝宮廷的五位畫家合畫的，叫「清院本」。"
+  },
+  {
+   "zh": "原作528公分，清院本1152.8公分，長了兩倍多。",
+   "en": "Original 528 cm; Qing version 1152.8 cm.",
+   "hl": [
+    "兩倍多"
+   ],
+   "v": [
+    "cmp",
+    "原作 528 公分",
+    "清院本 1152.8 公分",
+    "長了兩倍多"
+   ],
+   "say": "原作五百二十八公分，清院本一千一百五十二點八公分，長了兩倍多。"
+  },
+  {
+   "zh": "裡面有4000多個人。",
+   "en": "More than 4,000 people inside.",
+   "hl": [
+    "4000"
+   ],
+   "v": [
+    "num",
+    4000,
+    "",
+    "多人",
+    "畫裡的人數"
+   ],
+   "say": "裡面有四千多個人。"
+  },
+  {
+   "zh": "原作在北京，清院本在台北，你想先看哪一卷？",
+   "en": "Original in Beijing, Qing version in Taipei. Which first?",
+   "hl": [
+    "台北"
+   ],
+   "v": [
+    "chips",
+    [
+     "北京原作",
+     "台北清院本"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

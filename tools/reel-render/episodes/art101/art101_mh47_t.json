@@ -1,0 +1,131 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#e3f5d8",
+  "#4fb06a"
+ ],
+ "tts": {
+  "engine": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "tag": "石川欽一郎｜台北總督府 1916",
+ "images": {
+  "portrait": {
+   "src": "img/art101_mh47_portrait.jpg",
+   "credit": "圖：石川欽一郎肖像，彭瑞麟攝；彭瑞麟/台北亞圃廬寫真場；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Ishikawa_Kinichiro.jpg"
+  },
+  "other": {
+   "src": "img/art101_mh47_other.jpg",
+   "credit": "圖：石川欽一郎，絹本水彩；Ishikawa Kinichiro；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Watercolour_on_silk_by_Ishikawa_Kinichiro.jpg"
+  },
+  "school": {
+   "src": "img/art101_mh47_school.jpg",
+   "credit": "圖：石川欽一郎與學生彭瑞麟，1926；Peng Ruilin；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Ishikawa_Kinichir%C5%8D_and_Peng_Ruilin_1926.jpg"
+  },
+  "gov": {
+   "src": "img/art101_mh47_gov.jpg",
+   "credit": "圖：石川欽一郎，台北的帝國生命保險大樓；Ishikawa Kinichiro；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Imperial_Life_Insurance_Building_in_Taihoku_by_Ishikawa_Kinichir%C5%8D.jpg"
+  }
+ },
+ "id": "art101_mh47_t",
+ "lines": [
+  {
+   "zh": "台灣第一代西畫家，有一個共同的老師。",
+   "en": "Taiwan’s first Western-style painters shared one teacher.",
+   "hl": [
+    "老師"
+   ],
+   "v": [
+    "word",
+    "共同的老師",
+    "One teacher"
+   ]
+  },
+  {
+   "zh": "倪蔣懷。",
+   "en": "Ni Chiang-huai.",
+   "hl": [
+    "倪蔣懷"
+   ],
+   "v": [
+    "word",
+    "倪蔣懷",
+    "Student 1"
+   ]
+  },
+  {
+   "zh": "陳澄波。",
+   "en": "Chen Cheng-po.",
+   "hl": [
+    "陳澄波"
+   ],
+   "v": [
+    "word",
+    "陳澄波",
+    "Student 2"
+   ]
+  },
+  {
+   "zh": "李石樵、李梅樹。",
+   "en": "Li Shih-chiao, Li Mei-shu.",
+   "hl": [
+    "李梅樹"
+   ],
+   "v": [
+    "word",
+    "李石樵・李梅樹",
+    "Students 3 & 4"
+   ]
+  },
+  {
+   "zh": "老師是石川欽一郎，他帶學生走出教室畫寫生。",
+   "en": "Their teacher, Ishikawa Kinichiro, took them outdoors to paint.",
+   "hl": [
+    "石川欽一郎"
+   ],
+   "v": [
+    "photo",
+    "portrait",
+    "石川欽一郎",
+    "tall"
+   ]
+  },
+  {
+   "zh": "他也畫台北，這是當年的帝國生命保險大樓。",
+   "en": "He painted Taipei too.",
+   "hl": [
+    "台北"
+   ],
+   "v": [
+    "photo",
+    "gov",
+    "石川欽一郎筆下的台北",
+    "wide"
+   ]
+  },
+  {
+   "zh": "標記一個改變過你的老師。",
+   "en": "Tag a teacher who changed you.",
+   "hl": [
+    "老師"
+   ],
+   "v": [
+    "chips",
+    [
+     "有這樣的老師",
+     "還沒遇到"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

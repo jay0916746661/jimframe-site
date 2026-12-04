@@ -1,0 +1,63 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#ffffff",
+  "#9aa3ad"
+ ],
+ "tts": {
+  "engine": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 118,
+  "mode": "minor",
+  "music_db": 6
+ },
+ "tag": "薩莫色雷斯的勝利女神｜1863",
+ "images": {},
+ "id": "art101_mh53_t",
+ "lines": [
+  {
+   "zh": "她沒有手臂。",
+   "en": "She has no arms.",
+   "hl": [
+    "手臂"
+   ],
+   "v": [
+    "word",
+    "沒有手臂",
+    "No arms"
+   ]
+  },
+  {
+   "zh": "但她的手，一直就在羅浮宮的玻璃櫃裡。",
+   "en": "But her hand has been in a Louvre display case all along.",
+   "hl": [
+    "玻璃櫃"
+   ],
+   "v": [
+    "num",
+    27,
+    "",
+    "公分",
+    "右手・羅浮宮的玻璃櫃"
+   ]
+  },
+  {
+   "zh": "你走過的時候，有看到嗎？",
+   "en": "Did you notice it?",
+   "hl": [
+    "看到"
+   ],
+   "v": [
+    "chips",
+    [
+     "有看到",
+     "完全沒注意"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

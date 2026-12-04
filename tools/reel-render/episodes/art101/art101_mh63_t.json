@@ -1,0 +1,117 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#ffe9c7",
+  "#f08a24"
+ ],
+ "tts": {
+  "engine": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb"
+ },
+ "look": {
+  "key": 62,
+  "bpm": 112,
+  "mode": "major"
+ },
+ "tag": "梵谷《紅色葡萄園》｜1888",
+ "images": {
+  "vineyard": {
+   "src": "img/art101_mh63_vineyard.jpg",
+   "credit": "圖：梵谷《紅色葡萄園》1888，普希金博物館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_vineyards.jpg"
+  },
+  "selfp": {
+   "src": "img/art101_mh63_selfp.jpg",
+   "credit": "圖：梵谷自畫像（示意）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg"
+  },
+  "tanguy": {
+   "src": "img/art101_mh63_tanguy.jpg",
+   "credit": "圖：梵谷《唐吉老爹》1887；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Portrait_of_Pere_Tanguy_1887-8.JPG"
+  }
+ },
+ "id": "art101_mh63_t",
+ "lines": [
+  {
+   "zh": "大家都以為，梵谷一輩子只賣出一幅畫。",
+   "en": "Everyone says Van Gogh sold just one painting.",
+   "hl": [
+    "一幅畫"
+   ],
+   "v": [
+    "word",
+    "只賣出一幅？",
+    "Only one?"
+   ]
+  },
+  {
+   "zh": "其實他還用一幅靜物，換到了一條地毯。",
+   "en": "He also traded a still life for a rug.",
+   "hl": [
+    "地毯"
+   ],
+   "v": [
+    "cmp",
+    "燻鯡魚靜物",
+    "一條地毯",
+    "以畫換物"
+   ]
+  },
+  {
+   "zh": "也替唐吉老爹的朋友畫肖像，收了20法郎。",
+   "en": "And painted a portrait for 20 francs.",
+   "hl": [
+    "20法郎"
+   ],
+   "v": [
+    "photo",
+    "tanguy",
+    "梵谷《唐吉老爹》",
+    "tall"
+   ],
+   "say": "也替唐吉老爹的朋友畫肖像，收了二十法郎。"
+  },
+  {
+   "zh": "確定賣出的，是《紅色葡萄園》，400法郎。",
+   "en": "The one confirmed sale: The Red Vineyard, 400 francs.",
+   "hl": [
+    "紅色葡萄園"
+   ],
+   "v": [
+    "photo",
+    "vineyard",
+    "《紅色葡萄園》1888",
+    "wide"
+   ],
+   "say": "確定賣出的，是《紅色葡萄園》，四百法郎。"
+  },
+  {
+   "zh": "所以，不是完全沒賣過。",
+   "en": "So: not zero sales.",
+   "hl": [
+    "沒賣過"
+   ],
+   "v": [
+    "word",
+    "不是完全沒賣過",
+    "Not zero"
+   ]
+  },
+  {
+   "zh": "傳給那個說梵谷只賣出一幅畫的朋友。",
+   "en": "Send this to the friend who says he sold only one.",
+   "hl": [
+    "朋友"
+   ],
+   "v": [
+    "chips",
+    [
+     "傳了",
+     "我就是那個人"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

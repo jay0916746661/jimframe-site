@@ -1,0 +1,138 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#d9f6ff",
+  "#33c7ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 104,
+  "mode": "minor"
+ },
+ "tag": "拉奧孔群像｜1506 出土",
+ "images": {
+  "statue": {
+   "src": "img/art101_mh51_statue.jpg",
+   "credit": "圖：拉奧孔群像，梵蒂岡博物館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg"
+  },
+  "michelangelo": {
+   "src": "img/art101_mh51_michelangelo.jpg",
+   "credit": "圖：達尼埃萊・達・沃爾泰拉／米開朗基羅肖像（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_%C3%81ngel,_por_Daniele_da_Volterra_(detalle).jpg"
+  },
+  "arm": {
+   "src": "img/art101_mh51_statue.jpg",
+   "credit": "圖：拉奧孔群像（局部），梵蒂岡博物館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg",
+   "crop": [
+    182,
+    136,
+    567,
+    613
+   ]
+  }
+ },
+ "id": "art101_mh51_t",
+ "lines": [
+  {
+   "zh": "這隻手臂，原本應該長怎樣？",
+   "en": "What should this arm really look like?",
+   "hl": [
+    "手臂"
+   ],
+   "v": [
+    "photo",
+    "arm",
+    "拉奧孔的右手臂",
+    "sq"
+   ]
+  },
+  {
+   "zh": "伸直？往後彎？還是根本沒有？",
+   "en": "Straight? Bent back? Or none at all?",
+   "hl": [
+    "往後彎"
+   ],
+   "v": [
+    "chips",
+    [
+     "伸直",
+     "往後彎",
+     "沒有手臂"
+    ],
+    "先猜再往下看"
+   ]
+  },
+  {
+   "zh": "答案：往後彎。",
+   "en": "Answer: bent back.",
+   "hl": [
+    "往後彎"
+   ],
+   "v": [
+    "word",
+    "往後彎",
+    "Bent back"
+   ]
+  },
+  {
+   "zh": "20世紀初，有人在石匠作坊找到那截彎曲的手臂。",
+   "en": "In the early 1900s, the bent arm turned up in a stonemason’s shop.",
+   "hl": [
+    "石匠作坊"
+   ],
+   "v": [
+    "word",
+    "石匠作坊",
+    "Found in a workshop"
+   ],
+   "say": "二十世紀初，有人在石匠作坊找到那截彎曲的手臂。"
+  },
+  {
+   "zh": "在那之前的400多年，大家看到的都是伸直的版本。",
+   "en": "For 400 years before that, everyone saw it straight.",
+   "hl": [
+    "伸直"
+   ],
+   "v": [
+    "num",
+    400,
+    "",
+    "多年",
+    "裝錯的時間"
+   ]
+  },
+  {
+   "zh": "據說，米開朗基羅一開始就猜對了。",
+   "en": "Michelangelo, they say, guessed right from the start.",
+   "hl": [
+    "米開朗基羅"
+   ],
+   "v": [
+    "photo",
+    "michelangelo",
+    "米開朗基羅",
+    "tall"
+   ]
+  },
+  {
+   "zh": "你剛剛猜對了嗎？",
+   "en": "Did you guess right?",
+   "hl": [
+    "猜對"
+   ],
+   "v": [
+    "chips",
+    [
+     "猜對了",
+     "猜錯了"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

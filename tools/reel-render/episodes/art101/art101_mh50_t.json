@@ -1,0 +1,149 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#d9f6ff",
+  "#33c7ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 124,
+  "mode": "minor"
+ },
+ "tag": "拿破崙越過阿爾卑斯山｜1801",
+ "images": {
+  "david": {
+   "src": "img/art101_mh50_david.jpg",
+   "credit": "圖：大衛／拿破崙越過阿爾卑斯山，馬爾梅松城堡；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg"
+  },
+  "pass": {
+   "src": "img/art101_mh50_pass.jpg",
+   "credit": "圖：Photochrom Print Collection／大聖伯納德山口；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Bernard_Hospice_and_lake,_Valais,_Alps_of,_Switzerland-LCCN2001703325.jpg"
+  },
+  "horse": {
+   "src": "img/art101_mh50_david.jpg",
+   "credit": "圖：大衛／拿破崙越過阿爾卑斯山（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg",
+   "crop": [
+    390,
+    312,
+    910,
+    1143
+   ]
+  },
+  "rocks": {
+   "src": "img/art101_mh50_david.jpg",
+   "credit": "圖：大衛／拿破崙越過阿爾卑斯山（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg",
+   "crop": [
+    0,
+    1900,
+    900,
+    439
+   ]
+  },
+  "delaroche": {
+   "src": "img/art101_mh50_delaroche.jpg",
+   "credit": "圖：德拉羅什／拿破崙越過阿爾卑斯山，1850，沃克美術館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Delaroche_-_Napoleon_Crossing_the_Alps_-_Google_Art_Project_2.jpg"
+  },
+  "mule": {
+   "src": "img/art101_mh50_delaroche.jpg",
+   "credit": "圖：德拉羅什／拿破崙越過阿爾卑斯山（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Delaroche_-_Napoleon_Crossing_the_Alps_-_Google_Art_Project_2.jpg",
+   "crop": [
+    275,
+    1044,
+    1263,
+    1154
+   ]
+  }
+ },
+ "id": "art101_mh50_t",
+ "lines": [
+  {
+   "zh": "同一趟過山，兩個拿破崙，你選哪一個？",
+   "en": "Same crossing, two Napoleons. Pick one.",
+   "hl": [
+    "兩個拿破崙"
+   ],
+   "v": [
+    "cmp",
+    "戰馬",
+    "騾子",
+    "同一趟過山"
+   ]
+  },
+  {
+   "zh": "A：大衛畫的，騎著躍起的戰馬。",
+   "en": "A: David’s, on a rearing warhorse.",
+   "hl": [
+    "戰馬"
+   ],
+   "v": [
+    "photo",
+    "david",
+    "A｜大衛 1801",
+    "tall"
+   ]
+  },
+  {
+   "zh": "B：德拉羅什畫的，騎著騾子，由嚮導牽著走。",
+   "en": "B: Delaroche’s, on a mule led by a guide.",
+   "hl": [
+    "騾子"
+   ],
+   "v": [
+    "photo",
+    "delaroche",
+    "B｜德拉羅什 1850",
+    "tall"
+   ]
+  },
+  {
+   "zh": "真實的過山，天氣晴朗，他騎的是騾子。",
+   "en": "In reality, it was sunny, and he rode a mule.",
+   "hl": [
+    "騾子"
+   ],
+   "v": [
+    "photo",
+    "mule",
+    "真的騎騾子",
+    "sq"
+   ]
+  },
+  {
+   "zh": "但大家最熟的，是A。",
+   "en": "But A is the one everyone knows.",
+   "hl": [
+    "A"
+   ],
+   "v": [
+    "word",
+    "大家只記得 A",
+    "Everyone knows A"
+   ]
+  },
+  {
+   "zh": "你投A還是B？",
+   "en": "A or B?",
+   "hl": [
+    "A"
+   ],
+   "v": [
+    "chips",
+    [
+     "A 戰馬",
+     "B 騾子"
+    ],
+    "留言投票"
+   ]
+  }
+ ]
+}

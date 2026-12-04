@@ -1,0 +1,66 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#ffffff",
+  "#9aa3ad"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 124,
+  "mode": "minor"
+ },
+ "tag": "毛公鼎｜西周晚期",
+ "images": {
+  "full": {
+   "src": "img/art101_mh43_full.jpg",
+   "credit": "圖：國立故宮博物院／毛公鼎；Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Ding_cauldron_of_Duke_Mao.jpg"
+  }
+ },
+ "id": "art101_mh43_t",
+ "lines": [
+  {
+   "zh": "大家都以為，故宮三寶都是國寶。",
+   "en": "Everyone thinks all three treasures are National Treasures.",
+   "hl": [
+    "國寶"
+   ],
+   "v": [
+    "word",
+    "三寶＝國寶？",
+    "All three?"
+   ]
+  },
+  {
+   "zh": "其實三寶裡，只有毛公鼎是國寶。",
+   "en": "Only the Mao Gong Ding actually is.",
+   "hl": [
+    "毛公鼎"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "毛公鼎，台北故宮",
+    "sq"
+   ]
+  },
+  {
+   "zh": "翠玉白菜和肉形石呢？你猜它們是什麼等級？",
+   "en": "And the cabbage and the stone? Guess their rank.",
+   "hl": [
+    "等級"
+   ],
+   "v": [
+    "chips",
+    [
+     "也是國寶",
+     "重要古物"
+    ],
+    "先猜再看留言"
+   ]
+  }
+ ]
+}

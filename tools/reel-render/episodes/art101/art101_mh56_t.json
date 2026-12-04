@@ -1,0 +1,115 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#ffd6d0",
+  "#e0483e"
+ ],
+ "tts": {
+  "engine": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb"
+ },
+ "look": {
+  "key": 52,
+  "bpm": 96,
+  "mode": "minor"
+ },
+ "tag": "范米格倫｜1945",
+ "images": {
+  "goring": {
+   "src": "img/art101_mh56_goring.jpg",
+   "credit": "圖：范米格倫作畫，荷蘭國家檔案館；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Han_van_Meegeren,_werkend_aan_%27Christus_temidden_van_de_schriftgeleerden%27,_om_te_bewijzen_dat_hij_de_Emma%C3%BCsgangers_van,_RP-F-2005-10.jpg"
+  },
+  "painting": {
+   "src": "img/art101_mh56_painting.jpg",
+   "credit": "圖：1945 年范米格倫在看守下作畫，荷蘭國家檔案館；Koos Raucamp；Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:HanVanMeegerenOct1945.jpg"
+  },
+  "vermeer": {
+   "src": "img/art101_mh56_vermeer.jpg",
+   "credit": "圖：維梅爾《倒牛奶的女僕》，阿姆斯特丹國家博物館；Johannes Vermeer；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg"
+  }
+ },
+ "id": "art101_mh56_t",
+ "lines": [
+  {
+   "zh": "1947年，法庭判他偽造和詐欺，關1年。",
+   "en": "1947: guilty of forgery and fraud, one year.",
+   "hl": [
+    "偽造"
+   ],
+   "v": [
+    "year",
+    "1947",
+    "判決：偽造與詐欺"
+   ],
+   "say": "一九四七年，法庭判他偽造和詐欺，關一年。"
+  },
+  {
+   "zh": "奇怪的是，荷蘭人把他當英雄。",
+   "en": "Strangely, the Dutch saw him as a hero.",
+   "hl": [
+    "英雄"
+   ],
+   "v": [
+    "word",
+    "騙子變英雄",
+    "The forger became a hero"
+   ]
+  },
+  {
+   "zh": "因為他騙的人，是納粹高官戈林。",
+   "en": "Because the man he fooled was Göring.",
+   "hl": [
+    "戈林"
+   ],
+   "v": [
+    "photo",
+    "painting",
+    "1945 年，在看守下作畫",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他為了證明那幅「維梅爾」是假的，當著警衛的面再畫一幅。",
+   "en": "To prove it, he painted another \"Vermeer\" under guard.",
+   "hl": [
+    "再畫一幅"
+   ],
+   "v": [
+    "photo",
+    "goring",
+    "范米格倫",
+    "wide"
+   ]
+  },
+  {
+   "zh": "判決後不到兩個月，他就過世了，一天牢都沒坐。",
+   "en": "He died within two months, never serving a day.",
+   "hl": [
+    "一天牢"
+   ],
+   "v": [
+    "word",
+    "一天牢都沒坐",
+    "Never served a day"
+   ]
+  },
+  {
+   "zh": "分享給一個喜歡看詐騙故事的朋友。",
+   "en": "Share with a friend who loves a good con story.",
+   "hl": [
+    "朋友"
+   ],
+   "v": [
+    "chips",
+    [
+     "騙子",
+     "英雄"
+    ],
+    "你覺得他是？"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#e3f5d8",
+  "#4fb06a"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 62,
+  "bpm": 110,
+  "mode": "major"
+ },
+ "tag": "肉形石｜清",
+ "images": {
+  "full": {
+   "src": "img/art101_mh42_full.jpg",
+   "credit": "圖：Chainwit.／肉形石，國立故宮博物院；Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Braised_pork_stone,_Taipei_National_Palace_Museum_(2025)_-_img_04.jpg"
+  },
+  "side": {
+   "src": "img/art101_mh42_side.jpg",
+   "credit": "圖：Gary Todd／肉形石，國立故宮博物院；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Meat-shaped_Stone_(Jasper)_(27228557209).jpg"
+  },
+  "layers": {
+   "src": "img/art101_mh42_full.jpg",
+   "credit": "圖：Chainwit.／肉形石（局部），國立故宮博物院；Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Braised_pork_stone,_Taipei_National_Palace_Museum_(2025)_-_img_04.jpg",
+   "crop": [
+    430,
+    385,
+    850,
+    320
+   ]
+  },
+  "skin": {
+   "src": "img/art101_mh42_full.jpg",
+   "credit": "圖：Chainwit.／肉形石（局部），國立故宮博物院；Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Braised_pork_stone,_Taipei_National_Palace_Museum_(2025)_-_img_04.jpg",
+   "crop": [
+    320,
+    85,
+    1000,
+    320
+   ]
+  },
+  "aam": {
+   "src": "img/art101_mh42_aam.jpg",
+   "credit": "圖：Joy of Museums／舊金山亞洲藝術博物館；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Asian_Art_Museum_-_San_Francisco_-_Joy_of_Museums.jpg"
+  }
+ },
+ "id": "art101_mh42_t",
+ "lines": [
+  {
+   "zh": "猜猜看，這是什麼？",
+   "en": "Guess what this is.",
+   "hl": [
+    "什麼"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "這是什麼？",
+    "sq"
+   ]
+  },
+  {
+   "zh": "一塊肉？一塊石頭？還是一塊蠟？",
+   "en": "Meat? Stone? Or wax?",
+   "hl": [
+    "石頭"
+   ],
+   "v": [
+    "chips",
+    [
+     "肉",
+     "石頭",
+     "蠟"
+    ],
+    "先猜再往下看"
+   ]
+  },
+  {
+   "zh": "答案：石頭。台北故宮的肉形石。",
+   "en": "Answer: stone. The Meat-shaped Stone in Taipei.",
+   "hl": [
+    "石頭"
+   ],
+   "v": [
+    "word",
+    "是石頭",
+    "It’s a stone"
+   ]
+  },
+  {
+   "zh": "層次是天然的，醬色是染的，毛孔是一個一個刻的。",
+   "en": "Layers by nature, color dyed, pores carved one by one.",
+   "hl": [
+    "毛孔"
+   ],
+   "v": [
+    "photo",
+    "skin",
+    "毛孔是刻的",
+    "sq"
+   ]
+  },
+  {
+   "zh": "標記一個看到會餓的朋友。",
+   "en": "Tag a friend who gets hungry looking at this.",
+   "hl": [
+    "朋友"
+   ],
+   "v": [
+    "word",
+    "標記一個朋友",
+    "Tag a hungry friend"
+   ]
+  }
+ ]
+}

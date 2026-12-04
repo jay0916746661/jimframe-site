@@ -1,0 +1,120 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#ffffff",
+  "#9aa3ad"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 62,
+  "mode": "minor"
+ },
+ "tag": "富春山居圖｜1350",
+ "images": {
+  "full": {
+   "src": "img/art101_mh41_full.jpg",
+   "credit": "圖：黃公望／富春山居圖（無用師卷）局部，國立故宮博物院；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Huang_Gongwang._Dwelling_in_the_Fuchun_Mountains._detail._National_Palace_Museum,_Taipei.jpg"
+  },
+  "mid": {
+   "src": "img/art101_mh41_full.jpg",
+   "credit": "圖：黃公望／富春山居圖（無用師卷）局部，國立故宮博物院；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Huang_Gongwang._Dwelling_in_the_Fuchun_Mountains._detail._National_Palace_Museum,_Taipei.jpg",
+   "crop": [
+    0,
+    0,
+    1280,
+    702
+   ]
+  },
+  "remain": {
+   "src": "img/art101_mh41_remain.jpg",
+   "credit": "圖：黃公望／富春山居圖（剩山圖），浙江省博物館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwelling_in_the_Fuchun_Mountains_(first_half).JPG"
+  }
+ },
+ "id": "art101_mh41_t",
+ "lines": [
+  {
+   "zh": "2011年6月，台北故宮，兩段畫終於並排在一起。",
+   "en": "June 2011: two halves side by side at last.",
+   "hl": [
+    "並排"
+   ],
+   "v": [
+    "year",
+    "2011",
+    "台北故宮合璧"
+   ],
+   "say": "二〇一一年六月，台北故宮，兩段畫終於並排在一起。"
+  },
+  {
+   "zh": "它們已經分開了三百多年。",
+   "en": "They had been apart for over 300 years.",
+   "hl": [
+    "三百多年"
+   ],
+   "v": [
+    "num",
+    300,
+    "",
+    "多年",
+    "分開的時間"
+   ]
+  },
+  {
+   "zh": "這是後段《無用師卷》。",
+   "en": "This is the second half.",
+   "hl": [
+    "無用師卷"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "《無用師卷》，台北故宮",
+    "wide"
+   ]
+  },
+  {
+   "zh": "前段只剩51.4公分，叫《剩山圖》。",
+   "en": "The first half is only 51.4 cm long.",
+   "hl": [
+    "剩山圖"
+   ],
+   "v": [
+    "photo",
+    "remain",
+    "《剩山圖》，浙江省博物館",
+    "wide"
+   ],
+   "say": "前段只剩五十一點四公分，叫《剩山圖》。"
+  },
+  {
+   "zh": "畫為什麼會斷成兩截？",
+   "en": "Why was it split in two?",
+   "hl": [
+    "兩截"
+   ],
+   "v": [
+    "q",
+    "？",
+    "它為什麼斷成兩截？"
+   ]
+  },
+  {
+   "zh": "答案很狠，在上一支影片。",
+   "en": "The answer is brutal. It’s in the previous video.",
+   "hl": [
+    "上一支"
+   ],
+   "v": [
+    "word",
+    "答案在上一支",
+    "See the previous post"
+   ]
+  }
+ ]
+}

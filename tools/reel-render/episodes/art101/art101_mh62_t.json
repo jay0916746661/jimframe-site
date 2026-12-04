@@ -1,0 +1,198 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#fff3c4",
+  "#e8a317"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 62,
+  "mode": "minor"
+ },
+ "tag": "梵谷《向日葵》｜1888",
+ "images": {
+  "tokyo": {
+   "src": "img/art101_mh62_tokyo.jpg",
+   "credit": "圖：梵谷《向日葵》1888，SOMPO美術館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_Vase_with_Fifteen_Sunflowers.jpg"
+  },
+  "flowers": {
+   "src": "img/art101_mh62_tokyo.jpg",
+   "credit": "圖：梵谷《向日葵》（局部），SOMPO美術館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_Vase_with_Fifteen_Sunflowers.jpg",
+   "crop": [
+    52,
+    34,
+    423,
+    341
+   ]
+  },
+  "six": {
+   "src": "img/art101_mh62_six.jpg",
+   "credit": "圖：梵谷《花瓶裡的五朵向日葵》1888（1945 年燒毀）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Still_Life_-_Vase_with_Five_Sunflowers_(destroyed)_(JH_1560)_-_My_Dream.jpg"
+  },
+  "museum": {
+   "src": "img/art101_mh62_museum.jpg",
+   "credit": "圖：東京新宿 SOMPO美術館；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Sompo_Museum_of_Art_2024-01-25.jpg"
+  }
+ },
+ "id": "art101_mh62_t",
+ "lines": [
+  {
+   "zh": "兩幅梵谷《向日葵》，都到了日本，命運完全相反。",
+   "en": "Two Van Gogh Sunflowers went to Japan. Opposite fates.",
+   "hl": [
+    "命運"
+   ],
+   "v": [
+    "cmp",
+    "燒毀",
+    "天價",
+    "同樣到了日本"
+   ]
+  },
+  {
+   "zh": "梵谷1888到1889年，在阿爾勒畫了7幅花瓶裡的向日葵。",
+   "en": "In Arles, 1888 to 1889, he painted seven vases of sunflowers.",
+   "hl": [
+    "7幅"
+   ],
+   "v": [
+    "num",
+    7,
+    "",
+    "幅",
+    "花瓶向日葵"
+   ],
+   "say": "梵谷一八八八到一八八九年，在阿爾勒畫了七幅花瓶裡的向日葵。"
+  },
+  {
+   "zh": "第一幅，被大阪的實業家山本顧彌太買下。",
+   "en": "One was bought by Osaka businessman Yamamoto Koyata.",
+   "hl": [
+    "山本顧彌太"
+   ],
+   "v": [
+    "photo",
+    "six",
+    "A｜山本家的那一幅",
+    "sq"
+   ]
+  },
+  {
+   "zh": "它是日本收藏家買下的第一幅梵谷。",
+   "en": "The first Van Gogh owned in Japan.",
+   "hl": [
+    "第一幅"
+   ],
+   "v": [
+    "word",
+    "日本第一幅梵谷",
+    "Japan’s first Van Gogh"
+   ]
+  },
+  {
+   "zh": "掛在蘆屋的山本家，公開展出只有14天。",
+   "en": "It hung in Ashiya, shown publicly for only 14 days.",
+   "hl": [
+    "14天"
+   ],
+   "v": [
+    "num",
+    14,
+    "",
+    "天",
+    "公開展出的總天數"
+   ],
+   "say": "掛在蘆屋的山本家，公開展出只有十四天。"
+  },
+  {
+   "zh": "1945年8月6日，美軍空襲蘆屋，畫燒毀了。",
+   "en": "August 6, 1945: an air raid on Ashiya. It burned.",
+   "hl": [
+    "燒毀"
+   ],
+   "v": [
+    "year",
+    "1945",
+    "8 月 6 日・蘆屋空襲"
+   ],
+   "say": "一九四五年八月六日，美軍空襲蘆屋，畫燒毀了。"
+  },
+  {
+   "zh": "另一幅，1987年在倫敦佳士得被日本的安田火災拍下。",
+   "en": "Another sold at Christie’s London in 1987 to Yasuda Fire.",
+   "hl": [
+    "安田火災"
+   ],
+   "v": [
+    "photo",
+    "flowers",
+    "B｜1987 年拍下的那一幅",
+    "sq"
+   ],
+   "say": "另一幅，一九八七年在倫敦佳士得被日本的安田火災拍下。"
+  },
+  {
+   "zh": "含手續費將近2500萬英鎊，當時拍賣史上最貴。",
+   "en": "Nearly £25 million — the most expensive at auction then.",
+   "hl": [
+    "最貴"
+   ],
+   "v": [
+    "num",
+    2500,
+    "",
+    "萬",
+    "英鎊・1987 年含手續費"
+   ],
+   "say": "含手續費將近兩千五百萬英鎊，當時拍賣史上最貴。"
+  },
+  {
+   "zh": "它今天就在東京新宿的SOMPO美術館。",
+   "en": "It hangs today at the SOMPO Museum in Shinjuku.",
+   "hl": [
+    "SOMPO美術館"
+   ],
+   "v": [
+    "photo",
+    "museum",
+    "東京新宿・SOMPO美術館",
+    "wide"
+   ]
+  },
+  {
+   "zh": "一幅變成灰，一幅變成天價。",
+   "en": "One became ash. One became a record.",
+   "hl": [
+    "天價"
+   ],
+   "v": [
+    "cmp",
+    "灰燼",
+    "天價",
+    "兩幅向日葵"
+   ]
+  },
+  {
+   "zh": "傳給一個下次去東京的朋友。",
+   "en": "Send this to a friend heading to Tokyo.",
+   "hl": [
+    "東京"
+   ],
+   "v": [
+    "chips",
+    [
+     "傳了",
+     "我就要去"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

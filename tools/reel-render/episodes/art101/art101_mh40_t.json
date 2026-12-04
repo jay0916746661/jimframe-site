@@ -1,0 +1,104 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#ffd6d0",
+  "#e0483e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 124,
+  "mode": "minor"
+ },
+ "tag": "名畫尺寸｜看展前先查",
+ "images": {},
+ "id": "art101_mh40_t",
+ "lines": [
+  {
+   "zh": "這幾幅名畫裡，最小的前三名，第三名你一定看過。",
+   "en": "The three smallest of these masterpieces. You know number three.",
+   "hl": [
+    "前三名"
+   ],
+   "v": [
+    "word",
+    "最小前 3 名",
+    "Top 3 smallest"
+   ]
+  },
+  {
+   "zh": "第三名，《蒙娜麗莎》，77乘53公分。",
+   "en": "No. 3: the Mona Lisa, 77 by 53 cm.",
+   "hl": [
+    "蒙娜麗莎"
+   ],
+   "v": [
+    "num",
+    77,
+    "",
+    "公分",
+    "第 3 名・蒙娜麗莎"
+   ],
+   "say": "第三名，《蒙娜麗莎》，七十七乘五十三公分。"
+  },
+  {
+   "zh": "第二名，達利的《記憶的堅持》，24乘33公分。",
+   "en": "No. 2: The Persistence of Memory, 24 by 33 cm.",
+   "hl": [
+    "記憶的堅持"
+   ],
+   "v": [
+    "num",
+    24,
+    "",
+    "公分",
+    "第 2 名・記憶的堅持"
+   ],
+   "say": "第二名，達利的《記憶的堅持》，二十四乘三十三公分。"
+  },
+  {
+   "zh": "第一名，維梅爾《戴紅帽的女孩》，22.8乘18公分。",
+   "en": "No. 1: Vermeer’s Girl with the Red Hat, 22.8 by 18 cm.",
+   "hl": [
+    "戴紅帽的女孩"
+   ],
+   "v": [
+    "num",
+    18,
+    "",
+    "公分",
+    "第 1 名・戴紅帽的女孩"
+   ],
+   "say": "第一名，維梅爾《戴紅帽的女孩》，二十二點八乘十八公分。"
+  },
+  {
+   "zh": "比一本雜誌還小。",
+   "en": "Smaller than a magazine.",
+   "hl": [
+    "雜誌"
+   ],
+   "v": [
+    "word",
+    "比雜誌還小",
+    "Smaller than a magazine"
+   ]
+  },
+  {
+   "zh": "傳給那個說要去羅浮宮看蒙娜麗莎的朋友。",
+   "en": "Send this to the friend going to see the Mona Lisa.",
+   "hl": [
+    "朋友"
+   ],
+   "v": [
+    "chips",
+    [
+     "傳給他了",
+     "我就是那個朋友"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

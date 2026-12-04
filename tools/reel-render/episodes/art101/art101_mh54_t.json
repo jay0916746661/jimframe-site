@@ -1,0 +1,113 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#d9f6ff",
+  "#33c7ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 124,
+  "mode": "minor"
+ },
+ "tag": "古希臘彩色雕像｜Gods in Color 2003",
+ "images": {
+  "sphinx": {
+   "src": "img/art101_mh54_sphinx.jpg",
+   "credit": "圖：大理石人面獅身像，大都會藝術博物館；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Marble_capital_and_finial_in_the_form_of_a_sphinx_MET_DT375020.jpg"
+  },
+  "winck": {
+   "src": "img/art101_mh54_winck.jpg",
+   "credit": "圖：安潔莉卡．考夫曼《溫克爾曼肖像》，1764；Angelica Kauffmann；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Johann_Joachim_Winckelmann_(Angelika_Kaufmann).jpg"
+  },
+  "archer": {
+   "src": "img/art101_mh54_archer.jpg",
+   "credit": "圖：埃伊納島阿法埃亞神廟弓箭手（原作），慕尼黑古代雕塑館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Aphaia_pediment_Paris_W-XI_Glyptothek_Munich_81.jpg"
+  }
+ },
+ "id": "art101_mh54_t",
+ "lines": [
+  {
+   "zh": "古希臘雕像，原本是什麼顏色？",
+   "en": "What color were Greek statues, really?",
+   "hl": [
+    "顏色"
+   ],
+   "v": [
+    "q",
+    "？",
+    "原本是什麼顏色？"
+   ]
+  },
+  {
+   "zh": "白色？金色？還是彩色？",
+   "en": "White? Gold? Or full color?",
+   "hl": [
+    "彩色"
+   ],
+   "v": [
+    "chips",
+    [
+     "白色",
+     "金色",
+     "彩色"
+    ],
+    "先猜再往下看"
+   ]
+  },
+  {
+   "zh": "答案：彩色。",
+   "en": "Answer: full color.",
+   "hl": [
+    "彩色"
+   ],
+   "v": [
+    "word",
+    "彩色",
+    "Painted"
+   ]
+  },
+  {
+   "zh": "這座人面獅身像，到今天還留著紅、黑、藍的顏料。",
+   "en": "This sphinx still bears red, black and blue paint.",
+   "hl": [
+    "顏料"
+   ],
+   "v": [
+    "photo",
+    "sphinx",
+    "大都會的人面獅身像",
+    "tall"
+   ]
+  },
+  {
+   "zh": "那為什麼我們都以為是白的？",
+   "en": "So why do we picture them white?",
+   "hl": [
+    "白的"
+   ],
+   "v": [
+    "q",
+    "？",
+    "為什麼都以為是白的？"
+   ]
+  },
+  {
+   "zh": "有一個人寫了一句話，影響了兩百多年。答案在上一支。",
+   "en": "One man’s line shaped 200 years. Answer in the previous post.",
+   "hl": [
+    "上一支"
+   ],
+   "v": [
+    "word",
+    "答案在上一支",
+    "See the previous post"
+   ]
+  }
+ ]
+}
