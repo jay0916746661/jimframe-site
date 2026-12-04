@@ -1,0 +1,184 @@
+{
+ "id": "art101_xm1",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "Merry Old Santa Claus｜1881",
+ "images": {
+  "camp": {
+   "src": "img/art101_xm1_camp.jpg",
+   "credit": "圖：Thomas Nast〈Santa Claus in Camp〉，《哈潑週刊》1863，美國國會圖書館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Santa_Claus_in_camp_LCCN99400321.jpg"
+  },
+  "jeff": {
+   "src": "img/art101_xm1_camp.jpg",
+   "credit": "圖：〈Santa Claus in Camp〉（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Santa_Claus_in_camp_LCCN99400321.jpg",
+   "crop": [
+    960,
+    1200,
+    520,
+    460
+   ]
+  },
+  "merry": {
+   "src": "img/art101_xm1_merry.jpg",
+   "credit": "圖：Thomas Nast〈Merry Old Santa Claus〉1881；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Merry_Old_Santa_Claus,_by_Thomas_Nast,_1881.jpg"
+  },
+  "puck": {
+   "src": "img/art101_xm1_puck.jpg",
+   "credit": "圖：Frank Nankivell，《Puck》1902 年聖誕號封面；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Santa1902PuckCover.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "紅衣白鬍子的聖誕老人，其實不是可口可樂發明的。",
+   "say": "紅衣白鬍子的聖誕老人，其實不是可口可樂發明的。",
+   "en": "The red-suited, white-bearded Santa? Coca-Cola didn't invent him.",
+   "hl": [
+    "不是"
+   ],
+   "v": [
+    "q",
+    "？",
+    "聖誕老人是可口可樂發明的？"
+   ]
+  },
+  {
+   "zh": "1863年1月3日，《哈潑週刊》的封面上，漫畫家Thomas Nast畫了聖誕老人。",
+   "say": "一八六三年一月三日，《哈潑週刊》的封面上，漫畫家Thomas Nast畫了聖誕老人。",
+   "en": "On January 3, 1863, cartoonist Thomas Nast put Santa on the cover of Harper's Weekly.",
+   "hl": [
+    "Thomas Nast"
+   ],
+   "v": [
+    "year",
+    "1863",
+    "《哈潑週刊》封面"
+   ]
+  },
+  {
+   "zh": "他坐著馴鹿雪橇，到北軍營地發禮物，穿的是星星外套、條紋褲。",
+   "say": "他坐著馴鹿雪橇，到北軍營地發禮物，穿的是星星外套、條紋褲。",
+   "en": "He rides a reindeer sleigh into a Union army camp with gifts, in a starry coat and striped pants.",
+   "hl": [
+    "星星外套"
+   ],
+   "v": [
+    "photo",
+    "camp",
+    "Thomas Nast《Santa Claus in Camp》1863",
+    "tall"
+   ]
+  },
+  {
+   "zh": "他手上還拎著一個脖子套著繩子的玩偶，影射南方總統戴維斯。",
+   "say": "他手上還拎著一個脖子套著繩子的玩偶，影射南方總統戴維斯。",
+   "en": "He's also holding a puppet with a cord around its neck: Confederate president Jefferson Davis.",
+   "hl": [
+    "戴維斯"
+   ],
+   "v": [
+    "photo",
+    "jeff",
+    "聖誕老人手上的玩偶（局部）",
+    "sq"
+   ]
+  },
+  {
+   "zh": "1866年，Nast又把聖誕老人的家，設在了北極。",
+   "say": "一八六六年，Nast又把聖誕老人的家，設在了北極。",
+   "en": "In 1866, Nast gave Santa a home at the North Pole.",
+   "hl": [
+    "北極"
+   ],
+   "v": [
+    "word",
+    "北極",
+    "1866・Santa's home moves to the North Pole"
+   ]
+  },
+  {
+   "zh": "1881年的〈Merry Old Santa Claus〉，胖胖的身材加上白鬍子，成了經典形象。",
+   "say": "一八八一年的〈Merry Old Santa Claus〉，胖胖的身材加上白鬍子，成了經典形象。",
+   "en": "His 1881 'Merry Old Santa Claus', plump and white-bearded, became the classic image.",
+   "hl": [
+    "經典形象"
+   ],
+   "v": [
+    "photo",
+    "merry",
+    "Thomas Nast〈Merry Old Santa Claus〉1881",
+    "tall"
+   ]
+  },
+  {
+   "zh": "到了1902年，《Puck》雜誌封面上的聖誕老人，已經穿著紅衣。",
+   "say": "到了一九〇二年，《Puck》雜誌封面上的聖誕老人，已經穿著紅衣。",
+   "en": "By 1902, the Santa on the cover of Puck magazine was already wearing red.",
+   "hl": [
+    "紅衣"
+   ],
+   "v": [
+    "photo",
+    "puck",
+    "《Puck》1902年12月3日封面",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1931年，可口可樂才請畫家Haddon Sundblom，畫出溫暖、胖胖的聖誕老人廣告。",
+   "say": "一九三一年，可口可樂才請畫家Haddon Sundblom，畫出溫暖、胖胖的聖誕老人廣告。",
+   "en": "Only in 1931 did Coca-Cola hire illustrator Haddon Sundblom to paint a warm, plump Santa for its ads.",
+   "hl": [
+    "1931年"
+   ],
+   "v": [
+    "year",
+    "1931",
+    "可口可樂請 Haddon Sundblom 畫聖誕老人"
+   ]
+  },
+  {
+   "zh": "連可口可樂官網都寫：紅衣在Sundblom之前就有了。",
+   "say": "連可口可樂官網都寫：紅衣在Sundblom之前就有了。",
+   "en": "Even Coca-Cola's own website says Santa wore red before Sundblom painted him.",
+   "hl": [
+    "之前就有了"
+   ],
+   "v": [
+    "word",
+    "紅衣早就有了",
+    "Red came before Coca-Cola"
+   ]
+  },
+  {
+   "zh": "你以前也以為，是可口可樂讓聖誕老人穿上紅衣的嗎？",
+   "say": "你以前也以為，是可口可樂讓聖誕老人穿上紅衣的嗎？",
+   "en": "Did you also think Coca-Cola gave Santa his red suit?",
+   "hl": [
+    "紅衣"
+   ],
+   "v": [
+    "chips",
+    [
+     "我也以為",
+     "早就知道"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

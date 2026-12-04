@@ -1,0 +1,186 @@
+{
+ "id": "art101_xm4",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "伯利恆的戶口調查｜1566",
+ "images": {
+  "full": {
+   "src": "img/art101_xm4_full.jpg",
+   "credit": "圖：老布勒哲爾《伯利恆的戶口調查》1566，比利時皇家美術館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Census_at_Bethlehem_-_WGA03379.jpg"
+  },
+  "inn": {
+   "src": "img/art101_xm4_full.jpg",
+   "credit": "圖：《伯利恆的戶口調查》（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Census_at_Bethlehem_-_WGA03379.jpg",
+   "crop": [
+    0,
+    420,
+    350,
+    400
+   ]
+  },
+  "mary": {
+   "src": "img/art101_xm4_full.jpg",
+   "credit": "圖：《伯利恆的戶口調查》（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Census_at_Bethlehem_-_WGA03379.jpg",
+   "crop": [
+    620,
+    540,
+    230,
+    230
+   ]
+  },
+  "younger": {
+   "src": "img/art101_xm4_younger.jpg",
+   "credit": "圖：小彼得．布勒哲爾《伯利恆的戶口調查》（複製版，局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_de_Jonge_-_Volkstelling_te_Bethlehem.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這是一幅聖誕名畫，但主角瑪利亞，很多人第一眼根本找不到。",
+   "en": "A Christmas masterpiece, yet most people can't find Mary at first glance.",
+   "hl": [
+    "找不到"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "老布勒哲爾《伯利恆的戶口調查》1566",
+    "wide"
+   ]
+  },
+  {
+   "zh": "聖經說，羅馬皇帝下令報戶口，約瑟帶著懷孕的瑪利亞回伯利恆登記。",
+   "en": "In the Bible, the Roman emperor orders a census, and Joseph takes the pregnant Mary to Bethlehem to register.",
+   "hl": [
+    "報戶口"
+   ],
+   "v": [
+    "word",
+    "報戶口",
+    "The census in Luke 2"
+   ]
+  },
+  {
+   "zh": "1566年，老布勒哲爾把這段故事，搬進一座下雪的低地國村莊。",
+   "say": "一五六六年，老布勒哲爾把這段故事，搬進一座下雪的低地國村莊。",
+   "en": "In 1566, Bruegel moved the story into a snowy village in the Low Countries.",
+   "hl": [
+    "下雪"
+   ],
+   "v": [
+    "year",
+    "1566",
+    "搬進雪中的低地國村莊"
+   ]
+  },
+  {
+   "zh": "左下角的客棧前擠滿了人，收稅官正在收錢、寫名冊。",
+   "en": "A crowd packs the inn at bottom left, where tax collectors take money and fill in the register.",
+   "hl": [
+    "收稅官"
+   ],
+   "v": [
+    "photo",
+    "inn",
+    "客棧前排隊登記",
+    "sq"
+   ]
+  },
+  {
+   "zh": "客棧牆上，還掛著當時統治這裡的哈布斯堡家族紋章。",
+   "en": "On the inn's wall hangs the coat of arms of the Habsburgs, who ruled the region then.",
+   "hl": [
+    "哈布斯堡"
+   ],
+   "v": [
+    "cmp",
+    "聖經：羅馬帝國",
+    "畫裡：哈布斯堡",
+    "誰在點人頭、收稅"
+   ]
+  },
+  {
+   "zh": "瑪利亞呢？她裹著藍色斗篷、騎著驢，就混在前景的人群裡。",
+   "en": "And Mary? Wrapped in a blue cloak and riding a donkey, she blends into the crowd in the foreground.",
+   "hl": [
+    "藍色斗篷"
+   ],
+   "v": [
+    "photo",
+    "mary",
+    "騎驢的瑪利亞",
+    "sq"
+   ]
+  },
+  {
+   "zh": "畫這幅畫前不久，1564到65年的冬天特別冷，安特衛普的斯海爾德河都結冰了。",
+   "say": "畫這幅畫前不久，一五六四到六五年的冬天特別冷，安特衛普的斯海爾德河都結冰了。",
+   "en": "Shortly before, the winter of 1564–65 was so savage that the Scheldt froze at Antwerp.",
+   "hl": [
+    "結冰"
+   ],
+   "v": [
+    "word",
+    "嚴冬",
+    "The harsh winter of 1564–65"
+   ]
+  },
+  {
+   "zh": "這幅畫太受歡迎，他的兒子小彼得．布勒哲爾畫了很多複製版，已知的就有十幾件。",
+   "en": "It was so popular that his son, Pieter Brueghel the Younger, made many copies; more than a dozen are known.",
+   "hl": [
+    "複製版"
+   ],
+   "v": [
+    "photo",
+    "younger",
+    "小彼得．布勒哲爾的複製版（約1605–10）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "2025年12月，其中一件在倫敦蘇富比拍出516萬英鎊。",
+   "say": "二〇二五年十二月，其中一件在倫敦蘇富比拍出五百一十六萬英鎊。",
+   "en": "In December 2025, one of them sold at Sotheby's London for £5.16 million.",
+   "hl": [
+    "516萬英鎊"
+   ],
+   "v": [
+    "num",
+    516,
+    "",
+    "萬",
+    "英鎊・2025 年 12 月倫敦蘇富比成交"
+   ]
+  },
+  {
+   "zh": "你第一眼，有找到瑪利亞嗎？",
+   "en": "Did you spot Mary at first glance?",
+   "hl": [
+    "瑪利亞"
+   ],
+   "v": [
+    "chips",
+    [
+     "有找到",
+     "沒找到"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

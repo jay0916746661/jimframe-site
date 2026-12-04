@@ -1,0 +1,186 @@
+{
+ "id": "art101_xm3",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "喬托《東方三博士朝拜》｜約1305",
+ "images": {
+  "chapel": {
+   "src": "img/art101_xm3_chapel.jpg",
+   "credit": "圖：帕多瓦斯克羅威尼禮拜堂；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Padova_Cappella_degli_Scrovegni_Innen_Langhaus_West_3.jpg"
+  },
+  "magi": {
+   "src": "img/art101_xm3_magi.jpg",
+   "credit": "圖：喬托《東方三博士朝拜》約 1305，斯克羅威尼禮拜堂；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._18_Scenes_from_the_Life_of_Christ_-_2._Adoration_of_the_Magi_-_WGA09195.jpg"
+  },
+  "comet": {
+   "src": "img/art101_xm3_magi.jpg",
+   "credit": "圖：喬托《東方三博士朝拜》（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._18_Scenes_from_the_Life_of_Christ_-_2._Adoration_of_the_Magi_-_WGA09195.jpg",
+   "crop": [
+    380,
+    30,
+    300,
+    160
+   ]
+  },
+  "halley": {
+   "src": "img/art101_xm3_halley.jpg",
+   "credit": "圖：哈雷彗星，1986，NASA／W. Liller；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "1986年飛去近拍哈雷彗星的探測器，名字取自一位700年前的畫家。",
+   "say": "一九八六年飛去近拍哈雷彗星的探測器，名字取自一位七百年前的畫家。",
+   "en": "The probe that flew to Halley's Comet in 1986 was named after a painter from 700 years ago.",
+   "hl": [
+    "畫家"
+   ],
+   "v": [
+    "word",
+    "Giotto",
+    "ESA's comet probe, 1986"
+   ]
+  },
+  {
+   "zh": "他是喬托，約1305年，在義大利帕多瓦的斯克羅威尼禮拜堂畫滿壁畫。",
+   "say": "他是喬托，約一三〇五年，在義大利帕多瓦的斯克羅威尼禮拜堂畫滿壁畫。",
+   "en": "He is Giotto, who covered the Scrovegni Chapel in Padua, Italy, with frescoes around 1305.",
+   "hl": [
+    "喬托"
+   ],
+   "v": [
+    "photo",
+    "chapel",
+    "帕多瓦．斯克羅威尼禮拜堂",
+    "tall"
+   ]
+  },
+  {
+   "zh": "出錢蓋禮拜堂的Enrico Scrovegni，父親放高利貸，被但丁寫進地獄。",
+   "say": "出錢蓋禮拜堂的Enrico Scrovegni，父親放高利貸，被但丁寫進地獄。",
+   "en": "The patron, Enrico Scrovegni, was the son of a usurer whom Dante placed in Hell.",
+   "hl": [
+    "高利貸"
+   ],
+   "v": [
+    "word",
+    "高利貸",
+    "A usurer's son pays for a chapel"
+   ]
+  },
+  {
+   "zh": "禮拜堂裡有一幅《東方三博士朝拜》。",
+   "say": "禮拜堂裡有一幅《東方三博士朝拜》。",
+   "en": "Among the frescoes is The Adoration of the Magi.",
+   "hl": [
+    "東方三博士朝拜"
+   ],
+   "v": [
+    "photo",
+    "magi",
+    "喬托《東方三博士朝拜》約1305",
+    "sq"
+   ]
+  },
+  {
+   "zh": "但馬廄上方的伯利恆之星，被他畫成一顆拖著尾巴的彗星。",
+   "say": "但馬廄上方的伯利恆之星，被他畫成一顆拖著尾巴的彗星。",
+   "en": "But the Star of Bethlehem above the stable is painted as a comet with a tail.",
+   "hl": [
+    "彗星"
+   ],
+   "v": [
+    "photo",
+    "comet",
+    "伯利恆之星＝彗星（局部）",
+    "wide"
+   ]
+  },
+  {
+   "zh": "據說，喬托是看到了1301年回歸的哈雷彗星。",
+   "say": "據說，喬托是看到了一三〇一年回歸的哈雷彗星。",
+   "en": "The story goes that Giotto saw Halley's Comet when it returned in 1301.",
+   "hl": [
+    "哈雷彗星"
+   ],
+   "v": [
+    "year",
+    "1301",
+    "哈雷彗星回歸"
+   ]
+  },
+  {
+   "zh": "也有天文學家認為，他畫的是1304年聖誕節前後出現的另一顆彗星。",
+   "say": "也有天文學家認為，他畫的是一三〇四年聖誕節前後出現的另一顆彗星。",
+   "en": "Some astronomers argue he painted a different comet, seen around Christmas 1304.",
+   "hl": [
+    "另一顆彗星"
+   ],
+   "v": [
+    "q",
+    "？",
+    "1301 哈雷？還是 1304 聖誕彗星？"
+   ]
+  },
+  {
+   "zh": "1986年3月，歐洲太空總署的喬托號，飛到距離哈雷彗星核596公里的地方。",
+   "say": "一九八六年三月，歐洲太空總署的喬托號，飛到距離哈雷彗星核五百九十六公里的地方。",
+   "en": "In March 1986, ESA's Giotto flew within 596 kilometres of Halley's nucleus.",
+   "hl": [
+    "596公里"
+   ],
+   "v": [
+    "num",
+    596,
+    "",
+    "公里",
+    "喬托號與哈雷彗星核的最近距離"
+   ]
+  },
+  {
+   "zh": "它拍到的影像，第一次讓人看清彗星核的形狀，名字就是向喬托致敬。",
+   "say": "它拍到的影像，第一次讓人看清彗星核的形狀，名字就是向喬托致敬。",
+   "en": "Its images were the first to show a comet nucleus's shape, and its name honours Giotto.",
+   "hl": [
+    "致敬"
+   ],
+   "v": [
+    "photo",
+    "halley",
+    "哈雷彗星，1986年3月8日",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你覺得喬托畫的，是哪一顆彗星？",
+   "say": "你覺得喬托畫的，是哪一顆彗星？",
+   "en": "Which comet do you think Giotto painted?",
+   "hl": [
+    "哪一顆"
+   ],
+   "v": [
+    "chips",
+    [
+     "1301 哈雷彗星",
+     "1304 聖誕彗星"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

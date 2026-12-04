@@ -1,0 +1,187 @@
+{
+ "id": "art101_xm2",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "世界第一張商業聖誕卡｜1843",
+ "images": {
+  "card": {
+   "src": "img/art101_xm2_card.jpg",
+   "credit": "圖：John Callcott Horsley 設計的第一張商業聖誕卡，1843；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:ColeXmascard.jpg"
+  },
+  "side": {
+   "src": "img/art101_xm2_card.jpg",
+   "credit": "圖：第一張聖誕卡（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:ColeXmascard.jpg",
+   "crop": [
+    20,
+    40,
+    280,
+    660
+   ]
+  },
+  "kid": {
+   "src": "img/art101_xm2_card.jpg",
+   "credit": "圖：第一張聖誕卡（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:ColeXmascard.jpg",
+   "crop": [
+    380,
+    30,
+    500,
+    330
+   ]
+  }
+ },
+ "lines": [
+  {
+   "zh": "世界第一張商業聖誕卡，一推出就挨罵，因為畫裡的小孩在喝酒。",
+   "say": "世界第一張商業聖誕卡，一推出就挨罵，因為畫裡的小孩在喝酒。",
+   "en": "The world's first commercial Christmas card drew criticism right away: a child in it is drinking.",
+   "hl": [
+    "小孩在喝酒"
+   ],
+   "v": [
+    "photo",
+    "card",
+    "世界第一張商業聖誕卡，1843",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1843年，倫敦的Henry Cole聖誕節太忙，信堆著回不完。",
+   "say": "一八四三年，倫敦的Henry Cole聖誕節太忙，信堆著回不完。",
+   "en": "In 1843, Londoner Henry Cole was so busy at Christmas that unanswered letters piled up.",
+   "hl": [
+    "回不完"
+   ],
+   "v": [
+    "year",
+    "1843",
+    "Henry Cole 的信回不完"
+   ]
+  },
+  {
+   "zh": "他請畫家John Callcott Horsley設計一張卡，寫上名字就能寄。",
+   "say": "他請畫家John Callcott Horsley設計一張卡，寫上名字就能寄。",
+   "en": "He asked artist John Callcott Horsley to design a card he could just sign and send.",
+   "hl": [
+    "寫上名字"
+   ],
+   "v": [
+    "word",
+    "寫上名字就能寄",
+    "Just add a name and post it"
+   ]
+  },
+  {
+   "zh": "卡片兩側畫著送食物、送衣服給窮人。",
+   "say": "卡片兩側畫著送食物、送衣服給窮人。",
+   "en": "The side panels show feeding the hungry and clothing the poor.",
+   "hl": [
+    "窮人"
+   ],
+   "v": [
+    "photo",
+    "side",
+    "兩側的行善場景（局部）",
+    "tall"
+   ]
+  },
+  {
+   "zh": "中間是一家三代舉杯，連小孩也拿著酒杯。",
+   "say": "中間是一家三代舉杯，連小孩也拿著酒杯。",
+   "en": "In the center, three generations raise a toast, and even the children hold glasses.",
+   "hl": [
+    "酒杯"
+   ],
+   "v": [
+    "photo",
+    "kid",
+    "中間舉杯的一家人（局部）",
+    "sq"
+   ]
+  },
+  {
+   "zh": "禁酒派批評，這張卡在鼓勵小孩喝酒。",
+   "say": "禁酒派批評，這張卡在鼓勵小孩喝酒。",
+   "en": "Temperance campaigners said the card encouraged children to drink.",
+   "hl": [
+    "禁酒派"
+   ],
+   "v": [
+    "q",
+    "？",
+    "聖誕卡在鼓勵小孩喝酒？"
+   ]
+  },
+  {
+   "zh": "當年一共印了1000張，現在留下來的不到30張。",
+   "say": "當年一共印了一千張，現在留下來的不到三十張。",
+   "en": "About 1,000 were printed. Fewer than 30 survive today.",
+   "hl": [
+    "不到30張"
+   ],
+   "v": [
+    "cmp",
+    "1843 年印 1000 張",
+    "現存不到 30 張",
+    "第一張商業聖誕卡"
+   ]
+  },
+  {
+   "zh": "2013年，其中一張在拍賣會上，賣了2萬2千英鎊。",
+   "say": "二〇一三年，其中一張在拍賣會上，賣了兩萬兩千英鎊。",
+   "en": "In 2013, one sold at auction for 22,000 pounds.",
+   "hl": [
+    "2萬2千英鎊"
+   ],
+   "v": [
+    "num",
+    22,
+    "",
+    "千",
+    "英鎊・2013 年拍賣成交價"
+   ]
+  },
+  {
+   "zh": "諷刺的是，Horsley後來帶頭反對裸體畫，還被諷刺雜誌畫成漫畫。",
+   "say": "諷刺的是，Horsley後來帶頭反對裸體畫，還被諷刺雜誌畫成漫畫。",
+   "en": "Ironically, Horsley later led a campaign against nude paintings, and got caricatured in Punch.",
+   "hl": [
+    "反對裸體畫"
+   ],
+   "v": [
+    "word",
+    "帶頭反對裸體畫",
+    "He later led the fight against nudes"
+   ]
+  },
+  {
+   "zh": "你收到這張小孩舉杯的聖誕卡，會覺得溫馨，還是不妥？",
+   "say": "你收到這張小孩舉杯的聖誕卡，會覺得溫馨，還是不妥？",
+   "en": "If you got this card with a toasting child, would you find it sweet or inappropriate?",
+   "hl": [
+    "不妥"
+   ],
+   "v": [
+    "chips",
+    [
+     "溫馨",
+     "不妥"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}

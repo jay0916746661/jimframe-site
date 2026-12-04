@@ -1,0 +1,191 @@
+{
+ "id": "art101_xm5",
+ "brand": "藝術101",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "tag": "神秘的誕生｜1500",
+ "images": {
+  "full": {
+   "src": "img/art101_xm5_full.jpg",
+   "credit": "圖：波提且利《神秘的誕生》約 1500，倫敦國家美術館；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Mystische_Geburt_1500.jpg"
+  },
+  "angels": {
+   "src": "img/art101_xm5_angels.jpg",
+   "credit": "圖：《神秘的誕生》（局部）；Sailko；Wikimedia Commons（CC BY 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandro_botticelli,_nativit%C3%A0_mistica,_1500,_02_angeli.jpg"
+  },
+  "inscr": {
+   "src": "img/art101_xm5_full.jpg",
+   "credit": "圖：《神秘的誕生》頂端題字（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Mystische_Geburt_1500.jpg",
+   "crop": [
+    200,
+    0,
+    900,
+    300
+   ]
+  },
+  "devils": {
+   "src": "img/art101_xm5_full.jpg",
+   "credit": "圖：《神秘的誕生》（局部）；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Mystische_Geburt_1500.jpg",
+   "crop": [
+    0,
+    2380,
+    1920,
+    403
+   ]
+  },
+  "savon": {
+   "src": "img/art101_xm5_savon.jpg",
+   "credit": "圖：Fra Bartolomeo《薩佛納羅拉肖像》約 1497；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Girolamo_Savonarola_by_Fra_Bartolommeo_(1497).jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這是一幅聖誕畫，但畫的最上方，寫的卻是魔鬼和末日。",
+   "en": "It's a Christmas painting, but across the top it talks about the devil and the end of the world.",
+   "hl": [
+    "末日"
+   ],
+   "v": [
+    "photo",
+    "full",
+    "波提且利《神秘的誕生》",
+    "tall"
+   ]
+  },
+  {
+   "zh": "波提且利在1500年底畫下《神秘的誕生》，今天收藏在倫敦國家美術館。",
+   "say": "波提且利在一五〇〇年底畫下《神秘的誕生》，今天收藏在倫敦國家美術館。",
+   "en": "Botticelli painted the Mystic Nativity at the end of 1500. It's now in the National Gallery, London.",
+   "hl": [
+    "神秘的誕生"
+   ],
+   "v": [
+    "year",
+    "1500",
+    "倫敦國家美術館"
+   ]
+  },
+  {
+   "zh": "畫面中央是馬槽裡的耶穌，十二位天使拿著橄欖枝，在天上圍成一圈。",
+   "en": "At the center is the Christ Child in the manger, and twelve angels holding olive branches circle the sky.",
+   "hl": [
+    "橄欖枝"
+   ],
+   "v": [
+    "photo",
+    "angels",
+    "天上圍成一圈的天使",
+    "wide"
+   ]
+  },
+  {
+   "zh": "最上方有一行希臘文題字，說這幅畫畫於「義大利的動亂」之中。",
+   "en": "A Greek inscription at the top says it was painted 'in the troubles of Italy.'",
+   "hl": [
+    "希臘文"
+   ],
+   "v": [
+    "photo",
+    "inscr",
+    "畫面頂端的希臘文題字",
+    "wide"
+   ]
+  },
+  {
+   "zh": "題字還引用《啟示錄》：魔鬼會被放出來三年半，之後被鎖住。",
+   "say": "題字還引用啟示錄：魔鬼會被放出來三年半，之後被鎖住。",
+   "en": "It cites Revelation: the devil will be loosed for three and a half years, then chained.",
+   "hl": [
+    "啟示錄"
+   ],
+   "v": [
+    "num",
+    3.5,
+    "",
+    "年",
+    "魔鬼被放出來的時間"
+   ]
+  },
+  {
+   "zh": "而在畫的最下方，小惡魔們正鑽進岩石的裂縫裡逃走。",
+   "en": "At the very bottom, little devils scurry into cracks in the rocks.",
+   "hl": [
+    "小惡魔"
+   ],
+   "v": [
+    "photo",
+    "devils",
+    "鑽進裂縫的小惡魔",
+    "wide"
+   ]
+  },
+  {
+   "zh": "這種末日口吻，被認為來自佛羅倫斯的傳道士薩佛納羅拉，波提且利據說是他的追隨者。",
+   "en": "This apocalyptic tone is linked to the Florentine preacher Savonarola, whom Botticelli is said to have followed.",
+   "hl": [
+    "薩佛納羅拉"
+   ],
+   "v": [
+    "photo",
+    "savon",
+    "薩佛納羅拉肖像",
+    "tall"
+   ]
+  },
+  {
+   "zh": "但畫這幅畫時，薩佛納羅拉早在1498年就被處死了。",
+   "say": "但畫這幅畫時，薩佛納羅拉早在一四九八年就被處死了。",
+   "en": "But by the time it was painted, Savonarola had already been executed, in 1498.",
+   "hl": [
+    "處死"
+   ],
+   "v": [
+    "year",
+    "1498",
+    "薩佛納羅拉在佛羅倫斯被處死"
+   ]
+  },
+  {
+   "zh": "這幅畫也被認為是波提且利唯一簽了名的作品。",
+   "en": "It's also thought to be the only work Botticelli ever signed.",
+   "hl": [
+    "唯一"
+   ],
+   "v": [
+    "word",
+    "唯一簽名",
+    "His only signed work"
+   ]
+  },
+  {
+   "zh": "你覺得它比較像聖誕卡，還是末日預言？",
+   "en": "Is it more of a Christmas card, or a prophecy of doom?",
+   "hl": [
+    "末日預言"
+   ],
+   "v": [
+    "chips",
+    [
+     "聖誕卡",
+     "末日預言"
+    ],
+    "留言說你的答案"
+   ]
+  }
+ ]
+}
