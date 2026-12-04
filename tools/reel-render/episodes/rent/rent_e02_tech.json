@@ -1,0 +1,127 @@
+{
+ "id": "rent_e02_tech",
+ "brand": "房東沒說的事",
+ "tag": "離譜房客｜6 萬請他走",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 48,
+  "bpm": 100,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "房東也會被坑，有人最後是付錢，拜託房客搬走。",
+   "en": "Landlords get burned too. One paid his tenant to leave.",
+   "hl": [
+    "付錢"
+   ],
+   "v": [
+    "num",
+    60000,
+    "",
+    "元",
+    "房東付的「請走費」"
+   ],
+   "say": "房東也會被坑，有人最後是付六萬元，拜託房客搬走。"
+  },
+  {
+   "zh": "嘉義，房東相信對方，沒簽書面合約。",
+   "en": "In Chiayi, the landlord trusted the tenant and skipped the written lease.",
+   "hl": [
+    "沒簽書面合約"
+   ],
+   "v": [
+    "word",
+    "沒簽約",
+    "No written lease"
+   ]
+  },
+  {
+   "zh": "半年收不到房租，人走的時候，還把一樓洗衣店的機台拆了。",
+   "en": "Six months unpaid. On the way out, he dismantled the laundromat machines.",
+   "hl": [
+    "機台拆了"
+   ],
+   "v": [
+    "q",
+    "？",
+    "這樣也行"
+   ]
+  },
+  {
+   "zh": "台中，房客欠租一整年，把套房住成垃圾山。",
+   "en": "In Taichung, a tenant owed a full year and turned the suite into a dump.",
+   "hl": [
+    "垃圾山"
+   ],
+   "v": [
+    "num",
+    55000,
+    "清潔就要 ",
+    " 元",
+    "還不含修復"
+   ],
+   "say": "台中，房客欠租一整年，把套房住成垃圾山，光是清潔就要五萬五。"
+  },
+  {
+   "zh": "新竹，只付了三千八的訂金就住進去，租金一次都沒繳。",
+   "en": "In Hsinchu, a tenant moved in on a NT$3,800 deposit and never paid rent.",
+   "hl": [
+    "一次都沒繳"
+   ],
+   "v": [
+    "word",
+    "一次都沒繳",
+    "Not a single payment"
+   ],
+   "say": "新竹，只付了三千八百元訂金就住進去，租金一次都沒繳。"
+  },
+  {
+   "zh": "三件事有一個共通點：都是先讓人住進去。",
+   "en": "All three let the tenant move in first.",
+   "hl": [
+    "先讓人住進去"
+   ],
+   "v": [
+    "word",
+    "先交了鑰匙",
+    "Keys first, trouble later"
+   ]
+  },
+  {
+   "zh": "當房東，交鑰匙之前先做三件事。",
+   "en": "Landlords: three things before handing over keys.",
+   "hl": [
+    "三件事"
+   ],
+   "v": [
+    "chips",
+    [
+     "簽書面租約",
+     "押金租金收齊",
+     "屋況拍照"
+    ],
+    "做完才交鑰匙"
+   ]
+  },
+  {
+   "zh": "你遇過最離譜的房客或房東嗎？留言告訴我。",
+   "en": "What's the wildest landlord or tenant you've met? Comment below.",
+   "hl": [
+    "最離譜"
+   ],
+   "v": [
+    "word",
+    "你遇過嗎",
+    "Tell me below"
+   ]
+  }
+ ]
+}

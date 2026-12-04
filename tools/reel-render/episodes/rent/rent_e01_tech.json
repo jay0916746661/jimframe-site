@@ -1,0 +1,138 @@
+{
+ "id": "rent_e01_tech",
+ "brand": "房東沒說的事",
+ "tag": "離譜房東｜偷加一行字",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 96,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "大家都知道簽約要看清楚，但房東在你簽完之後，還能偷加一行字。",
+   "en": "Everyone reads before signing. But a landlord can add a line after you sign.",
+   "hl": [
+    "偷加一行字"
+   ],
+   "v": [
+    "word",
+    "偷加一行字",
+    "One line, added later"
+   ]
+  },
+  {
+   "zh": "新竹竹北，女房東在租約上事後加了一句，想扣下押金。",
+   "en": "In Zhubei, a landlord added a line to the lease to keep the deposit.",
+   "hl": [
+    "扣下押金"
+   ],
+   "v": [
+    "num",
+    19000,
+    "",
+    "元",
+    "她想吞掉的押金"
+   ],
+   "say": "新竹竹北，女房東在租約上事後加了一句，想扣下一萬九千元押金。"
+  },
+  {
+   "zh": "房客簽約當下有拍照，拿出來一對，她被判刑。",
+   "en": "The tenant had photos from signing day. She was convicted.",
+   "hl": [
+    "有拍照"
+   ],
+   "v": [
+    "word",
+    "簽約當下有拍照",
+    "Photos saved the deposit"
+   ]
+  },
+  {
+   "zh": "嘉義，房客欠租兩個月，房東直接拿備用鑰匙開門進去。",
+   "en": "In Chiayi, the landlord let himself in with a spare key.",
+   "hl": [
+    "備用鑰匙"
+   ],
+   "v": [
+    "q",
+    "🔑",
+    "房東可以自己開門嗎"
+   ]
+  },
+  {
+   "zh": "他說是聞到怪味才進去，還是被判拘役。",
+   "en": "He said he smelled something. He was still sentenced.",
+   "hl": [
+    "被判拘役"
+   ],
+   "v": [
+    "word",
+    "還是被判",
+    "Still convicted"
+   ]
+  },
+  {
+   "zh": "新加坡更誇張：房客一天在家超過十二小時，要多付錢。",
+   "en": "In Singapore, tenants were charged for staying home over 12 hours.",
+   "hl": [
+    "要多付錢"
+   ],
+   "v": [
+    "num",
+    12,
+    "超過 ",
+    " 小時",
+    "在家太久要加錢"
+   ]
+  },
+  {
+   "zh": "房子是他的，但租出去之後，進屋要你同意，合約要雙方同意才能改。",
+   "en": "It's his house, but once rented, entry and edits need your consent.",
+   "hl": [
+    "你同意"
+   ],
+   "v": [
+    "cmp",
+    "房東自己決定",
+    "不行",
+    "進屋、改約都要你同意"
+   ]
+  },
+  {
+   "zh": "保護自己，簽約當天做三件事。",
+   "en": "Three things to do on signing day.",
+   "hl": [
+    "三件事"
+   ],
+   "v": [
+    "chips",
+    [
+     "每頁拍照",
+     "自己留一份",
+     "進屋先約"
+    ],
+    "簽約當天就做"
+   ]
+  },
+  {
+   "zh": "下次簽約，每一頁都拍下來。",
+   "en": "Next time, photograph every page.",
+   "hl": [
+    "每一頁"
+   ],
+   "v": [
+    "word",
+    "每一頁都拍",
+    "Photograph every page"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "rent_e06_tech",
+ "brand": "房東沒說的事",
+ "tag": "押金不還｜找誰",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 49,
+  "bpm": 96,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "押金是你的錢，但房東不還的時候，大部分人不知道可以找誰。",
+   "en": "The deposit is yours. When it's not returned, most people don't know who to call.",
+   "hl": [
+    "找誰"
+   ],
+   "v": [
+    "q",
+    "？",
+    "押金不還找誰"
+   ]
+  },
+  {
+   "zh": "其實有七個管道，大部分不用錢。",
+   "en": "There are seven channels, mostly free.",
+   "hl": [
+    "不用錢"
+   ],
+   "v": [
+    "num",
+    7,
+    "",
+    "個管道",
+    "大部分免費"
+   ],
+   "say": "其實有七個管道，大部分不用錢。"
+  },
+  {
+   "zh": "先打電話問：一九五零消費者專線、崔媽媽基金會、法律扶助基金會。",
+   "en": "Call first: the 1950 consumer line, Tsuei Ma Ma Foundation, Legal Aid.",
+   "hl": [
+    "先打電話"
+   ],
+   "v": [
+    "chips",
+    [
+     "1950 專線",
+     "崔媽媽基金會",
+     "法扶"
+    ],
+    "先問得到答案"
+   ]
+  },
+  {
+   "zh": "要有人出面，就找區公所調解委員會，或地政局的調處委員會。",
+   "en": "For mediation: district office committees or the land office.",
+   "hl": [
+    "出面"
+   ],
+   "v": [
+    "chips",
+    [
+     "區公所調解",
+     "地政局調處"
+    ],
+    "幫你協調"
+   ]
+  },
+  {
+   "zh": "有領租金補貼的，調解不成，打官司可能不用錢。",
+   "en": "Subsidy recipients may get free litigation aid if mediation fails.",
+   "hl": [
+    "不用錢"
+   ],
+   "v": [
+    "word",
+    "訴訟扶助",
+    "Possibly free"
+   ]
+  },
+  {
+   "zh": "如果是被騙錢，立刻打一六五。",
+   "en": "If it's a scam, call 165 right away.",
+   "hl": [
+    "一六五"
+   ],
+   "v": [
+    "word",
+    "165",
+    "Anti-fraud hotline"
+   ]
+  },
+  {
+   "zh": "出門前，先備好三樣東西。",
+   "en": "Bring three things.",
+   "hl": [
+    "三樣東西"
+   ],
+   "v": [
+    "chips",
+    [
+     "租約",
+     "付款紀錄",
+     "截圖與照片"
+    ],
+    "備齊再出門"
+   ]
+  },
+  {
+   "zh": "收藏起來，希望你用不到。",
+   "en": "Save this. Hope you never need it.",
+   "hl": [
+    "用不到"
+   ],
+   "v": [
+    "word",
+    "希望你用不到",
+    "Hope you never need it"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "id": "rent_e03_tech",
+ "brand": "房東沒說的事",
+ "tag": "電費｜一度可以收多少",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "你每個月都在繳的電費，房東其實不能多收。",
+   "en": "The electricity you pay every month: your landlord can't mark it up.",
+   "hl": [
+    "不能多收"
+   ],
+   "v": [
+    "num",
+    6,
+    "一度 ",
+    " 塊？",
+    "你家收多少"
+   ]
+  },
+  {
+   "zh": "內政部的租約規定寫得很清楚：收的電費，不能超過台電實際收的。",
+   "en": "The Interior Ministry rules: no more than Taipower actually charges.",
+   "hl": [
+    "不能超過"
+   ],
+   "v": [
+    "cmp",
+    "房東自訂價",
+    "不行",
+    "上限是台電實收"
+   ]
+  },
+  {
+   "zh": "以度計費的，每度不能超過電費單上的「當期每度平均電價」。",
+   "en": "Per kWh: no more than the average rate on the bill.",
+   "hl": [
+    "平均電價"
+   ],
+   "v": [
+    "word",
+    "當期每度平均電價",
+    "Printed on every bill"
+   ]
+  },
+  {
+   "zh": "包月或分攤的，每期收的總額，不能超過電費單總額。",
+   "en": "Flat or shared: the total can't exceed the bill.",
+   "hl": [
+    "電費單總額"
+   ],
+   "v": [
+    "word",
+    "不超過總額",
+    "Capped at the bill total"
+   ]
+  },
+  {
+   "zh": "公共電費沒有併進這張電費單，房東不能另外收。",
+   "en": "Common-area power not on this bill can't be charged separately.",
+   "hl": [
+    "不能另外收"
+   ],
+   "v": [
+    "word",
+    "公共電費不能另收",
+    "No extra common-area fees"
+   ]
+  },
+  {
+   "zh": "你可以要求看電費單，或請房東授權你自己向台電查。",
+   "en": "You can ask to see the bill, or check with Taipower yourself.",
+   "hl": [
+    "看電費單"
+   ],
+   "v": [
+    "q",
+    "🧾",
+    "不給看就沒辦法對"
+   ]
+  },
+  {
+   "zh": "簽約前，先問清楚三件事。",
+   "en": "Ask three things before signing.",
+   "hl": [
+    "三件事"
+   ],
+   "v": [
+    "chips",
+    [
+     "台電獨立表",
+     "每度怎麼算",
+     "每期看單"
+    ],
+    "寫進合約"
+   ]
+  },
+  {
+   "zh": "下次繳電費，拿電費單對一下。",
+   "en": "Next bill, check the numbers.",
+   "hl": [
+    "對一下"
+   ],
+   "v": [
+    "word",
+    "對一下電費單",
+    "Check your bill"
+   ]
+  }
+ ]
+}

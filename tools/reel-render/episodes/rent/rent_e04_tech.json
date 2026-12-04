@@ -1,0 +1,126 @@
+{
+ "id": "rent_e04_tech",
+ "brand": "房東沒說的事",
+ "tag": "租金補貼｜12/31 截止",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 106,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "大家都聽過租金補貼，但很多人不知道，今年的只收到十二月三十一號。",
+   "en": "Everyone's heard of the rent subsidy. Few know this year's closes Dec 31.",
+   "hl": [
+    "十二月三十一號"
+   ],
+   "v": [
+    "word",
+    "12/31 截止",
+    "Closes Dec 31, 5 p.m."
+   ]
+  },
+  {
+   "zh": "而且申請不用房東同意，房東也不能禁止。",
+   "en": "You don't need your landlord's permission, and he can't stop you.",
+   "hl": [
+    "不用房東同意"
+   ],
+   "v": [
+    "word",
+    "不用房東同意",
+    "No landlord approval needed"
+   ]
+  },
+  {
+   "zh": "台北市，每月最高補到八千元。",
+   "en": "Taipei: up to NT$8,000 a month.",
+   "hl": [
+    "八千元"
+   ],
+   "v": [
+    "num",
+    8000,
+    "每月最高 ",
+    " 元",
+    "台北市上限"
+   ],
+   "say": "台北市，每月最高補到八千元。"
+  },
+  {
+   "zh": "新北市看你租在哪一區，板橋、三重、中永和、新莊這些區，最高五千。",
+   "en": "New Taipei depends on district. Banqiao, Sanchong, Zhonghe, Yonghe: up to 5,000.",
+   "hl": [
+    "最高五千"
+   ],
+   "v": [
+    "num",
+    5000,
+    "最高 ",
+    " 元",
+    "板橋、三重、中永和、新莊等區"
+   ],
+   "say": "新北市看你租在哪一區，板橋、三重、中永和、新莊這些區，最高五千。"
+  },
+  {
+   "zh": "十八歲以上、未滿四十歲的單身青年，金額再乘一點二倍。",
+   "en": "Single adults 18 to 39 get 1.2 times.",
+   "hl": [
+    "一點二倍"
+   ],
+   "v": [
+    "word",
+    "× 1.2",
+    "Single, under 40"
+   ]
+  },
+  {
+   "zh": "住台北的，領到中央補貼，市府每月還會再加碼。",
+   "en": "Taipei residents get a city top-up on top.",
+   "hl": [
+    "再加碼"
+   ],
+   "v": [
+    "word",
+    "臺北幸福租",
+    "Taipei's extra top-up"
+   ]
+  },
+  {
+   "zh": "申請前先確認三件事。",
+   "en": "Check three things first.",
+   "hl": [
+    "三件事"
+   ],
+   "v": [
+    "chips",
+    [
+     "全家沒有房子",
+     "所得在門檻內",
+     "手上有租約"
+    ],
+    "金額以核定為準"
+   ]
+  },
+  {
+   "zh": "十二月三十一號下午五點前，辦完。",
+   "en": "Done before 5 p.m., Dec 31.",
+   "hl": [
+    "辦完"
+   ],
+   "v": [
+    "word",
+    "12/31 前辦完",
+    "Before Dec 31"
+   ]
+  }
+ ]
+}

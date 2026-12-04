@@ -1,0 +1,129 @@
+{
+ "id": "rent_e05_tech",
+ "brand": "房東沒說的事",
+ "tag": "租屋族報稅｜扣 18 萬",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 53,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "每個月都在付的房租，報稅的時候可以扣，一年最多十八萬。",
+   "en": "The rent you pay every month: deduct up to NT$180,000 a year.",
+   "hl": [
+    "十八萬"
+   ],
+   "v": [
+    "num",
+    180000,
+    "最高 ",
+    " 元",
+    "房屋租金支出特別扣除額"
+   ],
+   "say": "每個月都在付的房租，報稅的時候可以扣，一年最多十八萬。"
+  },
+  {
+   "zh": "不管你用標準扣除還是列舉扣除，都可以再減這一筆。",
+   "en": "Standard or itemized, you can still take it.",
+   "hl": [
+    "都可以"
+   ],
+   "v": [
+    "word",
+    "標準、列舉都能用",
+    "Works either way"
+   ]
+  },
+  {
+   "zh": "條件是全家在國內沒有自有房屋，而且是租來自己住。",
+   "en": "Condition: no home of your own, and you live there.",
+   "hl": [
+    "自己住"
+   ],
+   "v": [
+    "chips",
+    [
+     "沒有自有房屋",
+     "租來自住"
+    ],
+    "兩個都要符合"
+   ]
+  },
+  {
+   "zh": "但有三種人不能用，適用稅率百分之二十以上就是其中一種。",
+   "en": "Three groups are excluded, including the 20% bracket and up.",
+   "hl": [
+    "不能用"
+   ],
+   "v": [
+    "num",
+    20,
+    "稅率 ",
+    "% 以上",
+    "排富條款"
+   ],
+   "say": "但有三種人不能用，適用稅率百分之二十以上就是其中一種。"
+  },
+  {
+   "zh": "已經領的政府租金補助，要先扣掉。",
+   "en": "Subtract any rent subsidy you already received.",
+   "hl": [
+    "先扣掉"
+   ],
+   "v": [
+    "word",
+    "補助要先扣",
+    "Minus subsidies"
+   ]
+  },
+  {
+   "zh": "房東說不准報稅？他不能禁止。",
+   "en": "Landlord says no? He can't stop you.",
+   "hl": [
+    "不能禁止"
+   ],
+   "v": [
+    "q",
+    "？",
+    "房東說不准報"
+   ]
+  },
+  {
+   "zh": "現在就開始留三樣東西。",
+   "en": "Start keeping three things now.",
+   "hl": [
+    "三樣東西"
+   ],
+   "v": [
+    "chips",
+    [
+     "租約影本",
+     "匯款紀錄",
+     "自住證明"
+    ],
+    "五月報稅用得到"
+   ]
+  },
+  {
+   "zh": "付房租盡量用匯款，五月報稅就用得到。",
+   "en": "Pay rent by transfer. You'll need it in May.",
+   "hl": [
+    "匯款"
+   ],
+   "v": [
+    "word",
+    "用匯款付房租",
+    "Pay by transfer"
+   ]
+  }
+ ]
+}
