@@ -4,7 +4,7 @@
 
 ## 先讀
 1. `AGENTS.md`：網站硬規則（單一靜態頁、只用 cdnjs、繁體中文、390px 不橫捲、不放金鑰）。
-2. `tasks/README.md`：任務板流程（Claude 寫卡 → Codex 開 PR → Claude 審 → Jim 合併；同時最多 2 個 open）。
+2. `tasks/README.md`：任務板流程（Claude 寫卡 → Antigravity 開 PR → Claude 審 → Jim 合併；同時最多 2 個 open）。Codex 已取消（2026-12），卡片一律派 Antigravity。
 3. `brain/`（**11/28 確認還不存在**，T014 建好後）：共同大腦，00 我是誰、01 專案總表、02 規則、03 決策日誌。只有 Claude 改，每週五同步。
 4. 雲端 Google Drive「AI 共同大腦」資料夾有人讀的版本與各 AI 角色附錄。
 
@@ -12,10 +12,15 @@
 - 寫 `tasks/T0xx.md`（照 `tasks/TEMPLATE.md`），編號接現有最大號，先 `git pull`。
 - 審 PR：用 `gh api`（GraphQL 不通），看改了哪些檔、有沒有刪大量檔、有沒有動 main；能跑就跑 `node scripts/smoke.mjs` 或無頭瀏覽器開頁面。Claude 不能 approve，由 Jim 合併。
 - 改 `brain/` 與 `sprint/`。
-- 不要自己實作任務卡上的程式，除非 Jim 明說「你做」。能寫成卡的就派給 Codex（雲端）或 Antigravity（本機，`runner: local`）。
+- 不要自己實作任務卡上的程式，除非 Jim 明說「你做」。能寫成卡的就派給 Antigravity（Jim 的 Mac）。
 
-## 分工（看產出的形狀）
-檔案／頁面／資料／腳本 → Codex；要碰 Mac 本機檔案 → Antigravity；查證與 Google 生態 → Gemini；練習與文案 → GPT；判斷、審查、教練、公司電腦 → Claude。
+## 分工（以 Drive「AI 共同大腦／00｜總入口」為準，2026-12-02 版）
+- Grok：X／新聞趨勢、有出處的查證、知識型 Reel 旁白稿（查證最可靠）。不給需要 Drive 或 repo 的事。
+- Gemini：長文件改寫、YouTube 影片拆解、Google 試算表、NotebookLM、Veo／Imagen；查證時要先開「搜尋 Google」。
+- Antigravity：程式、這個 repo、渲染、本機重運算；用 `tasks/T0xx.md` 任務卡。
+- Claude：派工、驗收、排 IG／Threads 佇列、配音出片收尾、教練、公司電腦與正航。不做大量查證、大量寫稿、長時間渲染。
+- Jim：決定、拍攝、按權限與密碼、合併 PR。
+- 派任何任務前，先在「00｜總入口」的派工表加一列；交件存 Drive「20_交件」或本 repo `drafts/`，連結貼回派工表。
 
 ## 絕對不做
 - 公司原始資料（品牌名、客戶名、金額）不進這個 repo，一律代碼與指數。
