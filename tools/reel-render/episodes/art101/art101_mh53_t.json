@@ -5,8 +5,7 @@
   "#9aa3ad"
  ],
  "tts": {
-  "engine": "elevenlabs",
-  "voice": "nPczCjzI2devNBz1zQrb"
+  "engine": "elevenlabs"
  },
  "look": {
   "key": 55,
