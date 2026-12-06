@@ -35,7 +35,9 @@ button:disabled{opacity:.3}
 #stage.n #img{outline:6px solid #ff3b30;outline-offset:-6px;opacity:.55}
 #vb{position:absolute;left:0;right:0;bottom:0;display:flex;gap:8px;justify-content:center;padding:10px 10px calc(env(safe-area-inset-bottom) + 12px);background:linear-gradient(#0000,#000e);z-index:2}
 #vb button{padding:15px 14px;font-size:17px}#no{background:#ff3b30;flex:1;max-width:170px}#yes{background:#34c759;flex:1;max-width:170px}
-#hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 80px);text-align:center;font-size:12px;opacity:.5;z-index:2}
+#fxrow{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 84px);display:flex;gap:8px;justify-content:center;z-index:2}#fxrow button{background:#7a4fd6;padding:10px 14px;font-size:15px}
+#stage.f #img{outline:6px solid #7a4fd6;outline-offset:-6px}
+#hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 136px);text-align:center;font-size:12px;opacity:.5;z-index:2}
 #msg{position:fixed;left:50%;top:40%;transform:translateX(-50%);background:#222;padding:16px 20px;border-radius:14px;z-index:20;display:none;max-width:88%;text-align:center}
 </style></head><body>
 <div class="wrap">
@@ -53,6 +55,7 @@ button:disabled{opacity:.3}
  <div id="vt"><button id="close">✕ 回總表</button><span id="vcnt"></span><span id="vname"></span></div>
  <div id="stage"><img id="img" alt=""></div><div id="tag"></div>
  <div id="hint">左右滑換張・往上滑＝不要・往下滑＝要・鍵盤 ← → / X / V</div>
+ <div id="fxrow"><button data-f="太亮">🎨 要，但太亮</button><button data-f="偏黃">🎨 要，但偏黃</button><button data-f="其他">🎨 其他</button></div>
  <div id="vb"><button id="prev">‹</button><button id="no">✕ 不要</button><button id="yes">✓ 要</button><button id="next">›</button></div>
 </div>
 <div id="msg"></div>
@@ -106,13 +109,14 @@ function show(){if(!items.length){closeV();return}
  const tg=$("#tag");
  if(d==="y"){tg.textContent="✓ 要";tg.style.background="#34c759"}
  else if(d==="n"){tg.textContent="✕ 不要";tg.style.background="#ff3b30"}
+ else if(d&&d.startsWith("f:")){tg.textContent="🎨 要，修色："+d.slice(2);tg.style.background="#7a4fd6"}
  else{tg.textContent=mode==="ai"?"目前：公開中（AI 挑的）":"目前：沒公開";tg.style.background="#333a"}
- $("#stage").className=d||"";
+ $("#stage").className=d?(d[0]==="f"?"f":d):"";
  [1,2,3].forEach(k=>{if(items[i+k]){const im=new Image();im.src=src(items[i+k])}});
  localStorage.setItem(posKey,i)}
 function setD(v){const p=ipid(items[i]);if(DEC[p]===v)delete DEC[p];else DEC[p]=v;saveDec();if(DEC[p]&&i<items.length-1)i++;show()}
 $("#prev").onclick=()=>{i--;show()};$("#next").onclick=()=>{i++;show()};
-$("#no").onclick=()=>setD("n");$("#yes").onclick=()=>setD("y");$("#close").onclick=closeV;
+$("#fxrow").onclick=e=>{const b=e.target.closest("button[data-f]");if(b)setD("f:"+b.dataset.f)};$("#no").onclick=()=>setD("n");$("#yes").onclick=()=>setD("y");$("#close").onclick=closeV;
 document.onkeydown=e=>{if(!$("#v").classList.contains("on"))return;
  if(e.key==="ArrowLeft"){i--;show()}else if(e.key==="ArrowRight"){i++;show()}
  else if(e.key==="x"||e.key==="ArrowUp")setD("n");else if(e.key==="v"||e.key==="ArrowDown")setD("y");else if(e.key==="Escape")closeV()};
@@ -122,8 +126,8 @@ $("#stage").addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX
 
 // ===== 送出 =====
 function pendBtn(){const n=Object.keys(DEC).length,b=$("#pend");
- const y=Object.values(DEC).filter(x=>x==="y").length;b.style.display=n&&!$("#v").classList.contains("on")?"block":"none";
- b.textContent=`送出 ${n} 張決定（要 ${y}・不要 ${n-y}）`}
+ const V=Object.values(DEC),y=V.filter(x=>x==="y").length,f=V.filter(x=>x[0]==="f").length;b.style.display=n&&!$("#v").classList.contains("on")?"block":"none";
+ b.textContent=`送出 ${n} 張（要 ${y}・修色 ${f}・不要 ${n-y-f}）`}
 const tok=()=>localStorage.getItem("jf_gh_token")||"";
 const API="https://api.github.com/repos/jay0916746661/jimframe-site/contents/";
 const H=()=>({Authorization:"Bearer "+tok(),Accept:"application/vnd.github+json"});
@@ -133,18 +137,19 @@ async function upd(path,fn,txt,pretty){const r=await fetch(API+path+"?ref=main&t
  const p=await fetch(API+path,{method:"PUT",headers:H(),body:JSON.stringify({message:txt,content:enc(pretty?JSON.stringify(d,null,1):JSON.stringify(d)),sha:j.sha,branch:"main"})});if(!p.ok)throw new Error(path+" 寫入 "+p.status)}
 $("#pend").onclick=async()=>{const E=Object.entries(DEC);if(!E.length)return;
  const evOf=p=>S.find(s=>p.startsWith(`L${s.key}-`)).ev;
- const Y=E.filter(x=>x[1]==="y").map(x=>x[0]),N=E.filter(x=>x[1]==="n").map(x=>x[0]);
- if(!tok()){const t=`審片決定\n要（公開）${Y.length} 張：\n${Y.join("\n")}\n\n不要（撤下＋隱藏）${N.length} 張：\n${N.join("\n")}`;
+ const F=E.filter(x=>x[1][0]==="f"),Y=E.filter(x=>x[1]==="y"||x[1][0]==="f").map(x=>x[0]),N=E.filter(x=>x[1]==="n").map(x=>x[0]);
+ if(!tok()){const t=`審片決定\n要（公開）${Y.length} 張：\n${Y.map(p=>DEC[p][0]==="f"?p+"（修色："+DEC[p].slice(2)+"）":p).join("\n")}\n\n不要（撤下＋隱藏）${N.length} 張：\n${N.join("\n")}`;
   try{await navigator.clipboard.writeText(t)}catch(e){}msg(`這台裝置沒有網站權杖。<br>已複製清單（要 ${Y.length}、不要 ${N.length}），貼給 Claude 就好。`,4500);return}
  if(!confirm(`送出：公開 ${Y.length} 張、撤下並隱藏 ${N.length} 張？（之後都可以恢復）`))return;
  msg("送出中…");
  try{const yS=new Set(Y),nS=new Set(N);
   for(const ev of ["tsc","citycup"]){const y=Y.filter(p=>evOf(p)===ev),n=N.filter(p=>evOf(p)===ev);if(!y.length&&!n.length)continue;
    await upd(`${ev}/released.json`,d=>{const s=new Set(d.ids);y.forEach(p=>s.add(p));n.forEach(p=>s.delete(p));d.ids=[...s]},`審片：${ev} 公開 ${y.length}、撤下 ${n.length}`)}
+  for(const ev of ["tsc","citycup"]){const ff=F.filter(x=>evOf(x[0])===ev);if(ff.length)await upd(`${ev}/fix.json`,d=>{ff.forEach(([p,v])=>d[p]=v.slice(2))},`審片：${ev} 要修色 ${ff.length}`)}
   await upd("hidden.json",d=>{d.ids=d.ids.filter(x=>!yS.has(x));N.forEach(x=>{if(!d.ids.includes(x))d.ids.push(x)})},`審片：隱藏 ${N.length}`,true);
   await upd("review/seen.json",d=>{const s=new Set(d.ids);[...Y,...N].forEach(p=>s.add(p));d.ids=[...s]},`審片：看過 ${Y.length+N.length}`);
   Y.forEach(p=>{REL[evOf(p)].add(p);HID.delete(p);SEEN.add(p)});N.forEach(p=>{REL[evOf(p)].delete(p);HID.add(p);SEEN.add(p)});
-  DEC={};saveDec();render();msg(`完成：公開 ${Y.length}、撤下 ${N.length}。網站約 5 分鐘後更新。`,4000)}
+  DEC={};saveDec();render();msg(`完成：公開 ${Y.length}（其中修色 ${F.length}）、撤下 ${N.length}。網站約 5 分鐘後更新。`,4000)}
  catch(e){msg("送出失敗："+e.message+"<br>決定還留在這台裝置，可以再按一次",5000)}};
 
 (async()=>{try{
