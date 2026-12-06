@@ -11,8 +11,8 @@ html,body{height:100%;background:#000;color:#eee;font:15px/1.4 -apple-system,"Pi
 #bar{flex:1;height:4px;background:#333;border-radius:2px;overflow:hidden}#bar i{display:block;height:100%;background:#f5c518;width:0}
 #stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
 #img{max-width:100%;max-height:100%;object-fit:contain;transition:opacity .12s}
-#stage.no::after{content:"✕ 不要";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-12deg);font-size:64px;font-weight:900;color:#ff3b30;border:6px solid #ff3b30;padding:4px 18px;border-radius:12px;background:#0007;pointer-events:none}
-#stage.no #img{opacity:.45}
+#stage.no::after{content:"✕ 不要";position:absolute;top:calc(env(safe-area-inset-top) + 92px);left:12px;font-size:22px;font-weight:900;color:#fff;background:#ff3b30;padding:4px 14px;border-radius:10px;pointer-events:none}
+#stage.no #img{outline:6px solid #ff3b30;outline-offset:-6px;opacity:.6}
 #bot{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;justify-content:center;padding:10px 12px calc(env(safe-area-inset-bottom) + 12px);background:linear-gradient(#0000,#000d);z-index:3}
 button{border:0;border-radius:14px;padding:14px 18px;font-size:17px;font-weight:700;background:#2a2a2a;color:#fff}
 #no{background:#ff3b30;flex:1;max-width:220px}#no.on{background:#555}
