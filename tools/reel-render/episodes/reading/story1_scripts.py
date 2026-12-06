@@ -93,7 +93,7 @@ EP["s04"] = dict(tag="真實故事｜1971", book="路西法效應", lines=[
       ["photo", "cell", "示意", "wide"], ["超乎想像"]),
     L("好幾名囚犯情緒崩潰，實驗只能提早結束。", "Several prisoners broke down, and the study had to end early.",
       ["word", "情緒崩潰", "breakdown"], ["崩潰"]),
-    L("主持實驗的心理學家金巴多，後來花了三十多年寫下這件事。", "Psychologist Philip Zimbardo, who ran it, later wrote the full story.",
+    L("主持實驗的心理學家金巴多，後來把整件事寫成了一本書。", "Psychologist Philip Zimbardo, who ran it, later wrote the whole story into a book.",
       ["photo", "zimbardo", "心理學家 金巴多", "tall"], ["金巴多"]),
     L("這個故事出自《路西法效應》。換你當獄卒，會不一樣嗎？", "From The Lucifer Effect. If you were a guard, would you be different?",
       ["chips", ["會", "不會"], "留言告訴我"], ["路西法效應"]),

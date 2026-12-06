@@ -79,8 +79,16 @@ def main():
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", str(tmp / "f%05d.png"),
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", str(fx)], check=True)
     enable = "+".join(f"between(t,{max(0, b['start'] - 0.1):.3f},{b['end'] + 0.3:.3f})" for b in beats)
+    # feather（可選，像素）：上下邊緣漸層淡出，蓋在有漸層背景的片上不會出現硬邊；預設 0＝跟以前一樣
+    fe = int(spec.get("feather", 0))
+    src = "[1:v]"
+    pre = ""
+    if fe > 0:
+        pre = (f"[1:v]format=yuva420p,geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':"
+               f"a='255*min(1,min(Y/{fe},(H-1-Y)/{fe}))'[o];")
+        src = "[o]"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a.base, "-itsoffset", f"{t0:.3f}", "-i", str(fx),
-                    "-filter_complex", f"[0:v][1:v]overlay={x}:{y}:enable='{enable}':eof_action=pass[v]",
+                    "-filter_complex", f"{pre}[0:v]{src}overlay={x}:{y}:enable='{enable}':eof_action=pass[v]",
                     "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                     "-maxrate", "5M", "-bufsize", "10M", "-pix_fmt", "yuv420p", "-c:a", "copy", a.out], check=True)
     shutil.rmtree(tmp, ignore_errors=True)
