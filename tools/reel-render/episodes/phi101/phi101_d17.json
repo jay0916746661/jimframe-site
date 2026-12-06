@@ -1,5 +1,5 @@
 {
- "id": "phi101_c37",
+ "id": "phi101_d17",
  "brand": "哲學101",
  "tag": "德謨克利特｜拆開看",
  "accent": [
@@ -15,24 +15,24 @@
   "mode": "major"
  },
  "images": {
-  "c37_art0": {
-   "src": "img/c37_art0.jpg",
+  "d17_art0": {
+   "src": "img/d17_art0.jpg",
    "credit": "Spanish〈Democritus, the Laughing …〉｜芝加哥藝術博物館・公有領域"
   },
-  "c37_ill0": {
-   "src": "img/c37_ill0.jpg",
+  "d17_ill0": {
+   "src": "img/d17_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c37_ill1": {
-   "src": "img/c37_ill1.jpg",
+  "d17_ill1": {
+   "src": "img/d17_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c37_ill2": {
-   "src": "img/c37_ill2.jpg",
+  "d17_ill2": {
+   "src": "img/d17_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c37_ill3": {
-   "src": "img/c37_ill3.jpg",
+  "d17_ill3": {
+   "src": "img/d17_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -59,7 +59,7 @@
    ],
    "v": [
     "photo",
-    "c37_art0",
+    "d17_art0",
     "原子和虛空",
     "wide"
    ]
@@ -73,7 +73,7 @@
    ],
    "v": [
     "photo",
-    "c37_ill0",
+    "d17_ill0",
     "約定的",
     "wide"
    ]
@@ -87,7 +87,7 @@
    ],
    "v": [
     "photo",
-    "c37_ill1",
+    "d17_ill1",
     "乘",
     "wide"
    ]
@@ -101,7 +101,7 @@
    ],
    "v": [
     "photo",
-    "c37_ill2",
+    "d17_ill2",
     "不同的問題",
     "wide"
    ]

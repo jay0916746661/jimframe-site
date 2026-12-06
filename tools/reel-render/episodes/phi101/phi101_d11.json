@@ -1,5 +1,5 @@
 {
- "id": "phi101_c31",
+ "id": "phi101_d11",
  "brand": "哲學101",
  "tag": "慧能｜緊張",
  "accent": [
@@ -15,20 +15,20 @@
   "mode": "major"
  },
  "images": {
-  "c31_ill0": {
-   "src": "img/c31_ill0.jpg",
+  "d11_ill0": {
+   "src": "img/d11_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c31_ill1": {
-   "src": "img/c31_ill1.jpg",
+  "d11_ill1": {
+   "src": "img/d11_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c31_ill2": {
-   "src": "img/c31_ill2.jpg",
+  "d11_ill2": {
+   "src": "img/d11_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c31_ill3": {
-   "src": "img/c31_ill3.jpg",
+  "d11_ill3": {
+   "src": "img/d11_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -55,7 +55,7 @@
    ],
    "v": [
     "photo",
-    "c31_ill0",
+    "d11_ill0",
     "本來無一物",
     "wide"
    ]
@@ -69,7 +69,7 @@
    ],
    "v": [
     "photo",
-    "c31_ill1",
+    "d11_ill1",
     "不跟著跑",
     "wide"
    ]
@@ -83,7 +83,7 @@
    ],
    "v": [
     "photo",
-    "c31_ill2",
+    "d11_ill2",
     "回到",
     "wide"
    ]
@@ -97,7 +97,7 @@
    ],
    "v": [
     "photo",
-    "c31_ill3",
+    "d11_ill3",
     "本來就亮",
     "wide"
    ]

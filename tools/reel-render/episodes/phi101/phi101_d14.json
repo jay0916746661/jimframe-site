@@ -1,5 +1,5 @@
 {
- "id": "phi101_c34",
+ "id": "phi101_d14",
  "brand": "哲學101",
  "tag": "邊沁｜監控軟體",
  "accent": [
@@ -15,24 +15,24 @@
   "mode": "major"
  },
  "images": {
-  "c34_art0": {
-   "src": "img/c34_art0.jpg",
+  "d14_art0": {
+   "src": "img/d14_art0.jpg",
    "credit": "d'Angers〈Jeremy Bentham〉｜大都會博物館・公有領域"
   },
-  "c34_ill0": {
-   "src": "img/c34_ill0.jpg",
+  "d14_ill0": {
+   "src": "img/d14_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c34_ill1": {
-   "src": "img/c34_ill1.jpg",
+  "d14_ill1": {
+   "src": "img/d14_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c34_ill2": {
-   "src": "img/c34_ill2.jpg",
+  "d14_ill2": {
+   "src": "img/d14_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c34_ill3": {
-   "src": "img/c34_ill3.jpg",
+  "d14_ill3": {
+   "src": "img/d14_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -59,7 +59,7 @@
    ],
    "v": [
     "photo",
-    "c34_art0",
+    "d14_art0",
     "痛苦與快樂",
     "wide"
    ]
@@ -73,7 +73,7 @@
    ],
    "v": [
     "photo",
-    "c34_ill0",
+    "d14_ill0",
     "每人只算一個",
     "wide"
    ]
@@ -87,7 +87,7 @@
    ],
    "v": [
     "photo",
-    "c34_ill1",
+    "d14_ill1",
     "全景敞視",
     "wide"
    ]
@@ -101,7 +101,7 @@
    ],
    "v": [
     "photo",
-    "c34_ill2",
+    "d14_ill2",
     "答案常會變",
     "wide"
    ]

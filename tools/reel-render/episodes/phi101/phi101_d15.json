@@ -1,5 +1,5 @@
 {
- "id": "phi101_c35",
+ "id": "phi101_d15",
  "brand": "哲學101",
  "tag": "沃斯通克拉夫特｜本來就",
  "accent": [
@@ -15,24 +15,24 @@
   "mode": "major"
  },
  "images": {
-  "c35_art0": {
-   "src": "img/c35_art0.jpg",
+  "d15_art0": {
+   "src": "img/d15_art0.jpg",
    "credit": "Timothy Cole〈Portrait of Mary Wollston…〉｜芝加哥藝術博物館・公有領域"
   },
-  "c35_ill0": {
-   "src": "img/c35_ill0.jpg",
+  "d15_ill0": {
+   "src": "img/d15_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c35_ill1": {
-   "src": "img/c35_ill1.jpg",
+  "d15_ill1": {
+   "src": "img/d15_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c35_ill2": {
-   "src": "img/c35_ill2.jpg",
+  "d15_ill2": {
+   "src": "img/d15_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c35_ill3": {
-   "src": "img/c35_ill3.jpg",
+  "d15_ill3": {
+   "src": "img/d15_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -72,7 +72,7 @@
    ],
    "v": [
     "photo",
-    "c35_art0",
+    "d15_art0",
     "被教出來",
     "wide"
    ]
@@ -86,7 +86,7 @@
    ],
    "v": [
     "photo",
-    "c35_ill0",
+    "d15_ill0",
     "支配自己",
     "wide"
    ]
@@ -100,7 +100,7 @@
    ],
    "v": [
     "photo",
-    "c35_ill1",
+    "d15_ill1",
     "先給機會",
     "wide"
    ]

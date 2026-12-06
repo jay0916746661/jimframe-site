@@ -1,5 +1,5 @@
 {
- "id": "phi101_c38",
+ "id": "phi101_d18",
  "brand": "哲學101",
  "tag": "皮浪｜先停一下",
  "accent": [
@@ -15,20 +15,20 @@
   "mode": "major"
  },
  "images": {
-  "c38_ill0": {
-   "src": "img/c38_ill0.jpg",
+  "d18_ill0": {
+   "src": "img/d18_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c38_ill1": {
-   "src": "img/c38_ill1.jpg",
+  "d18_ill1": {
+   "src": "img/d18_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c38_ill2": {
-   "src": "img/c38_ill2.jpg",
+  "d18_ill2": {
+   "src": "img/d18_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c38_ill3": {
-   "src": "img/c38_ill3.jpg",
+  "d18_ill3": {
+   "src": "img/d18_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -55,7 +55,7 @@
    ],
    "v": [
     "photo",
-    "c38_ill0",
+    "d18_ill0",
     "更是這樣",
     "wide"
    ]
@@ -69,7 +69,7 @@
    ],
    "v": [
     "photo",
-    "c38_ill1",
+    "d18_ill1",
     "分開",
     "wide"
    ]
@@ -83,7 +83,7 @@
    ],
    "v": [
     "photo",
-    "c38_ill2",
+    "d18_ill2",
     "不急著",
     "wide"
    ]
@@ -97,7 +97,7 @@
    ],
    "v": [
     "photo",
-    "c38_ill3",
+    "d18_ill3",
     "那一停",
     "wide"
    ]

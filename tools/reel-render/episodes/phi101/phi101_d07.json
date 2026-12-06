@@ -1,5 +1,5 @@
 {
- "id": "phi101_c27",
+ "id": "phi101_d07",
  "brand": "哲學101",
  "tag": "墨子｜規模",
  "accent": [
@@ -15,20 +15,20 @@
   "mode": "major"
  },
  "images": {
-  "c27_ill0": {
-   "src": "img/c27_ill0.jpg",
+  "d07_ill0": {
+   "src": "img/d07_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c27_ill1": {
-   "src": "img/c27_ill1.jpg",
+  "d07_ill1": {
+   "src": "img/d07_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c27_ill2": {
-   "src": "img/c27_ill2.jpg",
+  "d07_ill2": {
+   "src": "img/d07_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c27_ill3": {
-   "src": "img/c27_ill3.jpg",
+  "d07_ill3": {
+   "src": "img/d07_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -55,7 +55,7 @@
    ],
    "v": [
     "photo",
-    "c27_ill0",
+    "d07_ill0",
     "非攻",
     "wide"
    ]
@@ -69,7 +69,7 @@
    ],
    "v": [
     "photo",
-    "c27_ill1",
+    "d07_ill1",
     "功勞",
     "wide"
    ]
@@ -83,7 +83,7 @@
    ],
    "v": [
     "photo",
-    "c27_ill2",
+    "d07_ill2",
     "包裝成策略",
     "wide"
    ]
@@ -97,7 +97,7 @@
    ],
    "v": [
     "photo",
-    "c27_ill3",
+    "d07_ill3",
     "是非",
     "wide"
    ]

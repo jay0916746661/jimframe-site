@@ -1,5 +1,5 @@
 {
- "id": "phi101_c29",
+ "id": "phi101_d09",
  "brand": "哲學101",
  "tag": "荀子｜別靠意志力",
  "accent": [
@@ -15,20 +15,20 @@
   "mode": "major"
  },
  "images": {
-  "c29_ill0": {
-   "src": "img/c29_ill0.jpg",
+  "d09_ill0": {
+   "src": "img/d09_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c29_ill1": {
-   "src": "img/c29_ill1.jpg",
+  "d09_ill1": {
+   "src": "img/d09_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c29_ill2": {
-   "src": "img/c29_ill2.jpg",
+  "d09_ill2": {
+   "src": "img/d09_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c29_ill3": {
-   "src": "img/c29_ill3.jpg",
+  "d09_ill3": {
+   "src": "img/d09_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -55,7 +55,7 @@
    ],
    "v": [
     "photo",
-    "c29_ill0",
+    "d09_ill0",
     "舒服",
     "wide"
    ]
@@ -69,7 +69,7 @@
    ],
    "v": [
     "photo",
-    "c29_ill1",
+    "d09_ill1",
     "設計環境",
     "wide"
    ]
@@ -81,7 +81,7 @@
    "hl": [],
    "v": [
     "photo",
-    "c29_ill2",
+    "d09_ill2",
     "青出於藍",
     "wide"
    ]
@@ -95,7 +95,7 @@
    ],
    "v": [
     "photo",
-    "c29_ill3",
+    "d09_ill3",
     "環境的樣子",
     "wide"
    ]

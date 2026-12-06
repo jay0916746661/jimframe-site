@@ -1,5 +1,5 @@
 {
- "id": "phi101_c26",
+ "id": "phi101_d06",
  "brand": "哲學101",
  "tag": "佛陀｜刷信箱",
  "accent": [
@@ -15,24 +15,24 @@
   "mode": "major"
  },
  "images": {
-  "c26_art0": {
-   "src": "img/c26_art0.jpg",
+  "d06_art0": {
+   "src": "img/d06_art0.jpg",
    "credit": "India〈Buddha Shakyamuni Seated …〉｜芝加哥藝術博物館・公有領域"
   },
-  "c26_ill0": {
-   "src": "img/c26_ill0.jpg",
+  "d06_ill0": {
+   "src": "img/d06_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c26_ill1": {
-   "src": "img/c26_ill1.jpg",
+  "d06_ill1": {
+   "src": "img/d06_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c26_ill2": {
-   "src": "img/c26_ill2.jpg",
+  "d06_ill2": {
+   "src": "img/d06_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c26_ill3": {
-   "src": "img/c26_ill3.jpg",
+  "d06_ill3": {
+   "src": "img/d06_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -59,7 +59,7 @@
    ],
    "v": [
     "photo",
-    "c26_art0",
+    "d06_art0",
     "像醫生",
     "wide"
    ]
@@ -73,7 +73,7 @@
    ],
    "v": [
     "photo",
-    "c26_ill0",
+    "d06_ill0",
     "抓著",
     "wide"
    ]
@@ -87,7 +87,7 @@
    ],
    "v": [
     "photo",
-    "c26_ill1",
+    "d06_ill1",
     "此刻",
     "wide"
    ]
@@ -101,7 +101,7 @@
    ],
    "v": [
     "photo",
-    "c26_ill2",
+    "d06_ill2",
     "放下",
     "wide"
    ]

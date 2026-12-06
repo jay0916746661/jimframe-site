@@ -1,5 +1,5 @@
 {
- "id": "phi101_c33",
+ "id": "phi101_d13",
  "brand": "哲學101",
  "tag": "亞當斯密｜旁觀者",
  "accent": [
@@ -15,24 +15,24 @@
   "mode": "major"
  },
  "images": {
-  "c33_art0": {
-   "src": "img/c33_art0.jpg",
+  "d13_art0": {
+   "src": "img/d13_art0.jpg",
    "credit": "Ponscarme〈Adam Smith, Political Eco…〉｜大都會博物館・公有領域"
   },
-  "c33_ill0": {
-   "src": "img/c33_ill0.jpg",
+  "d13_ill0": {
+   "src": "img/d13_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c33_ill1": {
-   "src": "img/c33_ill1.jpg",
+  "d13_ill1": {
+   "src": "img/d13_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c33_ill2": {
-   "src": "img/c33_ill2.jpg",
+  "d13_ill2": {
+   "src": "img/d13_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c33_ill3": {
-   "src": "img/c33_ill3.jpg",
+  "d13_ill3": {
+   "src": "img/d13_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -72,7 +72,7 @@
    ],
    "v": [
     "photo",
-    "c33_art0",
+    "d13_art0",
     "公正的旁觀者",
     "wide"
    ]
@@ -86,7 +86,7 @@
    ],
    "v": [
     "photo",
-    "c33_ill0",
+    "d13_ill0",
     "也真的有錯",
     "wide"
    ]
@@ -100,7 +100,7 @@
    ],
    "v": [
     "photo",
-    "c33_ill1",
+    "d13_ill1",
     "不過度",
     "wide"
    ]

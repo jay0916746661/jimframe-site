@@ -1,5 +1,5 @@
 {
- "id": "phi101_c32",
+ "id": "phi101_d12",
  "brand": "哲學101",
  "tag": "伏爾泰｜耕自己的園子",
  "accent": [
@@ -15,24 +15,24 @@
   "mode": "major"
  },
  "images": {
-  "c32_art0": {
-   "src": "img/c32_art0.jpg",
+  "d12_art0": {
+   "src": "img/d12_art0.jpg",
    "credit": "A. Duplessis〈Le Triomphe de Voltaire〉｜芝加哥藝術博物館・公有領域"
   },
-  "c32_ill0": {
-   "src": "img/c32_ill0.jpg",
+  "d12_ill0": {
+   "src": "img/d12_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c32_ill1": {
-   "src": "img/c32_ill1.jpg",
+  "d12_ill1": {
+   "src": "img/d12_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c32_ill2": {
-   "src": "img/c32_ill2.jpg",
+  "d12_ill2": {
+   "src": "img/d12_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c32_ill3": {
-   "src": "img/c32_ill3.jpg",
+  "d12_ill3": {
+   "src": "img/d12_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -72,7 +72,7 @@
    ],
    "v": [
     "photo",
-    "c32_art0",
+    "d12_art0",
     "園子",
     "wide"
    ]
@@ -86,7 +86,7 @@
    ],
    "v": [
     "photo",
-    "c32_ill0",
+    "d12_ill0",
     "最好的安排",
     "wide"
    ]
@@ -100,7 +100,7 @@
    ],
    "v": [
     "photo",
-    "c32_ill1",
+    "d12_ill1",
     "顧好",
     "wide"
    ]

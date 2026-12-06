@@ -1,7 +1,7 @@
 {
  "id": "phi101_c22",
  "brand": "哲學101",
- "tag": "實用主義｜吵架",
+ "tag": "人際｜喜歡差距 2018",
  "accent": [
   "#9fd3ff",
   "#c9a6ff"
@@ -11,109 +11,102 @@
  },
  "look": {
   "key": 57,
-  "bpm": 96,
+  "bpm": 100,
   "mode": "major"
  },
- "images": {
-  "c22_ill0": {
-   "src": "img/c22_ill0.jpg",
-   "credit": "圖：哲學101 原創插圖"
-  },
-  "c22_ill1": {
-   "src": "img/c22_ill1.jpg",
-   "credit": "圖：哲學101 原創插圖"
-  },
-  "c22_ill2": {
-   "src": "img/c22_ill2.jpg",
-   "credit": "圖：哲學101 原創插圖"
-  },
-  "c22_ill3": {
-   "src": "img/c22_ill3.jpg",
-   "credit": "圖：哲學101 原創插圖"
-  }
- },
+ "images": {},
  "lines": [
   {
-   "zh": "吵「誰比較愛這個家」，永遠吵不完。",
-   "say": "吵誰比較愛這個家，永遠吵不完。",
-   "en": "Arguing who loves this family more never ends.",
+   "zh": "你以為別人不太喜歡你？研究說，你多半想錯了。",
+   "say": "你以為別人不太喜歡你？研究說，你多半想錯了。",
+   "en": "Think people don't like you much? Research says you're probably wrong.",
    "hl": [
-    "吵不完"
+    "想錯了"
    ],
    "v": [
     "word",
-    "吵不完",
-    ""
+    "你想錯了",
+    "You're probably wrong"
    ]
   },
   {
-   "zh": "實用主義者會先問：這句話實際上差在哪？",
-   "say": "實用主義者會先問：這句話實際上差在哪？",
-   "en": "A pragmatist asks first: what practical difference does it make?",
+   "zh": "2018 年，一群美國心理學家讓陌生人兩兩聊天。",
+   "say": "二零一八 年，一群美國心理學家讓陌生人兩兩聊天。",
+   "en": "In 2018, psychologists paired up strangers for a conversation.",
    "hl": [
-    "差在哪"
+    "兩兩聊天"
    ],
    "v": [
-    "photo",
-    "c22_ill0",
-    "差在哪",
-    "wide"
+    "year",
+    "2018",
+    "喜歡差距研究"
    ]
   },
   {
-   "zh": "換成看得到的事：誰倒垃圾、誰繳帳單。",
-   "say": "換成看得到的事：誰倒垃圾、誰繳帳單。",
-   "en": "Switch to visible things: who takes out trash, who pays bills.",
+   "zh": "聊完之後，大家都低估了對方有多喜歡自己。",
+   "say": "聊完之後，大家都低估了對方有多喜歡自己。",
+   "en": "Afterwards, people underestimated how much their partner liked them.",
    "hl": [
-    "看得到的事"
+    "低估"
    ],
    "v": [
-    "photo",
-    "c22_ill1",
-    "看得到的事",
-    "wide"
+    "cmp",
+    "你以為：普通",
+    "對方：其實滿喜歡你",
+    "聊完之後"
    ]
   },
   {
-   "zh": "問題就從誰對誰錯，變成怎麼分工。",
-   "say": "問題就從誰對誰錯，變成怎麼分工。",
-   "en": "The question turns from who's right to how to divide work.",
+   "zh": "研究者叫它「喜歡差距」。",
+   "say": "研究者叫它「喜歡差距」。",
+   "en": "Researchers call it the liking gap.",
    "hl": [
-    "怎麼分工"
+    "喜歡差距"
    ],
    "v": [
-    "photo",
-    "c22_ill2",
-    "怎麼分工",
-    "wide"
+    "word",
+    "喜歡差距",
+    "The liking gap"
    ]
   },
   {
-   "zh": "一個想法有沒有意義，看它造成什麼差別。",
-   "say": "一個想法有沒有意義，看它造成什麼差別。",
-   "en": "An idea means something if it makes a difference.",
+   "zh": "我們忙著挑自己哪句講錯，沒看到對方在笑。",
+   "say": "我們忙著挑自己哪句講錯，沒看到對方在笑。",
+   "en": "We're busy replaying our mistakes and miss the other person smiling.",
    "hl": [
-    "差別"
+    "對方在笑"
    ],
    "v": [
-    "photo",
-    "c22_ill3",
-    "差別",
-    "wide"
+    "word",
+    "你在挑錯，他在笑",
+    "They were smiling"
+   ]
+  },
+  {
+   "zh": "聊完天之後，先別急著檢討自己。",
+   "say": "聊完天之後，先別急著檢討自己。",
+   "en": "After a chat, don't rush to judge yourself.",
+   "hl": [
+    "別急著檢討"
+   ],
+   "v": [
+    "q",
+    "？",
+    "🏛 心理學館 C｜放到今天"
    ]
   },
   {
    "zh": "追蹤哲學101，每天想通一件事。",
-   "say": "追蹤哲學一零一，每天想通一件事。",
-   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "en": "Follow Philosophy 101 — one idea a day.",
    "hl": [
     "哲學101"
    ],
    "v": [
     "word",
     "哲學101",
-    "One thing a day"
-   ]
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
   }
  ]
 }

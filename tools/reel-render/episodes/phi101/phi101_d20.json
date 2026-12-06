@@ -1,5 +1,5 @@
 {
- "id": "phi101_c40",
+ "id": "phi101_d20",
  "brand": "哲學101",
  "tag": "培根｜失敗的案例呢",
  "accent": [
@@ -15,20 +15,20 @@
   "mode": "major"
  },
  "images": {
-  "c40_ill0": {
-   "src": "img/c40_ill0.jpg",
+  "d20_ill0": {
+   "src": "img/d20_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c40_ill1": {
-   "src": "img/c40_ill1.jpg",
+  "d20_ill1": {
+   "src": "img/d20_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c40_ill2": {
-   "src": "img/c40_ill2.jpg",
+  "d20_ill2": {
+   "src": "img/d20_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c40_ill3": {
-   "src": "img/c40_ill3.jpg",
+  "d20_ill3": {
+   "src": "img/d20_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -68,7 +68,7 @@
    ],
    "v": [
     "photo",
-    "c40_ill0",
+    "d20_ill0",
     "三張表",
     "wide"
    ]
@@ -82,7 +82,7 @@
    ],
    "v": [
     "photo",
-    "c40_ill1",
+    "d20_ill1",
     "推翻你",
     "wide"
    ]
@@ -96,7 +96,7 @@
    ],
    "v": [
     "photo",
-    "c40_ill2",
+    "d20_ill2",
     "知識就是力量",
     "wide"
    ]

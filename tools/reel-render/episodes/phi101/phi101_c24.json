@@ -1,7 +1,7 @@
 {
  "id": "phi101_c24",
  "brand": "哲學101",
- "tag": "羅爾斯｜無知之幕",
+ "tag": "聚光燈效應｜2000",
  "accent": [
   "#9fd3ff",
   "#c9a6ff"
@@ -11,108 +11,105 @@
  },
  "look": {
   "key": 57,
-  "bpm": 96,
+  "bpm": 100,
   "mode": "major"
  },
- "images": {
-  "c24_ill0": {
-   "src": "img/c24_ill0.jpg",
-   "credit": "圖：哲學101 原創插圖"
-  },
-  "c24_ill1": {
-   "src": "img/c24_ill1.jpg",
-   "credit": "圖：哲學101 原創插圖"
-  },
-  "c24_ill2": {
-   "src": "img/c24_ill2.jpg",
-   "credit": "圖：哲學101 原創插圖"
-  },
-  "c24_ill3": {
-   "src": "img/c24_ill3.jpg",
-   "credit": "圖：哲學101 原創插圖"
-  }
- },
+ "images": {},
  "lines": [
   {
-   "zh": "想知道規則公不公平，先假裝不知道你是誰。",
-   "say": "想知道規則公不公平，先假裝不知道你是誰。",
-   "en": "To test if a rule is fair, pretend you don't know who you are.",
+   "zh": "你覺得大家都在看你出糗？其實沒那麼多人注意。",
+   "say": "你覺得大家都在看你出糗？其實沒那麼多人注意。",
+   "en": "Feel like everyone saw you embarrass yourself? Far fewer noticed.",
    "hl": [
-    "不知道你是誰"
+    "沒那麼多人"
    ],
    "v": [
     "word",
-    "不知道你是誰",
-    ""
+    "沒人在看",
+    "Nobody's watching"
    ]
   },
   {
-   "zh": "1971 年，羅爾斯出版《正義論》。",
-   "say": "一九七一年，羅爾斯出版《正義論》。",
-   "en": "In 1971, Rawls published A Theory of Justice.",
+   "zh": "2000 年，康乃爾的吉洛維奇請學生穿一件很糗的 T 恤走進教室。",
+   "say": "二零零零 年，康乃爾的吉洛維奇請學生穿一件很糗的 T 恤走進教室。",
+   "en": "In 2000, Thomas Gilovich had students walk into class in an embarrassing T-shirt.",
    "hl": [
-    "正義論"
+    "很糗的 T 恤"
    ],
    "v": [
     "year",
-    "1971",
-    "羅爾斯《正義論》"
+    "2000",
+    "聚光燈效應實驗"
    ]
   },
   {
-   "zh": "他叫這個方法：無知之幕。",
-   "say": "他叫這個方法：無知之幕。",
-   "en": "He called it the veil of ignorance.",
+   "zh": "穿的人以為，大約一半的同學會注意到。",
+   "say": "穿的人以為，大約一半的同學會注意到。",
+   "en": "The wearers guessed about half the class would notice.",
    "hl": [
-    "無知之幕"
+    "一半"
    ],
    "v": [
-    "photo",
-    "c24_ill0",
-    "無知之幕",
-    "wide"
+    "num",
+    50,
+    "約",
+    "%",
+    "自己猜的"
    ]
   },
   {
-   "zh": "如果你明年會被隨機分到任何職位，你會選哪套獎金制度？",
-   "say": "如果你明年會被隨機分到任何職位，你會選哪套獎金制度？",
-   "en": "If you could land in any job next year, which bonus system would you pick?",
+   "zh": "實際上，注意到的只有大約四分之一。",
+   "say": "實際上，注意到的只有大約四分之一。",
+   "en": "In fact, only about a quarter did.",
    "hl": [
-    "隨機"
+    "四分之一"
    ],
    "v": [
-    "photo",
-    "c24_ill1",
-    "隨機",
-    "wide"
+    "num",
+    23,
+    "約",
+    "%",
+    "實際注意到"
    ]
   },
   {
-   "zh": "那一套，才是公平的。",
-   "say": "那一套，才是公平的。",
-   "en": "That one is the fair one.",
+   "zh": "這叫聚光燈效應：我們以為自己站在舞台中央。",
+   "say": "這叫聚光燈效應：我們以為自己站在舞台中央。",
+   "en": "It's the spotlight effect: we think we're standing center stage.",
    "hl": [
-    "公平"
+    "聚光燈效應"
    ],
    "v": [
-    "photo",
-    "c24_ill2",
-    "公平",
-    "wide"
+    "word",
+    "聚光燈效應",
+    "Spotlight effect"
+   ]
+  },
+  {
+   "zh": "你最近為了哪件小事，擔心了一整天？",
+   "say": "你最近為了哪件小事，擔心了一整天？",
+   "en": "What small thing did you worry about all day recently?",
+   "hl": [
+    "一整天"
+   ],
+   "v": [
+    "q",
+    "？",
+    "🏛 心理學館 C｜放到今天"
    ]
   },
   {
    "zh": "追蹤哲學101，每天想通一件事。",
-   "say": "追蹤哲學一零一，每天想通一件事。",
-   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "en": "Follow Philosophy 101 — one idea a day.",
    "hl": [
     "哲學101"
    ],
    "v": [
     "word",
     "哲學101",
-    "One thing a day"
-   ]
+    "Philosophy 101"
+   ],
+   "say": "追蹤哲學101，每天想通一件事。"
   }
  ]
 }

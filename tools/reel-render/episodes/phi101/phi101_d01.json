@@ -1,0 +1,119 @@
+{
+ "id": "phi101_d01",
+ "brand": "哲學101",
+ "tag": "馬克思｜便當背後",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "d01_ill0": {
+   "src": "img/d01_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "d01_ill1": {
+   "src": "img/d01_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "d01_ill2": {
+   "src": "img/d01_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "d01_ill3": {
+   "src": "img/d01_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "你點的便當很便宜，便宜的代價去哪了？",
+   "say": "你點的便當很便宜，便宜的代價去哪了？",
+   "en": "Your lunch delivery is cheap. Where did the cost go?",
+   "hl": [
+    "代價"
+   ],
+   "v": [
+    "word",
+    "代價",
+    ""
+   ]
+  },
+  {
+   "zh": "馬克思說：哲學家只在解釋世界，問題是改變它。",
+   "say": "馬克思說：哲學家只在解釋世界，問題是改變它。",
+   "en": "Marx: philosophers only interpret the world; the point is to change it.",
+   "hl": [
+    "改變"
+   ],
+   "v": [
+    "photo",
+    "d01_ill0",
+    "改變",
+    "wide"
+   ]
+  },
+  {
+   "zh": "價格背後，是雨天騎車、按件計酬的人。",
+   "say": "價格背後，是雨天騎車、按件計酬的人。",
+   "en": "Behind the price is someone riding in the rain, paid per order.",
+   "hl": [
+    "按件計酬"
+   ],
+   "v": [
+    "photo",
+    "d01_ill1",
+    "按件計酬",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你只看到數字，他叫這個商品拜物教。",
+   "say": "你只看到數字，他叫這個商品拜物教。",
+   "en": "You see only a number. He called it commodity fetishism.",
+   "hl": [
+    "商品拜物教"
+   ],
+   "v": [
+    "photo",
+    "d01_ill2",
+    "商品拜物教",
+    "wide"
+   ]
+  },
+  {
+   "zh": "看一件商品時，也看見背後的人。",
+   "say": "看一件商品時，也看見背後的人。",
+   "en": "When you see a product, see the people behind it too.",
+   "hl": [
+    "背後的人"
+   ],
+   "v": [
+    "photo",
+    "d01_ill3",
+    "背後的人",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

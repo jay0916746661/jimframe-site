@@ -1,5 +1,5 @@
 {
- "id": "phi101_c36",
+ "id": "phi101_d16",
  "brand": "哲學101",
  "tag": "黑格爾｜吵架是訊號",
  "accent": [
@@ -15,20 +15,20 @@
   "mode": "major"
  },
  "images": {
-  "c36_ill0": {
-   "src": "img/c36_ill0.jpg",
+  "d16_ill0": {
+   "src": "img/d16_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c36_ill1": {
-   "src": "img/c36_ill1.jpg",
+  "d16_ill1": {
+   "src": "img/d16_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c36_ill2": {
-   "src": "img/c36_ill2.jpg",
+  "d16_ill2": {
+   "src": "img/d16_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c36_ill3": {
-   "src": "img/c36_ill3.jpg",
+  "d16_ill3": {
+   "src": "img/d16_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -55,7 +55,7 @@
    ],
    "v": [
     "photo",
-    "c36_ill0",
+    "d16_ill0",
     "矛盾",
     "wide"
    ]
@@ -69,7 +69,7 @@
    ],
    "v": [
     "photo",
-    "c36_ill1",
+    "d16_ill1",
     "往上走一層",
     "wide"
    ]
@@ -83,7 +83,7 @@
    ],
    "v": [
     "photo",
-    "c36_ill2",
+    "d16_ill2",
     "貓頭鷹",
     "wide"
    ]
@@ -97,7 +97,7 @@
    ],
    "v": [
     "photo",
-    "c36_ill3",
+    "d16_ill3",
     "走過了",
     "wide"
    ]

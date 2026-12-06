@@ -1,5 +1,5 @@
 {
- "id": "phi101_c28",
+ "id": "phi101_d08",
  "brand": "哲學101",
  "tag": "孟子｜揠苗助長",
  "accent": [
@@ -15,20 +15,20 @@
   "mode": "major"
  },
  "images": {
-  "c28_ill0": {
-   "src": "img/c28_ill0.jpg",
+  "d08_ill0": {
+   "src": "img/d08_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c28_ill1": {
-   "src": "img/c28_ill1.jpg",
+  "d08_ill1": {
+   "src": "img/d08_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c28_ill2": {
-   "src": "img/c28_ill2.jpg",
+  "d08_ill2": {
+   "src": "img/d08_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c28_ill3": {
-   "src": "img/c28_ill3.jpg",
+  "d08_ill3": {
+   "src": "img/d08_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -55,7 +55,7 @@
    ],
    "v": [
     "photo",
-    "c28_ill0",
+    "d08_ill0",
     "宋國農夫",
     "wide"
    ]
@@ -69,7 +69,7 @@
    ],
    "v": [
     "photo",
-    "c28_ill1",
+    "d08_ill1",
     "往上拔",
     "wide"
    ]
@@ -83,7 +83,7 @@
    ],
    "v": [
     "photo",
-    "c28_ill2",
+    "d08_ill2",
     "全枯了",
     "wide"
    ]
@@ -97,7 +97,7 @@
    ],
    "v": [
     "photo",
-    "c28_ill3",
+    "d08_ill3",
     "拔苗助長",
     "wide"
    ]

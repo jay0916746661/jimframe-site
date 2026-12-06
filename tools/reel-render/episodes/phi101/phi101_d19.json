@@ -1,5 +1,5 @@
 {
- "id": "phi101_c39",
+ "id": "phi101_d19",
  "brand": "哲學101",
  "tag": "奧古斯丁｜但不是現在",
  "accent": [
@@ -15,20 +15,20 @@
   "mode": "major"
  },
  "images": {
-  "c39_ill0": {
-   "src": "img/c39_ill0.jpg",
+  "d19_ill0": {
+   "src": "img/d19_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c39_ill1": {
-   "src": "img/c39_ill1.jpg",
+  "d19_ill1": {
+   "src": "img/d19_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c39_ill2": {
-   "src": "img/c39_ill2.jpg",
+  "d19_ill2": {
+   "src": "img/d19_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c39_ill3": {
-   "src": "img/c39_ill3.jpg",
+  "d19_ill3": {
+   "src": "img/d19_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -55,7 +55,7 @@
    ],
    "v": [
     "photo",
-    "c39_ill0",
+    "d19_ill0",
     "禱告",
     "wide"
    ]
@@ -69,7 +69,7 @@
    ],
    "v": [
     "photo",
-    "c39_ill1",
+    "d19_ill1",
     "不是現在",
     "wide"
    ]
@@ -83,7 +83,7 @@
    ],
    "v": [
     "photo",
-    "c39_ill2",
+    "d19_ill2",
     "鎖鏈",
     "wide"
    ]
@@ -97,7 +97,7 @@
    ],
    "v": [
     "photo",
-    "c39_ill3",
+    "d19_ill3",
     "誠實",
     "wide"
    ]

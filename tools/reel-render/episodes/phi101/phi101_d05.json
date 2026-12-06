@@ -1,5 +1,5 @@
 {
- "id": "phi101_c25",
+ "id": "phi101_d05",
  "brand": "哲學101",
  "tag": "傅柯｜自己管自己",
  "accent": [
@@ -15,20 +15,20 @@
   "mode": "major"
  },
  "images": {
-  "c25_ill0": {
-   "src": "img/c25_ill0.jpg",
+  "d05_ill0": {
+   "src": "img/d05_ill0.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c25_ill1": {
-   "src": "img/c25_ill1.jpg",
+  "d05_ill1": {
+   "src": "img/d05_ill1.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c25_ill2": {
-   "src": "img/c25_ill2.jpg",
+  "d05_ill2": {
+   "src": "img/d05_ill2.jpg",
    "credit": "圖：哲學101 原創插圖"
   },
-  "c25_ill3": {
-   "src": "img/c25_ill3.jpg",
+  "d05_ill3": {
+   "src": "img/d05_ill3.jpg",
    "credit": "圖：哲學101 原創插圖"
   }
  },
@@ -55,7 +55,7 @@
    ],
    "v": [
     "photo",
-    "c25_ill0",
+    "d05_ill0",
     "規訓",
     "wide"
    ]
@@ -69,7 +69,7 @@
    ],
    "v": [
     "photo",
-    "c25_ill1",
+    "d05_ill1",
     "自己管自己",
     "wide"
    ]
@@ -83,7 +83,7 @@
    ],
    "v": [
     "photo",
-    "c25_ill2",
+    "d05_ill2",
     "按讚數",
     "wide"
    ]
@@ -97,7 +97,7 @@
    ],
    "v": [
     "photo",
-    "c25_ill3",
+    "d05_ill3",
     "怎麼變成",
     "wide"
    ]
