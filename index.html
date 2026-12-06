@@ -1516,7 +1516,9 @@ const LINE_SUPPORT="https://line.me/ti/p/~jim0916746661";
 let creditAck=false;try{creditAck=sessionStorage.getItem("jf_credit_ack")==="1";}catch{}
 // 雲端（Google Drive）照片：用隱藏的 iframe 直接下載，不開新分頁、不跳到雲端頁面
 const driveDl=id=>`https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t`;
-const openDownload=id=>{if(isLocal(id)){const a=document.createElement("a");a.href=localPath(id);a.download=localName(id);document.body.appendChild(a);a.click();a.remove();return;}
+// 網站上的照片放在 raw.githubusercontent（不同網域），<a download> 會被瀏覽器忽略變成開圖 → 先抓成檔案再存
+const saveUrl=async(url,name)=>{try{const r=await fetch(url,{mode:"cors"});if(!r.ok)throw 0;const u=URL.createObjectURL(await r.blob());const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);}catch{const a=document.createElement("a");a.href=url;a.download=name;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();}};
+const openDownload=id=>{if(isLocal(id)){saveUrl(localPath(id),localName(id));return;}
  if(/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1)){location.href=driveDl(id);return;} // iOS 不支援 iframe 下載；附件網址不會離開本頁
  const f=document.createElement("iframe");f.hidden=true;f.src=driveDl(id);document.body.appendChild(f);setTimeout(()=>f.remove(),60000);};
 function withCredit(action,official,photoId){
@@ -1756,7 +1758,7 @@ function openBuy(n){
 }
 document.getElementById("video-grid").addEventListener("click",e=>{
  const dl=e.target.closest("[data-video-dl]");if(dl){const n=dl.dataset.videoDl;withCredit(()=>{const a=document.createElement("a");a.href=VHQ(n)||`${VDIR(n)}bc-${n}.mp4`;a.download=videoFile(n);document.body.appendChild(a);a.click();a.remove();});return;}
- const st=e.target.closest("[data-story-dl]");if(st){const n=st.dataset.storyDl;withCredit(()=>{const a=document.createElement("a");a.href=`${VDIR(n)}story-${n}.jpg`;a.download=`JimFrame_${VEV(n)}-BachataCrush_${n}_story.jpg`;document.body.appendChild(a);a.click();a.remove();});return;}
+ const st=e.target.closest("[data-story-dl]");if(st){const n=st.dataset.storyDl;withCredit(()=>saveUrl(`${VDIR(n)}story-${n}.jpg`,`JimFrame_${VEV(n)}-BachataCrush_${n}_story.jpg`));return;}
  const b=e.target.closest("[data-video-buy]");if(b)openBuy(b.dataset.videoBuy);
 });
 document.addEventListener("click",e=>{
