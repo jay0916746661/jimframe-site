@@ -43,6 +43,7 @@ button:disabled{opacity:.3}
 <div class="sub" id="upd">載入中…</div>
 <div class="tot" id="tot"></div>
 <div class="legend"><span><i class="c-you"></i>你挑過的公開</span><span><i class="c-ai"></i>AI 代挑、你還沒看</span><span><i class="c-und"></i>還沒看過（沒公開）</span><span><i class="c-del"></i>已刪</span></div>
+<div class="btns" style="margin-bottom:6px"><button class="b-ai" id="allai">一次看全部 AI 代挑</button><button class="b-und" id="allund">一次看全部沒看過</button></div>
 <div id="list"></div>
 </div>
 <button id="pend"></button>
@@ -83,22 +84,24 @@ function render(){
  $("#list").innerHTML=h;
  $("#tot").innerHTML=`<div><b>${G.all}</b><span>全部</span></div><div><b style="color:#34c759">${G.you}</b><span>你挑過</span></div><div><b style="color:#f5c518">${G.ai}</b><span>AI 代挑</span></div><div><b>${G.und}</b><span>沒看過</span></div>`;
  pendBtn()}
+$("#allai").onclick=()=>openV(-1,"ai");$("#allund").onclick=()=>openV(-1,"und");
 $("#list").onclick=e=>{const b=e.target.closest("button[data-k]");if(b)openV(+b.dataset.k,b.dataset.m)};
 
 // ===== 一張一張看 =====
-let cur=null,items=[],i=0,mode="";
-const src=id=>cur.dir+id+".jpg?v=1206";
-function openV(k,m){cur=S[k];mode=m;items=cur.ids.filter(id=>st(cur,id)===m);
- i=+(localStorage.getItem(`jf_rvpos_${cur.id}_${m}`)||0);if(i>=items.length)i=0;
- // 從第一張還沒決定的開始
- const f=items.findIndex((id,j)=>j>=i&&!DEC[pid(cur,id)]);if(f>=0)i=f;
+let cur=null,items=[],i=0,mode="",posKey="";
+const src=it=>S[it[0]].dir+it[1]+".jpg?v=1206";
+const ipid=it=>pid(S[it[0]],it[1]);
+function openV(k,m){mode=m;items=[];const ks=k===-1?S.map((_,x)=>x):[k];cur=k===-1?{name:"全部場次"}:S[k];
+ ks.forEach(x=>S[x].ids.forEach(id=>{if(st(S[x],id)===m)items.push([x,id])}));
+ posKey=`jf_rvpos_${k===-1?"all":S[k].id}_${m}`;i=+(localStorage.getItem(posKey)||0);if(i>=items.length)i=0;
+ const f=items.findIndex((it,j)=>j>=i&&!DEC[ipid(it)]);if(f>=0)i=f;
  $("#v").classList.add("on");document.body.style.overflow="hidden";show()}
 function closeV(){$("#v").classList.remove("on");document.body.style.overflow="";render()}
 function show(){if(!items.length){closeV();return}
- i=Math.max(0,Math.min(items.length-1,i));const id=items[i],p=pid(cur,id),d=DEC[p];
- $("#img").src=src(id);
+ i=Math.max(0,Math.min(items.length-1,i));const it=items[i],id=it[1],p=ipid(it),d=DEC[p];
+ $("#img").src=src(it);
  $("#vcnt").textContent=`${i+1} / ${items.length}`;
- $("#vname").textContent=`${cur.name}・${mode==="ai"?"AI 代挑":"沒看過"}・${id}`;
+ $("#vname").textContent=`${S[it[0]].name}・${mode==="ai"?"AI 代挑":"沒看過"}・${id}`;
  $("#vbar").style.width=((i+1)/items.length*100)+"%";
  const tg=$("#tag");
  if(d==="y"){tg.textContent="✓ 要";tg.style.background="#34c759"}
@@ -106,8 +109,8 @@ function show(){if(!items.length){closeV();return}
  else{tg.textContent=mode==="ai"?"目前：公開中（AI 挑的）":"目前：沒公開";tg.style.background="#333a"}
  $("#stage").className=d||"";
  [1,2,3].forEach(k=>{if(items[i+k]){const im=new Image();im.src=src(items[i+k])}});
- localStorage.setItem(`jf_rvpos_${cur.id}_${mode}`,i)}
-function setD(v){const p=pid(cur,items[i]);if(DEC[p]===v)delete DEC[p];else DEC[p]=v;saveDec();if(DEC[p]&&i<items.length-1)i++;show()}
+ localStorage.setItem(posKey,i)}
+function setD(v){const p=ipid(items[i]);if(DEC[p]===v)delete DEC[p];else DEC[p]=v;saveDec();if(DEC[p]&&i<items.length-1)i++;show()}
 $("#prev").onclick=()=>{i--;show()};$("#next").onclick=()=>{i++;show()};
 $("#no").onclick=()=>setD("n");$("#yes").onclick=()=>setD("y");$("#close").onclick=closeV;
 document.onkeydown=e=>{if(!$("#v").classList.contains("on"))return;
@@ -151,5 +154,5 @@ $("#pend").onclick=async()=>{const E=Object.entries(DEC);if(!E.length)return;
  S=ss.sessions;REL={tsc:new Set(rt.ids),citycup:new Set(rc.ids)};HID=new Set(h.ids);SEEN=new Set(seen.ids||[]);
  au.forEach(a=>(Array.isArray(a)?a:a.ids||[]).forEach(x=>AUTO.add(x)));
  $("#upd").textContent=`即時讀網站資料・${new Date().toLocaleString("zh-TW",{hour12:false})}・決定會先存在這台裝置，按下方送出才生效`;
- render()}catch(e){$("#upd").textContent="載入失敗："+e.message}})();
+ render();const q=new URLSearchParams(location.search).get("m");if(q==="ai"||q==="und")openV(-1,q)}catch(e){$("#upd").textContent="載入失敗："+e.message}})();
 </script></body></html>
