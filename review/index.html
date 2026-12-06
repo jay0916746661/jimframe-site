@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>審片總表｜TSC × City Cup</title>
+<meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#0d0d0f;color:#eee;font:15px/1.45 -apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+.wrap{max-width:760px;margin:auto;padding:calc(env(safe-area-inset-top) + 16px) 14px 40px}
+h1{font-size:22px;margin-bottom:4px}.sub{opacity:.6;font-size:13px;margin-bottom:14px}
+.tot{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:18px}
+.tot div{background:#1a1a1e;border-radius:12px;padding:10px;text-align:center}.tot b{display:block;font-size:20px}.tot span{font-size:12px;opacity:.7}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;opacity:.8;margin-bottom:12px}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.ev{font-size:13px;letter-spacing:.08em;opacity:.55;margin:18px 0 8px}
+.row{background:#17171a;border-radius:14px;padding:12px;margin-bottom:10px}
+.rh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.rh b{font-size:16px}.rh small{opacity:.6}
+.pb{display:flex;height:8px;border-radius:4px;overflow:hidden;background:#333;margin:8px 0}
+.c-you{background:#34c759}.c-ai{background:#f5c518}.c-und{background:#5a5a60}.c-del{background:#ff3b30}
+.nums{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;opacity:.85}
+.btns{display:flex;gap:8px;margin-top:10px}.btns button{flex:1}
+button{border:0;border-radius:12px;padding:11px 12px;font-size:15px;font-weight:700;background:#2a2a2e;color:#fff;cursor:pointer}
+button:disabled{opacity:.3}
+.b-ai{background:#3a3110;color:#f5c518}.b-und{background:#26262c}
+#pend{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 14px);background:#f5c518;color:#000;display:none;z-index:5;box-shadow:0 6px 20px #0008}
+/* viewer */
+#v{position:fixed;inset:0;background:#000;display:none;z-index:10;touch-action:none}
+#v.on{display:block}
+#vt{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top) + 8px) 12px 10px;background:linear-gradient(#000d,#0000);z-index:2}
+#vt #close{padding:8px 12px}#vcnt{font-weight:700}#vname{font-size:12px;opacity:.6;flex:1;text-align:right}
+#vbar{position:absolute;top:0;left:0;height:3px;background:#f5c518;z-index:3}
+#stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+#img{max-width:100%;max-height:100%;object-fit:contain}
+#tag{position:absolute;top:calc(env(safe-area-inset-top) + 56px);left:12px;padding:4px 12px;border-radius:10px;font-weight:900;font-size:15px;z-index:2}
+#stage.y #img{outline:6px solid #34c759;outline-offset:-6px}
+#stage.n #img{outline:6px solid #ff3b30;outline-offset:-6px;opacity:.55}
+#vb{position:absolute;left:0;right:0;bottom:0;display:flex;gap:8px;justify-content:center;padding:10px 10px calc(env(safe-area-inset-bottom) + 12px);background:linear-gradient(#0000,#000e);z-index:2}
+#vb button{padding:15px 14px;font-size:17px}#no{background:#ff3b30;flex:1;max-width:170px}#yes{background:#34c759;flex:1;max-width:170px}
+#hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 80px);text-align:center;font-size:12px;opacity:.5;z-index:2}
+#msg{position:fixed;left:50%;top:40%;transform:translateX(-50%);background:#222;padding:16px 20px;border-radius:14px;z-index:20;display:none;max-width:88%;text-align:center}
+</style></head><body>
+<div class="wrap">
+<h1>審片總表</h1>
+<div class="sub" id="upd">載入中…</div>
+<div class="tot" id="tot"></div>
+<div class="legend"><span><i class="c-you"></i>你挑過的公開</span><span><i class="c-ai"></i>AI 代挑、你還沒看</span><span><i class="c-und"></i>還沒看過（沒公開）</span><span><i class="c-del"></i>已刪</span></div>
+<div id="list"></div>
+</div>
+<button id="pend"></button>
+
+<div id="v">
+ <div id="vbar"></div>
+ <div id="vt"><button id="close">✕ 回總表</button><span id="vcnt"></span><span id="vname"></span></div>
+ <div id="stage"><img id="img" alt=""></div><div id="tag"></div>
+ <div id="hint">左右滑換張・往上滑＝不要・往下滑＝要・鍵盤 ← → / X / V</div>
+ <div id="vb"><button id="prev">‹</button><button id="no">✕ 不要</button><button id="yes">✓ 要</button><button id="next">›</button></div>
+</div>
+<div id="msg"></div>
+
+<script>
+const $=s=>document.querySelector(s),T=()=>"?t="+Date.now();
+const DK="jf_review_dec";             // 本機暫存的決定 {pid:"y"|"n"}
+let DEC=JSON.parse(localStorage.getItem(DK)||"{}");
+let S=[],REL={},HID=new Set(),AUTO=new Set(),SEEN=new Set();
+const saveDec=()=>{localStorage.setItem(DK,JSON.stringify(DEC));pendBtn()};
+function msg(t,ms){const m=$("#msg");m.innerHTML=t;m.style.display="block";if(ms)setTimeout(()=>m.style.display="none",ms)}
+const pid=(s,id)=>`L${s.key}-${id}`;
+// 狀態：del 已刪／ai AI 代挑還沒看／you 你挑過／und 沒看過
+function st(s,id){const p=pid(s,id);
+ if(HID.has(p)&&!REL[s.ev].has(p))return"del";
+ if(REL[s.ev].has(p))return (AUTO.has(p)&&!SEEN.has(p))?"ai":"you";
+ return"und"}
+function counts(s){const c={you:0,ai:0,und:0,del:0};s.ids.forEach(id=>c[st(s,id)]++);return c}
+function render(){
+ let G={you:0,ai:0,und:0,del:0,all:0},h="",ev="";
+ S.forEach((s,k)=>{const c=counts(s),n=s.ids.length;Object.keys(c).forEach(x=>G[x]+=c[x]);G.all+=n;
+  if(s.ev!==ev){ev=s.ev;h+=`<div class="ev">${ev==="tsc"?"TSC 2026":"ASIA CITY CUP 2026"}</div>`}
+  const w=x=>(c[x]/n*100).toFixed(2)+"%";
+  const done=Math.round((c.you+c.del)/n*100);
+  h+=`<div class="row"><div class="rh"><b>${s.name}</b><small>${n} 張・看過 ${done}%</small></div>
+  <div class="pb"><i class="c-you" style="width:${w("you")}"></i><i class="c-ai" style="width:${w("ai")}"></i><i class="c-und" style="width:${w("und")}"></i><i class="c-del" style="width:${w("del")}"></i></div>
+  <div class="nums"><span>✅ 你挑過 ${c.you}</span><span>🤖 AI 代挑 ${c.ai}</span><span>⬜ 沒看過 ${c.und}</span><span>🗑 已刪 ${c.del}</span></div>
+  <div class="btns"><button class="b-ai" data-k="${k}" data-m="ai" ${c.ai?"":"disabled"}>看 AI 代挑 ${c.ai}</button><button class="b-und" data-k="${k}" data-m="und" ${c.und?"":"disabled"}>看沒看過 ${c.und}</button></div></div>`});
+ $("#list").innerHTML=h;
+ $("#tot").innerHTML=`<div><b>${G.all}</b><span>全部</span></div><div><b style="color:#34c759">${G.you}</b><span>你挑過</span></div><div><b style="color:#f5c518">${G.ai}</b><span>AI 代挑</span></div><div><b>${G.und}</b><span>沒看過</span></div>`;
+ pendBtn()}
+$("#list").onclick=e=>{const b=e.target.closest("button[data-k]");if(b)openV(+b.dataset.k,b.dataset.m)};
+
+// ===== 一張一張看 =====
+let cur=null,items=[],i=0,mode="";
+const src=id=>cur.dir+id+".jpg?v=1206";
+function openV(k,m){cur=S[k];mode=m;items=cur.ids.filter(id=>st(cur,id)===m);
+ i=+(localStorage.getItem(`jf_rvpos_${cur.id}_${m}`)||0);if(i>=items.length)i=0;
+ // 從第一張還沒決定的開始
+ const f=items.findIndex((id,j)=>j>=i&&!DEC[pid(cur,id)]);if(f>=0)i=f;
+ $("#v").classList.add("on");document.body.style.overflow="hidden";show()}
+function closeV(){$("#v").classList.remove("on");document.body.style.overflow="";render()}
+function show(){if(!items.length){closeV();return}
+ i=Math.max(0,Math.min(items.length-1,i));const id=items[i],p=pid(cur,id),d=DEC[p];
+ $("#img").src=src(id);
+ $("#vcnt").textContent=`${i+1} / ${items.length}`;
+ $("#vname").textContent=`${cur.name}・${mode==="ai"?"AI 代挑":"沒看過"}・${id}`;
+ $("#vbar").style.width=((i+1)/items.length*100)+"%";
+ const tg=$("#tag");
+ if(d==="y"){tg.textContent="✓ 要";tg.style.background="#34c759"}
+ else if(d==="n"){tg.textContent="✕ 不要";tg.style.background="#ff3b30"}
+ else{tg.textContent=mode==="ai"?"目前：公開中（AI 挑的）":"目前：沒公開";tg.style.background="#333a"}
+ $("#stage").className=d||"";
+ [1,2,3].forEach(k=>{if(items[i+k]){const im=new Image();im.src=src(items[i+k])}});
+ localStorage.setItem(`jf_rvpos_${cur.id}_${mode}`,i)}
+function setD(v){const p=pid(cur,items[i]);if(DEC[p]===v)delete DEC[p];else DEC[p]=v;saveDec();if(DEC[p]&&i<items.length-1)i++;show()}
+$("#prev").onclick=()=>{i--;show()};$("#next").onclick=()=>{i++;show()};
+$("#no").onclick=()=>setD("n");$("#yes").onclick=()=>setD("y");$("#close").onclick=closeV;
+document.onkeydown=e=>{if(!$("#v").classList.contains("on"))return;
+ if(e.key==="ArrowLeft"){i--;show()}else if(e.key==="ArrowRight"){i++;show()}
+ else if(e.key==="x"||e.key==="ArrowUp")setD("n");else if(e.key==="v"||e.key==="ArrowDown")setD("y");else if(e.key==="Escape")closeV()};
+let sx,sy;$("#stage").addEventListener("touchstart",e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+$("#stage").addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;
+ if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){i+=dx<0?1:-1;show()}else if(dy<-60)setD("n");else if(dy>60)setD("y")},{passive:true});
+
+// ===== 送出 =====
+function pendBtn(){const n=Object.keys(DEC).length,b=$("#pend");
+ const y=Object.values(DEC).filter(x=>x==="y").length;b.style.display=n&&!$("#v").classList.contains("on")?"block":"none";
+ b.textContent=`送出 ${n} 張決定（要 ${y}・不要 ${n-y}）`}
+const tok=()=>localStorage.getItem("jf_gh_token")||"";
+const API="https://api.github.com/repos/jay0916746661/jimframe-site/contents/";
+const H=()=>({Authorization:"Bearer "+tok(),Accept:"application/vnd.github+json"});
+const dec=c=>JSON.parse(decodeURIComponent(escape(atob(c.replace(/\s/g,"")))));
+const enc=o=>btoa(unescape(encodeURIComponent(o)));
+async function upd(path,fn,txt,pretty){const r=await fetch(API+path+"?ref=main&t="+Date.now(),{cache:"no-store",headers:H()});if(!r.ok)throw new Error(path+" "+r.status);const j=await r.json();const d=dec(j.content);fn(d);
+ const p=await fetch(API+path,{method:"PUT",headers:H(),body:JSON.stringify({message:txt,content:enc(pretty?JSON.stringify(d,null,1):JSON.stringify(d)),sha:j.sha,branch:"main"})});if(!p.ok)throw new Error(path+" 寫入 "+p.status)}
+$("#pend").onclick=async()=>{const E=Object.entries(DEC);if(!E.length)return;
+ const evOf=p=>S.find(s=>p.startsWith(`L${s.key}-`)).ev;
+ const Y=E.filter(x=>x[1]==="y").map(x=>x[0]),N=E.filter(x=>x[1]==="n").map(x=>x[0]);
+ if(!tok()){const t=`審片決定\n要（公開）${Y.length} 張：\n${Y.join("\n")}\n\n不要（撤下＋隱藏）${N.length} 張：\n${N.join("\n")}`;
+  try{await navigator.clipboard.writeText(t)}catch(e){}msg(`這台裝置沒有網站權杖。<br>已複製清單（要 ${Y.length}、不要 ${N.length}），貼給 Claude 就好。`,4500);return}
+ if(!confirm(`送出：公開 ${Y.length} 張、撤下並隱藏 ${N.length} 張？（之後都可以恢復）`))return;
+ msg("送出中…");
+ try{const yS=new Set(Y),nS=new Set(N);
+  for(const ev of ["tsc","citycup"]){const y=Y.filter(p=>evOf(p)===ev),n=N.filter(p=>evOf(p)===ev);if(!y.length&&!n.length)continue;
+   await upd(`${ev}/released.json`,d=>{const s=new Set(d.ids);y.forEach(p=>s.add(p));n.forEach(p=>s.delete(p));d.ids=[...s]},`審片：${ev} 公開 ${y.length}、撤下 ${n.length}`)}
+  await upd("hidden.json",d=>{d.ids=d.ids.filter(x=>!yS.has(x));N.forEach(x=>{if(!d.ids.includes(x))d.ids.push(x)})},`審片：隱藏 ${N.length}`,true);
+  await upd("review/seen.json",d=>{const s=new Set(d.ids);[...Y,...N].forEach(p=>s.add(p));d.ids=[...s]},`審片：看過 ${Y.length+N.length}`);
+  Y.forEach(p=>{REL[evOf(p)].add(p);HID.delete(p);SEEN.add(p)});N.forEach(p=>{REL[evOf(p)].delete(p);HID.add(p);SEEN.add(p)});
+  DEC={};saveDec();render();msg(`完成：公開 ${Y.length}、撤下 ${N.length}。網站約 5 分鐘後更新。`,4000)}
+ catch(e){msg("送出失敗："+e.message+"<br>決定還留在這台裝置，可以再按一次",5000)}};
+
+(async()=>{try{
+ const g=u=>fetch(u+T(),{cache:"no-store"}).then(x=>x.json());
+ const [ss,rt,rc,h,seen,...au]=await Promise.all(["sessions.json","../tsc/released.json","../citycup/released.json","../hidden.json","seen.json",
+  "../tsc/autopick_20261202.json","../tsc/autopick_20261202b.json","../tsc/autopick_20261206.json","../citycup/autopick_20261206.json"].map(u=>g(u).catch(()=>({ids:[]}))));
+ S=ss.sessions;REL={tsc:new Set(rt.ids),citycup:new Set(rc.ids)};HID=new Set(h.ids);SEEN=new Set(seen.ids||[]);
+ au.forEach(a=>(Array.isArray(a)?a:a.ids||[]).forEach(x=>AUTO.add(x)));
+ $("#upd").textContent=`即時讀網站資料・${new Date().toLocaleString("zh-TW",{hour12:false})}・決定會先存在這台裝置，按下方送出才生效`;
+ render()}catch(e){$("#upd").textContent="載入失敗："+e.message}})();
+</script></body></html>
