@@ -80,12 +80,16 @@ def main():
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", str(fx)], check=True)
     enable = "+".join(f"between(t,{max(0, b['start'] - 0.1):.3f},{b['end'] + 0.3:.3f})" for b in beats)
     # feather（可選，像素）：上下邊緣漸層淡出，蓋在有漸層背景的片上不會出現硬邊；預設 0＝跟以前一樣
+    # feather_bottom（可選）：下緣另外指定，下面緊接字幕時用小一點，避免透出底下原片的照片標題
     fe = int(spec.get("feather", 0))
+    fb = int(spec.get("feather_bottom", fe))
     src = "[1:v]"
     pre = ""
-    if fe > 0:
+    if fe > 0 or fb > 0:
+        top = f"Y/{fe}" if fe > 0 else "1"
+        bot = f"(H-1-Y)/{fb}" if fb > 0 else "1"
         pre = (f"[1:v]format=yuva420p,geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':"
-               f"a='255*min(1,min(Y/{fe},(H-1-Y)/{fe}))'[o];")
+               f"a='255*min(1,min({top},{bot}))'[o];")
         src = "[o]"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a.base, "-itsoffset", f"{t0:.3f}", "-i", str(fx),
                     "-filter_complex", f"{pre}[0:v]{src}overlay={x}:{y}:enable='{enable}':eof_action=pass[v]",
