@@ -1,0 +1,129 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#f2c14e",
+  "#d8442c"
+ ],
+ "look": {
+  "key": 62,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "id": "art101_g_fresco",
+ "tag": "看展指南｜Fresco, tempera, oil",
+ "images": {
+  "p1": {
+   "src": "img/art101_g_fresco_p1.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p2": {
+   "src": "img/art101_g_fresco_p2.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p3": {
+   "src": "img/art101_g_fresco_p3.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p4": {
+   "src": "img/art101_g_fresco_p4.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p5": {
+   "src": "img/art101_g_fresco_p5.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p6": {
+   "src": "img/art101_g_fresco_p6.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  }
+ },
+ "lines": [
+  {
+   "zh": "牆上畫、木板畫、畫布畫，古代三種畫法，一次看懂。",
+   "en": "Wall, wood, canvas: three old ways to paint.",
+   "hl": [
+    "三種"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "1／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "濕壁畫，是趁灰泥還濕的時候畫進牆裡，乾了就改不了。",
+   "en": "Fresco: painted into wet plaster — once dry, no changes.",
+   "hl": [
+    "灰泥"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "2／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "蛋彩，用蛋黃調顏料，乾得快，顏色明亮。",
+   "en": "Tempera: pigment mixed with egg yolk, dries fast and bright.",
+   "hl": [
+    "蛋黃"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "3／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "油畫乾得慢，可以一層一層疊，《最後的晚餐》不是濕壁畫，所以剝落得厲害。",
+   "en": "Oil dries slowly in layers; The Last Supper isn’t a true fresco, so it flaked.",
+   "hl": [
+    "剝落"
+   ],
+   "v": [
+    "photo",
+    "p4",
+    "4／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "先看畫在哪，再看怎麼畫。",
+   "en": "First ask where it’s painted, then how.",
+   "hl": [
+    "畫在哪"
+   ],
+   "v": [
+    "photo",
+    "p5",
+    "5／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "你看過哪一種？存起來，看古典畫時對照。",
+   "en": "Which have you seen? Save this for old masters.",
+   "hl": [
+    "對照"
+   ],
+   "v": [
+    "photo",
+    "p6",
+    "6／6",
+    "tall"
+   ]
+  }
+ ]
+}

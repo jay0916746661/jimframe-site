@@ -1,0 +1,132 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#f2c14e",
+  "#d8442c"
+ ],
+ "look": {
+  "key": 62,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "id": "art101_g_timeline",
+ "tag": "看展指南｜Modern art timeline",
+ "images": {
+  "p1": {
+   "src": "img/art101_g_timeline_p1.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p2": {
+   "src": "img/art101_g_timeline_p2.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p3": {
+   "src": "img/art101_g_timeline_p3.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p4": {
+   "src": "img/art101_g_timeline_p4.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p5": {
+   "src": "img/art101_g_timeline_p5.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p6": {
+   "src": "img/art101_g_timeline_p6.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  }
+ },
+ "lines": [
+  {
+   "zh": "100年的現代藝術，一張看完。",
+   "en": "100 years of modern art in one chart.",
+   "hl": [
+    "一張看完"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "1／6",
+    "tall"
+   ],
+   "say": "一百年的現代藝術，一張看完。"
+  },
+  {
+   "zh": "1874年，印象派第一次展覽，接著是後印象派和野獸派。",
+   "en": "1874: the first Impressionist show, then Post-Impressionism and Fauvism.",
+   "hl": [
+    "印象派"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "2／6",
+    "tall"
+   ],
+   "say": "一八七四年，印象派第一次展覽，接著是後印象派和野獸派。"
+  },
+  {
+   "zh": "1907年，畢卡索開啟立體派，接著是達達和超現實主義。",
+   "en": "1907: Picasso starts Cubism, then Dada and Surrealism.",
+   "hl": [
+    "立體派"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "3／6",
+    "tall"
+   ],
+   "say": "一九〇七年，畢卡索開啟立體派，接著是達達和超現實主義。"
+  },
+  {
+   "zh": "藝術的中心搬到紐約，有了波洛克的滴畫和沃荷的湯罐頭。",
+   "en": "The art world moves to New York: Pollock’s drips, Warhol’s soup cans.",
+   "hl": [
+    "紐約"
+   ],
+   "v": [
+    "photo",
+    "p4",
+    "4／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "八個年代，八個流派，一張表就記住。",
+   "en": "Eight dates, eight movements, one chart.",
+   "hl": [
+    "流派"
+   ],
+   "v": [
+    "photo",
+    "p5",
+    "5／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "每一派，都在反抗上一派。存起來，看現代展前翻一次。",
+   "en": "Each movement rebelled against the last. Save this.",
+   "hl": [
+    "反抗"
+   ],
+   "v": [
+    "photo",
+    "p6",
+    "6／6",
+    "tall"
+   ]
+  }
+ ]
+}

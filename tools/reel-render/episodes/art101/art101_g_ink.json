@@ -1,0 +1,147 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#f2c14e",
+  "#d8442c"
+ ],
+ "look": {
+  "key": 62,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "id": "art101_g_ink",
+ "tag": "看展指南｜Reading ink painting",
+ "images": {
+  "p1": {
+   "src": "img/art101_g_ink_p1.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p2": {
+   "src": "img/art101_g_ink_p2.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p3": {
+   "src": "img/art101_g_ink_p3.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p4": {
+   "src": "img/art101_g_ink_p4.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p5": {
+   "src": "img/art101_g_ink_p5.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p6": {
+   "src": "img/art101_g_ink_p6.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p7": {
+   "src": "img/art101_g_ink_p7.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  }
+ },
+ "lines": [
+  {
+   "zh": "看水墨畫，先看字和印章。",
+   "en": "Ink painting: read the words and seals first.",
+   "hl": [
+    "印章"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "1／7",
+    "tall"
+   ]
+  },
+  {
+   "zh": "畫上的字叫題跋，也是畫的一部分。",
+   "en": "The writing on a painting is part of the work.",
+   "hl": [
+    "題跋"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "2／7",
+    "tall"
+   ]
+  },
+  {
+   "zh": "紅色的印章，記錄這幅畫被誰收藏過。",
+   "en": "Red seals record who has owned the painting.",
+   "hl": [
+    "收藏"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "3／7",
+    "tall"
+   ]
+  },
+  {
+   "zh": "沒畫的地方叫留白，可以是天空、水，或霧。",
+   "en": "Empty space can be sky, water, or mist.",
+   "hl": [
+    "留白"
+   ],
+   "v": [
+    "photo",
+    "p4",
+    "4／7",
+    "tall"
+   ]
+  },
+  {
+   "zh": "手卷要從右往左，一段一段看。",
+   "en": "Handscrolls are read right to left, section by section.",
+   "hl": [
+    "從右往左"
+   ],
+   "v": [
+    "photo",
+    "p5",
+    "5／7",
+    "tall"
+   ]
+  },
+  {
+   "zh": "先讀字和印，再看山水。",
+   "en": "Words and seals first, then the landscape.",
+   "hl": [
+    "山水"
+   ],
+   "v": [
+    "photo",
+    "p6",
+    "6／7",
+    "tall"
+   ]
+  },
+  {
+   "zh": "去故宮前，存起來翻一次。",
+   "en": "Save this before you visit the National Palace Museum.",
+   "hl": [
+    "故宮"
+   ],
+   "v": [
+    "photo",
+    "p7",
+    "7／7",
+    "tall"
+   ]
+  }
+ ]
+}

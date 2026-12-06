@@ -1,0 +1,130 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#f2c14e",
+  "#d8442c"
+ ],
+ "look": {
+  "key": 62,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "id": "art101_g_terms",
+ "tag": "看展指南｜Exhibition terms",
+ "images": {
+  "p1": {
+   "src": "img/art101_g_terms_p1.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p2": {
+   "src": "img/art101_g_terms_p2.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p3": {
+   "src": "img/art101_g_terms_p3.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p4": {
+   "src": "img/art101_g_terms_p4.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p5": {
+   "src": "img/art101_g_terms_p5.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p6": {
+   "src": "img/art101_g_terms_p6.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  }
+ },
+ "lines": [
+  {
+   "zh": "看展常見8個名詞，一次看懂。",
+   "en": "Eight exhibition terms, explained.",
+   "hl": [
+    "名詞"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "1／6",
+    "tall"
+   ],
+   "say": "看展常見八個名詞，一次看懂。"
+  },
+  {
+   "zh": "個展只展一位藝術家，聯展是很多位，回顧展整理一個人多年的作品。",
+   "en": "Solo show, group show, and a retrospective of one artist’s career.",
+   "hl": [
+    "回顧展"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "2／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "雙年展，是兩年辦一次的大型國際展，台北雙年展在北美館。",
+   "en": "A biennial is held every two years; the Taipei Biennial is at TFAM.",
+   "hl": [
+    "雙年展"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "3／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "策展人決定展什麼；典藏是館裡自己的，借展是借來的，展完就還。",
+   "en": "Curators decide the show; collections stay, loans go back.",
+   "hl": [
+    "策展人"
+   ],
+   "v": [
+    "photo",
+    "p4",
+    "4／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "看懂海報，就知道值不值得去。",
+   "en": "Read the poster, know if it’s worth going.",
+   "hl": [
+    "海報"
+   ],
+   "v": [
+    "photo",
+    "p5",
+    "5／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "存起來，看海報時對照。",
+   "en": "Save this for the next poster.",
+   "hl": [
+    "對照"
+   ],
+   "v": [
+    "photo",
+    "p6",
+    "6／6",
+    "tall"
+   ]
+  }
+ ]
+}

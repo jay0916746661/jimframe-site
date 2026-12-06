@@ -1,0 +1,129 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#f2c14e",
+  "#d8442c"
+ ],
+ "look": {
+  "key": 62,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "id": "art101_g_museums",
+ "tag": "看展指南｜Taipei museums",
+ "images": {
+  "p1": {
+   "src": "img/art101_g_museums_p1.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p2": {
+   "src": "img/art101_g_museums_p2.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p3": {
+   "src": "img/art101_g_museums_p3.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p4": {
+   "src": "img/art101_g_museums_p4.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p5": {
+   "src": "img/art101_g_museums_p5.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p6": {
+   "src": "img/art101_g_museums_p6.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  }
+ },
+ "lines": [
+  {
+   "zh": "台北的美術館，每間看的都不一樣。",
+   "en": "Taipei’s museums each show something different.",
+   "hl": [
+    "不一樣"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "1／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "想看古代，去故宮或臺博館，臺博館是台灣最早的博物館。",
+   "en": "For the past: the Palace Museum or the National Taiwan Museum, Taiwan’s oldest.",
+   "hl": [
+    "故宮"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "2／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "想看現代，去北美館或當代館，北美館是台灣第一座現當代美術館。",
+   "en": "For the present: TFAM or MOCA Taipei; TFAM was Taiwan’s first modern art museum.",
+   "hl": [
+    "北美館"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "3／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "想看台灣美術史，去北師美術館和師大美術館。",
+   "en": "For Taiwanese art history: MoNTUE and the NTNU Art Museum.",
+   "hl": [
+    "美術史"
+   ],
+   "v": [
+    "photo",
+    "p4",
+    "4／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "先選想看什麼，再選去哪間。",
+   "en": "Choose what to see, then where.",
+   "hl": [
+    "去哪間"
+   ],
+   "v": [
+    "photo",
+    "p5",
+    "5／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "你最常去哪一間？存起來，週末前翻一次。",
+   "en": "Which one do you visit most? Save this for the weekend.",
+   "hl": [
+    "週末"
+   ],
+   "v": [
+    "photo",
+    "p6",
+    "6／6",
+    "tall"
+   ]
+  }
+ ]
+}

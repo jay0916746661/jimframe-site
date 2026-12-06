@@ -1,0 +1,129 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#f2c14e",
+  "#d8442c"
+ ],
+ "look": {
+  "key": 62,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "id": "art101_g_baroque",
+ "tag": "看展指南｜Renaissance vs Baroque",
+ "images": {
+  "p1": {
+   "src": "img/art101_g_baroque_p1.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p2": {
+   "src": "img/art101_g_baroque_p2.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p3": {
+   "src": "img/art101_g_baroque_p3.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p4": {
+   "src": "img/art101_g_baroque_p4.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p5": {
+   "src": "img/art101_g_baroque_p5.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p6": {
+   "src": "img/art101_g_baroque_p6.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  }
+ },
+ "lines": [
+  {
+   "zh": "文藝復興和巴洛克，看光線就分得出來。",
+   "en": "Renaissance or Baroque? Look at the light.",
+   "hl": [
+    "光線"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "1／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "文藝復興是穩定的三角形，巴洛克是斜斜的對角線。",
+   "en": "Renaissance: stable triangles. Baroque: diagonals.",
+   "hl": [
+    "對角線"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "2／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "文藝復興的光很平均，巴洛克像舞台聚光燈，背景常常一片黑。",
+   "en": "Even light versus a spotlight on a dark stage.",
+   "hl": [
+    "聚光燈"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "3／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "文藝復興安靜沉思，巴洛克激動誇張。",
+   "en": "Calm versus dramatic.",
+   "hl": [
+    "誇張"
+   ],
+   "v": [
+    "photo",
+    "p4",
+    "4／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "構圖、光線、情緒，三個地方一眼對照。",
+   "en": "Composition, light, emotion: compare at a glance.",
+   "hl": [
+    "對照"
+   ],
+   "v": [
+    "photo",
+    "p5",
+    "5／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "你喜歡哪一種？存起來，看古典畫時對照。",
+   "en": "Which do you prefer? Save this for old masters.",
+   "hl": [
+    "喜歡"
+   ],
+   "v": [
+    "photo",
+    "p6",
+    "6／6",
+    "tall"
+   ]
+  }
+ ]
+}

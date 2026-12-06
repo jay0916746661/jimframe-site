@@ -1,0 +1,131 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#f2c14e",
+  "#d8442c"
+ ],
+ "look": {
+  "key": 62,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "id": "art101_g_map",
+ "tag": "看展指南｜Taipei museum map",
+ "images": {
+  "p1": {
+   "src": "img/art101_g_map_p1.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p2": {
+   "src": "img/art101_g_map_p2.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p3": {
+   "src": "img/art101_g_map_p3.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p4": {
+   "src": "img/art101_g_map_p4.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p5": {
+   "src": "img/art101_g_map_p5.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p6": {
+   "src": "img/art101_g_map_p6.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  }
+ },
+ "lines": [
+  {
+   "zh": "台北看展地圖，搭捷運就到得了。",
+   "en": "A Taipei museum map — all by MRT.",
+   "hl": [
+    "捷運"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "1／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "紅線：北美館在圓山站，故宮從士林站轉紅30公車。",
+   "en": "Red line: TFAM at Yuanshan; Palace Museum via Shilin and bus R30.",
+   "hl": [
+    "圓山"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "2／6",
+    "tall"
+   ],
+   "say": "紅線：北美館在圓山站，故宮從士林站轉紅三十公車。"
+  },
+  {
+   "zh": "市中心：當代館在中山站，臺博館在台大醫院站。",
+   "en": "Downtown: MOCA at Zhongshan; National Taiwan Museum at NTU Hospital.",
+   "hl": [
+    "中山"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "3／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "大安區：北師美術館在科技大樓站，師大美術館在古亭站。",
+   "en": "Da’an: MoNTUE at Technology Building; NTNU Art Museum at Guting.",
+   "hl": [
+    "古亭"
+   ],
+   "v": [
+    "photo",
+    "p4",
+    "4／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "6間館，6個站，一張表就記住。",
+   "en": "Six museums, six stations, one chart.",
+   "hl": [
+    "一張表"
+   ],
+   "v": [
+    "photo",
+    "p5",
+    "5／6",
+    "tall"
+   ],
+   "say": "六間館，六個站，一張表就記住。"
+  },
+  {
+   "zh": "存起來，週末就出發。你最想先去哪間？",
+   "en": "Save it and go this weekend. Which first?",
+   "hl": [
+    "出發"
+   ],
+   "v": [
+    "photo",
+    "p6",
+    "6／6",
+    "tall"
+   ]
+  }
+ ]
+}

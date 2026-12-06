@@ -1,0 +1,129 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#f2c14e",
+  "#d8442c"
+ ],
+ "look": {
+  "key": 62,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "id": "art101_g_trio",
+ "tag": "看展指南｜Renaissance trio",
+ "images": {
+  "p1": {
+   "src": "img/art101_g_trio_p1.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p2": {
+   "src": "img/art101_g_trio_p2.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p3": {
+   "src": "img/art101_g_trio_p3.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p4": {
+   "src": "img/art101_g_trio_p4.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p5": {
+   "src": "img/art101_g_trio_p5.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p6": {
+   "src": "img/art101_g_trio_p6.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  }
+ },
+ "lines": [
+  {
+   "zh": "文藝復興三傑，達文西、米開朗基羅、拉斐爾，一眼分出誰是誰。",
+   "en": "The Renaissance trio: tell them apart at a glance.",
+   "hl": [
+    "三傑"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "1／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "達文西，輪廓像霧，沒有硬線條，《蒙娜麗莎》的嘴角就是這樣畫的。",
+   "en": "Leonardo: soft, misty edges — that’s how the Mona Lisa’s smile was painted.",
+   "hl": [
+    "霧"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "2／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "米開朗基羅，每個人都像雕像，連女先知都看得到肌肉。",
+   "en": "Michelangelo: everyone looks like a statue, muscles and all.",
+   "hl": [
+    "雕像"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "3／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "拉斐爾，安靜、溫柔、構圖剛剛好，他畫了很多聖母像。",
+   "en": "Raphael: calm, gentle, perfectly balanced — many Madonnas.",
+   "hl": [
+    "溫柔"
+   ],
+   "v": [
+    "photo",
+    "p4",
+    "4／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "記住三個關鍵字：霧、肌肉、溫柔。",
+   "en": "Three keywords: mist, muscle, gentle.",
+   "hl": [
+    "關鍵字"
+   ],
+   "v": [
+    "photo",
+    "p5",
+    "5／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "你最喜歡哪一位？存起來，看文藝復興時翻出來。",
+   "en": "Which is your favorite? Save this for your next museum visit.",
+   "hl": [
+    "喜歡"
+   ],
+   "v": [
+    "photo",
+    "p6",
+    "6／6",
+    "tall"
+   ]
+  }
+ ]
+}

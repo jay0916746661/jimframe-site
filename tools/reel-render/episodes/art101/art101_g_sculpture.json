@@ -1,0 +1,129 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#f2c14e",
+  "#d8442c"
+ ],
+ "look": {
+  "key": 62,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "id": "art101_g_sculpture",
+ "tag": "看展指南｜Sculpture materials",
+ "images": {
+  "p1": {
+   "src": "img/art101_g_sculpture_p1.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p2": {
+   "src": "img/art101_g_sculpture_p2.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p3": {
+   "src": "img/art101_g_sculpture_p3.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p4": {
+   "src": "img/art101_g_sculpture_p4.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p5": {
+   "src": "img/art101_g_sculpture_p5.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p6": {
+   "src": "img/art101_g_sculpture_p6.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  }
+ },
+ "lines": [
+  {
+   "zh": "雕塑看材質，就知道是怎麼做的。",
+   "en": "A sculpture’s material tells you how it was made.",
+   "hl": [
+    "材質"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "1／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "大理石只能減不能加，米開朗基羅的《大衛》就是一整塊大理石。",
+   "en": "Marble can only be carved away — David is one block of marble.",
+   "hl": [
+    "大理石"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "2／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "青銅是先做模型再翻鑄，所以羅丹的《沉思者》世界上不只一座。",
+   "en": "Bronze is cast from a model, so there’s more than one Thinker.",
+   "hl": [
+    "翻鑄"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "3／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "木頭會裂，陶土要進窯，兵馬俑就是陶。",
+   "en": "Wood can crack; clay must be fired — the Terracotta Army is clay.",
+   "hl": [
+    "陶"
+   ],
+   "v": [
+    "photo",
+    "p4",
+    "4／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "先問材質，再看形狀。",
+   "en": "Material first, then form.",
+   "hl": [
+    "材質"
+   ],
+   "v": [
+    "photo",
+    "p5",
+    "5／6",
+    "tall"
+   ]
+  },
+  {
+   "zh": "你最喜歡哪一種？存起來，看雕塑時翻出來。",
+   "en": "Which do you like? Save this for your next sculpture.",
+   "hl": [
+    "喜歡"
+   ],
+   "v": [
+    "photo",
+    "p6",
+    "6／6",
+    "tall"
+   ]
+  }
+ ]
+}

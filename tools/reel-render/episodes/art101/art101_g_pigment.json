@@ -1,0 +1,148 @@
+{
+ "brand": "藝術101",
+ "accent": [
+  "#f2c14e",
+  "#d8442c"
+ ],
+ "look": {
+  "key": 62,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "id": "art101_g_pigment",
+ "tag": "看展指南｜Pigments",
+ "images": {
+  "p1": {
+   "src": "img/art101_g_pigment_p1.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p2": {
+   "src": "img/art101_g_pigment_p2.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p3": {
+   "src": "img/art101_g_pigment_p3.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p4": {
+   "src": "img/art101_g_pigment_p4.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p5": {
+   "src": "img/art101_g_pigment_p5.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p6": {
+   "src": "img/art101_g_pigment_p6.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  },
+  "p7": {
+   "src": "img/art101_g_pigment_p7.jpg",
+   "credit": "圖：藝術101 自製圖卡",
+   "page": ""
+  }
+ },
+ "lines": [
+  {
+   "zh": "有些顏色，曾經比黃金貴，還會要人命。",
+   "en": "Some colors once cost more than gold — and could kill.",
+   "hl": [
+    "黃金"
+   ],
+   "v": [
+    "photo",
+    "p1",
+    "1／7",
+    "tall"
+   ]
+  },
+  {
+   "zh": "群青，是把阿富汗的青金石磨碎做成的藍，所以常留給聖母的斗篷。",
+   "en": "Ultramarine: ground lapis lazuli from Afghanistan, saved for Mary’s robe.",
+   "hl": [
+    "青金石"
+   ],
+   "v": [
+    "photo",
+    "p2",
+    "2／7",
+    "tall"
+   ]
+  },
+  {
+   "zh": "朱紅來自硃砂，成分是硫化汞，漂亮但有毒。",
+   "en": "Vermilion comes from cinnabar, mercury sulfide: beautiful, toxic.",
+   "hl": [
+    "有毒"
+   ],
+   "v": [
+    "photo",
+    "p3",
+    "3／7",
+    "tall"
+   ]
+  },
+  {
+   "zh": "普魯士藍，是18世紀初在柏林意外做出來的，北齋的海浪也用了它。",
+   "en": "Prussian blue was made by accident in Berlin; Hokusai’s wave uses it.",
+   "hl": [
+    "柏林"
+   ],
+   "v": [
+    "photo",
+    "p4",
+    "4／7",
+    "tall"
+   ],
+   "say": "普魯士藍，是十八世紀初在柏林意外做出來的，北齋的海浪也用了它。"
+  },
+  {
+   "zh": "鉛白是畫家最常用的白，長期接觸可能鉛中毒。",
+   "en": "Lead white, the painter’s favorite white, could cause lead poisoning.",
+   "hl": [
+    "鉛中毒"
+   ],
+   "v": [
+    "photo",
+    "p5",
+    "5／7",
+    "tall"
+   ]
+  },
+  {
+   "zh": "顏色背後，都有價錢。你最喜歡哪個顏色？",
+   "en": "Every color has a price. Which one is your favorite?",
+   "hl": [
+    "價錢"
+   ],
+   "v": [
+    "photo",
+    "p6",
+    "6／7",
+    "tall"
+   ]
+  },
+  {
+   "zh": "存起來，看展時翻出來。",
+   "en": "Save this for your next exhibition.",
+   "hl": [
+    "存起來"
+   ],
+   "v": [
+    "photo",
+    "p7",
+    "7／7",
+    "tall"
+   ]
+  }
+ ]
+}
