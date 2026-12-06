@@ -1,0 +1,146 @@
+{
+ "id": "reading_s05",
+ "tag": "真實故事｜1961",
+ "brand": "讀完之後",
+ "accent": [
+  "#ffffff",
+  "#9aa4b2"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 86,
+  "mode": "minor"
+ },
+ "images": {
+  "roulette": {
+   "src": "img/reading_s05_roulette.jpg",
+   "credit": "圖：Ralf Roletschek；Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:13-02-27-spielbank-wiesbaden-by-RalfR-093.jpg"
+  },
+  "shannon": {
+   "src": "img/reading_s05_shannon.jpg",
+   "credit": "圖：Unknown photographer, Bell Telephone Lab；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069.jpg"
+  },
+  "blackjack": {
+   "src": "img/reading_s05_blackjack.jpg",
+   "credit": "圖：Binbin245；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Blackjack_table.png"
+  }
+ },
+ "lines": [
+  {
+   "zh": "兩個數學家，帶著一台藏在身上的電腦去玩輪盤。",
+   "en": "Two mathematicians took a hidden computer to the roulette table.",
+   "hl": [
+    "藏在身上的電腦"
+   ],
+   "v": [
+    "photo",
+    "roulette",
+    "輪盤",
+    "wide"
+   ]
+  },
+  {
+   "zh": "一個是資訊理論之父夏農，一個是年輕的索普。",
+   "en": "One was Claude Shannon, father of information theory. The other, young Ed Thorp.",
+   "hl": [
+    "夏農",
+    "索普"
+   ],
+   "v": [
+    "photo",
+    "shannon",
+    "克勞德・夏農",
+    "tall"
+   ]
+  },
+  {
+   "zh": "他們花一千五百美元買了一台真正的輪盤，在家裡做實驗。",
+   "en": "They spent $1,500 on a real roulette wheel and experimented at home.",
+   "hl": [
+    "一千五百美元"
+   ],
+   "v": [
+    "num",
+    1500,
+    "$",
+    "",
+    "從雷諾市訂來的輪盤"
+   ]
+  },
+  {
+   "zh": "做出一台菸盒大小、12 個電晶體的裝置。",
+   "en": "They built a cigarette-pack-sized device with 12 transistors.",
+   "hl": [
+    "12 個電晶體"
+   ],
+   "v": [
+    "num",
+    12,
+    "",
+    "個電晶體",
+    "菸盒大小，放口袋"
+   ],
+   "say": "做出一台菸盒大小、十二個電晶體的裝置。"
+  },
+  {
+   "zh": "用大拇趾踩鞋子裡的開關計時，耳機裡的 Do Re Mi 告訴你押哪一區。",
+   "en": "A toe switch in the shoe kept time; Do-Re-Mi in an earpiece told you where to bet.",
+   "hl": [
+    "Do Re Mi"
+   ],
+   "v": [
+    "word",
+    "Do Re Mi",
+    "a tone for each zone"
+   ],
+   "say": "用大拇趾踩鞋子裡的開關計時，耳機裡的多雷米，告訴你押哪一區。"
+  },
+  {
+   "zh": "後來索普寫了一本書，教大家怎麼打敗莊家。",
+   "en": "Thorp later wrote a book on how to beat the dealer.",
+   "hl": [
+    "打敗莊家"
+   ],
+   "v": [
+    "photo",
+    "blackjack",
+    "二十一點牌桌",
+    "wide"
+   ]
+  },
+  {
+   "zh": "同一套數學，他接著帶去了華爾街。",
+   "en": "Then he took the same math to Wall Street.",
+   "hl": [
+    "華爾街"
+   ],
+   "v": [
+    "cmp",
+    "賭場",
+    "華爾街",
+    "同一套數學"
+   ]
+  },
+  {
+   "zh": "這個故事出自《決勝籌碼》。換你有這套數學，會去賭場還是股市？",
+   "en": "From Fortune's Formula. With that math, casino or stock market?",
+   "hl": [
+    "決勝籌碼"
+   ],
+   "v": [
+    "chips",
+    [
+     "賭場",
+     "股市"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

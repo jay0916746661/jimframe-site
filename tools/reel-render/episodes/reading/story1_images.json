@@ -1,0 +1,157 @@
+{
+ "s01_vaux": {
+  "src": "img/reading_s01_vaux.jpg",
+  "credit": "圖：Jean-Pol GRANDMONT；Wikimedia Commons（CC BY-SA 3.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:0_Maincy_-_Ch%C3%A2teau_de_Vaux-le-Vicomte_(2).JPG"
+ },
+ "s01_fouquet": {
+  "src": "img/reading_s01_fouquet.jpg",
+  "credit": "圖：Charles Le Brun；Wikimedia Commons（公有領域）",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_Nicolas_Fouquet_par_Charles_Le_Brun.jpg"
+ },
+ "s01_louis": {
+  "src": "img/reading_s01_louis.jpg",
+  "credit": "圖：Hyacinthe Rigaud；Wikimedia Commons（公有領域）",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_XIV_of_France_in_Coronation_Robes_(by_Hyacinthe_Rigaud)_-_Louvre_Museum.jpg"
+ },
+ "s01_versailles": {
+  "src": "img/reading_s01_versailles.jpg",
+  "credit": "圖：ToucanWings；Wikimedia Commons（CC BY-SA 3.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_113.jpg"
+ },
+ "s02_newton": {
+  "src": "img/reading_s02_newton.jpg",
+  "credit": "圖：Godfrey Kneller；Wikimedia Commons（公有領域）",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened)_(cropped).jpg"
+ },
+ "s02_tower": {
+  "src": "img/reading_s02_tower.jpg",
+  "credit": "圖：；Wikimedia Commons（CC0）",
+  "page": "https://commons.wikimedia.org/wiki/File:England,_18th_century_-_View_of_London_Bridge_and_Tower_-_1925.601_-_Cleveland_Museum_of_Art.tif"
+ },
+ "s02_southsea": {
+  "src": "img/reading_s02_southsea.jpg",
+  "credit": "圖：Print made by: William Hogarth Published；Wikimedia Commons（公有領域）",
+  "page": "https://commons.wikimedia.org/wiki/File:The_South_Sea_Scheme_(BM_1841,0809.230).jpg"
+ },
+ "s03_haber": {
+  "src": "img/reading_s03_haber.jpg",
+  "credit": "圖：Orlik, Emil, 1870-1932；Wikimedia Commons（公有領域）",
+  "page": "https://commons.wikimedia.org/wiki/File:Autographed_etching_of_Fritz_Haber_-_DPLA_-_6e2889b98aad264ed25931f79c5dbad8.jpg"
+ },
+ "s03_wheat": {
+  "src": "img/reading_s03_wheat.jpg",
+  "credit": "圖：Michael Gäbler；Wikimedia Commons（CC BY-SA 3.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:The_combine_Claas_Lexion_584_in_the_wheat_harvest.jpg"
+ },
+ "s03_clara": {
+  "src": "img/reading_s03_clara.jpg",
+  "credit": "圖：Unknown authorUnknown author；Wikimedia Commons（公有領域）",
+  "page": "https://commons.wikimedia.org/wiki/File:Clara_Immerwahr.jpg"
+ },
+ "s03_ypresmap": {
+  "src": "img/reading_s03_ypresmap.jpg",
+  "credit": "圖：Unknown authorUnknown author；Wikimedia Commons（公有領域）",
+  "page": "https://commons.wikimedia.org/wiki/File:RJB18_%E2%80%93_Ypernbogen_cropped.jpg"
+ },
+ "s04_jordan": {
+  "src": "img/reading_s04_jordan.jpg",
+  "credit": "圖：Dicklyon；Wikimedia Commons（CC BY-SA 4.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:Louis_Agassiz_and_Alexander_von_Humboldt_statues_at_Jordan_Hall,_Stanford.jpg"
+ },
+ "s04_zimbardo": {
+  "src": "img/reading_s04_zimbardo.jpg",
+  "credit": "圖：Elekes Andor；Wikimedia Commons（CC BY-SA 4.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:Philip_Zimbardo_(cropped).jpg"
+ },
+ "s04_cell": {
+  "src": "img/reading_s04_cell.jpg",
+  "credit": "圖：Matt Brown；Wikimedia Commons（CC BY 2.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:Cell_bars_from_the_Marshalsea_prison,_Charles_Dickens_Museum.jpg"
+ },
+ "s05_roulette": {
+  "src": "img/reading_s05_roulette.jpg",
+  "credit": "圖：Ralf Roletschek；Wikimedia Commons（CC BY-SA 3.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:13-02-27-spielbank-wiesbaden-by-RalfR-093.jpg"
+ },
+ "s05_shannon": {
+  "src": "img/reading_s05_shannon.jpg",
+  "credit": "圖：Unknown photographer, Bell Telephone Lab；Wikimedia Commons（公有領域）",
+  "page": "https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069.jpg"
+ },
+ "s05_blackjack": {
+  "src": "img/reading_s05_blackjack.jpg",
+  "credit": "圖：Binbin245；Wikimedia Commons（CC0）",
+  "page": "https://commons.wikimedia.org/wiki/File:Blackjack_table.png"
+ },
+ "s06_chang": {
+  "src": "img/reading_s06_chang.jpg",
+  "credit": "圖：總統府；Wikimedia Commons（CC BY 2.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:2021-11-12_Morris_Chang_represented_Taiwan_on_APEC_Economic_Leaders%27_Meeting.jpg"
+ },
+ "s06_ti": {
+  "src": "img/reading_s06_ti.jpg",
+  "credit": "圖：Tony Webster；Wikimedia Commons（CC BY 2.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:Texas_Instruments_Headquarters_(TI).jpg"
+ },
+ "s06_taiwan": {
+  "src": "img/reading_s06_taiwan.jpg",
+  "credit": "圖：曾 成訓；Wikimedia Commons（CC BY 2.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:TSMC_Fab_12A_01.jpg"
+ },
+ "s06_wafer": {
+  "src": "img/reading_s06_wafer.jpg",
+  "credit": "圖：FxJ；Wikimedia Commons（公有領域）",
+  "page": "https://commons.wikimedia.org/wiki/File:ICC_2008_Poland_Silicon_Wafer_1_edit.png"
+ },
+ "s07_falcon1": {
+  "src": "img/reading_s07_falcon1.jpg",
+  "credit": "圖：SpaceX；Wikimedia Commons（CC0）",
+  "page": "https://commons.wikimedia.org/wiki/File:2009_Falcon_1_launches_from_Omelek_Island.jpg"
+ },
+ "s07_kwaj": {
+  "src": "img/reading_s07_kwaj.jpg",
+  "credit": "圖：Member of United States Army；Wikimedia Commons（公有領域）",
+  "page": "https://commons.wikimedia.org/wiki/File:Kwajalein_Atoll;p12(map).gif"
+ },
+ "s08_dalio": {
+  "src": "img/reading_s08_dalio.jpg",
+  "credit": "圖：Web Summit；Wikimedia Commons（CC BY 2.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:Web_Summit_2018_-_Forum_-_Day_2,_November_7_HM1_7481_(44858045925).jpg"
+ },
+ "s08_nyse": {
+  "src": "img/reading_s08_nyse.jpg",
+  "credit": "圖：Carol M. Highsmith；Wikimedia Commons（公有領域）",
+  "page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange,_New_York,_New_York_LCCN2011632359.tif"
+ },
+ "s09_altman": {
+  "src": "img/reading_s09_altman.jpg",
+  "credit": "圖：TechCrunch；Wikimedia Commons（CC BY 2.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_CropEdit_James_Tamim.jpg"
+ },
+ "s09_nadella": {
+  "src": "img/reading_s09_nadella.jpg",
+  "credit": "圖：Brian Smale and Microsoft；Wikimedia Commons（CC BY-SA 4.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:MS-Exec-Nadella-Satya-2017-08-31-22_(cropped).jpg"
+ },
+ "s10_frankl": {
+  "src": "img/reading_s10_frankl.jpg",
+  "credit": "圖：Prof. Dr. Franz Vesely；Wikimedia Commons（CC BY-SA 3.0 de）",
+  "page": "https://commons.wikimedia.org/wiki/File:Viktor_Frankl2.jpg"
+ },
+ "s10_theresienstadt": {
+  "src": "img/reading_s10_theresienstadt.jpg",
+  "credit": "圖：Godot13；Wikimedia Commons（CC BY-SA 4.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:Czech-2013-Terezin-Theresienstadt-Arbeit_macht_frei.JPG"
+ },
+ "s10_camps": {
+  "src": "img/reading_s10_camps.jpg",
+  "credit": "圖：© OpenStreetMap-Mitwirkende, openstreetm；Wikimedia Commons（CC BY-SA 2.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:Schema-Karte_KZ-Au%C3%9Fenlager_Kaufering_VI_-_T%C3%BCrkheim.png"
+ },
+ "s09_sutskever": {
+  "src": "img/reading_s09_sutskever.jpg",
+  "credit": "圖：Eladkarmel；Wikimedia Commons（CC BY-SA 4.0）",
+  "page": "https://commons.wikimedia.org/wiki/File:Ilya_Sutskever_and_Sam_Altman_in_TAU.jpg"
+ }
+}

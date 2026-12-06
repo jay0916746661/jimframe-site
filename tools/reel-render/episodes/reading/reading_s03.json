@@ -1,0 +1,148 @@
+{
+ "id": "reading_s03",
+ "tag": "真實故事｜1915",
+ "brand": "讀完之後",
+ "accent": [
+  "#ffffff",
+  "#9aa4b2"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 86,
+  "mode": "minor"
+ },
+ "images": {
+  "haber": {
+   "src": "img/reading_s03_haber.jpg",
+   "credit": "圖：Orlik, Emil, 1870-1932；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Autographed_etching_of_Fritz_Haber_-_DPLA_-_6e2889b98aad264ed25931f79c5dbad8.jpg"
+  },
+  "wheat": {
+   "src": "img/reading_s03_wheat.jpg",
+   "credit": "圖：Michael Gäbler；Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:The_combine_Claas_Lexion_584_in_the_wheat_harvest.jpg"
+  },
+  "ypresmap": {
+   "src": "img/reading_s03_ypresmap.jpg",
+   "credit": "圖：Unknown authorUnknown author；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:RJB18_%E2%80%93_Ypernbogen_cropped.jpg"
+  },
+  "clara": {
+   "src": "img/reading_s03_clara.jpg",
+   "credit": "圖：Unknown authorUnknown author；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Clara_Immerwahr.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "他讓幾千萬人免於餓死，也親手發動了毒氣戰。",
+   "en": "He saved tens of millions from starvation, and he launched gas warfare himself.",
+   "hl": [
+    "毒氣戰"
+   ],
+   "v": [
+    "photo",
+    "haber",
+    "德國化學家 哈伯",
+    "tall"
+   ]
+  },
+  {
+   "zh": "哈伯是第一個從空氣中提煉出氮的人，那是植物最需要的養分。",
+   "en": "Fritz Haber was the first to pull nitrogen out of the air, the nutrient plants need most.",
+   "hl": [
+    "從空氣中提煉出氮"
+   ],
+   "v": [
+    "photo",
+    "wheat",
+    "氮肥讓糧食產量大增",
+    "wide"
+   ]
+  },
+  {
+   "zh": "書裡說，要不是他，數以千萬計的人可能死於糧食短缺。",
+   "en": "Without him, the book says, tens of millions might have died of hunger.",
+   "hl": [
+    "數以千萬計"
+   ],
+   "v": [
+    "word",
+    "數以千萬計",
+    "tens of millions"
+   ]
+  },
+  {
+   "zh": "1915 年，他親自策劃了伊珀爾的毒氣攻擊。",
+   "en": "In 1915, he personally planned the gas attack at Ypres.",
+   "hl": [
+    "伊珀爾"
+   ],
+   "v": [
+    "photo",
+    "ypresmap",
+    "1915・比利時伊珀爾戰線",
+    "sq"
+   ],
+   "say": "一九一五年，他親自策劃了伊珀爾的毒氣攻擊。"
+  },
+  {
+   "zh": "那一仗，一千五百名士兵死在戰場上。",
+   "en": "1,500 soldiers died on that battlefield.",
+   "hl": [
+    "一千五百名"
+   ],
+   "v": [
+    "num",
+    1500,
+    "",
+    "名士兵",
+    "伊珀爾毒氣攻擊"
+   ]
+  },
+  {
+   "zh": "他的妻子克拉拉，德國第一位女化學博士，指控他把科學變成殺人的武器。",
+   "en": "His wife Clara, Germany's first woman PhD in chemistry, accused him of turning science into a weapon.",
+   "hl": [
+    "克拉拉"
+   ],
+   "v": [
+    "photo",
+    "clara",
+    "克拉拉・伊梅瓦爾",
+    "tall"
+   ]
+  },
+  {
+   "zh": "那一夜，克拉拉死了。隔天，哈伯照樣回到前線。",
+   "en": "That night, Clara died. The next day, Haber went back to the front.",
+   "hl": [
+    "回到前線"
+   ],
+   "v": [
+    "cmp",
+    "救了千萬人",
+    "毒氣之父",
+    "同一個人"
+   ]
+  },
+  {
+   "zh": "這個故事出自《當我們不再理解世界》。你會怎麼評價他？",
+   "en": "From When We Cease to Understand the World. How would you judge him?",
+   "hl": [
+    "當我們不再理解世界"
+   ],
+   "v": [
+    "chips",
+    [
+     "英雄",
+     "罪人"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "reading_s08",
+ "tag": "真實故事｜1982",
+ "brand": "讀完之後",
+ "accent": [
+  "#ffffff",
+  "#9aa4b2"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 86,
+  "mode": "minor"
+ },
+ "images": {
+  "dalio": {
+   "src": "img/reading_s08_dalio.jpg",
+   "credit": "圖：Web Summit；Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Web_Summit_2018_-_Forum_-_Day_2,_November_7_HM1_7481_(44858045925).jpg"
+  },
+  "nyse": {
+   "src": "img/reading_s08_nyse.jpg",
+   "credit": "圖：Carol M. Highsmith；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange,_New_York,_New_York_LCCN2011632359.tif"
+  }
+ },
+ "lines": [
+  {
+   "zh": "後來管理全世界最大避險基金的人，曾經跟爸爸借 4,000 美元撐日子。",
+   "en": "The man who'd run the world's biggest hedge fund once borrowed $4,000 from his dad to get by.",
+   "hl": [
+    "4,000 美元"
+   ],
+   "v": [
+    "num",
+    4000,
+    "$",
+    "",
+    "向父親借的錢"
+   ],
+   "say": "後來管理全世界最大避險基金的人，曾經跟爸爸借四千美元撐日子。"
+  },
+  {
+   "zh": "1982 年，達利歐在國會和電視上，篤定地說美國要陷入蕭條。",
+   "en": "In 1982, Ray Dalio told Congress and TV that a depression was coming.",
+   "hl": [
+    "蕭條"
+   ],
+   "v": [
+    "photo",
+    "dalio",
+    "瑞・達利歐",
+    "tall"
+   ],
+   "say": "一九八二年，達利歐在國會和電視上，篤定地說美國要陷入蕭條。"
+  },
+  {
+   "zh": "結果股市開始一輪大牛市，他全錯了。",
+   "en": "Instead, a huge bull market began. He was completely wrong.",
+   "hl": [
+    "全錯了"
+   ],
+   "v": [
+    "cmp",
+    "預言蕭條",
+    "大牛市",
+    "1982 年"
+   ]
+  },
+  {
+   "zh": "付不出薪水，同事一個個離開，公司只剩他自己。",
+   "en": "He couldn't pay salaries. One by one they left, until only he remained.",
+   "hl": [
+    "只剩他自己"
+   ],
+   "v": [
+    "word",
+    "只剩他自己",
+    "a one-man firm"
+   ]
+  },
+  {
+   "zh": "他賣掉第二輛車，說自己是個自以為是的笨蛋。",
+   "en": "He sold his second car and called himself an arrogant jerk.",
+   "hl": [
+    "自以為是"
+   ],
+   "v": [
+    "photo",
+    "nyse",
+    "紐約證交所",
+    "wide"
+   ]
+  },
+  {
+   "zh": "從此他把「我知道我是對的」，改成「我怎麼知道我是對的」。",
+   "en": "From then on, 'I know I'm right' became 'How do I know I'm right?'",
+   "hl": [
+    "我怎麼知道我是對的"
+   ],
+   "v": [
+    "cmp",
+    "我知道我是對的",
+    "我怎麼知道",
+    "思維的轉彎"
+   ]
+  },
+  {
+   "zh": "他開始去找跟他看法不同、最聰明的人。",
+   "en": "He went looking for the smartest people who disagreed with him.",
+   "hl": [
+    "看法不同"
+   ],
+   "v": [
+    "word",
+    "找不同意你的人",
+    "seek disagreement"
+   ]
+  },
+  {
+   "zh": "這個故事出自《原則》。被證明錯了，你會先找藉口，還是找原因？",
+   "en": "From Principles. When you're proven wrong, excuses or causes?",
+   "hl": [
+    "原則"
+   ],
+   "v": [
+    "chips",
+    [
+     "藉口",
+     "原因"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

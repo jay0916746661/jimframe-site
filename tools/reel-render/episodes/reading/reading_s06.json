@@ -1,0 +1,149 @@
+{
+ "id": "reading_s06",
+ "tag": "真實故事｜1985",
+ "brand": "讀完之後",
+ "accent": [
+  "#ffffff",
+  "#9aa4b2"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 86,
+  "mode": "minor"
+ },
+ "images": {
+  "chang": {
+   "src": "img/reading_s06_chang.jpg",
+   "credit": "圖：總統府；Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-12_Morris_Chang_represented_Taiwan_on_APEC_Economic_Leaders%27_Meeting.jpg"
+  },
+  "ti": {
+   "src": "img/reading_s06_ti.jpg",
+   "credit": "圖：Tony Webster；Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Texas_Instruments_Headquarters_(TI).jpg"
+  },
+  "taiwan": {
+   "src": "img/reading_s06_taiwan.jpg",
+   "credit": "圖：曾 成訓；Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:TSMC_Fab_12A_01.jpg"
+  },
+  "wafer": {
+   "src": "img/reading_s06_wafer.jpg",
+   "credit": "圖：FxJ；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:ICC_2008_Poland_Silicon_Wafer_1_edit.png"
+  }
+ },
+ "lines": [
+  {
+   "zh": "他沒當上德州儀器的執行長，54 歲才被台灣找回來。",
+   "en": "Passed over as CEO of Texas Instruments, he was called to Taiwan at 54.",
+   "hl": [
+    "54 歲"
+   ],
+   "v": [
+    "photo",
+    "chang",
+    "張忠謀",
+    "tall"
+   ],
+   "say": "他沒當上德州儀器的執行長，五十四歲才被台灣找回來。"
+  },
+  {
+   "zh": "張忠謀在德儀做了 20 多年，被排除在接班人選之外。",
+   "en": "Morris Chang spent over 20 years at TI, then was left out of the succession.",
+   "hl": [
+    "接班人選之外"
+   ],
+   "v": [
+    "photo",
+    "ti",
+    "德州儀器",
+    "wide"
+   ],
+   "say": "張忠謀在德儀做了二十多年，被排除在接班人選之外。"
+  },
+  {
+   "zh": "1985 年，台灣政府打電話給他：告訴我，你需要多少錢。",
+   "en": "1985. Taiwan's government called: Tell me how much money you need.",
+   "hl": [
+    "需要多少錢"
+   ],
+   "v": [
+    "year",
+    "1985",
+    "一張空白支票"
+   ],
+   "say": "一九八五年，台灣政府打電話給他：告訴我，你需要多少錢。"
+  },
+  {
+   "zh": "他後來說，台灣對他來說，是個陌生的地方。",
+   "en": "He later said Taiwan was a strange place to him.",
+   "hl": [
+    "陌生的地方"
+   ],
+   "v": [
+    "photo",
+    "taiwan",
+    "新竹",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他帶回一個在德儀被擱下的點子：只幫別人生產晶片，自己不設計。",
+   "en": "He brought back an idea TI never used: make other people's chips, design none of your own.",
+   "hl": [
+    "自己不設計"
+   ],
+   "v": [
+    "cmp",
+    "自己設計",
+    "只幫客戶生產",
+    "晶圓代工"
+   ]
+  },
+  {
+   "zh": "台積電不跟客戶競爭，客戶成功，它就成功。",
+   "en": "TSMC never competes with its customers. When they win, it wins.",
+   "hl": [
+    "客戶成功"
+   ],
+   "v": [
+    "photo",
+    "wafer",
+    "晶圓",
+    "sq"
+   ]
+  },
+  {
+   "zh": "這個點子，讓全世界的晶片設計公司都有了工廠。",
+   "en": "That idea gave every chip designer in the world a factory.",
+   "hl": [
+    "晶圓代工"
+   ],
+   "v": [
+    "word",
+    "晶圓代工",
+    "the foundry model"
+   ]
+  },
+  {
+   "zh": "這個故事出自《晶片戰爭》。54 歲，你還敢重新開始嗎？",
+   "en": "From Chip War. At 54, would you dare to start over?",
+   "hl": [
+    "晶片戰爭"
+   ],
+   "v": [
+    "chips",
+    [
+     "敢",
+     "不敢"
+    ],
+    "留言告訴我"
+   ],
+   "say": "這個故事出自《晶片戰爭》。五十四歲，你還敢重新開始嗎？"
+  }
+ ]
+}

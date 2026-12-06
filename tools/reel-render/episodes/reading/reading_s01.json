@@ -1,0 +1,163 @@
+{
+ "id": "reading_s01",
+ "tag": "真實故事｜1661",
+ "brand": "讀完之後",
+ "accent": [
+  "#ffffff",
+  "#9aa4b2"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 86,
+  "mode": "minor"
+ },
+ "images": {
+  "vaux": {
+   "src": "img/reading_s01_vaux.jpg",
+   "credit": "圖：Jean-Pol GRANDMONT；Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:0_Maincy_-_Ch%C3%A2teau_de_Vaux-le-Vicomte_(2).JPG"
+  },
+  "fouquet": {
+   "src": "img/reading_s01_fouquet.jpg",
+   "credit": "圖：Charles Le Brun；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_Nicolas_Fouquet_par_Charles_Le_Brun.jpg"
+  },
+  "versailles": {
+   "src": "img/reading_s01_versailles.jpg",
+   "credit": "圖：ToucanWings；Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_113.jpg"
+  },
+  "louis": {
+   "src": "img/reading_s01_louis.jpg",
+   "credit": "圖：Hyacinthe Rigaud；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_XIV_of_France_in_Coronation_Robes_(by_Hyacinthe_Rigaud)_-_Louvre_Museum.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "他辦了一場讓所有人驚呆的派對，第二天就被逮捕了。",
+   "en": "He threw a party that stunned everyone. The next day, he was arrested.",
+   "hl": [
+    "第二天就被逮捕"
+   ],
+   "v": [
+    "photo",
+    "vaux",
+    "法國・維孔子爵城堡",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1661 年，他是法王路易十四的財政大臣，富凱。",
+   "en": "1661. Nicolas Fouquet, finance minister to Louis XIV.",
+   "hl": [
+    "富凱"
+   ],
+   "v": [
+    "year",
+    "1661",
+    "路易十四的財政大臣"
+   ],
+   "say": "一六六一年，他是法王路易十四的財政大臣，富凱。"
+  },
+  {
+   "zh": "為了討國王歡心，他在剛落成的城堡辦了一場前所未有的盛宴。",
+   "en": "To win the king's favour, he threw an unprecedented feast at his new château.",
+   "hl": [
+    "前所未有"
+   ],
+   "v": [
+    "photo",
+    "fouquet",
+    "尼古拉・富凱",
+    "tall"
+   ]
+  },
+  {
+   "zh": "七道主菜、煙火，莫里哀還親自登台演戲。",
+   "en": "Seven main courses, fireworks, and Molière himself on stage.",
+   "hl": [
+    "莫里哀"
+   ],
+   "v": [
+    "num",
+    7,
+    "",
+    "道主菜",
+    "還有煙火和莫里哀的戲"
+   ]
+  },
+  {
+   "zh": "賓客都說，這是他們見過最驚人的宴會。",
+   "en": "Guests called it the most astonishing party they had ever seen.",
+   "hl": [
+    "最驚人"
+   ],
+   "v": [
+    "photo",
+    "versailles",
+    "宴會的花園，後來成了凡爾賽宮的靈感",
+    "wide"
+   ]
+  },
+  {
+   "zh": "隔天，國王的衛隊長達達尼昂把他抓了。",
+   "en": "The next day, the king's captain d'Artagnan arrested him.",
+   "hl": [
+    "達達尼昂"
+   ],
+   "v": [
+    "photo",
+    "louis",
+    "路易十四",
+    "tall"
+   ]
+  },
+  {
+   "zh": "他被判盜竊國家財富，在山上的單人牢房度過人生最後 20 年。",
+   "en": "Convicted of stealing state funds, he spent his last 20 years in a mountain cell.",
+   "hl": [
+    "最後 20 年"
+   ],
+   "v": [
+    "num",
+    20,
+    "",
+    "年",
+    "單人牢房"
+   ],
+   "say": "他被判盜竊國家財富，在山上的單人牢房度過人生最後二十年。"
+  },
+  {
+   "zh": "國王的心裡話是：誰都不能比我更耀眼。",
+   "en": "The king's real message: no one outshines me.",
+   "hl": [
+    "更耀眼"
+   ],
+   "v": [
+    "word",
+    "不能比我更耀眼",
+    "Never outshine the master"
+   ]
+  },
+  {
+   "zh": "這個故事出自《權力的48條法則》。如果是你，會把功勞讓給老闆嗎？",
+   "en": "From The 48 Laws of Power. Would you let your boss take the credit?",
+   "hl": [
+    "權力的48條法則"
+   ],
+   "v": [
+    "chips",
+    [
+     "會",
+     "不會"
+    ],
+    "留言告訴我"
+   ],
+   "say": "這個故事出自《權力的四十八條法則》。如果是你，會把功勞讓給老闆嗎？"
+  }
+ ]
+}

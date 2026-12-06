@@ -1,0 +1,143 @@
+{
+ "id": "reading_s02",
+ "tag": "真實故事｜1720",
+ "brand": "讀完之後",
+ "accent": [
+  "#ffffff",
+  "#9aa4b2"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 86,
+  "mode": "minor"
+ },
+ "images": {
+  "newton": {
+   "src": "img/reading_s02_newton.jpg",
+   "credit": "圖：Godfrey Kneller；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened)_(cropped).jpg"
+  },
+  "tower": {
+   "src": "img/reading_s02_tower.jpg",
+   "credit": "圖：；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:England,_18th_century_-_View_of_London_Bridge_and_Tower_-_1925.601_-_Cleveland_Museum_of_Art.tif"
+  },
+  "southsea": {
+   "src": "img/reading_s02_southsea.jpg",
+   "credit": "圖：Print made by: William Hogarth Published；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:The_South_Sea_Scheme_(BM_1841,0809.230).jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "發現萬有引力的牛頓，在股市賠了兩萬英鎊。",
+   "en": "Isaac Newton, who discovered gravity, lost £20,000 in the stock market.",
+   "hl": [
+    "兩萬英鎊"
+   ],
+   "v": [
+    "photo",
+    "newton",
+    "艾薩克・牛頓",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1720 年，英國南海公司的股票瘋狂上漲。",
+   "en": "1720. South Sea Company shares were soaring like crazy.",
+   "hl": [
+    "瘋狂上漲"
+   ],
+   "v": [
+    "year",
+    "1720",
+    "南海泡沫"
+   ],
+   "say": "一七二零年，英國南海公司的股票瘋狂上漲。"
+  },
+  {
+   "zh": "那時的牛頓不是象牙塔裡的教授，他已經在皇家造幣局工作二十幾年。",
+   "en": "Newton was no ivory-tower professor by then; he had run the Royal Mint for over 20 years.",
+   "hl": [
+    "造幣局"
+   ],
+   "v": [
+    "photo",
+    "tower",
+    "倫敦塔，當年的皇家造幣局所在",
+    "wide"
+   ]
+  },
+  {
+   "zh": "連他都進場了，泡沫一破，賠掉兩萬英鎊。",
+   "en": "Even he bought in. When the bubble burst, he lost £20,000.",
+   "hl": [
+    "兩萬英鎊"
+   ],
+   "v": [
+    "num",
+    20000,
+    "£",
+    "",
+    "牛頓在南海泡沫的損失"
+   ],
+   "say": "連他都進場了，泡沫一破，賠掉兩萬英鎊。"
+  },
+  {
+   "zh": "書裡寫，他感嘆：我算得出天體的運行，卻算不出人類的瘋狂。",
+   "en": "He sighed: I can calculate the motions of the heavens, but not the madness of people.",
+   "hl": [
+    "人類的瘋狂"
+   ],
+   "v": [
+    "word",
+    "人類的瘋狂",
+    "the madness of people"
+   ]
+  },
+  {
+   "zh": "作者說，這場泡沫其實是一場精心策劃的詐騙。",
+   "en": "The author calls the bubble a carefully planned fraud.",
+   "hl": [
+    "精心策劃的詐騙"
+   ],
+   "v": [
+    "photo",
+    "southsea",
+    "諷刺南海泡沫的版畫",
+    "wide"
+   ]
+  },
+  {
+   "zh": "最聰明的人，也會在大家都在賺的時候失去判斷。",
+   "en": "Even the smartest lose judgement when everyone else is making money.",
+   "hl": [
+    "失去判斷"
+   ],
+   "v": [
+    "cmp",
+    "天才物理學家",
+    "賠兩萬英鎊",
+    "聰明擋不住從眾"
+   ]
+  },
+  {
+   "zh": "這個故事出自《世界金融史》。泡沫最高點，你會收手嗎？",
+   "en": "From A History of World Finance. Would you sell at the peak?",
+   "hl": [
+    "世界金融史"
+   ],
+   "v": [
+    "chips",
+    [
+     "會收手",
+     "再等等"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

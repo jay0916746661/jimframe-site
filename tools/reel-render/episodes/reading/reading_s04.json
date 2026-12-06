@@ -1,0 +1,144 @@
+{
+ "id": "reading_s04",
+ "tag": "真實故事｜1971",
+ "brand": "讀完之後",
+ "accent": [
+  "#ffffff",
+  "#9aa4b2"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 86,
+  "mode": "minor"
+ },
+ "images": {
+  "jordan": {
+   "src": "img/reading_s04_jordan.jpg",
+   "credit": "圖：Dicklyon；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Agassiz_and_Alexander_von_Humboldt_statues_at_Jordan_Hall,_Stanford.jpg"
+  },
+  "cell": {
+   "src": "img/reading_s04_cell.jpg",
+   "credit": "圖：Matt Brown；Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Cell_bars_from_the_Marshalsea_prison,_Charles_Dickens_Museum.jpg"
+  },
+  "zimbardo": {
+   "src": "img/reading_s04_zimbardo.jpg",
+   "credit": "圖：Elekes Andor；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Philip_Zimbardo_(cropped).jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "原本要做兩週的實驗，第六天就被迫喊停。",
+   "en": "An experiment planned for two weeks was stopped after six days.",
+   "hl": [
+    "第六天"
+   ],
+   "v": [
+    "cmp",
+    "預計 14 天",
+    "第 6 天喊停",
+    "史丹佛監獄實驗"
+   ]
+  },
+  {
+   "zh": "1971 年，史丹佛大學的地下室，被改造成一座假監獄。",
+   "en": "1971. A basement at Stanford University was turned into a fake prison.",
+   "hl": [
+    "假監獄"
+   ],
+   "v": [
+    "photo",
+    "jordan",
+    "史丹佛大學 喬丹樓",
+    "wide"
+   ],
+   "say": "一九七一年，史丹佛大學的地下室，被改造成一座假監獄。"
+  },
+  {
+   "zh": "一群大學生看報紙廣告來報名，一天領 15 美元。",
+   "en": "College students answered a newspaper ad, paid 15 dollars a day.",
+   "hl": [
+    "15 美元"
+   ],
+   "v": [
+    "num",
+    15,
+    "$",
+    "",
+    "一天的酬勞"
+   ],
+   "say": "一群大學生看報紙廣告來報名，一天領十五美元。"
+  },
+  {
+   "zh": "他們被隨機分成獄卒和囚犯。",
+   "en": "They were randomly split into guards and prisoners.",
+   "hl": [
+    "隨機"
+   ],
+   "v": [
+    "cmp",
+    "獄卒",
+    "囚犯",
+    "隨機分配"
+   ]
+  },
+  {
+   "zh": "幾天之內，獄卒的行為出現超乎想像的改變。",
+   "en": "Within days, the guards changed beyond imagination.",
+   "hl": [
+    "超乎想像"
+   ],
+   "v": [
+    "photo",
+    "cell",
+    "示意",
+    "wide"
+   ]
+  },
+  {
+   "zh": "好幾名囚犯情緒崩潰，實驗只能提早結束。",
+   "en": "Several prisoners broke down, and the study had to end early.",
+   "hl": [
+    "崩潰"
+   ],
+   "v": [
+    "word",
+    "情緒崩潰",
+    "breakdown"
+   ]
+  },
+  {
+   "zh": "主持實驗的心理學家金巴多，後來花了三十多年寫下這件事。",
+   "en": "Psychologist Philip Zimbardo, who ran it, later wrote the full story.",
+   "hl": [
+    "金巴多"
+   ],
+   "v": [
+    "photo",
+    "zimbardo",
+    "心理學家 金巴多",
+    "tall"
+   ]
+  },
+  {
+   "zh": "這個故事出自《路西法效應》。換你當獄卒，會不一樣嗎？",
+   "en": "From The Lucifer Effect. If you were a guard, would you be different?",
+   "hl": [
+    "路西法效應"
+   ],
+   "v": [
+    "chips",
+    [
+     "會",
+     "不會"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

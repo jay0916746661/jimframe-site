@@ -1,0 +1,144 @@
+{
+ "id": "reading_s09",
+ "tag": "真實故事｜2023",
+ "brand": "讀完之後",
+ "accent": [
+  "#ffffff",
+  "#9aa4b2"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 86,
+  "mode": "minor"
+ },
+ "images": {
+  "altman": {
+   "src": "img/reading_s09_altman.jpg",
+   "credit": "圖：TechCrunch；Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_CropEdit_James_Tamim.jpg"
+  },
+  "nadella": {
+   "src": "img/reading_s09_nadella.jpg",
+   "credit": "圖：Brian Smale and Microsoft；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:MS-Exec-Nadella-Satya-2017-08-31-22_(cropped).jpg"
+  },
+  "sutskever": {
+   "src": "img/reading_s09_sutskever.jpg",
+   "credit": "圖：Eladkarmel；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilya_Sutskever_and_Sam_Altman_in_TAU.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "他被自己創辦的公司開除，不到一週又回來當執行長。",
+   "en": "Fired from the company he co-founded, he was back as CEO within a week.",
+   "hl": [
+    "不到一週"
+   ],
+   "v": [
+    "photo",
+    "altman",
+    "山姆・奧爾特曼",
+    "tall"
+   ]
+  },
+  {
+   "zh": "2023 年 11 月 17 日，OpenAI 董事會突然解雇奧爾特曼。",
+   "en": "On November 17, 2023, OpenAI's board suddenly fired Sam Altman.",
+   "hl": [
+    "突然解雇"
+   ],
+   "v": [
+    "year",
+    "11/17",
+    "2023 年"
+   ],
+   "say": "二零二三年十一月十七日，OpenAI 董事會突然解雇奧爾特曼。"
+  },
+  {
+   "zh": "微軟馬上宣布，要讓他帶團隊進微軟。",
+   "en": "Microsoft immediately said he'd lead a team inside Microsoft.",
+   "hl": [
+    "微軟"
+   ],
+   "v": [
+    "photo",
+    "nadella",
+    "微軟執行長 納德拉",
+    "tall"
+   ]
+  },
+  {
+   "zh": "770 名員工裡，有 700 人簽了公開信。",
+   "en": "Of 770 employees, 700 signed an open letter.",
+   "hl": [
+    "700 人"
+   ],
+   "v": [
+    "num",
+    700,
+    "",
+    "人簽名",
+    "全公司 770 人"
+   ],
+   "say": "七百七十名員工裡，有七百人簽了公開信。"
+  },
+  {
+   "zh": "信裡說：董事會不辭職，我們就跟他走。",
+   "en": "The letter said: if the board stays, we leave with him.",
+   "hl": [
+    "我們就跟他走"
+   ],
+   "v": [
+    "word",
+    "不辭職就走",
+    "resign or we leave"
+   ]
+  },
+  {
+   "zh": "連參與開除他的蘇茨克弗，也簽了名。",
+   "en": "Even Ilya Sutskever, who helped oust him, signed.",
+   "hl": [
+    "也簽了名"
+   ],
+   "v": [
+    "photo",
+    "sutskever",
+    "蘇茨克弗（左）與奧爾特曼",
+    "wide"
+   ]
+  },
+  {
+   "zh": "11 月 21 日，OpenAI 宣布：奧爾特曼回來了。",
+   "en": "On November 21, OpenAI announced Altman was back.",
+   "hl": [
+    "回來了"
+   ],
+   "v": [
+    "cmp",
+    "11/17 被開除",
+    "11/21 回來",
+    "四天"
+   ],
+   "say": "十一月二十一日，OpenAI 宣布：奧爾特曼回來了。"
+  },
+  {
+   "zh": "這個故事出自《奧爾特曼傳》。換你是員工，你站哪一邊？",
+   "en": "From the biography of Sam Altman. If you worked there, whose side?",
+   "hl": [
+    "奧爾特曼傳"
+   ],
+   "v": [
+    "chips",
+    [
+     "員工連署",
+     "董事會"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

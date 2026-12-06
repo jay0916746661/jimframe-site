@@ -1,0 +1,138 @@
+{
+ "id": "reading_s10",
+ "tag": "真實故事｜1942",
+ "brand": "讀完之後",
+ "accent": [
+  "#ffffff",
+  "#9aa4b2"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 86,
+  "mode": "minor"
+ },
+ "images": {
+  "frankl": {
+   "src": "img/reading_s10_frankl.jpg",
+   "credit": "圖：Prof. Dr. Franz Vesely；Wikimedia Commons（CC BY-SA 3.0 de）",
+   "page": "https://commons.wikimedia.org/wiki/File:Viktor_Frankl2.jpg"
+  },
+  "theresienstadt": {
+   "src": "img/reading_s10_theresienstadt.jpg",
+   "credit": "圖：Godot13；Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Czech-2013-Terezin-Theresienstadt-Arbeit_macht_frei.JPG"
+  },
+  "camps": {
+   "src": "img/reading_s10_camps.jpg",
+   "credit": "圖：© OpenStreetMap-Mitwirkende, openstreetm；Wikimedia Commons（CC BY-SA 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Schema-Karte_KZ-Au%C3%9Fenlager_Kaufering_VI_-_T%C3%BCrkheim.png"
+  }
+ },
+ "lines": [
+  {
+   "zh": "他在集中營裡，用偷來的紙片，重寫一本被沒收的書。",
+   "en": "In a concentration camp, on stolen scraps of paper, he rewrote a confiscated book.",
+   "hl": [
+    "偷來的紙片"
+   ],
+   "v": [
+    "photo",
+    "frankl",
+    "維克多・弗蘭克",
+    "tall"
+   ]
+  },
+  {
+   "zh": "1942 年 9 月，維也納的精神科醫師弗蘭克，和家人一起被抓走。",
+   "en": "September 1942. Viennese psychiatrist Viktor Frankl was deported with his family.",
+   "hl": [
+    "弗蘭克"
+   ],
+   "v": [
+    "year",
+    "1942",
+    "被送進集中營"
+   ],
+   "say": "一九四二年九月，維也納的精神科醫師弗蘭克，和家人一起被抓走。"
+  },
+  {
+   "zh": "接下來三年，他失去了妻子、父母和兄弟。",
+   "en": "Over the next three years he lost his wife, his parents and his brother.",
+   "hl": [
+    "失去了"
+   ],
+   "v": [
+    "word",
+    "三年",
+    "three dark years"
+   ]
+  },
+  {
+   "zh": "他的第一本書手稿，被納粹沒收了。",
+   "en": "The Nazis confiscated the manuscript of his first book.",
+   "hl": [
+    "沒收"
+   ],
+   "v": [
+    "photo",
+    "theresienstadt",
+    "特雷津集中營",
+    "wide"
+   ]
+  },
+  {
+   "zh": "在最後一個營區，他得了傷寒，差點死去。",
+   "en": "In the last camp, he nearly died of typhoid.",
+   "hl": [
+    "傷寒"
+   ],
+   "v": [
+    "photo",
+    "camps",
+    "他待過的四個營區",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他靠著在偷來的紙片上，一句一句把手稿寫回來，撐了下去。",
+   "en": "He kept going by rebuilding the manuscript, line by line, on stolen paper.",
+   "hl": [
+    "撐了下去"
+   ],
+   "v": [
+    "cmp",
+    "被沒收",
+    "重寫回來",
+    "一句一句"
+   ]
+  },
+  {
+   "zh": "他說：我能活下來，原因之一是我決心要把那份手稿寫回來。",
+   "en": "He said: I owe my survival partly to my resolve to rebuild that manuscript.",
+   "hl": [
+    "決心"
+   ],
+   "v": [
+    "word",
+    "決心寫回來",
+    "my resolve"
+   ]
+  },
+  {
+   "zh": "這個故事出自《Prisoners of Our Thoughts》。撐不下去的時候，是什麼讓你繼續？",
+   "en": "From Prisoners of Our Thoughts. When you can't go on, what keeps you going?",
+   "hl": [
+    "Prisoners of Our Thoughts"
+   ],
+   "v": [
+    "q",
+    "？",
+    "留言告訴我"
+   ],
+   "say": "這個故事出自《思想的囚徒》這本書。撐不下去的時候，是什麼讓你繼續？"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "id": "reading_s07",
+ "tag": "真實故事｜2008",
+ "brand": "讀完之後",
+ "accent": [
+  "#ffffff",
+  "#9aa4b2"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 86,
+  "mode": "minor"
+ },
+ "images": {
+  "falcon1": {
+   "src": "img/reading_s07_falcon1.jpg",
+   "credit": "圖：SpaceX；Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:2009_Falcon_1_launches_from_Omelek_Island.jpg"
+  },
+  "kwaj": {
+   "src": "img/reading_s07_kwaj.jpg",
+   "credit": "圖：Member of United States Army；Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Kwajalein_Atoll;p12(map).gif"
+  }
+ },
+ "lines": [
+  {
+   "zh": "火箭連炸三次，錢只夠發射三次。",
+   "en": "Three rockets failed. He only had money for three.",
+   "hl": [
+    "錢只夠發射三次"
+   ],
+   "v": [
+    "num",
+    3,
+    "",
+    "次失敗",
+    "獵鷹一號"
+   ]
+  },
+  {
+   "zh": "2008 年，SpaceX 的獵鷹一號連續三次發射失敗。",
+   "en": "2008. SpaceX's Falcon 1 failed three launches in a row.",
+   "hl": [
+    "三次發射失敗"
+   ],
+   "v": [
+    "photo",
+    "falcon1",
+    "獵鷹一號從瓜加林環礁升空（2009 年）",
+    "wide"
+   ],
+   "say": "二零零八年，SpaceX 的獵鷹一號連續三次發射失敗。"
+  },
+  {
+   "zh": "特斯拉也在燒錢，馬斯克本人接近破產。",
+   "en": "Tesla was burning cash too. Musk himself was close to broke.",
+   "hl": [
+    "接近破產"
+   ],
+   "v": [
+    "word",
+    "接近破產",
+    "nearly broke"
+   ]
+  },
+  {
+   "zh": "救他的，是八年前把他趕下 PayPal 執行長的那群人。",
+   "en": "His rescuers were the people who ousted him as PayPal's CEO eight years earlier.",
+   "hl": [
+    "趕下"
+   ],
+   "v": [
+    "cmp",
+    "八年前趕他下台",
+    "現在出錢救他",
+    "PayPal 黑手黨"
+   ]
+  },
+  {
+   "zh": "提爾的創辦人基金，投資了兩千萬美元。",
+   "en": "Peter Thiel's Founders Fund invested 20 million dollars.",
+   "hl": [
+    "兩千萬美元"
+   ],
+   "v": [
+    "num",
+    2000,
+    "$",
+    "萬",
+    "創辦人基金的投資"
+   ]
+  },
+  {
+   "zh": "那年 9 月，第四次發射，獵鷹一號終於進入軌道。",
+   "en": "That September, on the fourth try, Falcon 1 reached orbit.",
+   "hl": [
+    "第四次"
+   ],
+   "v": [
+    "photo",
+    "kwaj",
+    "發射地：太平洋上的瓜加林環礁",
+    "sq"
+   ],
+   "say": "那年九月，第四次發射，獵鷹一號終於進入軌道。"
+  },
+  {
+   "zh": "他說：這就是業力，很有趣。",
+   "en": "He said: That's karma. It's interesting.",
+   "hl": [
+    "業力"
+   ],
+   "v": [
+    "word",
+    "這就是業力",
+    "That's karma"
+   ]
+  },
+  {
+   "zh": "這個故事出自《馬斯克傳》。如果是你，會投資當年被你趕走的人嗎？",
+   "en": "From Elon Musk by Walter Isaacson. Would you back someone you once pushed out?",
+   "hl": [
+    "馬斯克傳"
+   ],
+   "v": [
+    "chips",
+    [
+     "會",
+     "不會"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}
