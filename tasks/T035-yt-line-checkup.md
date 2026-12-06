@@ -1,7 +1,7 @@
 ---
 id: T035
 title: YouTube 上片線健檢＋72 集上片方案（只查和清，不上傳）
-status: backlog
+status: review
 size: M
 owner: Antigravity
 ---
@@ -26,9 +26,9 @@ T034 會產出咖啡 45＋爵士 27 集成片，但上片這一段現在不清�
    - 結尾給一句建議。
 
 ## 驗收標準
-- [ ] 報告裡每個事實都有出處（官方文件網址或程式行號）
-- [ ] `yt_queue.csv` 只有壞列被改成「取消」，diff 乾淨
-- [ ] 沒有上傳、刪除、修改任何 YouTube 影片
+- [x] 報告裡每個事實都有出處（官方文件網址或程式行號）
+- [x] `yt_queue.csv` 只有壞列被改成「取消」，diff 乾淨
+- [x] 沒有上傳、刪除、修改任何 YouTube 影片
 
 ## 不要動
 - 不上傳任何影片；不刪不改已上傳影片
@@ -42,4 +42,8 @@ T034 會產出咖啡 45＋爵士 27 集成片，但上片這一段現在不清�
 4. 沒做到的：哪些沒完成、哪裡不確定
 
 ## 實作紀錄
-（Antigravity 完成後填寫）
+- 新增 `tools/yt-poster/上片方案_20261205.md`；`yt_queue.csv` 取消 13 列（檔案不存在；ep08 已被 poster 自己標失敗）；其餘檔案沒動。
+- 步驟：sparse checkout 補 tools → 讀 poster.py／yt_stats.py／workflow／prune.py → 用 `git ls-tree` 比對佇列檔案 → 取消壞列 → 抓官方文件寫報告。
+- 多取消 1 列（docu126，卡片只列 13 列）；`yt-jazz-rhythm-r`（12/27）檔案不存在但沒動，請 Jim 決定。
+- 沒做到：步驟 1 列最近 30 支影片 privacyStatus（現有 --check／yt_stats.py 都不輸出，改程式超出本卡）；只能用 27 支 API 回應「狀態 public」當間接證據，請 Jim 到 Studio 抽看。
+- 「未稽核專案鎖 private」與稽核時程，官方文件現在查不到明確字句，報告標「待查」。
