@@ -1,0 +1,119 @@
+{
+ "id": "phi101_c31",
+ "brand": "哲學101",
+ "tag": "慧能｜緊張",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c31_ill0": {
+   "src": "img/c31_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c31_ill1": {
+   "src": "img/c31_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c31_ill2": {
+   "src": "img/c31_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c31_ill3": {
+   "src": "img/c31_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "上台前很緊張？先別急著把它擦掉。",
+   "say": "上台前很緊張？先別急著把它擦掉。",
+   "en": "Nervous before a talk? Don't rush to wipe it away.",
+   "hl": [
+    "擦掉"
+   ],
+   "v": [
+    "word",
+    "擦掉",
+    ""
+   ]
+  },
+  {
+   "zh": "慧能寫：本來無一物，何處惹塵埃。",
+   "say": "慧能寫：本來無一物，何處惹塵埃。",
+   "en": "Huineng wrote: there's nothing there, so where would dust land?",
+   "hl": [
+    "本來無一物"
+   ],
+   "v": [
+    "photo",
+    "c31_ill0",
+    "本來無一物",
+    "wide"
+   ]
+  },
+  {
+   "zh": "無念不是不准緊張，是看見它，不跟著跑。",
+   "say": "無念不是不准緊張，是看見它，不跟著跑。",
+   "en": "No-thought isn't banning nerves. It's seeing them and not following.",
+   "hl": [
+    "不跟著跑"
+   ],
+   "v": [
+    "photo",
+    "c31_ill1",
+    "不跟著跑",
+    "wide"
+   ]
+  },
+  {
+   "zh": "念頭來了又走，注意力回到這張投影片。",
+   "say": "念頭來了又走，注意力回到這張投影片。",
+   "en": "Thoughts come and go. Attention returns to this slide.",
+   "hl": [
+    "回到"
+   ],
+   "v": [
+    "photo",
+    "c31_ill2",
+    "回到",
+    "wide"
+   ]
+  },
+  {
+   "zh": "鏡子本來就亮，你只要看見它。",
+   "say": "鏡子本來就亮，你只要看見它。",
+   "en": "The mirror is already bright. You just need to see it.",
+   "hl": [
+    "本來就亮"
+   ],
+   "v": [
+    "photo",
+    "c31_ill3",
+    "本來就亮",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "id": "phi101_c23",
  "brand": "哲學101",
- "tag": "自我對話｜克羅斯 2014",
+ "tag": "波普爾｜什麼時候錯",
  "accent": [
   "#9fd3ff",
   "#c9a6ff"
@@ -11,102 +11,109 @@
  },
  "look": {
   "key": 57,
-  "bpm": 100,
+  "bpm": 96,
   "mode": "major"
  },
- "images": {},
+ "images": {
+  "c23_ill0": {
+   "src": "img/c23_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c23_ill1": {
+   "src": "img/c23_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c23_ill2": {
+   "src": "img/c23_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c23_ill3": {
+   "src": "img/c23_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
  "lines": [
   {
-   "zh": "給朋友建議很清楚，換成自己就卡住？換一個字試試看。",
-   "say": "給朋友建議很清楚，換成自己就卡住？換一個字試試看。",
-   "en": "Clear when advising friends, stuck with yourself? Try changing one word.",
+   "zh": "一個怎麼樣都說得通的想法，最危險。",
+   "say": "一個怎麼樣都說得通的想法，最危險。",
+   "en": "An idea that explains everything is the most dangerous.",
    "hl": [
-    "換一個字"
+    "最危險"
    ],
    "v": [
     "word",
-    "換一個字",
-    "Change one word"
+    "最危險",
+    ""
    ]
   },
   {
-   "zh": "2014 年，心理學家克羅斯請人上台演講前，先跟自己說話。",
-   "say": "二零一四 年，心理學家克羅斯請人上台演講前，先跟自己說話。",
-   "en": "In 2014, Ethan Kross had people talk to themselves before giving a speech.",
+   "zh": "波普爾用這個問題，分開科學和偽科學。",
+   "say": "波普爾用這個問題，分開科學和偽科學。",
+   "en": "Popper used this question to split science from pseudoscience.",
    "hl": [
-    "克羅斯"
+    "偽科學"
    ],
    "v": [
-    "year",
-    "2014",
-    "自我對話實驗"
+    "photo",
+    "c23_ill0",
+    "偽科學",
+    "wide"
    ]
   },
   {
-   "zh": "用「我」對自己說話的人，比用「你」或自己名字的人更焦慮。",
-   "say": "用「我」對自己說話的人，比用「你」或自己名字的人更焦慮。",
-   "en": "Those who used I felt more anxious than those who used you or their own name.",
+   "zh": "好理論要敢說：什麼情況下我就錯了。",
+   "say": "好理論要敢說：什麼情況下我就錯了。",
+   "en": "A good theory dares to say: here's when I'd be wrong.",
    "hl": [
-    "更焦慮"
+    "我就錯了"
    ],
    "v": [
-    "cmp",
-    "「我好緊張」",
-    "「你可以的」",
-    "兩種自我對話"
+    "photo",
+    "c23_ill1",
+    "我就錯了",
+    "wide"
    ]
   },
   {
-   "zh": "評分的人也覺得，用第二人稱的那組，演講表現比較好。",
-   "say": "評分的人也覺得，用第二人稱的那組，演講表現比較好。",
-   "en": "Judges also rated the second-person group's speeches as better.",
+   "zh": "「他做什麼都是因為不愛我」，就推翻不了。",
+   "say": "他做什麼都是因為不愛我，就推翻不了。",
+   "en": "\"Everything he does means he doesn't love me\" can't be disproven.",
    "hl": [
-    "表現比較好"
+    "推翻不了"
    ],
    "v": [
-    "word",
-    "表現更好",
-    "Better performance"
+    "photo",
+    "c23_ill2",
+    "推翻不了",
+    "wide"
    ]
   },
   {
-   "zh": "就像退一步，幫自己當一次朋友。",
-   "say": "就像退一步，幫自己當一次朋友。",
-   "en": "It's like stepping back and being your own friend.",
+   "zh": "那不是洞見，是一副有色眼鏡。",
+   "say": "那不是洞見，是一副有色眼鏡。",
+   "en": "That's not insight. It's tinted glasses.",
    "hl": [
-    "當一次朋友"
+    "有色眼鏡"
    ],
    "v": [
-    "word",
-    "幫自己當朋友",
-    "Be your own friend"
-   ]
-  },
-  {
-   "zh": "今晚試試看，用你的名字跟自己說一句話。",
-   "say": "今晚試試看，用你的名字跟自己說一句話。",
-   "en": "Tonight, try saying one sentence to yourself using your name.",
-   "hl": [
-    "你的名字"
-   ],
-   "v": [
-    "q",
-    "？",
-    "🏛 心理學館 C｜放到今天"
+    "photo",
+    "c23_ill3",
+    "有色眼鏡",
+    "wide"
    ]
   },
   {
    "zh": "追蹤哲學101，每天想通一件事。",
-   "en": "Follow Philosophy 101 — one idea a day.",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
    "hl": [
     "哲學101"
    ],
    "v": [
     "word",
     "哲學101",
-    "Philosophy 101"
-   ],
-   "say": "追蹤哲學101，每天想通一件事。"
+    "One thing a day"
+   ]
   }
  ]
 }

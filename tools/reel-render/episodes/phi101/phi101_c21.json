@@ -1,7 +1,7 @@
 {
  "id": "phi101_c21",
  "brand": "哲學101",
- "tag": "情緒｜葛羅斯 1998",
+ "tag": "馬克思｜便當背後",
  "accent": [
   "#9fd3ff",
   "#c9a6ff"
@@ -11,102 +11,109 @@
  },
  "look": {
   "key": 57,
-  "bpm": 100,
+  "bpm": 96,
   "mode": "major"
  },
- "images": {},
+ "images": {
+  "c21_ill0": {
+   "src": "img/c21_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c21_ill1": {
+   "src": "img/c21_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c21_ill2": {
+   "src": "img/c21_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c21_ill3": {
+   "src": "img/c21_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
  "lines": [
   {
-   "zh": "有些人的崩潰看起來毫無預兆，其實早就滿了。",
-   "say": "有些人的崩潰看起來毫無預兆，其實早就滿了。",
-   "en": "Some breakdowns seem to come from nowhere. They were full long before.",
+   "zh": "你點的便當很便宜，便宜的代價去哪了？",
+   "say": "你點的便當很便宜，便宜的代價去哪了？",
+   "en": "Your lunch delivery is cheap. Where did the cost go?",
    "hl": [
-    "早就滿了"
+    "代價"
    ],
    "v": [
     "word",
-    "早就滿了",
-    "Already full"
+    "代價",
+    ""
    ]
   },
   {
-   "zh": "1998 年，心理學家葛羅斯請人看讓人不舒服的影片，其中一組要裝作沒事。",
-   "say": "一九九八 年，心理學家葛羅斯請人看讓人不舒服的影片，其中一組要裝作沒事。",
-   "en": "In 1998, James Gross showed people a disturbing film and asked one group to hide their feelings.",
+   "zh": "馬克思說：哲學家只在解釋世界，問題是改變它。",
+   "say": "馬克思說：哲學家只在解釋世界，問題是改變它。",
+   "en": "Marx: philosophers only interpret the world; the point is to change it.",
    "hl": [
-    "裝作沒事"
+    "改變"
    ],
    "v": [
-    "year",
-    "1998",
-    "情緒壓抑實驗"
+    "photo",
+    "c21_ill0",
+    "改變",
+    "wide"
    ]
   },
   {
-   "zh": "壓住表情的那組，外表很平靜，身體的壓力反應卻更高。",
-   "say": "壓住表情的那組，外表很平靜，身體的壓力反應卻更高。",
-   "en": "The suppressors looked calm, but their bodies showed more stress.",
+   "zh": "價格背後，是雨天騎車、按件計酬的人。",
+   "say": "價格背後，是雨天騎車、按件計酬的人。",
+   "en": "Behind the price is someone riding in the rain, paid per order.",
    "hl": [
-    "更高"
+    "按件計酬"
    ],
    "v": [
-    "cmp",
-    "外表：很平靜",
-    "身體：更緊繃",
-    "壓抑的代價"
+    "photo",
+    "c21_ill1",
+    "按件計酬",
+    "wide"
    ]
   },
   {
-   "zh": "情緒沒有消失，只是被你存起來。",
-   "say": "情緒沒有消失，只是被你存起來。",
-   "en": "The feeling didn't go away. You just stored it.",
+   "zh": "你只看到數字，他叫這個商品拜物教。",
+   "say": "你只看到數字，他叫這個商品拜物教。",
+   "en": "You see only a number. He called it commodity fetishism.",
    "hl": [
-    "存起來"
+    "商品拜物教"
    ],
    "v": [
-    "word",
-    "存起來",
-    "Stored, not gone"
+    "photo",
+    "c21_ill2",
+    "商品拜物教",
+    "wide"
    ]
   },
   {
-   "zh": "後來的研究發現，把感受說成一個詞，像「我很委屈」，大腦的警報會降下來。",
-   "say": "後來的研究發現，把感受說成一個詞，像「我很委屈」，大腦的警報會降下來。",
-   "en": "Later studies found that putting a feeling into words calms the brain's alarm.",
+   "zh": "看一件商品時，也看見背後的人。",
+   "say": "看一件商品時，也看見背後的人。",
+   "en": "When you see a product, see the people behind it too.",
    "hl": [
-    "說成一個詞"
+    "背後的人"
    ],
    "v": [
-    "word",
-    "說出來",
-    "Name it"
-   ]
-  },
-  {
-   "zh": "你今天有什麼，還沒說出口？",
-   "say": "你今天有什麼，還沒說出口？",
-   "en": "What haven't you said out loud today?",
-   "hl": [
-    "還沒說出口"
-   ],
-   "v": [
-    "q",
-    "？",
-    "🏛 心理學館 C｜放到今天"
+    "photo",
+    "c21_ill3",
+    "背後的人",
+    "wide"
    ]
   },
   {
    "zh": "追蹤哲學101，每天想通一件事。",
-   "en": "Follow Philosophy 101 — one idea a day.",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
    "hl": [
     "哲學101"
    ],
    "v": [
     "word",
     "哲學101",
-    "Philosophy 101"
-   ],
-   "say": "追蹤哲學101，每天想通一件事。"
+    "One thing a day"
+   ]
   }
  ]
 }

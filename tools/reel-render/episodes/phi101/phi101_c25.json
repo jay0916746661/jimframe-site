@@ -1,0 +1,119 @@
+{
+ "id": "phi101_c25",
+ "brand": "哲學101",
+ "tag": "傅柯｜自己管自己",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c25_ill0": {
+   "src": "img/c25_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c25_ill1": {
+   "src": "img/c25_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c25_ill2": {
+   "src": "img/c25_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c25_ill3": {
+   "src": "img/c25_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "沒人逼你加班，你還是下班回訊息。",
+   "say": "沒人逼你加班，你還是下班回訊息。",
+   "en": "No one makes you work late, yet you still reply after hours.",
+   "hl": [
+    "下班回訊息"
+   ],
+   "v": [
+    "word",
+    "下班回訊息",
+    ""
+   ]
+  },
+  {
+   "zh": "傅柯叫它規訓：權力不必大聲。",
+   "say": "傅柯叫它規訓：權力不必大聲。",
+   "en": "Foucault called it discipline: power needn't be loud.",
+   "hl": [
+    "規訓"
+   ],
+   "v": [
+    "photo",
+    "c25_ill0",
+    "規訓",
+    "wide"
+   ]
+  },
+  {
+   "zh": "排名、分數、被看見的可能，讓你自己管自己。",
+   "say": "排名、分數、被看見的可能，讓你自己管自己。",
+   "en": "Rankings, scores, the chance of being seen make you police yourself.",
+   "hl": [
+    "自己管自己"
+   ],
+   "v": [
+    "photo",
+    "c25_ill1",
+    "自己管自己",
+    "wide"
+   ]
+  },
+  {
+   "zh": "步數、睡眠分數、按讚數，也一樣。",
+   "say": "步數、睡眠分數、按讚數，也一樣。",
+   "en": "Step counts, sleep scores, likes work the same way.",
+   "hl": [
+    "按讚數"
+   ],
+   "v": [
+    "photo",
+    "c25_ill2",
+    "按讚數",
+    "wide"
+   ]
+  },
+  {
+   "zh": "覺得本來就這樣時，問：它怎麼變成這樣的？",
+   "say": "覺得本來就這樣時，問：它怎麼變成這樣的？",
+   "en": "When it feels natural, ask: how did it become this way?",
+   "hl": [
+    "怎麼變成"
+   ],
+   "v": [
+    "photo",
+    "c25_ill3",
+    "怎麼變成",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "phi101_c39",
+ "brand": "哲學101",
+ "tag": "奧古斯丁｜但不是現在",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c39_ill0": {
+   "src": "img/c39_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c39_ill1": {
+   "src": "img/c39_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c39_ill2": {
+   "src": "img/c39_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c39_ill3": {
+   "src": "img/c39_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "說好今天早睡，結果滑到兩點。",
+   "say": "說好今天早睡，結果滑到兩點。",
+   "en": "You said you'd sleep early. You scrolled till two.",
+   "hl": [
+    "兩點"
+   ],
+   "v": [
+    "word",
+    "兩點",
+    ""
+   ]
+  },
+  {
+   "zh": "奧古斯丁一千六百年前就寫過這種禱告。",
+   "say": "奧古斯丁一千六百年前就寫過這種禱告。",
+   "en": "Augustine wrote this prayer 1,600 years ago.",
+   "hl": [
+    "禱告"
+   ],
+   "v": [
+    "photo",
+    "c39_ill0",
+    "禱告",
+    "wide"
+   ]
+  },
+  {
+   "zh": "求祢賜我節制，但不是現在。",
+   "say": "求祢賜我節制，但不是現在。",
+   "en": "Grant me chastity and continence, but not yet.",
+   "hl": [
+    "不是現在"
+   ],
+   "v": [
+    "photo",
+    "c39_ill1",
+    "不是現在",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他說習慣是一環一環打出來的鎖鏈。",
+   "say": "他說習慣是一環一環打出來的鎖鏈。",
+   "en": "He said habit is a chain forged link by link.",
+   "hl": [
+    "鎖鏈"
+   ],
+   "v": [
+    "photo",
+    "c39_ill2",
+    "鎖鏈",
+    "wide"
+   ]
+  },
+  {
+   "zh": "光下決心不夠，誠實面對自己是開始。",
+   "say": "光下決心不夠，誠實面對自己是開始。",
+   "en": "Resolve isn't enough. Honesty with yourself is the start.",
+   "hl": [
+    "誠實"
+   ],
+   "v": [
+    "photo",
+    "c39_ill3",
+    "誠實",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

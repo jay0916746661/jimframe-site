@@ -1,0 +1,123 @@
+{
+ "id": "phi101_c37",
+ "brand": "哲學101",
+ "tag": "德謨克利特｜拆開看",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c37_art0": {
+   "src": "img/c37_art0.jpg",
+   "credit": "Spanish〈Democritus, the Laughing …〉｜芝加哥藝術博物館・公有領域"
+  },
+  "c37_ill0": {
+   "src": "img/c37_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c37_ill1": {
+   "src": "img/c37_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c37_ill2": {
+   "src": "img/c37_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c37_ill3": {
+   "src": "img/c37_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "複雜的事，先拆成最小的單位。",
+   "say": "複雜的事，先拆成最小的單位。",
+   "en": "Something complex? Break it into its smallest units.",
+   "hl": [
+    "最小的單位"
+   ],
+   "v": [
+    "word",
+    "最小的單位",
+    ""
+   ]
+  },
+  {
+   "zh": "兩千四百多年前，德謨克利特說世界是原子和虛空。",
+   "say": "兩千四百多年前，德謨克利特說世界是原子和虛空。",
+   "en": "Over 2,400 years ago, Democritus said the world is atoms and void.",
+   "hl": [
+    "原子和虛空"
+   ],
+   "v": [
+    "photo",
+    "c37_art0",
+    "原子和虛空",
+    "wide"
+   ]
+  },
+  {
+   "zh": "甜、苦、冷、熱，都是約定的。",
+   "say": "甜、苦、冷、熱，都是約定的。",
+   "en": "Sweet, bitter, hot, cold: all by convention.",
+   "hl": [
+    "約定的"
+   ],
+   "v": [
+    "photo",
+    "c37_ill0",
+    "約定的",
+    "wide"
+   ]
+  },
+  {
+   "zh": "業績也是：客戶數乘成交率乘客單價。",
+   "say": "業績也是：客戶數乘成交率乘客單價。",
+   "en": "Sales too: customers times close rate times order size.",
+   "hl": [
+    "乘"
+   ],
+   "v": [
+    "photo",
+    "c37_ill1",
+    "乘",
+    "wide"
+   ]
+  },
+  {
+   "zh": "同一個總數，背後可能是完全不同的問題。",
+   "say": "同一個總數，背後可能是完全不同的問題。",
+   "en": "The same total can hide entirely different problems.",
+   "hl": [
+    "不同的問題"
+   ],
+   "v": [
+    "photo",
+    "c37_ill2",
+    "不同的問題",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

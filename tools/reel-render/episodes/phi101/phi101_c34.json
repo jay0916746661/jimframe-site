@@ -1,0 +1,123 @@
+{
+ "id": "phi101_c34",
+ "brand": "哲學101",
+ "tag": "邊沁｜監控軟體",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c34_art0": {
+   "src": "img/c34_art0.jpg",
+   "credit": "d'Angers〈Jeremy Bentham〉｜大都會博物館・公有領域"
+  },
+  "c34_ill0": {
+   "src": "img/c34_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c34_ill1": {
+   "src": "img/c34_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c34_ill2": {
+   "src": "img/c34_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c34_ill3": {
+   "src": "img/c34_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "說是為了效率的監控，算過代價嗎？",
+   "say": "說是為了效率的監控，算過代價嗎？",
+   "en": "Monitoring for efficiency. Did anyone count the cost?",
+   "hl": [
+    "算過代價"
+   ],
+   "v": [
+    "word",
+    "算過代價",
+    ""
+   ]
+  },
+  {
+   "zh": "邊沁說：人被兩個主人統治，痛苦與快樂。",
+   "say": "邊沁說：人被兩個主人統治，痛苦與快樂。",
+   "en": "Bentham: two masters rule us, pain and pleasure.",
+   "hl": [
+    "痛苦與快樂"
+   ],
+   "v": [
+    "photo",
+    "c34_art0",
+    "痛苦與快樂",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他要你把每個人的痛苦都算進去，每人只算一個。",
+   "say": "他要你把每個人的痛苦都算進去，每人只算一個。",
+   "en": "Count everyone's pain, each person counting as one.",
+   "hl": [
+    "每人只算一個"
+   ],
+   "v": [
+    "photo",
+    "c34_ill0",
+    "每人只算一個",
+    "wide"
+   ]
+  },
+  {
+   "zh": "諷刺的是，他也設計過一種監獄：全景敞視。",
+   "say": "諷刺的是，他也設計過一種監獄：全景敞視。",
+   "en": "Ironically, he also designed a prison: the Panopticon.",
+   "hl": [
+    "全景敞視"
+   ],
+   "v": [
+    "photo",
+    "c34_ill1",
+    "全景敞視",
+    "wide"
+   ]
+  },
+  {
+   "zh": "算清楚誰少受苦、誰多幸福，答案常會變。",
+   "say": "算清楚誰少受苦、誰多幸福，答案常會變。",
+   "en": "Count who suffers less and who's happier. The answer often changes.",
+   "hl": [
+    "答案常會變"
+   ],
+   "v": [
+    "photo",
+    "c34_ill2",
+    "答案常會變",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "phi101_c27",
+ "brand": "哲學101",
+ "tag": "墨子｜規模",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c27_ill0": {
+   "src": "img/c27_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c27_ill1": {
+   "src": "img/c27_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c27_ill2": {
+   "src": "img/c27_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c27_ill3": {
+   "src": "img/c27_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "殺一個人是罪，殺一萬人卻被歌頌？",
+   "say": "殺一個人是罪，殺一萬人卻被歌頌？",
+   "en": "Killing one is a crime, killing ten thousand is praised?",
+   "hl": [
+    "被歌頌"
+   ],
+   "v": [
+    "word",
+    "被歌頌",
+    ""
+   ]
+  },
+  {
+   "zh": "墨子在〈非攻〉裡問了這個問題。",
+   "say": "墨子在〈非攻〉裡問了這個問題。",
+   "en": "Mozi asked this in his essay Against Offensive War.",
+   "hl": [
+    "非攻"
+   ],
+   "v": [
+    "photo",
+    "c27_ill0",
+    "非攻",
+    "wide"
+   ]
+  },
+  {
+   "zh": "偷一個桃子大家都說不對，攻下一個國家卻叫功勞。",
+   "say": "偷一個桃子大家都說不對，攻下一個國家卻叫功勞。",
+   "en": "Stealing a peach is wrong; taking a country is called glory.",
+   "hl": [
+    "功勞"
+   ],
+   "v": [
+    "photo",
+    "c27_ill1",
+    "功勞",
+    "wide"
+   ]
+  },
+  {
+   "zh": "規模一大、包裝成策略，就沒人覺得有問題。",
+   "say": "規模一大、包裝成策略，就沒人覺得有問題。",
+   "en": "Scale it up, call it strategy, and no one objects.",
+   "hl": [
+    "包裝成策略"
+   ],
+   "v": [
+    "photo",
+    "c27_ill2",
+    "包裝成策略",
+    "wide"
+   ]
+  },
+  {
+   "zh": "先看清楚規模背後的是非。",
+   "say": "先看清楚規模背後的是非。",
+   "en": "Look past the scale at right and wrong.",
+   "hl": [
+    "是非"
+   ],
+   "v": [
+    "photo",
+    "c27_ill3",
+    "是非",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "phi101_c38",
+ "brand": "哲學101",
+ "tag": "皮浪｜先停一下",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c38_ill0": {
+   "src": "img/c38_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c38_ill1": {
+   "src": "img/c38_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c38_ill2": {
+   "src": "img/c38_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c38_ill3": {
+   "src": "img/c38_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "群組在吵，你一定要馬上選邊嗎？",
+   "say": "群組在吵，你一定要馬上選邊嗎？",
+   "en": "The group chat is fighting. Must you pick a side now?",
+   "hl": [
+    "選邊"
+   ],
+   "v": [
+    "word",
+    "選邊",
+    ""
+   ]
+  },
+  {
+   "zh": "皮浪說：沒有一件事比另一件更是這樣。",
+   "say": "皮浪說：沒有一件事比另一件更是這樣。",
+   "en": "Pyrrho: nothing is more so than otherwise.",
+   "hl": [
+    "更是這樣"
+   ],
+   "v": [
+    "photo",
+    "c38_ill0",
+    "更是這樣",
+    "wide"
+   ]
+  },
+  {
+   "zh": "把「這是真的」和「目前看起來是這樣」分開。",
+   "say": "把這是真的和目前看起來是這樣分開。",
+   "en": "Separate \"this is true\" from \"this seems so for now.\"",
+   "hl": [
+    "分開"
+   ],
+   "v": [
+    "photo",
+    "c38_ill1",
+    "分開",
+    "wide"
+   ]
+  },
+  {
+   "zh": "你可以照樣試，但不急著背書，也不急著否定。",
+   "say": "你可以照樣試，但不急著背書，也不急著否定。",
+   "en": "You can try it, without rushing to endorse or reject.",
+   "hl": [
+    "不急著"
+   ],
+   "v": [
+    "photo",
+    "c38_ill2",
+    "不急著",
+    "wide"
+   ]
+  },
+  {
+   "zh": "寧靜有時就藏在那一停裡。",
+   "say": "寧靜有時就藏在那一停裡。",
+   "en": "Calm is sometimes hiding in that pause.",
+   "hl": [
+    "那一停"
+   ],
+   "v": [
+    "photo",
+    "c38_ill3",
+    "那一停",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

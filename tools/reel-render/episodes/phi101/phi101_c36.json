@@ -1,0 +1,119 @@
+{
+ "id": "phi101_c36",
+ "brand": "哲學101",
+ "tag": "黑格爾｜吵架是訊號",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c36_ill0": {
+   "src": "img/c36_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c36_ill1": {
+   "src": "img/c36_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c36_ill2": {
+   "src": "img/c36_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c36_ill3": {
+   "src": "img/c36_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "吵架不一定是感情壞了，可能是舊模式到期了。",
+   "say": "吵架不一定是感情壞了，可能是舊模式到期了。",
+   "en": "A fight may not mean love is broken. An old pattern expired.",
+   "hl": [
+    "到期了"
+   ],
+   "v": [
+    "word",
+    "到期了",
+    ""
+   ]
+  },
+  {
+   "zh": "黑格爾說，矛盾推動事情往前。",
+   "say": "黑格爾說，矛盾推動事情往前。",
+   "en": "Hegel said contradiction drives things forward.",
+   "hl": [
+    "矛盾"
+   ],
+   "v": [
+    "photo",
+    "c36_ill0",
+    "矛盾",
+    "wide"
+   ]
+  },
+  {
+   "zh": "好的解法不是一方贏，是保留真的部分，往上走一層。",
+   "say": "好的解法不是一方贏，是保留真的部分，往上走一層。",
+   "en": "The fix isn't one winner. Keep what's true, step up a level.",
+   "hl": [
+    "往上走一層"
+   ],
+   "v": [
+    "photo",
+    "c36_ill1",
+    "往上走一層",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他也說：密涅瓦的貓頭鷹，黃昏才起飛。",
+   "say": "他也說：密涅瓦的貓頭鷹，黃昏才起飛。",
+   "en": "He also wrote: the owl of Minerva flies only at dusk.",
+   "hl": [
+    "貓頭鷹"
+   ],
+   "v": [
+    "photo",
+    "c36_ill2",
+    "貓頭鷹",
+    "wide"
+   ]
+  },
+  {
+   "zh": "很多事，要走過了才看得懂。",
+   "say": "很多事，要走過了才看得懂。",
+   "en": "Many things make sense only after you've lived them.",
+   "hl": [
+    "走過了"
+   ],
+   "v": [
+    "photo",
+    "c36_ill3",
+    "走過了",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

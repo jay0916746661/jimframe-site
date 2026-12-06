@@ -1,0 +1,122 @@
+{
+ "id": "phi101_c35",
+ "brand": "哲學101",
+ "tag": "沃斯通克拉夫特｜本來就",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c35_art0": {
+   "src": "img/c35_art0.jpg",
+   "credit": "Timothy Cole〈Portrait of Mary Wollston…〉｜芝加哥藝術博物館・公有領域"
+  },
+  "c35_ill0": {
+   "src": "img/c35_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c35_ill1": {
+   "src": "img/c35_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c35_ill2": {
+   "src": "img/c35_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c35_ill3": {
+   "src": "img/c35_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "「女生數學本來就比較差」，本來就嗎？",
+   "say": "女生數學本來就比較差，本來就嗎？",
+   "en": "\"Girls are just worse at math.\" Just?",
+   "hl": [
+    "本來就"
+   ],
+   "v": [
+    "word",
+    "本來就",
+    ""
+   ]
+  },
+  {
+   "zh": "1792 年，沃斯通克拉夫特寫了《為女權辯護》。",
+   "say": "一七九二年，沃斯通克拉夫特寫了《為女權辯護》。",
+   "en": "In 1792, Wollstonecraft wrote A Vindication of the Rights of Woman.",
+   "hl": [
+    "為女權辯護"
+   ],
+   "v": [
+    "year",
+    "1792",
+    "《為女權辯護》"
+   ]
+  },
+  {
+   "zh": "她說，看起來的軟弱，多半是被教出來的。",
+   "say": "她說，看起來的軟弱，多半是被教出來的。",
+   "en": "She said apparent weakness is mostly taught.",
+   "hl": [
+    "被教出來"
+   ],
+   "v": [
+    "photo",
+    "c35_art0",
+    "被教出來",
+    "wide"
+   ]
+  },
+  {
+   "zh": "她要的不是支配男人，是女人能支配自己。",
+   "say": "她要的不是支配男人，是女人能支配自己。",
+   "en": "Not power over men, but power over themselves.",
+   "hl": [
+    "支配自己"
+   ],
+   "v": [
+    "photo",
+    "c35_ill0",
+    "支配自己",
+    "wide"
+   ]
+  },
+  {
+   "zh": "先給機會，再談天性。",
+   "say": "先給機會，再談天性。",
+   "en": "Give the chance first, then talk about nature.",
+   "hl": [
+    "先給機會"
+   ],
+   "v": [
+    "photo",
+    "c35_ill1",
+    "先給機會",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

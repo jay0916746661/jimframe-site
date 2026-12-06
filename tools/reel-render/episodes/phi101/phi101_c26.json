@@ -1,0 +1,123 @@
+{
+ "id": "phi101_c26",
+ "brand": "哲學101",
+ "tag": "佛陀｜刷信箱",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c26_art0": {
+   "src": "img/c26_art0.jpg",
+   "credit": "India〈Buddha Shakyamuni Seated …〉｜芝加哥藝術博物館・公有領域"
+  },
+  "c26_ill0": {
+   "src": "img/c26_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c26_ill1": {
+   "src": "img/c26_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c26_ill2": {
+   "src": "img/c26_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c26_ill3": {
+   "src": "img/c26_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "等結果時一直刷信箱，痛的是那個念頭。",
+   "say": "等結果時一直刷信箱，痛的是那個念頭。",
+   "en": "Refreshing your inbox while you wait: the thought is what hurts.",
+   "hl": [
+    "念頭"
+   ],
+   "v": [
+    "word",
+    "念頭",
+    ""
+   ]
+  },
+  {
+   "zh": "佛陀像醫生一樣看苦：先看清原因。",
+   "say": "佛陀像醫生一樣看苦：先看清原因。",
+   "en": "The Buddha looked at suffering like a doctor: find the cause.",
+   "hl": [
+    "像醫生"
+   ],
+   "v": [
+    "photo",
+    "c26_art0",
+    "像醫生",
+    "wide"
+   ]
+  },
+  {
+   "zh": "苦有一大半，來自抓著「一定要得到」。",
+   "say": "苦有一大半，來自抓著一定要得到。",
+   "en": "Much of it comes from gripping \"I must get this.\"",
+   "hl": [
+    "抓著"
+   ],
+   "v": [
+    "photo",
+    "c26_ill0",
+    "抓著",
+    "wide"
+   ]
+  },
+  {
+   "zh": "結果不在你手裡，此刻的呼吸在。",
+   "say": "結果不在你手裡，此刻的呼吸在。",
+   "en": "The result isn't in your hands. This breath is.",
+   "hl": [
+    "此刻"
+   ],
+   "v": [
+    "photo",
+    "c26_ill1",
+    "此刻",
+    "wide"
+   ]
+  },
+  {
+   "zh": "看清一切都在變，是放下的開始。",
+   "say": "看清一切都在變，是放下的開始。",
+   "en": "Seeing that everything changes is where letting go begins.",
+   "hl": [
+    "放下"
+   ],
+   "v": [
+    "photo",
+    "c26_ill2",
+    "放下",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

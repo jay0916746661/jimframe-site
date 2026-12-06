@@ -1,0 +1,119 @@
+{
+ "id": "phi101_c28",
+ "brand": "哲學101",
+ "tag": "孟子｜揠苗助長",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "c28_ill0": {
+   "src": "img/c28_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c28_ill1": {
+   "src": "img/c28_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c28_ill2": {
+   "src": "img/c28_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "c28_ill3": {
+   "src": "img/c28_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "把孩子行程塞滿，可能是在拔苗。",
+   "say": "把孩子行程塞滿，可能是在拔苗。",
+   "en": "Packing a kid's schedule may be pulling up the sprouts.",
+   "hl": [
+    "拔苗"
+   ],
+   "v": [
+    "word",
+    "拔苗",
+    ""
+   ]
+  },
+  {
+   "zh": "孟子講過一個宋國農夫的故事。",
+   "say": "孟子講過一個宋國農夫的故事。",
+   "en": "Mencius told of a farmer from Song.",
+   "hl": [
+    "宋國農夫"
+   ],
+   "v": [
+    "photo",
+    "c28_ill0",
+    "宋國農夫",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他嫌苗長太慢，一株一株往上拔，回家說今天好累。",
+   "say": "他嫌苗長太慢，一株一株往上拔，回家說今天好累。",
+   "en": "Tired of slow growth, he tugged each sprout up, then said he was exhausted.",
+   "hl": [
+    "往上拔"
+   ],
+   "v": [
+    "photo",
+    "c28_ill1",
+    "往上拔",
+    "wide"
+   ]
+  },
+  {
+   "zh": "兒子跑去看，苗全枯了。",
+   "say": "兒子跑去看，苗全枯了。",
+   "en": "His son ran to look. Every sprout had withered.",
+   "hl": [
+    "全枯了"
+   ],
+   "v": [
+    "photo",
+    "c28_ill2",
+    "全枯了",
+    "wide"
+   ]
+  },
+  {
+   "zh": "善的種子要照顧，但別拔苗助長。",
+   "say": "善的種子要照顧，但別拔苗助長。",
+   "en": "Tend the seed of good, but don't pull it to make it grow.",
+   "hl": [
+    "拔苗助長"
+   ],
+   "v": [
+    "photo",
+    "c28_ill3",
+    "拔苗助長",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}
