@@ -1,0 +1,111 @@
+{
+ "id": "rent_g06_tech",
+ "brand": "房東沒說的事",
+ "tag": "房客提前搬走｜要賠多少",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 53,
+  "bpm": 98,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "租約還沒到就想搬，違約金其實有上限，有些情況一毛都不用賠。",
+   "en": "Leaving early? Penalties are capped, and sometimes zero.",
+   "hl": [
+    "一毛都不用賠"
+   ],
+   "v": [
+    "q",
+    "？",
+    "提前搬要賠多少"
+   ]
+  },
+  {
+   "zh": "合約寫可以提前終止，一個月前通知，就不用賠。",
+   "en": "If the lease allows it, give a month's notice and pay nothing.",
+   "hl": [
+    "不用賠"
+   ],
+   "v": [
+    "word",
+    "1 個月前通知",
+    "No penalty"
+   ]
+  },
+  {
+   "zh": "沒先通知就搬，違約金最高一個月租金。",
+   "en": "No notice? Penalty is at most one month's rent.",
+   "hl": [
+    "一個月租金"
+   ],
+   "v": [
+    "num",
+    1,
+    "最高 ",
+    " 個月租金",
+    "違約金上限"
+   ],
+   "say": "沒先通知就搬，違約金最高一個月租金。"
+  },
+  {
+   "zh": "合約寫不能提前，就沒有法定上限，只能用談的。",
+   "en": "If it says no early exit, there's no legal cap. Negotiate.",
+   "hl": [
+    "用談的"
+   ],
+   "v": [
+    "cmp",
+    "寫不能提前",
+    "沒上限",
+    "簽約時爭取可提前"
+   ]
+  },
+  {
+   "zh": "房東該修不修、你因病要長期療養，三十天前通知就能走。",
+   "en": "Unfixed repairs or long-term illness: leave with 30 days' notice.",
+   "hl": [
+    "三十天前"
+   ],
+   "v": [
+    "chips",
+    [
+     "該修不修",
+     "長期療養"
+    ],
+    "30 天前通知"
+   ]
+  },
+  {
+   "zh": "房子有危及安全健康的瑕疵，可以馬上走。",
+   "en": "Defects that endanger safety or health: leave immediately.",
+   "hl": [
+    "馬上走"
+   ],
+   "v": [
+    "word",
+    "可以馬上走",
+    "No notice needed"
+   ]
+  },
+  {
+   "zh": "收藏起來，簽約前先看這一條。",
+   "en": "Save this. Check that clause before signing.",
+   "hl": [
+    "這一條"
+   ],
+   "v": [
+    "word",
+    "簽約前先看",
+    "Before you sign"
+   ]
+  }
+ ]
+}

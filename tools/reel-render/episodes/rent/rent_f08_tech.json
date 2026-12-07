@@ -1,0 +1,114 @@
+{
+ "id": "rent_f08_tech",
+ "brand": "房東沒說的事",
+ "tag": "退租｜押金被扣油漆費",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 94,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "退租時牆壁有點髒，房東說油漆、清潔你出，只能吞嗎？",
+   "en": "Walls a bit dirty at move-out, and you're told to pay for paint?",
+   "hl": [
+    "只能吞嗎"
+   ],
+   "v": [
+    "q",
+    "🧾",
+    "油漆費該誰出"
+   ]
+  },
+  {
+   "zh": "去年八月報導的一個案子，房客押金五萬八，退租被扣兩萬六千五。",
+   "en": "A case reported Aug 2025: 58,000 deposit, 26,500 withheld.",
+   "hl": [
+    "被扣"
+   ],
+   "v": [
+    "num",
+    26500,
+    "被扣 ",
+    " 元",
+    "押金 58,000"
+   ],
+   "say": "去年八月報導的一個案子，房客押金五萬八千元，退租被扣兩萬六千五百元。"
+  },
+  {
+   "zh": "告上士林地院，最後只拿回三千五。",
+   "en": "Sued at Shilin District Court, got back only 3,500.",
+   "hl": [
+    "三千五"
+   ],
+   "v": [
+    "word",
+    "只拿回 3,500",
+    "After going to court"
+   ],
+   "say": "告上士林地院，最後只拿回三千五百元。"
+  },
+  {
+   "zh": "關鍵是雙方簽過協議，同意油漆和清潔由房客負擔。",
+   "en": "Key: both had signed agreeing the tenant pays paint and cleaning.",
+   "hl": [
+    "簽過協議"
+   ],
+   "v": [
+    "word",
+    "簽過協議",
+    "The signed agreement"
+   ]
+  },
+  {
+   "zh": "法官只剔除了監工費，和整修期間的水電費。",
+   "en": "The judge only struck out supervision fees and utilities during repairs.",
+   "hl": [
+    "只剔除"
+   ],
+   "v": [
+    "chips",
+    [
+     "監工費",
+     "整修期間水電"
+    ],
+    "只剔除這兩項"
+   ]
+  },
+  {
+   "zh": "入住點交一定拍照，要扣押金的文件，看清楚明細再簽。",
+   "en": "Photograph at move-in. Read deduction details before signing.",
+   "hl": [
+    "看清楚明細"
+   ],
+   "v": [
+    "chips",
+    [
+     "入住拍照",
+     "明細看清楚再簽"
+    ],
+    "兩件事"
+   ]
+  },
+  {
+   "zh": "你退租押金都有拿回全額嗎？",
+   "en": "Did you get your full deposit back?",
+   "hl": [
+    "全額"
+   ],
+   "v": [
+    "word",
+    "你拿回了嗎",
+    "Tell me below"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "rent_f11_tech",
+ "brand": "房東沒說的事",
+ "tag": "斷水斷電｜強制罪",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 48,
+  "bpm": 92,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "「你不搬，我就斷你水電。」這已經踩到刑法紅線。",
+   "en": "\"Move out or I cut your water.\" That crosses a criminal line.",
+   "hl": [
+    "刑法紅線"
+   ],
+   "v": [
+    "q",
+    "🚱",
+    "房東可以斷水嗎"
+   ]
+  },
+  {
+   "zh": "二零一六年，就有房東因為租賃糾紛斷水，還擋自來水公司復水。",
+   "en": "In 2016, a landlord cut water in a dispute and blocked reconnection.",
+   "hl": [
+    "斷水"
+   ],
+   "v": [
+    "word",
+    "斷水＋擋復水",
+    "2016 case"
+   ]
+  },
+  {
+   "zh": "最後依強制罪，判刑三個月。",
+   "en": "Convicted of coercion: three months.",
+   "hl": [
+    "強制罪"
+   ],
+   "v": [
+    "num",
+    3,
+    "判刑 ",
+    " 個月",
+    "強制罪"
+   ],
+   "say": "最後依強制罪，判刑三個月。"
+  },
+  {
+   "zh": "不管誰有理，收回房子都要照法律程序走。",
+   "en": "Whoever's right, taking back a home follows legal process.",
+   "hl": [
+    "法律程序"
+   ],
+   "v": [
+    "cmp",
+    "斷水斷電逼退",
+    "違法",
+    "照法律程序收回"
+   ]
+  },
+  {
+   "zh": "真的遇到，先錄影、截圖，直接報警留紀錄。",
+   "en": "If it happens: record, screenshot, call the police.",
+   "hl": [
+    "報警"
+   ],
+   "v": [
+    "chips",
+    [
+     "錄影",
+     "截圖",
+     "報警留紀錄"
+    ],
+    "三個動作"
+   ]
+  },
+  {
+   "zh": "你聽過最誇張的逼退手段是什麼？",
+   "en": "What's the wildest eviction tactic you've heard?",
+   "hl": [
+    "逼退手段"
+   ],
+   "v": [
+    "word",
+    "你聽過嗎",
+    "Tell me below"
+   ]
+  }
+ ]
+}

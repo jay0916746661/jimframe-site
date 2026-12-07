@@ -1,0 +1,104 @@
+{
+ "id": "rent_f03_tech",
+ "brand": "房東沒說的事",
+ "tag": "房東不修｜四步驟",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 54,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "冷氣不冷、熱水器忽冷忽熱，房東說是消耗品，你自己修？",
+   "en": "AC dead, water heater flaky, and the landlord says fix it yourself?",
+   "hl": [
+    "你自己修"
+   ],
+   "v": [
+    "q",
+    "🛠️",
+    "真的要自己出錢嗎"
+   ]
+  },
+  {
+   "zh": "依租賃專法，修繕原則上是房東負責，除非是你弄壞的。",
+   "en": "Under the rental housing act, repairs are the landlord's unless you broke it.",
+   "hl": [
+    "房東負責"
+   ],
+   "v": [
+    "word",
+    "修繕歸房東",
+    "Unless you broke it"
+   ]
+  },
+  {
+   "zh": "第一步，拍照存證。",
+   "en": "Step one: photograph it.",
+   "hl": [
+    "拍照存證"
+   ],
+   "v": [
+    "word",
+    "① 拍照存證",
+    "Photo evidence"
+   ]
+  },
+  {
+   "zh": "第二步，用文字通知，並給一個期限。",
+   "en": "Step two: notify in writing with a deadline.",
+   "hl": [
+    "給一個期限"
+   ],
+   "v": [
+    "word",
+    "② 文字通知＋期限",
+    "In writing"
+   ]
+  },
+  {
+   "zh": "期限到還不修，可以自己找人修，從租金扣。",
+   "en": "Still unfixed? Hire someone and deduct it from rent.",
+   "hl": [
+    "從租金扣"
+   ],
+   "v": [
+    "word",
+    "③ 自己修，從租金扣",
+    "Deduct from rent"
+   ]
+  },
+  {
+   "zh": "嚴重影響居住的，還可以提前解約。",
+   "en": "If it seriously affects living there, you can end the lease early.",
+   "hl": [
+    "提前解約"
+   ],
+   "v": [
+    "word",
+    "④ 可以提前解約",
+    "Early termination"
+   ]
+  },
+  {
+   "zh": "你遇過最扯的拒修理由是什麼？",
+   "en": "What's the worst excuse you've heard?",
+   "hl": [
+    "拒修理由"
+   ],
+   "v": [
+    "word",
+    "最扯的理由",
+    "Tell me below"
+   ]
+  }
+ ]
+}

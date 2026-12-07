@@ -1,0 +1,107 @@
+{
+ "id": "rent_g07_tech",
+ "brand": "房東沒說的事",
+ "tag": "二房東｜一次繳一年",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 48,
+  "bpm": 94,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "二房東說一次繳一年比較便宜，你付了，屋主卻沒收到。",
+   "en": "A sublessor offers a yearly discount. You pay; the owner never gets it.",
+   "hl": [
+    "屋主卻沒收到"
+   ],
+   "v": [
+    "word",
+    "一次繳一年",
+    "The pitch"
+   ]
+  },
+  {
+   "zh": "他收齊房租就消失，真正的屋主才來敲門。",
+   "en": "He vanishes with the rent; then the real owner knocks.",
+   "hl": [
+    "真正的屋主"
+   ],
+   "v": [
+    "q",
+    "🚪",
+    "屋主來敲門"
+   ]
+  },
+  {
+   "zh": "手法是：低於行情的租金，加上要你半年繳或年繳。",
+   "en": "The play: below-market rent, paid half-yearly or yearly.",
+   "hl": [
+    "年繳"
+   ],
+   "v": [
+    "chips",
+    [
+     "低於行情",
+     "半年／年繳"
+    ],
+    "惡質手法"
+   ]
+  },
+  {
+   "zh": "先問第一件：屋主有沒有書面同意轉租，拿不出來就不要簽。",
+   "en": "Ask one: written owner consent to sublet? None, don't sign.",
+   "hl": [
+    "書面同意"
+   ],
+   "v": [
+    "word",
+    "① 屋主書面同意",
+    "No paper, no deal"
+   ]
+  },
+  {
+   "zh": "第二件：他自己的租約到哪一天，你的不能超過。",
+   "en": "Two: when does his lease end? Yours can't go past it.",
+   "hl": [
+    "到哪一天"
+   ],
+   "v": [
+    "word",
+    "② 他的租期",
+    "Yours can't exceed it"
+   ]
+  },
+  {
+   "zh": "第三件：堅持月繳，最多損失一個月和押金。",
+   "en": "Three: pay monthly. Worst case, one month plus deposit.",
+   "hl": [
+    "月繳"
+   ],
+   "v": [
+    "word",
+    "③ 堅持月繳",
+    "Limit the loss"
+   ]
+  },
+  {
+   "zh": "收藏起來，看房前再看一次。",
+   "en": "Save this for your next viewing.",
+   "hl": [
+    "再看一次"
+   ],
+   "v": [
+    "word",
+    "看房前再看",
+    "Before viewing"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "rent_f10_tech",
+ "brand": "房東沒說的事",
+ "tag": "冬天跳電｜看房數插座",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 52,
+  "bpm": 98,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "冬天開電暖器、吹個頭髮就整間跳電，在雙北老屋套房很常見。",
+   "en": "Heater on, hair dryer on, power trips: common in old Taipei suites.",
+   "hl": [
+    "跳電"
+   ],
+   "v": [
+    "q",
+    "⚡",
+    "為什麼一直跳電"
+   ]
+  },
+  {
+   "zh": "跳電多半是用電過載，代表那條線路快撐不住。",
+   "en": "Usually an overload: the circuit is at its limit.",
+   "hl": [
+    "快撐不住"
+   ],
+   "v": [
+    "word",
+    "用電過載",
+    "Overload"
+   ]
+  },
+  {
+   "zh": "很多延長線只耐到十五安培，大約一千六百五十瓦。",
+   "en": "Many power strips are rated 15A, about 1,650 watts.",
+   "hl": [
+    "十五安培"
+   ],
+   "v": [
+    "num",
+    1650,
+    "約 ",
+    " W",
+    "延長線常見上限 15A"
+   ],
+   "say": "很多延長線只耐到十五安培，大約一千六百五十瓦。"
+  },
+  {
+   "zh": "高功率家電同時開，電線會發熱。",
+   "en": "Run high-power appliances together and the wires heat up.",
+   "hl": [
+    "發熱"
+   ],
+   "v": [
+    "word",
+    "電線發熱",
+    "Heat"
+   ]
+  },
+  {
+   "zh": "看房別只看家具新不新，做三件事。",
+   "en": "Look past the furniture. Do three things.",
+   "hl": [
+    "三件事"
+   ],
+   "v": [
+    "chips",
+    [
+     "數插座",
+     "問總開關",
+     "看住警器"
+    ],
+    "看房就做"
+   ]
+  },
+  {
+   "zh": "你遇過吹頭髮就跳電嗎？",
+   "en": "Ever tripped the power with a hair dryer?",
+   "hl": [
+    "跳電"
+   ],
+   "v": [
+    "word",
+    "你遇過嗎",
+    "Tell me below"
+   ]
+  }
+ ]
+}

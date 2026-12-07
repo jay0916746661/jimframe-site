@@ -1,0 +1,120 @@
+{
+ "id": "rent_g02_tech",
+ "brand": "房東沒說的事",
+ "tag": "奇葩房間｜床掛在天花板",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 54,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "床掛在天花板上，網友說這是頂級樓中樓。",
+   "en": "A bed hung from the ceiling. Netizens called it a luxury loft.",
+   "hl": [
+    "天花板"
+   ],
+   "v": [
+    "word",
+    "床掛在天花板",
+    "\"Luxury loft\""
+   ]
+  },
+  {
+   "zh": "台南透天厝三樓，七坪，月租七千五。",
+   "en": "Third floor in Tainan, 7 ping, 7,500 a month.",
+   "hl": [
+    "七千五"
+   ],
+   "v": [
+    "num",
+    7500,
+    "月租 ",
+    " 元",
+    "台南｜7 坪"
+   ],
+   "say": "台南透天厝三樓，七坪，月租七千五百元。"
+  },
+  {
+   "zh": "床底下用櫃子頂住，旁邊一把梯子，爬上去睡。",
+   "en": "Cabinets underneath, a ladder beside it. You climb up to sleep.",
+   "hl": [
+    "爬上去睡"
+   ],
+   "v": [
+    "q",
+    "🪜",
+    "每天爬梯子睡覺"
+   ]
+  },
+  {
+   "zh": "網友說要先爬冰箱才能睡覺，還有人說灰姑娘的閣樓都比這好。",
+   "en": "Some joked you climb the fridge first; Cinderella's attic was better.",
+   "hl": [
+    "爬冰箱"
+   ],
+   "v": [
+    "word",
+    "網友笑翻",
+    "The comments"
+   ]
+  },
+  {
+   "zh": "然後，住過的人出來說話了。",
+   "en": "Then a former tenant spoke up.",
+   "hl": [
+    "住過的人"
+   ],
+   "v": [
+    "word",
+    "前房客說話了",
+    "Then this"
+   ]
+  },
+  {
+   "zh": "她說住起來比照片溫馨很多，床很穩，採光通風都不錯。",
+   "en": "She said it felt cozier than the photos: sturdy bed, good light and air.",
+   "hl": [
+    "比照片溫馨"
+   ],
+   "v": [
+    "word",
+    "比照片溫馨",
+    "Better in person"
+   ]
+  },
+  {
+   "zh": "照片會騙人，兩個方向都會。最後還是要親自去看。",
+   "en": "Photos mislead both ways. Go see it yourself.",
+   "hl": [
+    "兩個方向"
+   ],
+   "v": [
+    "cmp",
+    "看照片",
+    "不準",
+    "親自去看"
+   ]
+  },
+  {
+   "zh": "這間，你敢住嗎？",
+   "en": "Would you live here?",
+   "hl": [
+    "你敢住嗎"
+   ],
+   "v": [
+    "word",
+    "你敢住嗎",
+    "Tell me below"
+   ]
+  }
+ ]
+}

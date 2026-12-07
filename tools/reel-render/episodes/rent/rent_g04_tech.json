@@ -1,0 +1,111 @@
+{
+ "id": "rent_g04_tech",
+ "brand": "房東沒說的事",
+ "tag": "租約｜寫了也沒用的五句",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "房東這五句話，就算寫進合約、你簽了名，也不算數。",
+   "en": "These five lines don't count, even if you signed them.",
+   "hl": [
+    "不算數"
+   ],
+   "v": [
+    "num",
+    5,
+    "",
+    " 句話",
+    "寫了也沒用"
+   ],
+   "say": "房東這五句話，就算寫進合約、你簽了名，也不算數。"
+  },
+  {
+   "zh": "第一句：押金要三個月。押金最多兩個月租金。",
+   "en": "One: three months' deposit. The cap is two.",
+   "hl": [
+    "兩個月"
+   ],
+   "v": [
+    "cmp",
+    "押金三個月",
+    "超過",
+    "上限 2 個月"
+   ]
+  },
+  {
+   "zh": "第二句：下個月開始漲租。租約期間，不能漲。",
+   "en": "Two: rent goes up next month. Not during the lease.",
+   "hl": [
+    "不能漲"
+   ],
+   "v": [
+    "word",
+    "租約內不能漲租",
+    "Not mid-lease"
+   ]
+  },
+  {
+   "zh": "第三句：不准遷戶籍。房東不得禁止。",
+   "en": "Three: no household registration. Not allowed.",
+   "hl": [
+    "不得禁止"
+   ],
+   "v": [
+    "word",
+    "遷戶籍不用同意",
+    "Your right"
+   ]
+  },
+  {
+   "zh": "第四句：不准報稅、申請補貼。兩個都不能禁止。",
+   "en": "Four: no tax deduction or subsidy. Can't be banned.",
+   "hl": [
+    "不能禁止"
+   ],
+   "v": [
+    "chips",
+    [
+     "報稅",
+     "申請補貼"
+    ],
+    "都不能禁止"
+   ]
+  },
+  {
+   "zh": "第五句：房屋稅你來付。房屋稅和地價稅，是房東的。",
+   "en": "Five: you pay property tax. That's the landlord's.",
+   "hl": [
+    "是房東的"
+   ],
+   "v": [
+    "word",
+    "稅是房東的",
+    "Not yours"
+   ]
+  },
+  {
+   "zh": "收藏起來，簽約那天對一次。",
+   "en": "Save this. Check on signing day.",
+   "hl": [
+    "對一次"
+   ],
+   "v": [
+    "word",
+    "簽約那天對一次",
+    "On signing day"
+   ]
+  }
+ ]
+}

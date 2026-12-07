@@ -1,0 +1,100 @@
+{
+ "id": "rent_f04_tech",
+ "brand": "房東沒說的事",
+ "tag": "看房｜隔音怎麼看",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 49,
+  "bpm": 94,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "看房時很多人會敲牆，但決定你睡不睡得著的，常常不是牆。",
+   "en": "People knock on walls, but walls often aren't what keeps you awake.",
+   "hl": [
+    "不是牆"
+   ],
+   "v": [
+    "q",
+    "🔇",
+    "隔音差在哪"
+   ]
+  },
+  {
+   "zh": "雙北很多老公寓改的分租套房，用的是輕隔間。",
+   "en": "Many subdivided suites in old Taipei apartments use light partitions.",
+   "hl": [
+    "輕隔間"
+   ],
+   "v": [
+    "word",
+    "輕隔間",
+    "Light partitions"
+   ]
+  },
+  {
+   "zh": "如果隔間只做到天花板，沒頂到樓板，隔壁講電話會從上面繞過來。",
+   "en": "If it stops at the ceiling, not the slab, sound goes over the top.",
+   "hl": [
+    "從上面繞過來"
+   ],
+   "v": [
+    "cmp",
+    "頂到樓板",
+    "聽得到",
+    "只到天花板：聲音從上面過"
+   ]
+  },
+  {
+   "zh": "門縫、背對背的插座，也都是聲音的漏洞。",
+   "en": "Door gaps and back-to-back outlets leak sound too.",
+   "hl": [
+    "聲音的漏洞"
+   ],
+   "v": [
+    "chips",
+    [
+     "門縫",
+     "背對背插座"
+    ],
+    "聲音的漏洞"
+   ]
+  },
+  {
+   "zh": "下次看房，做三件事。",
+   "en": "Next viewing, do three things.",
+   "hl": [
+    "三件事"
+   ],
+   "v": [
+    "chips",
+    [
+     "抬頭看天花板",
+     "蹲下看門縫",
+     "問施工方式"
+    ],
+    "三分鐘看完"
+   ]
+  },
+  {
+   "zh": "你住過隔音最可怕的房間是怎樣？",
+   "en": "What's the worst-soundproofed room you've lived in?",
+   "hl": [
+    "最可怕"
+   ],
+   "v": [
+    "word",
+    "你住過嗎",
+    "Tell me below"
+   ]
+  }
+ ]
+}

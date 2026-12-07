@@ -1,0 +1,126 @@
+{
+ "id": "rent_g01_tech",
+ "brand": "房東沒說的事",
+ "tag": "奇葩房間｜馬桶旁就是廚房",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 96,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "馬桶旁邊就是廚房，這間房子真的被拿出來出租。",
+   "en": "The kitchen is right next to the toilet, and it was really for rent.",
+   "hl": [
+    "馬桶旁邊"
+   ],
+   "v": [
+    "word",
+    "馬桶旁就是廚房",
+    "Really for rent"
+   ]
+  },
+  {
+   "zh": "台北文山，月租七千，廚房和馬桶只隔一塊布簾。",
+   "en": "Wenshan, Taipei, 7,000 a month: a curtain between kitchen and toilet.",
+   "hl": [
+    "一塊布簾"
+   ],
+   "v": [
+    "num",
+    7000,
+    "月租 ",
+    " 元",
+    "台北文山"
+   ],
+   "say": "台北文山，月租七千元，廚房和馬桶只隔一塊布簾。"
+  },
+  {
+   "zh": "招租文還提醒：窗戶部分不要坐。",
+   "en": "The listing warned: don't sit on the window part.",
+   "hl": [
+    "不要坐"
+   ],
+   "v": [
+    "q",
+    "🪟",
+    "窗戶不要坐？"
+   ]
+  },
+  {
+   "zh": "台北萬華，一點五坪的雅房，放一張床就滿，沒有對外窗。",
+   "en": "Wanhua: 1.5 ping, one bed fills it, no window.",
+   "hl": [
+    "沒有對外窗"
+   ],
+   "v": [
+    "word",
+    "1.5 坪",
+    "Wanhua, 2021 report"
+   ]
+  },
+  {
+   "zh": "桃園龜山，屋裡沒浴室，馬桶和蓮蓬頭裝在陽台。",
+   "en": "Guishan, Taoyuan: no bathroom inside; toilet and shower on the balcony.",
+   "hl": [
+    "陽台"
+   ],
+   "v": [
+    "word",
+    "衛浴在陽台",
+    "Guishan, 2021 report"
+   ]
+  },
+  {
+   "zh": "台北車站旁，一坪大的雅房，開價九千。",
+   "en": "Near Taipei Main Station: a 1-ping room asking 9,000.",
+   "hl": [
+    "一坪"
+   ],
+   "v": [
+    "num",
+    9000,
+    "開價 ",
+    " 元",
+    "1 坪雅房"
+   ],
+   "say": "台北車站旁，一坪大的雅房，開價九千元。"
+  },
+  {
+   "zh": "照片再美，現場先看三樣。",
+   "en": "However nice the photos, check three things.",
+   "hl": [
+    "三樣"
+   ],
+   "v": [
+    "chips",
+    [
+     "對外窗",
+     "衛浴在哪",
+     "外推違建"
+    ],
+    "現場看"
+   ]
+  },
+  {
+   "zh": "你看過最離譜的房間長怎樣？",
+   "en": "What's the wildest room you've seen?",
+   "hl": [
+    "最離譜"
+   ],
+   "v": [
+    "word",
+    "留言告訴我",
+    "Tell me below"
+   ]
+  }
+ ]
+}

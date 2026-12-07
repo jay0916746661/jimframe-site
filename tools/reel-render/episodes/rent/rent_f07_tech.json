@@ -1,0 +1,110 @@
+{
+ "id": "rent_f07_tech",
+ "brand": "房東沒說的事",
+ "tag": "看房｜30 秒測水",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 56,
+  "bpm": 104,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "很多人看房只看採光和裝潢，搬進去第一天洗澡，才發現水壓超弱。",
+   "en": "People check light and decor, then find weak water pressure on day one.",
+   "hl": [
+    "水壓超弱"
+   ],
+   "v": [
+    "q",
+    "🚿",
+    "水壓怎麼看"
+   ]
+  },
+  {
+   "zh": "看房時，直接把水全部打開。",
+   "en": "At the viewing, turn on all the taps.",
+   "hl": [
+    "全部打開"
+   ],
+   "v": [
+    "word",
+    "水全部打開",
+    "All taps on"
+   ]
+  },
+  {
+   "zh": "再沖一次馬桶，三十秒就知道水壓和排水。",
+   "en": "Flush once. Thirty seconds tells you pressure and drainage.",
+   "hl": [
+    "三十秒"
+   ],
+   "v": [
+    "num",
+    30,
+    "",
+    " 秒",
+    "水壓＋排水"
+   ],
+   "say": "再沖一次馬桶，三十秒就知道水壓和排水。"
+  },
+  {
+   "zh": "蹲下摸摸水槽下的水管，抬頭看天花板角落。",
+   "en": "Feel the pipes under the sink. Look at the ceiling corners.",
+   "hl": [
+    "天花板角落"
+   ],
+   "v": [
+    "chips",
+    [
+     "水槽下水管",
+     "天花板角落"
+    ],
+    "找漏水痕跡"
+   ]
+  },
+  {
+   "zh": "離開時，瞄一眼樓梯間。",
+   "en": "Glance at the stairwell on the way out.",
+   "hl": [
+    "樓梯間"
+   ],
+   "v": [
+    "word",
+    "瞄一眼樓梯間",
+    "On your way out"
+   ]
+  },
+  {
+   "zh": "花三分鐘，省掉一整年的崩潰。",
+   "en": "Three minutes now saves a year of misery.",
+   "hl": [
+    "三分鐘"
+   ],
+   "v": [
+    "word",
+    "三分鐘",
+    "Saves a year"
+   ]
+  },
+  {
+   "zh": "你看房必測的第一件事是什麼？",
+   "en": "What's the first thing you test?",
+   "hl": [
+    "第一件事"
+   ],
+   "v": [
+    "word",
+    "你必測什麼",
+    "Tell me below"
+   ]
+  }
+ ]
+}

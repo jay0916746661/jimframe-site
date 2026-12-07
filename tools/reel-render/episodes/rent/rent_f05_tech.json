@@ -1,0 +1,112 @@
+{
+ "id": "rent_f05_tech",
+ "brand": "房東沒說的事",
+ "tag": "頂樓加蓋｜便宜的代價",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 48,
+  "bpm": 92,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "在雙北，頂樓加蓋常常比同地段便宜一截。",
+   "en": "In Greater Taipei, rooftop add-ons rent for noticeably less.",
+   "hl": [
+    "便宜一截"
+   ],
+   "v": [
+    "word",
+    "頂樓加蓋",
+    "Rooftop add-on"
+   ]
+  },
+  {
+   "zh": "但新北市從二零二零年八月起，已經強制拆除七十件違建。",
+   "en": "Since August 2020, New Taipei has forcibly demolished 70 illegal structures.",
+   "hl": [
+    "七十件"
+   ],
+   "v": [
+    "num",
+    70,
+    "強制拆除 ",
+    " 件",
+    "新北市，2020/8 起"
+   ],
+   "say": "但新北市從二零二零年八月起，已經強制拆除七十件違建。"
+  },
+  {
+   "zh": "向違建人收取的拆除費，超過八百萬元。",
+   "en": "Demolition fees charged exceed NT$8 million.",
+   "hl": [
+    "八百萬"
+   ],
+   "v": [
+    "word",
+    "拆除費 800 萬+",
+    "Billed to owners"
+   ],
+   "say": "向違建人收取的拆除費，超過八百萬元。"
+  },
+  {
+   "zh": "頂加隔間套房，是優先處理的對象之一。",
+   "en": "Rooftop partitioned suites are a priority target.",
+   "hl": [
+    "優先處理"
+   ],
+   "v": [
+    "word",
+    "優先處理對象",
+    "Priority target"
+   ]
+  },
+  {
+   "zh": "對房客來說，最現實的風險是隨時可能要搬，還有管線老舊、逃生不易。",
+   "en": "For tenants: you may have to move anytime, plus old wiring and poor escape routes.",
+   "hl": [
+    "隨時可能要搬"
+   ],
+   "v": [
+    "chips",
+    [
+     "隨時要搬",
+     "管線老舊",
+     "逃生不易"
+    ],
+    "三個風險"
+   ]
+  },
+  {
+   "zh": "真的要租，至少確認有住警器和順暢的逃生路線。",
+   "en": "If you rent one, check for smoke alarms and a clear exit.",
+   "hl": [
+    "住警器"
+   ],
+   "v": [
+    "word",
+    "住警器＋逃生路線",
+    "Minimum check"
+   ]
+  },
+  {
+   "zh": "你會為了省幾千塊租頂加嗎？",
+   "en": "Would you rent one to save a few thousand?",
+   "hl": [
+    "省幾千塊"
+   ],
+   "v": [
+    "word",
+    "你會租嗎",
+    "Tell me below"
+   ]
+  }
+ ]
+}

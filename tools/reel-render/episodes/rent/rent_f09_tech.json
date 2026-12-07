@@ -1,0 +1,96 @@
+{
+ "id": "rent_f09_tech",
+ "brand": "房東沒說的事",
+ "tag": "不准遷戶籍｜無效",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "很多租約都有一行「承租人不得遷入戶籍」，很多人為了租到就簽了。",
+   "en": "Many leases say \"no household registration.\" Many sign anyway.",
+   "hl": [
+    "不得遷入戶籍"
+   ],
+   "v": [
+    "word",
+    "不得遷入戶籍",
+    "A common clause"
+   ]
+  },
+  {
+   "zh": "內政部公告的不得記載事項寫明：不能禁止房客遷入戶籍。",
+   "en": "The Interior Ministry's rules say landlords can't ban it.",
+   "hl": [
+    "不能禁止"
+   ],
+   "v": [
+    "cmp",
+    "不准遷戶籍",
+    "不能寫",
+    "房東不得禁止"
+   ]
+  },
+  {
+   "zh": "寫進合約，依消費者保護法也是無效條款。",
+   "en": "Written in anyway, it's void under consumer protection law.",
+   "hl": [
+    "無效條款"
+   ],
+   "v": [
+    "word",
+    "無效條款",
+    "Void"
+   ]
+  },
+  {
+   "zh": "前提是，你真的住在那裡。",
+   "en": "Provided you actually live there.",
+   "hl": [
+    "真的住在那裡"
+   ],
+   "v": [
+    "word",
+    "前提：真的住",
+    "Must actually live there"
+   ]
+  },
+  {
+   "zh": "有學區、補助這類設籍需求，簽約前先跟房東講清楚。",
+   "en": "If you need it for school or subsidies, say so before signing.",
+   "hl": [
+    "先跟房東講清楚"
+   ],
+   "v": [
+    "chips",
+    [
+     "學區",
+     "補助"
+    ],
+    "簽約前先講"
+   ]
+  },
+  {
+   "zh": "你遇過禁止設籍的租約嗎？",
+   "en": "Ever seen a lease that bans it?",
+   "hl": [
+    "禁止設籍"
+   ],
+   "v": [
+    "word",
+    "你遇過嗎",
+    "Tell me below"
+   ]
+  }
+ ]
+}

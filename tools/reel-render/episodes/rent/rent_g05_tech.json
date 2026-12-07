@@ -1,0 +1,125 @@
+{
+ "id": "rent_g05_tech",
+ "brand": "房東沒說的事",
+ "tag": "看房｜8 個壞訊號",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 96,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "看房十分鐘，有八個訊號，看到其中幾個先別下訂。",
+   "en": "Eight warning signs in a 10-minute viewing. Don't rush the deposit.",
+   "hl": [
+    "八個訊號"
+   ],
+   "v": [
+    "num",
+    8,
+    "",
+    " 個壞訊號",
+    "經驗整理，不是法規"
+   ],
+   "say": "看房十分鐘，有八個訊號，看到其中幾個先別下訂。"
+  },
+  {
+   "zh": "牆角有水漬、起泡，或是局部剛補過漆。",
+   "en": "Water stains, bubbling, or fresh patch paint in corners.",
+   "hl": [
+    "剛補過漆"
+   ],
+   "v": [
+    "word",
+    "牆角水漬、補漆",
+    "Sign 1"
+   ]
+  },
+  {
+   "zh": "櫃子或壁紙，剛好擋在牆角。",
+   "en": "Furniture or wallpaper conveniently covering a corner.",
+   "hl": [
+    "剛好擋在牆角"
+   ],
+   "v": [
+    "word",
+    "剛好擋住牆角",
+    "Sign 2"
+   ]
+  },
+  {
+   "zh": "房間沒有對外窗，衛浴沒窗也沒抽風機。",
+   "en": "No window; bathroom with no window or fan.",
+   "hl": [
+    "沒有對外窗"
+   ],
+   "v": [
+    "word",
+    "沒窗也沒抽風",
+    "Sign 3"
+   ]
+  },
+  {
+   "zh": "自裝分表又不給看電費單；瓦斯熱水器裝在室內。",
+   "en": "Private meter, no bill shown; gas heater indoors.",
+   "hl": [
+    "瓦斯熱水器"
+   ],
+   "v": [
+    "chips",
+    [
+     "分表不給看",
+     "熱水器在室內"
+    ],
+    "Signs 4–5"
+   ]
+  },
+  {
+   "zh": "鐵窗全封，走道堆滿雜物或停機車充電。",
+   "en": "Sealed bars, cluttered hallways, scooters charging.",
+   "hl": [
+    "鐵窗全封"
+   ],
+   "v": [
+    "chips",
+    [
+     "鐵窗全封",
+     "走道堆雜物"
+    ],
+    "Signs 6–7"
+   ]
+  },
+  {
+   "zh": "第八個，房東催你當場下訂，又不讓你拍照。",
+   "en": "Eight: pressure to pay now, and no photos allowed.",
+   "hl": [
+    "當場下訂"
+   ],
+   "v": [
+    "word",
+    "催你當場下訂",
+    "Biggest sign"
+   ]
+  },
+  {
+   "zh": "收藏起來，看房那天打開。",
+   "en": "Save this for viewing day.",
+   "hl": [
+    "看房那天"
+   ],
+   "v": [
+    "word",
+    "看房那天打開",
+    "On viewing day"
+   ]
+  }
+ ]
+}

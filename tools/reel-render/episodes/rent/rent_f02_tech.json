@@ -1,0 +1,108 @@
+{
+ "id": "rent_f02_tech",
+ "brand": "房東沒說的事",
+ "tag": "房東自己開門｜判拘役",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 50,
+  "bpm": 96,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "房子是房東的，但他拿備份鑰匙自己進去，可能犯法。",
+   "en": "It's his house, but letting himself in with a spare key can be a crime.",
+   "hl": [
+    "可能犯法"
+   ],
+   "v": [
+    "q",
+    "🔑",
+    "房東可以自己開門嗎"
+   ]
+  },
+  {
+   "zh": "今年三月，高雄一位房東為了看故障的洗衣機，沒等房客回家就開門進去。",
+   "en": "In March, a Kaohsiung landlord let himself in to check a broken washer.",
+   "hl": [
+    "開門進去"
+   ],
+   "v": [
+    "word",
+    "沒等房客回家",
+    "Didn't wait"
+   ]
+  },
+  {
+   "zh": "最後依侵入住宅罪，判拘役二十五天，判決確定。",
+   "en": "He got 25 days' detention for trespass. Final ruling.",
+   "hl": [
+    "侵入住宅罪"
+   ],
+   "v": [
+    "num",
+    25,
+    "拘役 ",
+    " 日",
+    "判決確定"
+   ],
+   "say": "最後依侵入住宅罪，判拘役二十五天，判決確定。"
+  },
+  {
+   "zh": "租期內，居住權在房客。",
+   "en": "During the lease, the right to live there is yours.",
+   "hl": [
+    "在房客"
+   ],
+   "v": [
+    "cmp",
+    "房子是我的",
+    "不夠",
+    "居住權在房客"
+   ]
+  },
+  {
+   "zh": "要修繕、要帶看，都應該先徵得你同意。",
+   "en": "Repairs or viewings need your consent first.",
+   "hl": [
+    "先徵得你同意"
+   ],
+   "v": [
+    "word",
+    "先問你",
+    "Consent first"
+   ]
+  },
+  {
+   "zh": "入住前就講好：不是緊急狀況，要先預約。",
+   "en": "Agree before moving in: non-emergencies need an appointment.",
+   "hl": [
+    "先預約"
+   ],
+   "v": [
+    "word",
+    "非緊急先預約",
+    "Book ahead"
+   ]
+  },
+  {
+   "zh": "你遇過房東沒說就自己開門嗎？",
+   "en": "Has your landlord ever just walked in?",
+   "hl": [
+    "自己開門"
+   ],
+   "v": [
+    "word",
+    "你遇過嗎",
+    "Tell me below"
+   ]
+  }
+ ]
+}

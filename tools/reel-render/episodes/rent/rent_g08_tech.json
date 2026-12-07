@@ -1,0 +1,108 @@
+{
+ "id": "rent_g08_tech",
+ "brand": "房東沒說的事",
+ "tag": "房租漲多少｜三個數字",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 56,
+  "bpm": 102,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "官方說房租只漲百分之一點七，那為什麼你找房的感覺不是這樣？",
+   "en": "Officially rents rose 1.7%. So why doesn't it feel that way?",
+   "hl": [
+    "一點七"
+   ],
+   "v": [
+    "word",
+    "年增 1.7%",
+    "主計總處，2026 年 10 月"
+   ],
+   "say": "官方說房租只漲百分之一點七，那為什麼你找房的感覺不是這樣？"
+  },
+  {
+   "zh": "主計總處的房租指數，已經連續十個月年增低於百分之二。",
+   "en": "The official index has been under 2% for ten months.",
+   "hl": [
+    "十個月"
+   ],
+   "v": [
+    "word",
+    "連續 10 個月 < 2%",
+    "Official index"
+   ]
+  },
+  {
+   "zh": "但租屋網的開價，新北獨立套房年增百分之四點二。",
+   "en": "But listing prices for New Taipei studios rose 4.2%.",
+   "hl": [
+    "四點二"
+   ],
+   "v": [
+    "word",
+    "新北套房 +4.2%",
+    "591 開價，近 3 個月"
+   ],
+   "say": "但租屋網的開價，新北獨立套房年增百分之四點二。"
+  },
+  {
+   "zh": "分租套房更明顯，蘆洲年增百分之九點一。",
+   "en": "Shared suites more so: Luzhou up 9.1%.",
+   "hl": [
+    "九點一"
+   ],
+   "v": [
+    "word",
+    "蘆洲 +9.1%",
+    "分租套房開價"
+   ],
+   "say": "分租套房更明顯，蘆洲年增百分之九點一。"
+  },
+  {
+   "zh": "差在官方算所有租約，包含沒漲的舊約；租屋網只算正在招租的。",
+   "en": "The index counts all leases, old ones too; listings count only new offers.",
+   "hl": [
+    "正在招租"
+   ],
+   "v": [
+    "cmp",
+    "所有租約",
+    "1.7%",
+    "正在招租：你碰到的"
+   ]
+  },
+  {
+   "zh": "內政部用實際租約算，上半年超過八成鄉鎮市區沒漲。",
+   "en": "Interior Ministry data: over 80% of districts saw no rise in H1.",
+   "hl": [
+    "八成"
+   ],
+   "v": [
+    "word",
+    "逾 8 成沒漲",
+    "Actual leases"
+   ]
+  },
+  {
+   "zh": "你那一區，今年漲了嗎？留言區名和漲幅。",
+   "en": "Did your district go up? Comment the area and the rise.",
+   "hl": [
+    "漲了嗎"
+   ],
+   "v": [
+    "word",
+    "你那一區呢",
+    "Tell me below"
+   ]
+  }
+ ]
+}

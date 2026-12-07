@@ -1,0 +1,112 @@
+{
+ "id": "rent_g03_tech",
+ "brand": "房東沒說的事",
+ "tag": "國外奇葩房｜陽台當房間",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 52,
+  "bpm": 98,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "覺得台灣房東很敢？國外的更敢租。",
+   "en": "Think Taiwan's landlords are bold? Overseas is bolder.",
+   "hl": [
+    "更敢租"
+   ],
+   "v": [
+    "word",
+    "國外更敢租",
+    "Bolder abroad"
+   ]
+  },
+  {
+   "zh": "加拿大溫哥華，不到一點三坪的玻璃陽台，掛上窗簾就叫私人房。",
+   "en": "Vancouver: a glass balcony under 1.3 ping, curtain up, called a private room.",
+   "hl": [
+    "玻璃陽台"
+   ],
+   "v": [
+    "num",
+    980,
+    "月租 ",
+    " 加幣",
+    "約台幣 2.2 萬"
+   ],
+   "say": "加拿大溫哥華，不到一點三坪的玻璃陽台，掛上窗簾就叫私人房，月租九百八十加幣。"
+  },
+  {
+   "zh": "中國，拉開鐵門是一段樓梯，上去一張床，再上去是書桌和衣櫃。",
+   "en": "China: open the gate, stairs; a bed up one flight, desk and wardrobe above.",
+   "hl": [
+    "樓梯"
+   ],
+   "v": [
+    "word",
+    "樓梯間套房",
+    "Staircase suite"
+   ]
+  },
+  {
+   "zh": "多倫多，網站上溫馨明亮，現場陰暗、門鎖是壞的。",
+   "en": "Toronto: bright online, dark in person, broken lock.",
+   "hl": [
+    "門鎖是壞的"
+   ],
+   "v": [
+    "cmp",
+    "網站照片",
+    "溫馨",
+    "現場陰暗、鎖壞了"
+   ]
+  },
+  {
+   "zh": "家人懷疑，照片是 AI 做的。",
+   "en": "The family suspected the photos were AI-made.",
+   "hl": [
+    "AI"
+   ],
+   "v": [
+    "word",
+    "照片是 AI？",
+    "Suspected AI"
+   ]
+  },
+  {
+   "zh": "在台灣租屋，先對三樣。",
+   "en": "Renting in Taiwan, check three things.",
+   "hl": [
+    "三樣"
+   ],
+   "v": [
+    "chips",
+    [
+     "權狀面積格局",
+     "外推是否違建",
+     "窗外景色"
+    ],
+    "跟現場對一次"
+   ]
+  },
+  {
+   "zh": "你覺得哪一間最離譜？留言一、二、三。",
+   "en": "Which is wildest? Comment 1, 2 or 3.",
+   "hl": [
+    "最離譜"
+   ],
+   "v": [
+    "word",
+    "留言 1、2、3",
+    "Vote below"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "rent_f06_tech",
+ "brand": "房東沒說的事",
+ "tag": "房東賣房｜你不用搬",
+ "accent": [
+  "#f2a33a",
+  "#e2583e"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 100,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "「我要賣房子了，下個月麻煩你搬走。」先別慌。",
+   "en": "\"I'm selling. Please move out next month.\" Don't panic.",
+   "hl": [
+    "先別慌"
+   ],
+   "v": [
+    "q",
+    "🏡",
+    "真的要搬嗎"
+   ]
+  },
+  {
+   "zh": "民法第四百二十五條，買賣不破租賃。",
+   "en": "Civil Code Article 425: sale doesn't break a lease.",
+   "hl": [
+    "買賣不破租賃"
+   ],
+   "v": [
+    "num",
+    425,
+    "民法第 ",
+    " 條",
+    "買賣不破租賃"
+   ],
+   "say": "民法第四百二十五條，買賣不破租賃。"
+  },
+  {
+   "zh": "租約有效、你已經住進去，房子賣掉，租約對新屋主一樣有效。",
+   "en": "Valid lease, already moved in: it binds the new owner.",
+   "hl": [
+    "一樣有效"
+   ],
+   "v": [
+    "word",
+    "租約跟著房子走",
+    "Lease goes with the house"
+   ]
+  },
+  {
+   "zh": "你可以住到租期結束。",
+   "en": "You can stay until the lease ends.",
+   "hl": [
+    "租期結束"
+   ],
+   "v": [
+    "word",
+    "住到租期結束",
+    "Until the end"
+   ]
+  },
+  {
+   "zh": "例外是不定期租約，或超過五年卻沒公證的租約。",
+   "en": "Exceptions: open-ended leases, or over 5 years without notarization.",
+   "hl": [
+    "例外"
+   ],
+   "v": [
+    "chips",
+    [
+     "不定期租約",
+     "超過 5 年沒公證"
+    ],
+    "這兩種例外"
+   ]
+  },
+  {
+   "zh": "遇到房東賣房，先確認租期和押金交接，別急著花錢搬家。",
+   "en": "Check the lease term and deposit handover before paying to move.",
+   "hl": [
+    "押金交接"
+   ],
+   "v": [
+    "chips",
+    [
+     "確認租期",
+     "押金交接"
+    ],
+    "先做這兩件"
+   ]
+  },
+  {
+   "zh": "你遇過房東帶買家來看房嗎？",
+   "en": "Has your landlord brought buyers by?",
+   "hl": [
+    "帶買家"
+   ],
+   "v": [
+    "word",
+    "你遇過嗎",
+    "Tell me below"
+   ]
+  }
+ ]
+}
