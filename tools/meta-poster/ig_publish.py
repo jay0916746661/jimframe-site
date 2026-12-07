@@ -187,6 +187,28 @@ def check():
     return 0
 
 
+def already_posted(row, igid, tok, hours=6):
+    """media_publish 回錯誤時 IG 常常其實已經發出（12/7 品牌 D18 被重發 3 次）。
+    重試前先看這個帳號最近的貼文，文案開頭一樣、時間在 hours 小時內，就當成已發，回傳 id。"""
+    want = " ".join((row.get("caption") or "").split())[:80]
+    if not want:
+        return None
+    try:
+        items = meta.get(f"{igid}/media", tok, fields="id,caption,timestamp", limit=10).get("data", [])
+    except Exception:  # noqa: BLE001
+        return None
+    now = datetime.now(TPE)
+    for it in items:
+        cap = " ".join((it.get("caption") or "").split())[:80]
+        try:
+            ts = datetime.strptime(it.get("timestamp", ""), "%Y-%m-%dT%H:%M:%S%z")
+        except ValueError:
+            continue
+        if cap == want and now - ts < timedelta(hours=hours):
+            return it["id"]
+    return None
+
+
 def main():
     rows = read()
     now = datetime.now(TPE)
@@ -209,7 +231,8 @@ def main():
                 continue
             igid, tok = acc[r["account"]]
             try:
-                r["post_id"] = publish(r, igid, tok)
+                found = already_posted(r, igid, tok) if int(r.get("retry") or 0) > 0 else None
+                r["post_id"] = found or publish(r, igid, tok)
                 r["status"], r["note"] = "已發", f"{datetime.now(TPE):%m-%d %H:%M} 發出"
                 if wants_story(r):
                     # 限動是附加的：失敗只記錄，不動主貼文的狀態
@@ -220,6 +243,14 @@ def main():
                         log_story(r, "失敗", e)
             except Exception as e:  # noqa: BLE001
                 msg = str(e)
+                if "media_publish" in msg:
+                    time.sleep(20)
+                    found = already_posted(r, igid, tok)
+                    if found:
+                        r["post_id"], r["status"] = found, "已發"
+                        r["note"] = f"{datetime.now(TPE):%m-%d %H:%M} 發出（IG 回錯誤但其實已發，已對到貼文）"
+                        print(f"{r['id']}：{r['status']} {r['note']}")
+                        continue
                 n = int(r.get("retry") or 0) + 1
                 r["retry"] = str(n)
                 stamp = f"{datetime.now(TPE):%m-%d %H:%M}"
