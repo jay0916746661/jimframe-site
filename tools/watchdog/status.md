@@ -1,12 +1,16 @@
-# 系統健康日報 2026-12-07 16:04（台北）
+# 系統健康日報 2026-12-08 09:53（台北）
 
 這份每天自動更新（watchdog.yml）。🚨 有「新」問題時才會在 GitHub Issue〈🚨 系統需要處理〉通知你。
 
-## 現在的問題（25 件，其中 1 件是新的）
+## 現在的問題（28 件，其中 7 件是新的）
 
-- 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -33 天），補 21 集可回到 14 天
+- 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -34 天），補 21 集可回到 14 天
+- ❌ IG 逾時：bo-a11-r（brand.origins.tw，2026-12-08 00:00）— 超過 3 小時沒發（12-08 05:55 檢查），沒有自動補發 🆕
 - ❌ IG 失敗：ig-dessert-a05-c（dessert.origins，2026-12-06 23:00）— 12-06 23:28 第 3 次失敗：media_publish: Fatal -1 2207085 一般內部錯誤 發生內部伺服器錯誤，請稍後再試。
+- ❌ IG 逾時：ig-dessert-a15-r（dessert.origins，2026-12-08 00:00）— 超過 3 小時沒發（12-08 05:55 檢查），沒有自動補發 🆕
 - ❌ IG 失敗：zhinv-01-c（zhinv.diary，2026-12-02 22:00）— 找不到這個 IG 帳號（讀到 2 組權杖：perfume101tw、jimframe；權杖實際對到：untold.rent、brand.origins.tw、flower.orig
+- ❌ IG 逾時：zhinv-17-c（zhinv.diary，2026-12-08 00:00）— 超過 3 小時沒發（12-08 05:55 檢查），沒有自動補發 🆕
+- ❌ IG 逾時：zhinv-18-c（zhinv.diary，2026-12-08 01:00）— 超過 3 小時沒發（12-08 05:55 檢查），沒有自動補發 🆕
 - ⏸️ Threads 卡住：weekendmap-long-1203-1（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-2（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-3（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
@@ -19,36 +23,35 @@
 - ⏸️ Threads 卡住：perfume101-long-1206-5（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ❌ YouTube 失敗：yt-ig-ck-a04-r（camerakong，2026-12-06 21:00）— 找不到檔案 social/media/camerakong/a04_reel.mp4
 - ❌ YouTube 失敗：yt-repost-b-jazz-rollins-r（jazz，2026-12-06 17:00）— 找不到檔案 social/media/jazz101/repost/rollins.mp4
+- ❌ YouTube 失敗：yt-jazz-ep51-t（jazz，2026-12-07 17:00）— 找不到檔案 social/media/jazz101/trial/jazz-ep51_t.mp4 🆕
 - ❌ YouTube 失敗：yt-coffee-ep7-r（coffee，2026-12-04 13:00）— 找不到檔案 social/media/coffeestory101/ep07.mp4
 - ❌ YouTube 失敗：yt-coffee-ep8-r（coffee，2026-12-05 13:00）— 找不到檔案 social/media/coffeestory101/ep08.mp4
 - ❌ YouTube 失敗：yt-coffee-ep9-r（coffee，2026-12-06 13:00）— 找不到檔案 social/media/coffeestory101/ep09.mp4
-- ❌ YouTube 失敗：yt-coffee-ep10-r（coffee，2026-12-07 13:00）— 找不到檔案 social/media/coffeestory101/ep10.mp4 🆕
-- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 6 則（例如 jazz-ep422-th）→ 帳號端可能出問題，先排 1 則影片測試
-- 📅 Claude 從 Max 降到 Pro：2026-12-13（還有 6 天）— 照 Drive「20 美金操作手冊」第七節把降級前準備做完
-- 🛑 Actions 失敗：IG 定時發文（2026-12-06 09:22 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/47632773128
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-06 07:35 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/47623594412
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-06 07:22 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/47622538723
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-06 07:21 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/47622480683
+- ❌ YouTube 失敗：yt-coffee-ep10-r（coffee，2026-12-07 13:00）— 找不到檔案 social/media/coffeestory101/ep10.mp4
+- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 9 則（例如 jazz-ep612-th）→ 帳號端可能出問題，先排 1 則影片測試
+- 📅 Claude 從 Max 降到 Pro：2026-12-13（還有 5 天）— 照 Drive「20 美金操作手冊」第七節把降級前準備做完
+- 🛑 Actions 失敗：IG 週報（每週一）（2026-12-07 09:42 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/47792770747 🆕
+- 🛑 Actions 失敗：IG 定時發文（2026-12-07 08:13 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/47778442933 🆕
 
 ## 各頻道庫存
 
 | | 頻道 | 排到 | 剩 | 補到 14 天要幾集 |
 |---|---|---|---|---|
-| 🔴 | 愛情說明書 | 2026-11-04 | -33 天 | 21 |
-| ✅ | 品牌的身世 | 2026-12-18 | 11 天 | 3 |
-| ✅ | 台灣山與海 | 2026-12-19 | 12 天 | 4 |
-| ✅ | JimFrame 拍照這件事 | 2026-12-31 | 24 天 | — |
-| ✅ | 雙北週末地圖 | 2027-01-21 | 45 天 | — |
-| ✅ | 社交舞101 | 2027-01-23 | 47 天 | — |
-| ✅ | 觀光客沒說的事 | 2027-01-24 | 48 天 | — |
-| ✅ | 香水101 | 2027-01-25 | 49 天 | — |
-| ✅ | 讀完之後 | 2027-02-05 | 60 天 | — |
-| ✅ | 吉他故事101 | 2027-02-11 | 66 天 | — |
-| ✅ | 爵士101 | 2027-02-13 | 68 天 | — |
-| ✅ | 咖啡101 | 2027-03-07 | 90 天 | — |
-| ✅ | 甜點的身世 | 2027-03-24 | 107 天 | — |
-| ✅ | 藝術101 | 2027-03-27 | 110 天 | — |
-| ✅ | 哲學101 | 2027-05-11 | 155 天 | — |
+| 🔴 | 愛情說明書 | 2026-11-04 | -34 天 | 21 |
+| ✅ | 品牌的身世 | 2026-12-18 | 10 天 | 4 |
+| ✅ | 台灣山與海 | 2026-12-19 | 11 天 | 6 |
+| ✅ | JimFrame 拍照這件事 | 2026-12-31 | 23 天 | — |
+| ✅ | 雙北週末地圖 | 2027-01-21 | 44 天 | — |
+| ✅ | 社交舞101 | 2027-01-23 | 46 天 | — |
+| ✅ | 觀光客沒說的事 | 2027-01-24 | 47 天 | — |
+| ✅ | 香水101 | 2027-01-25 | 48 天 | — |
+| ✅ | 讀完之後 | 2027-02-05 | 59 天 | — |
+| ✅ | 吉他故事101 | 2027-02-11 | 65 天 | — |
+| ✅ | 爵士101 | 2027-02-13 | 67 天 | — |
+| ✅ | 咖啡101 | 2027-03-07 | 89 天 | — |
+| ✅ | 甜點的身世 | 2027-03-24 | 106 天 | — |
+| ✅ | 藝術101 | 2027-03-27 | 109 天 | — |
+| ✅ | 哲學101 | 2027-05-11 | 154 天 | — |
 
 ## 怎麼處理
 
