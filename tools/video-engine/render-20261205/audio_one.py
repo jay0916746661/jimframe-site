@@ -23,13 +23,28 @@ def cafe(tr, dur):
         t += 4 * spb; k += 1
 J.STY['cafe'] = cafe
 
-def load_cfg(name):
-    js = "const vm=require('vm'),fs=require('fs');const c={};vm.createContext(c);vm.runInContext(fs.readFileSync(process.argv[1],'utf8')+';this.CFG=CFG;',c);console.log(JSON.stringify(c.CFG));"
-    return json.loads(subprocess.check_output(['node', '-e', js, os.path.join(HERE, 'cfg', name + '.js')]))
+_sfx0 = J.sfx
+def sfx(name):  # 咖啡用新音效：注水、滋滋聲、果汁機、磨豆
+    n = lambda s: int(SR * s)
+    if name == 'pour':
+        k = n(1.3); t = np.arange(k) / SR; return J.bp(J.noise(k), 300, 2500) * np.sin(np.pi * t / 1.3) ** 0.6 * 0.35
+    if name == 'sizzle':
+        k = n(1.8); t = np.arange(k) / SR; y = J.hp(J.noise(k), 3000) * np.exp(-t * 1.6) * 0.4
+        y *= 0.6 + 0.4 * (J.rng.random(k) > 0.97); return y
+    if name == 'blend':
+        k = n(1.6); t = np.arange(k) / SR; return (J.bp(J.noise(k), 200, 1800) * 0.3 + 0.12 * np.sin(2 * np.pi * 140 * t)) * np.minimum(1, t / 0.1) * np.minimum(1, (1.6 - t) / 0.2)
+    if name == 'grind':
+        k = n(1.2); t = np.arange(k) / SR; return J.bp(J.noise(k), 800, 5000) * (0.5 + 0.5 * np.sin(2 * np.pi * 18 * t) ** 2) * 0.3 * np.minimum(1, (1.2 - t) / 0.2)
+    return _sfx0(name)
+J.sfx = sfx
+
+def load_cfg(name):  # 由 shot.js 解析（子句時間已換成秒），與畫面同一份設定
+    return json.loads(subprocess.check_output(['node', os.path.join(HERE, 'shot.js'), name, 'json', '/tmp']))
 
 if __name__ == '__main__':
     name, vwav, out = sys.argv[1:4]; os.makedirs(out, exist_ok=True)
     C = load_cfg(name); T = json.load(open(os.path.join(HERE, 'cfg', C['timing']))); dur = T['dur']; sst = T['sst']
+    sst = C['SST']
     voice, sr0 = sf.read(vwav); assert sr0 == SR
     if voice.ndim > 1: voice = voice.mean(1)
     vv = np.zeros(int(round(dur * SR))); vv[:min(len(voice), len(vv))] = voice[:len(vv)]

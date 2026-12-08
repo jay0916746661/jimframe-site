@@ -29,7 +29,7 @@ BACK_H, FWD_H = 6, 18   # 11/30：12／48 時網站包 1125MB 超過上限，縮
 DONE = {"已發", "取消", "改MBS", "範例"}
 
 # 不進網站包的目錄（photos／videos 走 raw；social/media 只放時間窗內的）
-SKIP_TOP = {".git", ".github", "_site", "photos", "videos"}
+SKIP_TOP = {".git", ".github", "_site", "photos", "videos", "render-outputs"}  # render-outputs：成片 mp4 不進網站包（2026-12-08）
 # 這些目錄不是給瀏覽器看的頁面，不做網址改寫
 NO_REWRITE = ("site-source/", "tools/", "tasks/", "scripts/", "sql/")
 REWRITE_EXT = (".html", ".htm", ".js", ".mjs", ".css", ".json", ".webmanifest")

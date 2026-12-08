@@ -1,5 +1,78 @@
 /* 12/5 試片新增的特效（咖啡101 EP173、爵士101 EP188）。沿用 eng.html 的 svg,T,e3,eb,cl,A,I,G,R 與 fx2.js 的 personG,CR,PAN,MID */
 var XFX={
+ /* 拍子格：mode=steady 每拍都彈／comp 爵士伴奏留白搶拍／count 一二一二三四／swing 長短搖擺／bars12 十二小節藍調地圖 */
+ beatgrid:function(o,lt){var s='',m=o.mode||'steady';
+  if(m==='bars12'){var bar=Math.floor(lt/0.55)%12,rows=o.rows||[],lab=o.labels||[];
+   for(var k=0;k<12;k++){var r=Math.floor(k/4),c=k%4,x=40+c*150,y=40+r*160,on=o.rows?(lt>=rows[r]):(o.loop?k===bar:lt>0.3+k*0.12);
+    s+='<rect x="'+x+'" y="'+y+'" width="130" height="130" rx="16" fill="'+(on?A:'#141E2A')+'" stroke="'+(on?A:'#2A3847')+'" stroke-width="4"/>'+T(x+65,y+86,k+1,56,on?'#0E1620':G,1,700,'DejaVu Sans');
+    if(o.solo&&k===bar){for(var j=0;j<3;j++)s+=T(x+30+j*35,y+40+((j*37+Math.floor(lt*4))%60),'♪',34,'#0E1620',1,400,'DejaVu Sans');}}
+   for(var r2=0;r2<3;r2++)if(lab[r2])s+=T(690,100+r2*160,lab[r2],38,lt>=(rows[r2]||0)?A:G,o.rows?(lt>=rows[r2]?1:0.25):1,900);
+   return svg(s);}
+  if(m==='count'){var seq=[[0,'1'],[1.0,'2'],[2.0,'1'],[2.5,'2'],[3.0,'3'],[3.5,'4']],sp=0.62;
+   for(var k=0;k<seq.length;k++){var t0=seq[k][0]*sp+(o.at!=null?o.at:0.3),on=lt>=t0,hot=lt>=t0&&lt<t0+0.3,x=k<2?300+k*160:150+(k-2)*155,y=k<2?170:380;
+    s+='<circle cx="'+x+'" cy="'+y+'" r="'+(hot?62:52)+'" fill="'+(on?A:'#141E2A')+'" stroke="#2A3847" stroke-width="4"/>'+T(x,y+22,seq[k][1],62,on?'#0E1620':G,1,700,'DejaVu Sans');}
+   return svg(s);}
+  if(m==='swing'){var ph=(lt*1.6)%1;for(var k=0;k<4;k++){var x=40+k*175,on=Math.floor(lt*1.6)%4===k;
+    s+='<rect x="'+x+'" y="200" width="'+(on&&ph<0.66?110:110)+'" height="150" rx="14" fill="'+(on&&ph<0.66?A:'#2A3847')+'"/><rect x="'+(x+118)+'" y="200" width="45" height="150" rx="10" fill="'+(on&&ph>=0.66?R:'#1b2633')+'"/>';}
+   s+=T(380,130,'長 — 短 · 長 — 短',44,I,1,900)+T(380,440,'SWING',52,A,1,900,'DejaVu Sans');return svg(s);}
+  var n=8,b=Math.floor(lt/0.45)%n,pat=m==='comp'?[0,0,1,0,0,0,0,1]:[1,1,1,1,1,1,1,1],hitA=m==='comp'?[2,7]:null;
+  for(var k=0;k<n;k++){var x=40+(k%4)*175,y=k<4?120:320,on=k===b,hit=pat[k];
+   s+='<rect x="'+x+'" y="'+y+'" width="150" height="150" rx="16" fill="'+(on&&hit?A:(hit?'#2b3744':'#141E2A'))+'" stroke="'+(on?A:'#2A3847')+'" stroke-width="4" '+(hit?'':'stroke-dasharray="10 8"')+'/>'+T(x+75,y+95,hit?'♪':'·',64,on&&hit?'#0E1620':G,1,700,'DejaVu Sans');}
+  s+=T(380,540,m==='comp'?'留白、搶拍':'每一拍都彈',40,A,1,900);return svg(s);},
+
+ /* 馬克杯：fill 咖啡色、foam 奶泡、adds=[{t,at,col}] 依序落進杯子的配料、label 杯身字、x=1 打紅叉 */
+ cup:function(o,lt){var s='',fill=o.fill||'#3b2316',adds=o.adds||[];
+  s+='<path d="M200 180 L560 180 L530 470 Q380 500 230 470 Z" fill="#FFFBF2" stroke="'+I+'" stroke-width="7" stroke-linejoin="round"/><path d="M552 240 Q660 240 650 330 Q640 410 540 410" fill="none" stroke="'+I+'" stroke-width="7"/>';
+  s+='<path d="M212 215 L548 215 L527 455 Q380 482 233 455 Z" fill="'+fill+'"/>';
+  if(o.foam)s+='<path d="M212 215 L548 215 L544 260 Q380 280 216 260 Z" fill="'+o.foam+'"/>';
+  if(o.label)s+=T(380,370,o.label,44,o.fill&&o.fill!=='#3b2316'?'#3b2316':'#FFFBF2',e3((lt-0.3)/0.3),900);
+  for(var k=0;k<3;k++){var q=((lt*0.4)+k/3)%1;s+='<path d="M'+(320+k*60)+' '+(160-q*110)+' q-18 -25 0 -50 q18 -25 0 -50" fill="none" stroke="'+G+'" stroke-width="6" stroke-linecap="round" opacity="'+(0.6*Math.sin(q*Math.PI))+'"/>';}
+  for(var j=0;j<adds.length;j++){var a=adds[j],p=cl((lt-a.at)/0.7),x=250+j*(260/Math.max(1,adds.length-1||1));if(adds.length===1)x=380;if(p<=0)continue;var y=-20+e3(p)*230;
+   s+='<g opacity="'+(p<1?1:Math.max(0,1-(lt-a.at-0.7)/0.6))+'"><circle cx="'+x+'" cy="'+y+'" r="34" fill="'+(a.col||A)+'" stroke="'+I+'" stroke-width="4"/></g>'+T(x,y-50,a.t,36,I,Math.min(1,p*3),900);}
+  if(o.x){var q2=e3((lt-o.x)/0.2);s+='<path d="M200 150 L560 480 M560 150 L200 480" stroke="'+R+'" stroke-width="16" stroke-linecap="round" opacity="'+q2+'"/>';}
+  return svg(s);},
+ /* 手沖：濾杯＋手沖壺；pours=[at...] 每段注水時間，mode='one' 一口氣倒完 */
+ pourover:function(o,lt){var s='',ps=o.pours||[0.3],on=false,n=0;for(var k=0;k<ps.length;k++){if(lt>=ps[k])n=k+1;if(lt>=ps[k]&&lt<ps[k]+(o.mode==='one'?99:0.9))on=true;}
+  var lvl=Math.min(1,n/ps.length)*(o.mode==='one'?Math.min(1,(lt-ps[0])/1.5):1);
+  s+='<path d="M250 200 L510 200 L420 360 L340 360 Z" fill="#FFFBF2" stroke="'+I+'" stroke-width="7" stroke-linejoin="round"/><path d="M270 215 L490 215 L410 350 L350 350 Z" fill="#6b4226"/>';
+  if(on)s+='<path d="M270 '+(215+(1-lvl)*100)+' L490 '+(215+(1-lvl)*100)+' L'+(450-0)+' 280 L310 280 Z" fill="#8a5a36" opacity=".8"/>';
+  s+='<rect x="290" y="380" width="180" height="140" rx="16" fill="none" stroke="'+I+'" stroke-width="7"/><rect x="296" y="'+(514-110*Math.min(1,n/ps.length))+'" width="168" height="'+(110*Math.min(1,n/ps.length))+'" fill="#3b2316"/>';
+  s+='<g transform="translate(560 60) rotate('+(on?-28:-5)+')"><path d="M0 40 L120 40 L110 150 L10 150 Z" fill="'+G+'"/><path d="M5 60 Q-60 40 -110 '+(on?20:60)+'" fill="none" stroke="'+G+'" stroke-width="10"/></g>';
+  if(on)s+='<path d="M'+(o.mode==='one'?440:445)+' 120 Q420 160 390 205" stroke="#c9a77a" stroke-width="'+(o.mode==='one'?18:8)+'" fill="none" opacity=".85"/>';
+  for(var j=0;j<ps.length&&o.mode!=='one';j++){var lit=lt>=ps[j];s+='<circle cx="'+(130)+'" cy="'+(120+j*80)+'" r="26" fill="'+(lit?A:'#2A3847')+'"/>'+T(130,131+j*80,j+1,30,lit?'#0E1620':G,1,700,'DejaVu Sans');}
+  if(o.t)s+=T(300,40,o.t,40,A,e3((lt-0.4)/0.3),900);
+  return svg(s);},
+ /* 咖啡豆：豆子 → ground=at 時碎成粉，粉粒往外飄（香氣散失）；lock=1 豆子上畫鎖 */
+ beans:function(o,lt){var s='',g=o.ground!=null?e3((lt-o.ground)/0.6):0;
+  if(g<1){s+='<g opacity="'+(1-g)+'" transform="translate(380 280) rotate(-20) scale('+(1+0.05*Math.sin(lt*3))+')"><ellipse rx="150" ry="200" fill="#5a3520" stroke="'+I+'" stroke-width="6"/><path d="M0 -180 Q-50 0 0 180" stroke="#2a160c" stroke-width="16" fill="none"/></g>';
+   if(o.lock)s+='<g opacity="'+(1-g)*e3((lt-0.5)/0.4)+'" transform="translate(380 300)"><rect x="-55" y="-20" width="110" height="90" rx="12" fill="'+A+'"/><path d="M-32 -20 L-32 -55 Q0 -95 32 -55 L32 -20" stroke="'+A+'" stroke-width="14" fill="none"/></g>';}
+  if(g>0){for(var k=0;k<60;k++){var a=k*2.4,r=(k%7)*18+20,x=380+Math.cos(a)*r*1.4,y=420+Math.sin(a)*r*0.35;s+='<circle cx="'+x+'" cy="'+y+'" r="'+(5+k%4)+'" fill="#6b4226" opacity="'+g+'"/>';}
+   if(o.fly){for(var j=0;j<10;j++){var q=((lt-o.ground)*0.45+j/10)%1;s+=T(160+j*48,400-q*380,j%2?'~':'*',40,o.flycol||A,g*Math.sin(q*Math.PI),900,'DejaVu Sans');}}}
+  if(o.t)s+=T(380,540,o.t,40,I,e3((lt-0.4)/0.3),900);
+  return svg(s);},
+ /* 長條比較：items=[{t,v,at,col,lab}]，max 最大值 */
+ bars:function(o,lt){var s='',n=o.items.length,h=Math.min(110,420/n),mx=o.max||Math.max.apply(null,o.items.map(function(x){return x.v;}));
+  for(var k=0;k<n;k++){var it=o.items[k],p=e3((lt-(it.at||0.2+k*0.5))/0.7),y=60+k*(h+30),w=520*it.v/mx*p;
+   s+=T(110,y+h*0.62,it.t,34,I,cl(p*3),900)+'<rect x="200" y="'+y+'" width="'+Math.max(0,w)+'" height="'+h+'" rx="14" fill="'+(it.col||A)+'"/>';
+   if(it.lab){var est=0;for(var c=0;c<it.lab.length;c++)est+=/[\u3000-\u9fff\uff00-\uffef]/.test(it.lab[c])?36:22;var inside=est+30<w,lx=inside?200+w-15-est/2:Math.min(200+w+15+est/2,755-est/2);
+    s+=T(lx,y+h*0.64,it.lab,36,inside?'#0E1620':I,cl((p-0.6)*3),900,'DejaVu Sans');}}
+  return svg(s);},
+ /* 壓力錶：指針轉到 v，max 刻度，mark 標記 [{v,t}] */
+ gauge:function(o,lt){var s='',mx=o.max||16,v=o.v*e3((lt-0.2)/1.2)+(lt>1.4?Math.sin(lt*9)*0.1:0),ang=-120+240*v/mx;
+  s+='<g transform="translate(380 320)"><circle r="230" fill="#FFFBF2" stroke="'+I+'" stroke-width="8"/>';
+  for(var k=0;k<=mx;k+=2){var a=(-120+240*k/mx-90)*Math.PI/180;s+='<line x1="'+Math.cos(a)*185+'" y1="'+Math.sin(a)*185+'" x2="'+Math.cos(a)*215+'" y2="'+Math.sin(a)*215+'" stroke="#2a2420" stroke-width="6"/>'+T(Math.cos(a)*150,Math.sin(a)*150+12,k,32,'#2a2420',1,700,'DejaVu Sans');}
+  (o.mark||[]).forEach(function(m){var a=(-120+240*m.v/mx-90)*Math.PI/180;s+='<circle cx="'+Math.cos(a)*200+'" cy="'+Math.sin(a)*200+'" r="16" fill="'+(m.col||R)+'"/>';});
+  s+='<g transform="rotate('+ang+')"><path d="M-10 0 L0 -190 L10 0 Z" fill="'+R+'"/></g><circle r="22" fill="#2a2420"/>'+T(0,110,(o.u||'bar'),40,'#2a2420',1,900,'DejaVu Sans')+'</g>';
+  if(o.t)s+=T(380,575,o.t,40,A,e3((lt-0.4)/0.3),900);
+  return svg(s);},
+ /* 清單：items=[{t,at,mark:'✓'|'✗'|''}] 一條條出現 */
+ list:function(o,lt){var s='',n=o.items.length,h=Math.min(120,520/n);
+  for(var k=0;k<n;k++){var it=o.items[k],p=e3((lt-it.at)/0.35);if(p<=0)continue;var y=20+k*h;
+   s+='<g opacity="'+p+'" transform="translate('+(-30*(1-p))+' 0)"><rect x="40" y="'+y+'" width="680" height="'+(h-20)+'" rx="18" fill="'+PAN+'"/>';
+   if(it.mark)s+=T(100,y+h*0.58,it.mark,52,it.mark==='✗'?R:'#4caf50',1,900,'DejaVu Sans');
+   s+=T(it.mark?410:380,y+h*0.6,it.t,Math.min(44,(h-20)*0.5),I,1,900)+'</g>';}
+  return svg(s);},
+
  /* 玻璃杯：下層咖啡、上層蛋黃奶霜慢慢倒滿；calm=1 直接滿杯，q=1 杯旁出現問號 */
  eggcup:function(o,lt){var f=o.calm?1:e3((lt-0.5)/2.2),s='';
   s+='<defs><clipPath id="gc"><path d="M250 90 L510 90 L480 470 L280 470 Z"/></clipPath></defs>';
