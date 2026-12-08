@@ -1,0 +1,35 @@
+/* 咖啡101 EP203｜Ristretto 與 Lungo（音檔 87.44 秒，用重配的 EP203.mp3；11/27 核准刪掉的「三兄弟」那句不在音檔，字幕也不放；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時） */
+var CFG={channel:'咖啡101',ep:'EP203',short:'Ristretto',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP203_timing.json',
+sc:[
+ {k:0,c:C2('Ristretto','Lungo'),a:{fx:'cards',items:[{t:'Espresso',at_k:1},{t:'Ristretto',at_k:2},{t:'Lungo',at:3.4}]},s:[['pop','k1'],['pop','k2'],['pop',3.5]]},
+ {k:3,c:C2('核心差別','粉水比'),a:{fx:'stamp',t:'粉水比'},s:[['stamp',0.6]]},
+ {k:5,c:C2('同樣粉量','Espresso 30ml'),a:{fx:'cup',fill:'#3b2316',label:'30 ml'},s:[['pour',0.4]]},
+ {k:8,c:C2('Ristretto','受限制、縮短'),a:{fx:'cup',fill:'#2a1a10',label:'15–20 ml'},s:[['pour',0.4],['switch','k9']]},
+ {k:11,c:C2('粉水比','對照'),a:{fx:'bars',max:4,items:[{t:'Ristretto',v:1.5,lab:'1:1–1:1.5',at:0.3},{t:'Espresso',v:2,lab:'1:2',at_k:12},{t:'Lungo',v:4,lab:'1:3–1:4',at_k:13}]},s:[['ding',0.4],['ding','k12'],['ding','k13']]},
+ {k:14,c:C2('只取前段','還沒洗出苦澀'),a:{fx:'bars',max:10,items:[{t:'前段',v:8,lab:'濃郁',at:0.4},{t:'後段',v:5,lab:'苦澀',at:1.4,col:'#7a4a2a'}]},s:[['pop',0.5],['buzz',1.5]]},
+ {k:17,c:C2('超濃郁','比較甜、不苦'),a:{fx:'list',items:[{t:'超濃郁、口感厚實',at:0.4,mark:'✓'},{t:'比較甜、不那麼苦',at_k:18,mark:'✓'}]},s:[['ding',0.5],['ding','k18']]},
+ {k:19,c:C2('Lungo','長的'),a:{fx:'pourover',mode:'one',pours:[0.4],t:'持續流過'},s:[['pour',0.4]]},
+ {k:22,c:C2('兩倍水量','比較淡'),a:{fx:'cup',fill:'#6b4326',label:'LUNGO'},s:[['pour',0.4]]},
+ {k:24,c:C2('研磨沒調','苦味雜味跟著來'),a:{fx:'list',items:[{t:'後段苦味',at_k:25,mark:'✗'},{t:'木質調雜味',at:2.0,mark:'✗'}]},s:[['buzz','k25'],['buzz',2.1]]},
+ {k:26,c:C2('Lungo ≠','美式'),a:{fx:'truefalse',a:'Lungo',l1:'長萃',b:'美式',l2:'濃縮＋熱水'},s:[['stamp',0.6],['stamp','k27']]},
+ {k:28,c:C2('想濃又不苦','試試 Ristretto'),a:{fx:'cup',fill:'#2a1a10',label:'RISTRETTO'},s:[['ding',0.4]]},
+ {k:30,c:C2('你最愛','哪一種濃度？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'When you order espresso drinks at a café, do you only understand "Espresso,"'],
+ [2,'and freeze when you see "Ristretto" and "Lungo" on the menu?'],
+ [3,'The core difference is the "brew ratio": how much liquid is extracted from the same amount of coffee!'],
+ [5,'Assuming the barista uses the same dose, a standard espresso yields about 30 ml of coffee;'],
+ [8,'Ristretto means "restricted, shortened" in Italian. The barista cuts the flow early,'],
+ [10,'extracting only about half, 15 to 20 ml of concentrate, at a ratio of about 1:1 to 1:1.5;'],
+ [12,'a standard espresso is about 1:2, and a Lungo is 1:3 to 1:4.'],
+ [14,'Because it takes only the early part of the extraction, with medium-dark beans,'],
+ [16,'the late-stage bitterness often hasn\'t had time to wash out,'],
+ [17,'so a Ristretto tastes super rich and full-bodied, and many find it sweeter and less bitter!'],
+ [19,'On the other hand, Lungo means "long." The barista lets hot water keep flowing,'],
+ [22,'extracting twice the volume or more. The result is a bigger, lighter cup,'],
+ [24,'and if the grind isn\'t adjusted, late-stage bitterness and woody off-flavors are more likely to wash out too.'],
+ [26,'So many people think ordering a Lungo is like an Americano, but it\'s completely different from an Americano, which is "espresso plus hot water"!'],
+ [28,'Next time you want something strong but not too bitter, try ordering a Ristretto.'],
+ [30,'When you drink espresso, which strength do you love most?']
+]};

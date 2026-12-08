@@ -1,0 +1,36 @@
+/* 咖啡101 EP220｜濃縮為什麼都給雙份（音檔 79.68 秒；無 12/3 對時，12/8 自跑句首與子句對時） */
+var CFG={channel:'咖啡101',ep:'EP220',short:'雙份濃縮',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP220_timing.json',
+sc:[
+ {k:0,c:C2('單份 Single','雙份 Double'),a:{fx:'cards',items:[{t:'Single 單份',at_k:1},{t:'Double 雙份',at:3.2}]},s:[['pop','k1'],['pop',3.3]]},
+ {k:2,c:C2('不問你','直接給雙份？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:6,c:C2('不是佛心','單份超難沖'),a:{fx:'stamp',t:'超難沖'},s:[['stamp','k7']]},
+ {k:8,c:C2('雙份濾杯','平坦寬敞'),a:{fx:'list',items:[{t:'底部平坦圓柱形',at_k:10,mark:'✓'},{t:'阻力很均勻',at_k:11,mark:'✓'},{t:'容易萃得平衡',at_k:12,mark:'✓'}]},s:[['ding','k10'],['ding','k11'],['ding','k12']]},
+ {k:13,c:C2('單份濾杯','縮成漏斗狀'),a:{fx:'list',items:[{t:'上寬下窄',at_k:16,mark:'✗'},{t:'中間厚、旁邊薄',at_k:17,mark:'✗'},{t:'邊邊卡死、中間壓不實',at_k:18,mark:'✗'}]},s:[['buzz','k16'],['buzz','k17'],['buzz','k18']]},
+ {k:19,c:C2('流速不同步','又酸又澀'),a:{fx:'stamp',t:'萃取不均'},s:[['stamp','k20'],['buzz','k21']]},
+ {k:22,c:C2('拿鐵杯變大','單份像牛奶水'),a:{fx:'cup',fill:'#d8c3a0',label:'+ 1 份？'},s:[['pour',0.4],['buzz','k24']]},
+ {k:25,c:C2('統一','用雙份當標準'),a:{fx:'list',items:[{t:'出杯更穩定',at_k:26,mark:'✓'},{t:'更好喝',at:2.4,mark:'✓'},{t:'不用一直換把手',at_k:27,mark:'✓'}]},s:[['ding','k26'],['ding',2.5],['ding','k27']]},
+ {k:28,c:C2('雙份','還是單份？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'When ordering a latte or Americano, you used to hear "single shot" or "double shot",'],
+ [2,'but have you noticed that many specialty cafés now'],
+ [4,'don\'t even ask, and just give you a double espresso?'],
+ [6,'It\'s not that the owner is being extra generous;'],
+ [7,'it\'s because a "single shot" is actually super hard to make taste good!'],
+ [8,'First, look at the shape of the espresso machine basket:'],
+ [9,'the Double basket, which holds a double dose, has a flat, wide cylindrical bottom,'],
+ [11,'so resistance is even as hot water passes through the puck under high pressure,'],
+ [12,'and baristas can easily pull a balanced, tasty shot.'],
+ [13,'But the Single basket, which holds a single dose,'],
+ [14,'has to fit the same portafilter, so its bottom narrows into a "funnel-shaped" cavity!'],
+ [16,'This wide-top, narrow-bottom shape not only makes the puck thick in the middle and thin at the edges,'],
+ [18,'but when tamping, the edges jam first while the middle stays loose,'],
+ [19,'so the high-pressure water flows at totally different speeds in different spots,'],
+ [20,'easily extracting unevenly and tasting sour and harsh!'],
+ [22,'Plus, latte cups keep getting bigger;'],
+ [23,'with just a single shot, the whole cup tastes like coffee-flavored milky water.'],
+ [25,'So modern specialty cafés simply standardize on the double basket:'],
+ [26,'drinks come out more consistent and tastier,'],
+ [27,'and baristas skip the hassle of constantly switching portafilters and readjusting the grinder!'],
+ [28,'When you drink a latte, do you prefer a stronger "double", or a milder "single"?']
+]};

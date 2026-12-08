@@ -1,0 +1,36 @@
+/* 咖啡101 EP212｜咖啡師專用燕麥奶（音檔 81.36 秒；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時） */
+var CFG={channel:'咖啡101',ep:'EP212',short:'咖啡師燕麥奶',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP212_timing.json',
+sc:[
+ {k:0,c:C2('植物奶首選','燕麥奶拿鐵'),a:{fx:'cup',fill:'#d8c3a0',label:'OAT LATTE'},s:[['glass',0.4]]},
+ {k:2,c:C2('超市燕麥奶','結塊變豆花？'),a:{fx:'list',items:[{t:'打不出奶泡',at_k:4,mark:'✗'},{t:'結塊變豆花',at_k:5,mark:'✗'}]},s:[['buzz','k4'],['buzz','k5']]},
+ {k:6,c:C2('不是技術不好','咖啡師專用版'),a:{fx:'stamp',t:'咖啡師專用'},s:[['stamp','k7']]},
+ {k:8,c:C2('一般植物奶','遇酸就凝固'),a:{fx:'cards',items:[{t:'豆漿',at:0.4},{t:'杏仁奶',at:1.0},{t:'普通燕麥奶',at:1.6}]},s:[['pop',0.5],['pop',1.1],['pop',1.7]]},
+ {k:10,c:C2('植物蛋白','受酸凝固結塊'),a:{fx:'stamp',t:'結塊'},s:[['buzz','k10'],['stamp','k11']]},
+ {k:12,c:C2('奶泡粗糙','一下就消'),a:{fx:'truefalse',a:'綿密奶泡',l1:'想要',b:'粗又易消',l2:'結果'},s:[['stamp',0.5],['stamp',1.5]]},
+ {k:14,c:C2('第一','酸度調節劑'),a:{fx:'cards',items:[{t:'磷酸氫二鉀',at_k:16},{t:'中和咖啡酸度',at_k:17}]},s:[['pop','k16'],['ding','k17']]},
+ {k:19,c:C2('第二','加一點植物油'),a:{fx:'cards',items:[{t:'菜籽油',at_k:20},{t:'模擬全脂牛奶',at_k:21}]},s:[['pop','k20'],['pop','k21']]},
+ {k:22,c:C2('細緻微奶泡','拉出愛心'),a:{fx:'cup',fill:'#c9a77c',label:'♥ 拉花'},s:[['blend',0.3],['ding',2.4]]},
+ {k:23,c:C2('穀物甜香','配焦糖香'),a:{fx:'cards',items:[{t:'燕麥穀物甜香',at:0.4},{t:'咖啡焦糖香',at_k:24}]},s:[['pop',0.5],['pop','k24']]},
+ {k:25,c:C2('一舉稱霸','植物奶界'),a:{fx:'trophy'},s:[['ding',0.4]]},
+ {k:26,c:C2('鮮奶、燕麥奶','還是豆漿？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'These days, when people swap in plant milk at a café, an oat milk latte is almost everyone\'s first choice!'],
+ [2,'But have you noticed that regular oat milk from the supermarket,'],
+ [4,'not only won\'t foam, but curdles into tofu pudding when you pour it into coffee?'],
+ [6,'It\'s not that your skills are bad;'],
+ [7,'cafés almost always use a "barista edition" of oat milk!'],
+ [8,'Ordinary plant milks like soy, almond or regular oat milk, when they meet hot, acidic espresso,'],
+ [10,'their plant proteins easily react to the acid and clump, making the cup look spoiled;'],
+ [12,'and since their fat and protein structure differs from cow\'s milk, the foam is coarse and collapses fast.'],
+ [14,'So food scientists created a special "barista oat milk" for cafés: first,'],
+ [15,'it contains a tiny amount of acidity regulator,'],
+ [16,'such as dipotassium phosphate,'],
+ [17,'to help neutralize coffee\'s acidity, greatly reducing the chance of curdling in hot espresso; second,'],
+ [19,'it adds the right amount of plant oil, such as rapeseed oil,'],
+ [21,'to mimic the smoothness of whole milk,'],
+ [22,'and to form silky microfoam when steamed, good enough to pour a pretty latte-art heart!'],
+ [23,'Plus, oats bring a light, sweet grain aroma that pairs perfectly with coffee\'s roasted caramel notes,'],
+ [25,'no wonder it rules the plant milk world.'],
+ [26,'When you order a latte at a café, do you usually choose dairy milk, oat milk, or soy milk?']
+]};

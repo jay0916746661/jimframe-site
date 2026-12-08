@@ -1,0 +1,38 @@
+/* 咖啡101 EP211｜摩卡壺洩壓閥（音檔 85.28 秒；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時） */
+var CFG={channel:'咖啡101',ep:'EP211',short:'摩卡壺洩壓閥',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP211_timing.json',
+sc:[
+ {k:0,c:C2('摩卡壺側邊','神祕小螺絲'),a:{fx:'stamp',t:'黃銅螺絲'},s:[['clunk','k2']]},
+ {k:3,c:C2('老手警告','水別超過它！'),a:{fx:'stamp',t:'別超過'},s:[['stamp','k4']]},
+ {k:5,c:C2('這顆螺絲','幹嘛用的？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:6,c:C2('保命防線','安全洩壓閥'),a:{fx:'stamp',t:'洩壓閥'},s:[['stamp','k8']]},
+ {k:9,c:C2('原理','蒸氣把水往上推'),a:{fx:'list',items:[{t:'加熱下壺',at_k:10},{t:'空氣膨脹＋蒸氣壓力',at_k:11},{t:'熱水穿過咖啡粉',at_k:13},{t:'上壺噴出咖啡',at_k:14}]},s:[['sizzle','k10'],['pop','k11'],['pop','k13'],['pour','k14']]},
+ {k:15,c:C2('正常運作','約 1 到 2 大氣壓'),a:{fx:'gauge',v:1.5,max:4,u:'atm',t:'壺內壓力（約）'},s:[['tick',0.5]]},
+ {k:17,c:C2('粉太細、壓太實','水推不上去'),a:{fx:'list',items:[{t:'粉磨太細',at:0.4,mark:'✗'},{t:'粉壓太緊',at_k:18,mark:'✗'}]},s:[['buzz',0.5],['buzz','k18']]},
+ {k:20,c:C2('壓力越積越高','壓力鍋炸彈'),a:{fx:'stamp',t:'壓力爆表'},s:[['sizzle',0.4],['buzz','k21']]},
+ {k:22,c:C2('洩壓閥彈開','「嘶」一聲'),a:{fx:'stamp',t:'嘶～'},s:[['whoosh','k24']]},
+ {k:26,c:C2('水淹過洩壓閥','噴出滾燙熱水'),a:{fx:'truefalse',a:'蒸氣',l1:'應該噴',b:'滾燙熱水',l2:'淹過就噴'},s:[['stamp','k29'],['stamp','k30']]},
+ {k:32,c:C2('鐵則','水位在閥下方'),a:{fx:'list',items:[{t:'水位停在洩壓閥下方',at_k:33,mark:'✓'},{t:'咖啡粉不要壓實',at_k:34,mark:'✓'}]},s:[['ding','k33'],['ding','k34']]},
+ {k:35,c:C2('你曾經','把水加太滿嗎？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'When brewing with a moka pot, have you noticed a tiny brass screw on the side of the bottom chamber?'],
+ [3,'Old hands will warn you: "Never fill the water above it!"'],
+ [5,'So what is this screw for?'],
+ [6,'It\'s not decoration, it\'s the moka pot\'s most important lifeline,'],
+ [8,'called the "safety valve"!'],
+ [9,'A moka pot works by heating the bottom chamber,'],
+ [11,'using expanding trapped air and steam pressure to push hot water up,'],
+ [13,'through the coffee bed in the middle, until rich coffee spurts out of the top chamber.'],
+ [15,'In normal operation, the pressure inside is around 1 to 2 atmospheres.'],
+ [17,'But if you accidentally grind too fine, or pack the grounds too tightly,'],
+ [19,'the hot water can\'t push up at all, and the steam pressure in the bottom keeps building,'],
+ [21,'turning the whole moka pot into a pressure-cooker bomb!'],
+ [22,'At that moment, the valve pops open automatically,'],
+ [24,'releasing the extra high-pressure steam with a "hiss" so the pot doesn\'t burst.'],
+ [26,'But if you get greedy and fill the water above the valve,'],
+ [28,'then when it really clogs and needs to release pressure,'],
+ [29,'what comes out isn\'t steam but scalding hot water, and it might even jam and fail!'],
+ [32,'So remember the iron rule: always keep the water below the safety valve,'],
+ [34,'and never press the coffee grounds down hard.'],
+ [35,'When using a moka pot, have you ever accidentally overfilled the water?']
+]};
