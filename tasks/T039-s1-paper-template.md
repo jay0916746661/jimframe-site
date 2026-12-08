@@ -1,9 +1,12 @@
 ---
 id: T039
 title: S1 紙卡故事動畫模板化（雙人舞先用，之後藝術101、爵士101 沿用）
-status: backlog
+status: ready
+priority: 1   # 12/8 Jim：最優先，先做 T039，做完再回 T036／T037
 size: M   # 一兩小時，可能要分兩次 PR
 ---
+
+> **12/8 插隊：** 12/13 Claude 降級前要有模板，Antigravity 收到這張卡請先做，T036、T037 暫緩。
 
 ## 為什麼
 Jim 要把雙人舞（socialdance101）的新影片改成 S1 紙卡風，並讓藝術101、爵士101 之後也能用。目前只有一支手寫的試驗片（`drafts/s1-paper/`），每集都要手寫場景，Claude 做一集約 1% 週用量。12/13 起 Claude 降級，要把「做」交給 Antigravity 與 GitHub Actions，Claude 每集只抽查。
