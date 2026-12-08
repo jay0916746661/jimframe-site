@@ -1,7 +1,7 @@
 ---
 id: T033
 title: Mac 每晚自動跑下一張任務卡（agy 指令版）
-status: backlog
+status: open
 size: M   # 一兩小時
 owner: Antigravity
 runner: local
