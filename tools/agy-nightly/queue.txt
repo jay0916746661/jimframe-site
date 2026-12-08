@@ -1,0 +1,5 @@
+# 每行一張任務卡 ID（例如 T023）
+# run_next.sh 只會執行 tasks/ 裡 status: open 的卡；backlog / review / done 會自動略過
+# 做完的卡會由腳本移到同目錄的 done.txt
+T023
+T032
