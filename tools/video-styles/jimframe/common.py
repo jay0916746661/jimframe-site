@@ -6,12 +6,12 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
-DUR = 18.0
+DUR = 19.0
 N_FRAMES = int(round(DUR * FPS))
 SR = 48000
 
-# T041 共用文稿（嚴格照任務卡五點，不加未寫的數字、器材型號或品牌）
-# 6 段時間軸，共 18.0 秒；縮圖取 1, 5, 10, 15 秒分別落在第 0, 1, 3, 5 段
+# T041 共用文稿（嚴格照更新後任務卡五點，只用卡片寫的數字並保留「約」「通常」「經驗法則」）
+# 6 段時間軸，共 19.0 秒；縮圖取 1, 5, 10, 15 秒分別落在第 0, 1, 3, 4 段
 BEATS = [
     {
         "t0": 0.0,
@@ -21,52 +21,64 @@ BEATS = [
         "en_script": "Shutter Speed",
         "en_sub": "FAST VS SLOW",
         "ransom": "SHUTTER?",
+        "cam_lcd": '1/1000  ·  1/60  ·  2"',
+        "cam_note": "SHUTTER",
     },
     {
         "t0": 2.4,
-        "t1": 5.4,
-        "zh": "快門就是相機「睜眼」的時間。",
-        "hl": ["「睜眼」"],
+        "t1": 5.6,
+        "zh": '快門就是相機「睜眼」的時間，常見寫法 1/1000、1/60、2"（2 秒）。',
+        "hl": ["「睜眼」", "1/1000", "1/60", '2"'],
         "en_script": "Open & Close",
         "en_sub": "HOW LONG LIGHT ENTERS",
         "ransom": "OPEN EYE",
+        "cam_lcd": '1/1000  |  1/60  |  2"',
+        "cam_note": '2" = 2 秒',
     },
     {
-        "t0": 5.4,
-        "t1": 8.6,
-        "zh": "快門快：動作被凍結，噴起來的水花、跑步的人都停在半空。",
-        "hl": ["快門快", "凍結"],
+        "t0": 5.6,
+        "t1": 9.0,
+        "zh": "快門快（約 1/1000 秒以上）：動作被凍結，噴起來的水花、跑步的人都停在半空。",
+        "hl": ["快門快", "約 1/1000 秒以上", "凍結"],
         "en_script": "Freeze Motion",
         "en_sub": "SPLASH & RUNNER MID-AIR",
         "ransom": "FREEZE!",
+        "cam_lcd": "1/1000+",
+        "cam_note": "約 1/1000 秒以上",
     },
     {
-        "t0": 8.6,
-        "t1": 11.8,
-        "zh": "快門慢：動的東西拉出軌跡，車燈變成光線、流水變成絲。",
-        "hl": ["快門慢", "軌跡"],
+        "t0": 9.0,
+        "t1": 12.6,
+        "zh": "快門慢（約 1/4～幾秒，要用腳架）：動的東西拉出軌跡，流水變成絲；車燈光軌通常要好幾秒。",
+        "hl": ["快門慢", "約 1/4～幾秒", "通常要好幾秒"],
         "en_script": "Light & Silk",
         "en_sub": "TRAILS OF MOTION",
         "ransom": "MOTION",
+        "cam_lcd": '1/4" ~ s',
+        "cam_note": "約 1/4～幾秒（腳架）｜車軌通常好幾秒",
     },
     {
-        "t0": 11.8,
-        "t1": 14.6,
-        "zh": "但快門太慢又用手拿著拍，整張照片會因為手震而糊掉。",
-        "hl": ["手震", "糊掉"],
+        "t0": 12.6,
+        "t1": 16.0,
+        "zh": "手拿著拍的經驗法則：快門至少要「1／焦距」，例如 50mm 鏡頭用 1/50 秒以上，再慢就容易手震糊掉。",
+        "hl": ["經驗法則", "1／焦距", "50mm", "1/50 秒以上", "手震糊掉"],
         "en_script": "Camera Shake",
-        "en_sub": "HANDHELD BLUR WARNING",
+        "en_sub": "HANDHELD RULE OF THUMB",
         "ransom": "BLUR!!",
+        "cam_lcd": "50mm -> 1/50s+",
+        "cam_note": "經驗法則：至少 1／焦距",
     },
     {
-        "t0": 14.6,
-        "t1": 18.0,
+        "t0": 16.0,
+        "t1": 19.0,
         "zh": "想凍結就調快，想拉出動感就調慢。",
         "zh2": "每週一個攝影小技巧 @jimframe",
         "hl": ["調快", "調慢"],
         "en_script": "Fast or Slow",
         "en_sub": "WEEKLY PHOTO TIP",
         "ransom": "@JIMFRAME",
+        "cam_lcd": '1/1000s+  VS  1/4"~s',
+        "cam_note": "約 1/1000 秒以上 ｜ 約 1/4～幾秒",
     },
 ]
 

@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 from common import (
     W, H, FPS, DUR, N_FRAMES, SR, BEATS,
-    FONT_ZH_SANS, get_font, cl, prog, eo, lerp, wrap_zh,
+    FONT_ZH_SANS, FONT_COURIER, get_font, cl, prog, eo, lerp, wrap_zh,
     lp1, env_ad, write_wav, encode_video,
 )
 from illustrations import (
@@ -97,7 +97,7 @@ def _draw_scene(bg_base, idx, t, local_p):
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, cropped.width, cropped.height), radius=30, fill=255)
     cropped.putalpha(mask)
 
-    cx, cy = W // 2, 760
+    cx, cy = W // 2, 795
     frame.alpha_composite(cropped, (cx - cropped.width // 2, cy - cropped.height // 2))
 
     # 外框細線
@@ -110,29 +110,33 @@ def _draw_scene(bg_base, idx, t, local_p):
         width=2,
     )
 
-    # 開頭 1 秒上方直接出現簡潔主題標（第 0 段）
-    if idx == 0:
-        f_tag = get_font(FONT_ZH_SANS, 34)
-        tag = "攝影小技巧｜快門速度"
-        tw = d.textlength(tag, font=f_tag)
-        d.rounded_rectangle(
-            (W // 2 - tw / 2 - 28, 228, W // 2 + tw / 2 + 28, 290),
-            radius=31, fill=(28, 34, 48, 255), outline=ACCENT + (150,), width=2,
-        )
-        d.text((W // 2 - tw / 2, 240), tag, font=f_tag, fill=ACCENT + (255,))
+    # 每段上方皆顯示相機螢幕風格快門參數條（純數字＋保留「約」「通常」「經驗法則」）
+    b = BEATS[idx]
+    lcd_x0, lcd_y0, lcd_x1, lcd_y1 = 120, 210, W - 120, 336
+    d.rounded_rectangle(
+        (lcd_x0, lcd_y0, lcd_x1, lcd_y1),
+        radius=20, fill=(10, 12, 18, 255), outline=ACCENT + (165,), width=2,
+    )
+    # 模擬相機螢幕左角小燈號
+    d.ellipse((lcd_x0 + 26, lcd_y0 + 24, lcd_x0 + 40, lcd_y0 + 38), fill=ACCENT + (255,))
+    f_lcd = get_font(FONT_COURIER, 42)
+    f_note = get_font(FONT_ZH_SANS, 26)
+    lcd_txt = b["cam_lcd"]
+    note_txt = b["cam_note"]
+    d.text(((W - d.textlength(lcd_txt, font=f_lcd)) / 2, lcd_y0 + 18), lcd_txt, font=f_lcd, fill=ACCENT + (255,))
+    d.text(((W - d.textlength(note_txt, font=f_note)) / 2, lcd_y0 + 78), note_txt, font=f_note, fill=MUTED + (245,))
 
     # 底部字卡
-    b = BEATS[idx]
-    f_sub = get_font(FONT_ZH_SANS, 54)
-    lines = wrap_zh(b["zh"], f_sub, 880, d)
-    line_h = 74
-    box_h = len(lines) * line_h + (84 if "zh2" in b else 44)
-    box_y0 = 1320
+    f_sub = get_font(FONT_ZH_SANS, 46)
+    lines = wrap_zh(b["zh"], f_sub, 890, d)
+    line_h = 64
+    box_h = len(lines) * line_h + (76 if "zh2" in b else 42)
+    box_y0 = 1300
     d.rounded_rectangle(
-        (68, box_y0, W - 68, box_y0 + box_h),
+        (64, box_y0, W - 64, box_y0 + box_h),
         radius=26,
-        fill=(10, 12, 18, 205),
-        outline=(255, 255, 255, 36),
+        fill=(10, 12, 18, 215),
+        outline=(255, 255, 255, 42),
         width=2,
     )
 
@@ -145,7 +149,7 @@ def _draw_scene(bg_base, idx, t, local_p):
             for j in range(k, k + len(h)):
                 mark[j] = True
 
-    y = box_y0 + 24
+    y = box_y0 + 22
     pos = 0
     for L in lines:
         x = (W - d.textlength(L, font=f_sub)) / 2
@@ -159,7 +163,7 @@ def _draw_scene(bg_base, idx, t, local_p):
     if "zh2" in b:
         f2 = get_font(FONT_ZH_SANS, 34)
         z2 = b["zh2"]
-        d.text(((W - d.textlength(z2, font=f2)) / 2, y + 6), z2, font=f2, fill=ACCENT + (245,))
+        d.text(((W - d.textlength(z2, font=f2)) / 2, y + 8), z2, font=f2, fill=ACCENT + (255,))
 
     return frame
 

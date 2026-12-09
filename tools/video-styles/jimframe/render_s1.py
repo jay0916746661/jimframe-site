@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 from common import (
     W, H, FPS, DUR, N_FRAMES, SR, BEATS,
-    FONT_ZH_SANS, FONT_ZH_SERIF, FONT_SCRIPT, FONT_SERIF_ITALIC,
+    FONT_ZH_SANS, FONT_ZH_SERIF, FONT_SCRIPT, FONT_SERIF_ITALIC, FONT_COURIER,
     get_font, cl, prog, eo, eio, back, lerp, wrap_zh,
     lp1, env_ad, write_wav, encode_video,
 )
@@ -158,6 +158,33 @@ def _chrome(base, t, light_bg):
     d.line((56, 148, W - 56, 148), fill=col[:3] + (85,), width=2)
 
 
+def _cam_lcd_pill(base, idx, lt):
+    """S1 紙卡風格的相機螢幕參數膠囊（回彈彈入，不與字幕重疊）。"""
+    b = BEATS[idx]
+    p = back(prog(lt, 0.35, 0.85), 1.55)
+    if p <= 0.01:
+        return
+    pw, ph = 820, 122
+    pill = Image.new("RGBA", (pw + 40, ph + 40), (0, 0, 0, 0))
+    # 柔陰影
+    sh = Image.new("RGBA", pill.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((20, 26, 20 + pw, 26 + ph), radius=22, fill=(0, 0, 0, 125))
+    sh = sh.filter(ImageFilter.GaussianBlur(10))
+    pill = Image.alpha_composite(pill, sh)
+
+    pd = ImageDraw.Draw(pill)
+    pd.rounded_rectangle((20, 20, 20 + pw, 20 + ph), radius=22, fill=INK + (248,), outline=PAPER_EDGE + (255,), width=5)
+    # 左上小燈點
+    pd.ellipse((46, 42, 60, 56), fill=GOLD + (255,))
+    f_lcd = get_font(FONT_COURIER, 42)
+    f_note = get_font(FONT_ZH_SANS, 26)
+    lcd_txt = b["cam_lcd"]
+    note_txt = b["cam_note"]
+    pd.text((20 + (pw - pd.textlength(lcd_txt, font=f_lcd)) / 2, 34), lcd_txt, font=f_lcd, fill=GOLD + (255,))
+    pd.text((20 + (pw - pd.textlength(note_txt, font=f_note)) / 2, 92), note_txt, font=f_note, fill=CREAM + (235,))
+    _place(base, pill, W // 2, 1255, scale=p, rot=0.0)
+
+
 def _subtitle(base, idx, t, light_bg):
     b = BEATS[idx]
     lt = t - b["t0"]
@@ -165,10 +192,10 @@ def _subtitle(base, idx, t, light_bg):
     if p <= 0:
         return
     zh = b["zh"]
-    f = get_font(FONT_ZH_SANS, 52)
-    lay = Image.new("RGBA", (W, 430), (0, 0, 0, 0))
+    f = get_font(FONT_ZH_SANS, 45)
+    lay = Image.new("RGBA", (W, 470), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
-    lines = wrap_zh(zh, f, 900, d)
+    lines = wrap_zh(zh, f, 910, d)
 
     main_col = INK if light_bg else WHITE
     hl_col = VERM if light_bg else GOLD
@@ -190,7 +217,7 @@ def _subtitle(base, idx, t, light_bg):
             d.text((x, y), ch, font=f, fill=col + (255,), stroke_width=stroke, stroke_fill=(12, 12, 16))
             x += d.textlength(ch, font=f)
             pos += 1
-        y += 72
+        y += 62
 
     if "zh2" in b:
         f2 = get_font(FONT_ZH_SANS, 34)
@@ -201,7 +228,7 @@ def _subtitle(base, idx, t, light_bg):
             stroke_width=0 if light_bg else 2, stroke_fill=(12, 12, 16),
         )
     else:
-        f_en = get_font(FONT_SERIF_ITALIC, 30)
+        f_en = get_font(FONT_SERIF_ITALIC, 28)
         en = b["en_sub"]
         en_col = (80, 70, 58) if light_bg else (220, 212, 195)
         d.text(((W - d.textlength(en, font=f_en)) / 2, y + 8), en, font=f_en, fill=en_col + (215,))
@@ -210,7 +237,7 @@ def _subtitle(base, idx, t, light_bg):
         a = lay.getchannel("A").point(lambda v: int(v * p))
         lay.putalpha(a)
     dy = int((1.0 - p) * 28)
-    base.alpha_composite(lay, (0, 1410 + dy))
+    base.alpha_composite(lay, (0, 1385 + dy))
 
 
 # ---------- 各場畫面（不含頂欄與字幕，方便做轉場） ----------
@@ -241,11 +268,12 @@ def _render_scene_body(assets, idx, lt):
         rot = lerp(-12, -3.5, eo(prog(lt, 0.12, 0.85))) + math.sin(lt * 2.1) * 1.2
         _place(base, cam_card, W // 2, cy, scale=lerp(0.84, 1.0, p_in), rot=rot)
 
-        # 1.2s 金色問號膠囊彈出
+        # 1.2s 金色問號膠囊彈出（放在卡片右上角，不壓下方相機參數）
         p_q = back(prog(lt, 1.15, 1.65), 1.8)
         if p_q > 0.01:
-            q_im = _text_layer("快 vs 慢？", FONT_ZH_SERIF, 62, GOLD + (255,), stroke=3, sfill=INDIGO)
-            _place(base, q_im, W // 2, 1185, scale=p_q, rot=2.0)
+            q_im = _text_layer("快 vs 慢？", FONT_ZH_SERIF, 54, GOLD + (255,), stroke=3, sfill=INDIGO)
+            _place(base, q_im, W // 2 + 230, 410, scale=p_q, rot=6.0)
+        _cam_lcd_pill(base, idx, lt)
         return base
 
     if idx == 1:
@@ -266,7 +294,8 @@ def _render_scene_body(assets, idx, lt):
 
         # 1.95s 印章「睜眼」蓋下＋微震動
         p_st = prog(lt, 1.95, 2.35)
-        _stamp(base, "睜眼時間", W // 2 + 190, 1110, p_st, col=VERM, rot=-7)
+        _stamp(base, "睜眼時間", W // 2 + 200, 1065, p_st, col=VERM, rot=-7)
+        _cam_lcd_pill(base, idx, lt)
         if 1.95 <= lt <= 2.25:
             amp = int(12 * (1.0 - (lt - 1.95) / 0.30))
             dx = int(math.sin(lt * 75) * amp)
@@ -293,12 +322,13 @@ def _render_scene_body(assets, idx, lt):
         p2 = back(prog(lt, 1.15, 1.78), 1.6)
         _place(base, assets.runner_card, lerp(W + 280, 690, p2), 960, rot=lerp(16, 5.0, p2))
 
-        # 2.15s 關鍵字「凍結」逐字彈出
-        for k, ch in enumerate("凍結瞬間"):
-            pk = back(prog(lt, 2.05 + k * 0.12, 2.38 + k * 0.12), 1.8)
+        # 2.15s 關鍵字「凍結」逐字彈出（置於左下空白區，讓出下方相機參數列）
+        for k, ch in enumerate("凍結"):
+            pk = back(prog(lt, 2.05 + k * 0.14, 2.38 + k * 0.14), 1.8)
             if pk > 0.01:
-                tl = _text_layer(ch, FONT_ZH_SERIF, 66, GOLD + (255,), stroke=3, sfill=INK)
-                _place(base, tl, 355 + k * 120, 1255, scale=pk)
+                tl = _text_layer(ch, FONT_ZH_SERIF, 74, GOLD + (255,), stroke=3, sfill=INK)
+                _place(base, tl, 195 + k * 105, 1020, scale=pk, rot=-4.0)
+        _cam_lcd_pill(base, idx, lt)
         return base
 
     if idx == 3:
@@ -323,6 +353,7 @@ def _render_scene_body(assets, idx, lt):
             ImageDraw.Draw(gl).polygon([(sx - 90, 320), (sx + 40, 320), (sx - 120, 1260), (sx - 250, 1260)], fill=GOLD + (78,))
             gl = gl.filter(ImageFilter.GaussianBlur(18))
             base = Image.alpha_composite(base, gl)
+        _cam_lcd_pill(base, idx, lt)
         return base
 
     if idx == 4:
@@ -340,7 +371,8 @@ def _render_scene_body(assets, idx, lt):
         _place(base, shake_card, W // 2 + wob_x, lerp(-260, 745, p_in), rot=wob_r)
 
         # 1.45s 印章「手震糊掉」砸下＋畫面震動
-        _stamp(base, "手震糊掉", W // 2, 1140, prog(lt, 1.45, 1.88), col=INK, rot=-6)
+        _stamp(base, "手震糊掉", W // 2 + 190, 1060, prog(lt, 1.45, 1.88), col=INK, rot=-6)
+        _cam_lcd_pill(base, idx, lt)
         if 1.45 <= lt <= 1.78:
             amp = int(14 * (1.0 - (lt - 1.45) / 0.33))
             dx = int(math.sin(lt * 80) * amp)
@@ -380,17 +412,8 @@ def _render_scene_body(assets, idx, lt):
         vd.text((75 - tw / 2, 42), "VS", font=f_vs, fill=CREAM + (255,))
         _place(base, vs, W // 2, 735, scale=p_vs)
 
-    # 1.8s 底部追蹤膠囊彈出
-    p_cta = back(prog(lt, 1.75, 2.25), 1.6)
-    if p_cta > 0.01:
-        pill = Image.new("RGBA", (540, 86), (0, 0, 0, 0))
-        pd = ImageDraw.Draw(pill)
-        pd.rounded_rectangle((4, 4, 536, 82), radius=40, fill=VERM + (255,), outline=GOLD + (255,), width=3)
-        f_p = get_font(FONT_ZH_SANS, 34)
-        txt = "追蹤 @jimframe 看每週技巧"
-        pd.text((270 - pd.textlength(txt, font=f_p) / 2, 22), txt, font=f_p, fill=WHITE + (255,))
-        _place(base, pill, W // 2, 1215, scale=p_cta)
-
+    # 下方顯示快慢參數對照條
+    _cam_lcd_pill(base, idx, lt)
     return base
 
 

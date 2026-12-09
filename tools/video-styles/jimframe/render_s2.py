@@ -115,19 +115,44 @@ def _draw_magazine_frame(base, page_idx, accent=BLUE):
     d.text((W - 56 - d.textlength(right_lbl, font=f_tw), H - 114), right_lbl, font=f_tw, fill=INK + (190,))
 
 
+def _draw_s2_lcd_sticker(base, idx, rng, accent=BLUE):
+    """S2 拼貼風剪報相機參數貼片（厚白紙邊＋黑底等寬數字＋逐格微抖）。"""
+    b = BEATS[idx]
+    pw, ph = 880, 114
+    pad = 14
+    st = Image.new("RGBA", (pw + pad * 2 + 14, ph + pad * 2 + 14), (0, 0, 0, 0))
+    d = ImageDraw.Draw(st)
+    # 淺陰影
+    d.rectangle((pad + 6, pad + 8, pw + pad + 6, ph + pad + 8), fill=(18, 16, 14, 72))
+    # 手剪厚白紙邊
+    d.rectangle((4, 4, pw + pad * 2 - 4, ph + pad * 2 - 4), fill=(250, 248, 243, 255), outline=(140, 135, 126, 210), width=2)
+    # 黑底相機螢幕區
+    d.rectangle((pad, pad, pw + pad, ph + pad), fill=INK + (255,))
+    # 左側強調色標記塊
+    d.rectangle((pad + 14, pad + 16, pad + 26, ph + pad - 16), fill=accent + (255,))
+    f_lcd = get_font(FONT_COURIER, 40)
+    f_note = get_font(FONT_ZH_SANS, 25)
+    lcd_txt = b["cam_lcd"]
+    note_txt = b["cam_note"]
+    d.text((pad + (pw - d.textlength(lcd_txt, font=f_lcd)) / 2, pad + 14), lcd_txt, font=f_lcd, fill=(255, 255, 255, 255))
+    d.text((pad + (pw - d.textlength(note_txt, font=f_note)) / 2, pad + 68), note_txt, font=f_note, fill=(215, 210, 198, 245))
+    _place_jitter(base, st, W // 2, 425, rot=-1.2 if idx % 2 == 0 else 1.2, rng=rng, jitter_px=2.0, jitter_rot=0.7)
+
+
 def _draw_zh_caption(base, idx, rng, accent=BLUE):
     """雜誌內文＋螢光筆畫線重點，清楚呈現 T041 共用文稿。"""
     b = BEATS[idx]
     d = ImageDraw.Draw(base)
-    f_zh = get_font(FONT_ZH_SANS, 48)
+    f_zh = get_font(FONT_ZH_SANS, 41)
     zh = b["zh"]
-    lines = wrap_zh(zh, f_zh, 880, d)
+    lines = wrap_zh(zh, f_zh, 890, d)
 
     # 貼一張微偏斜的白紙剪報條當字幕底，讓文字在紙紋上超清楚
-    box_h = len(lines) * 68 + (68 if "zh2" in b else 34)
-    strip = Image.new("RGBA", (960, box_h), (252, 250, 245, 242))
+    line_h = 56
+    box_h = len(lines) * line_h + (62 if "zh2" in b else 32)
+    strip = Image.new("RGBA", (968, box_h), (252, 250, 245, 245))
     sd = ImageDraw.Draw(strip)
-    sd.rectangle((0, 0, 959, box_h - 1), outline=INK + (235,), width=4)
+    sd.rectangle((0, 0, 967, box_h - 1), outline=INK + (235,), width=4)
 
     # 找出高亮字索引
     mark = [False] * len(zh)
@@ -137,29 +162,29 @@ def _draw_zh_caption(base, idx, rng, accent=BLUE):
             for j in range(k, k + len(h)):
                 mark[j] = True
 
-    y = 18
+    y = 16
     pos = 0
     for L in lines:
-        x = (960 - sd.textlength(L, font=f_zh)) / 2
+        x = (968 - sd.textlength(L, font=f_zh)) / 2
         for ch in L:
             cw = sd.textlength(ch, font=f_zh)
             if pos < len(mark) and mark[pos]:
                 # 螢光筆畫底線／色帶
-                sd.rectangle((x - 2, y + 32, x + cw + 2, y + 54), fill=YELLOW_HL)
+                sd.rectangle((x - 2, y + 26, x + cw + 2, y + 46), fill=YELLOW_HL)
             sd.text((x, y), ch, font=f_zh, fill=INK + (255,))
             x += cw
             pos += 1
-        y += 68
+        y += line_h
 
     if "zh2" in b:
-        f2 = get_font(FONT_ZH_SANS, 34)
+        f2 = get_font(FONT_ZH_SANS, 32)
         z2 = b["zh2"]
         tw = sd.textlength(z2, font=f2)
-        tx = (960 - tw) / 2
-        sd.rectangle((tx - 10, y + 2, tx + tw + 10, y + 46), fill=accent + (255,))
+        tx = (968 - tw) / 2
+        sd.rectangle((tx - 10, y + 2, tx + tw + 10, y + 44), fill=accent + (255,))
         sd.text((tx, y + 4), z2, font=f2, fill=(255, 255, 255, 255))
 
-    _place_jitter(base, strip, W // 2, 1495, rot=-0.8 if idx % 2 == 0 else 0.8, rng=rng, jitter_px=1.6, jitter_rot=0.5)
+    _place_jitter(base, strip, W // 2, 1525, rot=-0.8 if idx % 2 == 0 else 0.8, rng=rng, jitter_px=1.6, jitter_rot=0.5)
 
 
 class S2Assets:
@@ -198,77 +223,80 @@ def _render_s2_step(assets, idx, lt, step_idx):
     d.text((62, 185), big_txt, font=f_big, fill=INK + (235,))
 
     # 兩欄打字機雜誌註記小字
-    d.text((66, 322), "FIG. 0" + str(idx + 1) + " //", font=f_tw, fill=accent + (235,))
-    d.text((230, 322), BEATS[idx]["en_sub"], font=f_tw, fill=INK + (205,))
+    d.text((66, 318), "FIG. 0" + str(idx + 1) + " //", font=f_tw, fill=accent + (235,))
+    d.text((230, 318), BEATS[idx]["en_sub"], font=f_tw, fill=INK + (205,))
+
+    # 剪報相機螢幕參數貼片（每頁都有！）
+    _draw_s2_lcd_sticker(base, idx, rng, accent=accent)
 
     # 勒索信字母一個個啪啪貼上
     rword = BEATS[idx]["ransom"]
     n_vis = min(len(rword.replace(" ", "")), int(lt / 0.06) + 3)
-    _draw_ransom_word(base, rword, W // 2, 1275, n_vis, rng, accent=accent)
+    _draw_ransom_word(base, rword, W // 2, 1315, n_vis, rng, accent=accent)
 
     # 各頁剪報貼片＋故意的大小反差＋膠帶（啪一下落定，不回彈）
     if idx == 0:
-        # 巨大相機鏡頭剪報壓住標題右下角＋膠帶固定
+        # 巨大相機鏡頭剪報＋膠帶固定
         cam = assets.cam_open if (step_idx % 8) < 4 else assets.cam_closed
-        _place_jitter(base, cam, 560, 745, rot=-4.0, rng=rng)
+        _place_jitter(base, cam, 555, 845, rot=-4.0, rng=rng)
         if lt >= 0.3:
-            _place_jitter(base, assets.tape_a, 340, 480, rot=0, rng=rng, jitter_px=1.2, jitter_rot=0.5)
+            _place_jitter(base, assets.tape_a, 335, 580, rot=0, rng=rng, jitter_px=1.2, jitter_rot=0.5)
         if lt >= 0.6:
-            _place_jitter(base, assets.tape_b, 790, 990, rot=0, rng=rng, jitter_px=1.2, jitter_rot=0.5)
+            _place_jitter(base, assets.tape_b, 785, 1085, rot=0, rng=rng, jitter_px=1.2, jitter_rot=0.5)
 
     elif idx == 1:
         # 開合交替（逐格展現睜眼→閉眼→睜眼）＋電光藍框線＋打字機標籤
         is_open = (lt < 0.7) or (1.2 <= lt < 2.2)
         cam = assets.cam_open if is_open else assets.cam_closed
-        _place_jitter(base, cam, 540, 760, rot=3.5 if is_open else -3.5, rng=rng)
-        _place_jitter(base, assets.tape_a, 320, 470, rot=0, rng=rng, jitter_px=1.5)
+        _place_jitter(base, cam, 540, 855, rot=3.5 if is_open else -3.5, rng=rng)
+        _place_jitter(base, assets.tape_a, 320, 565, rot=0, rng=rng, jitter_px=1.5)
         if lt >= 0.9:
             tag = Image.new("RGBA", (310, 74), accent + (255,))
             td = ImageDraw.Draw(tag)
             td.text((24, 18), "EYE: OPEN" if is_open else "EYE: SHUT", font=get_font(FONT_COURIER, 40), fill=(255, 255, 255, 255))
-            _place_jitter(base, tag, 770, 520, rot=6.0, rng=rng)
+            _place_jitter(base, tag, 770, 610, rot=6.0, rng=rng)
 
     elif idx == 2:
-        # 比例反差：巨大水花剪報（左上壓住標題）＋小小跑者剪報貼在右下
-        _place_jitter(base, assets.splash_big, 455, 650, rot=-5.0, rng=rng)
-        _place_jitter(base, assets.tape_a, 240, 410, rot=0, rng=rng, jitter_px=1.4)
+        # 比例反差：巨大水花剪報＋小小跑者剪報貼在右下
+        _place_jitter(base, assets.splash_big, 455, 760, rot=-5.0, rng=rng)
+        _place_jitter(base, assets.tape_a, 240, 520, rot=0, rng=rng, jitter_px=1.4)
         if lt >= 0.75:
-            _place_jitter(base, assets.runner_small, 775, 965, rot=7.5, rng=rng)
-            _place_jitter(base, assets.tape_b, 860, 810, rot=0, rng=rng, jitter_px=1.4)
+            _place_jitter(base, assets.runner_small, 775, 1040, rot=7.5, rng=rng)
+            _place_jitter(base, assets.tape_b, 860, 885, rot=0, rng=rng, jitter_px=1.4)
 
     elif idx == 3:
-        # 車燈半色調剪報橫貼＋流水剪報疊貼在下方＋掃描線條
-        _place_jitter(base, assets.trails_cut, 520, 620, rot=3.5, rng=rng)
-        _place_jitter(base, assets.tape_b, 770, 420, rot=0, rng=rng, jitter_px=1.4)
+        # 車燈半色調剪報橫貼＋流水剪報疊貼在下方
+        _place_jitter(base, assets.trails_cut, 535, 725, rot=3.5, rng=rng)
+        _place_jitter(base, assets.tape_b, 785, 525, rot=0, rng=rng, jitter_px=1.4)
         if lt >= 0.85:
-            _place_jitter(base, assets.silk_cut, 350, 965, rot=-6.0, rng=rng)
-            _place_jitter(base, assets.tape_a, 180, 780, rot=0, rng=rng, jitter_px=1.4)
+            _place_jitter(base, assets.silk_cut, 350, 1020, rot=-6.0, rng=rng)
+            _place_jitter(base, assets.tape_a, 180, 835, rot=0, rng=rng, jitter_px=1.4)
 
     elif idx == 4:
         # 手震剪報刻意大幅逐格抖動＋警示紅標籤貼上
-        _place_jitter(base, assets.shake_cut, 540, 755, rot=rng.uniform(-5.5, 5.5), rng=rng, jitter_px=9.0, jitter_rot=3.0)
-        _place_jitter(base, assets.tape_a, 300, 470, rot=0, rng=rng, jitter_px=2.0)
+        _place_jitter(base, assets.shake_cut, 540, 855, rot=rng.uniform(-5.5, 5.5), rng=rng, jitter_px=9.0, jitter_rot=3.0)
+        _place_jitter(base, assets.tape_a, 300, 570, rot=0, rng=rng, jitter_px=2.0)
         if lt >= 0.9:
             stamp = Image.new("RGBA", (340, 82), WARN_RED + (245,))
             sd = ImageDraw.Draw(stamp)
             sd.text((22, 18), "HAND SHAKE!", font=get_font(FONT_IMPACT, 46), fill=(255, 255, 255, 255))
-            _place_jitter(base, stamp, 745, 1020, rot=-8.0, rng=rng, jitter_px=4.0)
+            _place_jitter(base, stamp, 745, 1110, rot=-8.0, rng=rng, jitter_px=4.0)
 
     else:
-        # 第 6 頁結語：左快右慢兩張剪報並貼＋膠帶＋電光藍箭頭
-        _place_jitter(base, assets.fast_mini, 315, 725, rot=-6.0, rng=rng)
-        _place_jitter(base, assets.tape_a, 240, 520, rot=0, rng=rng, jitter_px=1.3)
+        # 第 6 頁結語：左快右慢兩張剪報並貼＋膠帶
+        _place_jitter(base, assets.fast_mini, 315, 815, rot=-6.0, rng=rng)
+        _place_jitter(base, assets.tape_a, 240, 610, rot=0, rng=rng, jitter_px=1.3)
         if lt >= 0.25:
-            _place_jitter(base, assets.slow_mini, 765, 765, rot=5.5, rng=rng)
-            _place_jitter(base, assets.tape_b, 840, 560, rot=0, rng=rng, jitter_px=1.3)
+            _place_jitter(base, assets.slow_mini, 765, 855, rot=5.5, rng=rng)
+            _place_jitter(base, assets.tape_b, 840, 650, rot=0, rng=rng, jitter_px=1.3)
         # 標籤
         lbl_f = Image.new("RGBA", (220, 56), INK + (255,))
         ImageDraw.Draw(lbl_f).text((24, 10), "調快＝凍結", font=get_font(FONT_ZH_SANS, 34), fill=PAPER + (255,))
-        _place_jitter(base, lbl_f, 315, 985, rot=-2.0, rng=rng)
+        _place_jitter(base, lbl_f, 315, 1070, rot=-2.0, rng=rng)
         if lt >= 0.25:
             lbl_s = Image.new("RGBA", (220, 56), accent + (255,))
             ImageDraw.Draw(lbl_s).text((24, 10), "調慢＝動感", font=get_font(FONT_ZH_SANS, 34), fill=(255, 255, 255, 255))
-            _place_jitter(base, lbl_s, 765, 1015, rot=2.0, rng=rng)
+            _place_jitter(base, lbl_s, 765, 1100, rot=2.0, rng=rng)
 
     # 底部中文文稿剪報條（帶螢光筆劃重點）
     _draw_zh_caption(base, idx, rng, accent=accent)
