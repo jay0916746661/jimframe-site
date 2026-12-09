@@ -1,5 +1,12 @@
 # AGENTS.md — Jim Lin Photography（GitHub Pages 靜態版）
 
+## Antigravity 工作規則（2026-12-09，每次開工先讀）
+1. **只在專案資料夾裡做**：一律在 `~/Projects/jimframe-site`（Antigravity 的 jimframe-site 專案）工作，先 `git pull`。不要在 `/tmp`、`~/.gemini/.../scratch` 另外 clone 或開工作資料夾（會一直跳權限詢問，產出也找不到）。
+2. **影片、圖像類任務先交樣張**：整支渲染前，先輸出 3 張關鍵畫面（開頭、中段、結尾，1080×1920 PNG），存到 Google Drive「AI 共同大腦/20_Gemini交件/antigravity/<卡號>/preview/」，在 PR（可先開 draft PR）或對話裡寫「樣張已交，等 Jim 回覆」後**停下來等**。Jim 回「可以」才整支渲染；回「改」就照意見改樣張再交。
+3. **成品位置固定**：影片、縮圖、大檔一律放「AI 共同大腦/20_Gemini交件/antigravity/<卡號>/」，不留在暫存區；PR 說明最後的 `## 產出` 寫這個路徑。
+4. **永遠不直接推 main**：要推就推 `agy/<卡號>` 分支並開 PR。權限詢問裡只要指令含 `push origin main`，一律選 No。
+
+
 給 Codex 與其他 AI agent 的工作規則。Claude 負責寫任務與審查，你負責實作。
 
 ## 專案是什麼
