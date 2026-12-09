@@ -45,3 +45,11 @@ node scripts/smoke.mjs http://localhost:8000/
 - 改主站：只動 `site-source/`，同樣開分支 `codex/<任務編號>` → PR 合回 `main`。不要動根目錄 `index.html`，除非任務要求。
 - 在 ChatGPT Sites 上線前，以 `main` 的 `site-source/` 為準；上線後如果在 Sites 那邊有直接改動，要把改動同步回 `site-source/` 並開 PR，讓 GitHub 永遠是最新版。
 - 驗證：`cd site-source && npm ci && npm run build`（可能需要 Linux 環境），做不到就在 PR 說明。
+
+## Antigravity 交件規則
+- 每個 PR 的說明最後要有一段 `## 產出`，包含三行：
+  - `花多久：xx 分`
+  - `交了什麼：一句白話`
+  - `產出連結：PR 以外的檔案位置`
+- 試做影片、截圖等大檔不進 repo，一律放到 Google Drive 桌面版同步資料夾的「我的雲端硬碟/AI 共同大腦/20_Gemini交件/antigravity/<卡號>/」，並在 `## 產出` 的 `產出連結` 寫這個路徑。
+- 之後的任務都在 Antigravity 的 jimframe-site 專案（`~/Projects/jimframe-site`）裡開，不在 scratch 另開 clone。
