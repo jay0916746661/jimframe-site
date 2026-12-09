@@ -14,7 +14,33 @@
   "bpm": 98,
   "mode": "major"
  },
- "images": {},
+ "images": {
+  "a01_tea": {
+   "src": "tools/reel-render/episodes/bubbletea/img/a01_tea.jpg",
+   "credit": "照片：Battlesnake1／Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Pearl_Milk_Tea_in_Chun_Shui_Tang.jpg"
+  },
+  "a01_hanlin": {
+   "src": "tools/reel-render/episodes/bubbletea/img/a01_hanlin.jpg",
+   "credit": "照片：阿道／Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:%E7%BF%B0%E6%9E%97%E8%8C%B6%E9%A4%A8%E5%82%B3%E8%97%9D%E5%BA%97_01.2024-07-08.jpg"
+  },
+  "a01_cst": {
+   "src": "tools/reel-render/episodes/bubbletea/img/a01_cst.jpg",
+   "credit": "照片：Ralff Nestor Nacor／Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Chun_Shui_Tang_(Original_Store),_Taichung,_Jan_2025_(1).jpg"
+  },
+  "a01_tpe": {
+   "src": "tools/reel-render/episodes/bubbletea/img/a01_tpe.jpg",
+   "credit": "照片：SuperMidget／Wikimedia Commons（公有領域）",
+   "page": "https://commons.wikimedia.org/wiki/File:Taipei_pearlmilktea.jpg"
+  },
+  "a01_hk": {
+   "src": "tools/reel-render/episodes/bubbletea/img/a01_hk.jpg",
+   "credit": "照片：Wpcpey／Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Chun_Shui_Tang_in_West_Kowloon_Station_2018.jpg"
+  }
+ },
  "lines": [
   {
    "zh": "珍珠奶茶是誰發明的？答案有兩個。",
@@ -23,9 +49,10 @@
     "兩個"
    ],
    "v": [
-    "q",
-    "？",
-    "兩家店都說是自己"
+    "photo",
+    "a01_tea",
+    "珍珠奶茶",
+    "tall"
    ]
   },
   {
@@ -36,9 +63,10 @@
     "1986"
    ],
    "v": [
-    "year",
-    "1986",
-    "台南・翰林茶館的說法"
+    "photo",
+    "a01_hanlin",
+    "1986・台南翰林茶館的說法",
+    "wide"
    ]
   },
   {
@@ -49,9 +77,10 @@
     "1987"
    ],
    "v": [
-    "year",
-    "1987",
-    "台中・春水堂的說法"
+    "photo",
+    "a01_cst",
+    "1987・台中春水堂的說法",
+    "wide"
    ]
   },
   {
@@ -87,9 +116,10 @@
     "全台灣"
    ],
    "v": [
-    "word",
-    "人人都能賣",
-    "Anyone could sell it"
+    "photo",
+    "a01_tpe",
+    "1990 年代中期・全台都能賣",
+    "tall"
    ]
   },
   {
@@ -99,9 +129,10 @@
     "全世界"
    ],
    "v": [
-    "word",
-    "紅到全世界",
-    "Then it went global"
+    "photo",
+    "a01_hk",
+    "香港西九龍站的春水堂",
+    "wide"
    ]
   },
   {

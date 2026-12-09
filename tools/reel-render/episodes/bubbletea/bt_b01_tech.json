@@ -14,7 +14,23 @@
   "bpm": 98,
   "mode": "major"
  },
- "images": {},
+ "images": {
+  "b01_tainan": {
+   "src": "tools/reel-render/episodes/bubbletea/img/b01_tainan.jpg",
+   "credit": "照片：Mint2005／Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:50Lan_Tainan_Dexing_Store,_Aug_2024.jpg"
+  },
+  "b01_tc": {
+   "src": "tools/reel-render/episodes/bubbletea/img/b01_tc.jpg",
+   "credit": "照片：Saimmx／Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:50-Lan_Yizhong_Store_20250521_181507.jpg"
+  },
+  "b01_queue": {
+   "src": "tools/reel-render/episodes/bubbletea/img/b01_queue.jpg",
+   "credit": "照片：玄史生／Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:People_waiting_in_front_of_50_Lan_Minsheng_Store_20210228.jpg"
+  }
+ },
  "lines": [
   {
    "zh": "50嵐一開始，只是台南路邊的一個小攤。",
@@ -23,9 +39,10 @@
     "小攤"
    ],
    "v": [
-    "word",
-    "台南路邊攤",
-    "A street stall"
+    "photo",
+    "b01_tainan",
+    "台南的 50嵐門市（2024）",
+    "wide"
    ]
   },
   {
@@ -88,9 +105,10 @@
     "2002"
    ],
    "v": [
-    "year",
-    "2002",
-    "第一次離開台南"
+    "photo",
+    "b01_tc",
+    "2002 年起進台中・台中門市（2025）",
+    "tall"
    ]
   },
   {
@@ -101,11 +119,10 @@
     "600"
    ],
    "v": [
-    "num",
-    600,
-    "",
-    "家",
-    "全台門市"
+    "photo",
+    "b01_queue",
+    "全台超過 600 家・台北門市排隊（2021）",
+    "wide"
    ]
   },
   {
