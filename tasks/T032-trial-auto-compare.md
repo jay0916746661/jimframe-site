@@ -1,7 +1,7 @@
 ---
 id: T032
 title: 試驗片 72 小時自動對照（贏 1.5 倍就開 Issue 通知 Jim）
-status: open
+status: review
 size: M   # 一兩小時
 owner: Antigravity
 ---
@@ -22,10 +22,10 @@ Jim 的規則（2026-12-04）：每支正片配一支試驗片（`ig_queue.csv` 
 3. 參數 `--dry-run`：只印結果，不寫檔、不開 Issue。
 
 ## 驗收標準
-- [ ] `python tools/meta-poster/trial_compare.py --dry-run` 在沒有 token 的環境會清楚說「沒有 token」並正常結束
-- [ ] 配對邏輯有測試（假資料：一組 -t 配得到、一組配不到）
-- [ ] 同一對不會重複比對、不會重複開 Issue
-- [ ] 程式碼、CSV 裡沒有任何 token
+- [x] `python tools/meta-poster/trial_compare.py --dry-run` 在沒有 token 的環境會清楚說「沒有 token」並正常結束
+- [x] 配對邏輯有測試（假資料：一組 -t 配得到、一組配不到）
+- [x] 同一對不會重複比對、不會重複開 Issue
+- [x] 程式碼、CSV 裡沒有任何 token
 
 ## 不要動
 - 不刪任何貼文、不改 `ig_queue.csv` 的既有列
@@ -39,4 +39,7 @@ Jim 的規則（2026-12-04）：每支正片配一支試驗片（`ig_queue.csv` 
 4. 沒做到的：哪些沒完成、哪裡不確定
 
 ## 實作紀錄
-（Antigravity 完成後填寫）
+- 新增 `tools/meta-poster/trial_compare.py`：沿用 `ig_insights.py`／`meta.py` 的 token 與 Graph API 抓取邏輯，比對滿 72 小時的 `SS_PERFORMANCE` 試驗片（`-t`／`-exp-t`），結果寫入 `social/insights/trial_results.csv`，勝出（觀看或分享 ≥ 1.5 倍）時開 GitHub Issue 提醒 Jim 手動刪正片；支援 `--dry-run` 與重複比對／重複開 Issue 防護。
+- 新增 `.github/workflows/trial-compare.yml`：每天台北時間 10:15（UTC 02:15）自動執行，支援 `workflow_dispatch`（含 `dry_run` 選項），並只 commit `social/insights/trial_results.csv`。
+- 新增 `tools/meta-poster/trial_compare_test.py`：7 項不打網路單元測試全數通過（配對、72 小時門檻、1.5 倍判定、防重複比對與防重複開 Issue、`--dry-run`、無 token 正常結束、無 token 外洩、workflow 設定）。
+- 實測 `META_USER_TOKEN="" python3 tools/meta-poster/trial_compare.py --dry-run` 清楚輸出「沒有 token」並以 exit code 0 結束；未實打線上 Meta API（本機無 token，待合併後透過 Actions 手動觸發驗證）。
