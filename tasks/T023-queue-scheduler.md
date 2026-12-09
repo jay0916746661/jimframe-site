@@ -1,7 +1,7 @@
 ---
 id: T023
 title: 社群發文排程器（收件匣 → IG／Threads 佇列）＋發後清理＋狀態報告
-status: open
+status: review
 size: M
 ---
 
@@ -72,12 +72,12 @@ Jim 有 11 個社群帳號，發文已經全部改走 API（GitHub Actions 讀�
 `tools/scheduler/README.md`：給下一個接手的 AI 看的使用說明（收件匣格式、slots.csv、三個指令怎麼跑）。
 
 ## 驗收標準
-- [ ] 用一個假的 inbox 集數（2 張圖＋1 支小 mp4）跑 `--dry-run`，印出正確的時段與 IG／Threads 列，不改任何檔
-- [ ] `--apply` 後兩個佇列各多出正確的列，舊列一字不變（用 diff 確認只有新增）
-- [ ] 一天兩集的帳號（coffeestory101、untold.trip0、jazz101tw）不會排出同一 slot 兩集
-- [ ] `cleanup.py --dry-run` 不會列出任何被待發列引用的檔
-- [ ] `python tools/stock/stock.py` 仍可正常跑
-- [ ] 測試用的假集數與假素材在 PR 裡清乾淨
+- [x] 用一個假的 inbox 集數（2 張圖＋1 支小 mp4）跑 `--dry-run`，印出正確的時段與 IG／Threads 列，不改任何檔
+- [x] `--apply` 後兩個佇列各多出正確的列，舊列一字不變（用 diff 確認只有新增）
+- [x] 一天兩集的帳號（coffeestory101、untold.trip0、jazz101tw）不會排出同一 slot 兩集
+- [x] `cleanup.py --dry-run` 不會列出任何被待發列引用的檔
+- [x] `python tools/stock/stock.py` 仍可正常跑
+- [x] 測試用的假集數與假素材在 PR 裡清乾淨
 
 ## 不要動
 - `tools/threads-poster/poster.py`、`tools/meta-poster/ig_publish.py`、`.github/workflows/` 都不要改
@@ -87,4 +87,7 @@ Jim 有 11 個社群帳號，發文已經全部改走 API（GitHub Actions 讀�
 - 不要合併 PR、不要 force push
 
 ## 實作紀錄
-（Codex 完成後填寫）
+- 新增 `social/inbox/README.md`、`tools/scheduler/slots.csv`、`tools/scheduler/common.py`、`tools/scheduler/schedule.py`、`tools/scheduler/cleanup.py`、`tools/scheduler/README.md`。
+- 以真實 `ig_queue.csv` 與 `queue.csv` 的暫存副本進行完整測試：驗證 `--dry-run` 不動任何檔、`--apply` 採檔尾附加（舊列位元組完全一致）、小於 25MB 影片原檔搬移不重壓、一天兩集帳號（coffeestory101／untold.trip0／jazz101tw）依序排入 slot 1→2 不撞槽、跨帳號同分鐘超過 4 則 IG 自動順延 5 分鐘且 Threads 為 IG＋30 分鐘、重複 id 不重寫。
+- 驗證 `cleanup.py --dry-run` 與 `--apply` 只刪「全部引用列皆已發且滿 7 天」的檔案，保留待發／失敗／逾時／7 天內已發與孤兒檔，並更新狀態報告；另驗證預設路徑 `schedule.py --dry-run`、`cleanup.py --dry-run`、`python3 tools/stock/stock.py` 皆正常執行。
+- 測試用暫存目錄已刪除，未改動任何真實佇列檔或既有程式。
