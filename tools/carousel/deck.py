@@ -59,6 +59,7 @@ STYLE = {
     "mountainsea":   dict(bg="#eaf0ee", fg="#17262a", accent="#2b6f8a", sub="#6c7d80", account="taiwan.mountainsea", folder="mountainsea"),
     "jimframe":      dict(bg="#111111", fg="#f2f2f2", accent="#d9b26f", sub="#9a9a9a", account="jimframe", folder="jimframe"),
     "rent":          dict(bg="#18362c", fg="#f4eee2", accent="#f0a43a", sub="#a9b8b0", account="untold.rent", folder="untold.rent"),
+    "bubbletea":     dict(bg="#4a2e1f", fg="#f6ead6", accent="#f0b35a", sub="#c2a98f", account="bubbletea.origins", folder="bubbletea.origins"),
     "brand":         dict(bg="#0f1b2d", fg="#f2ead8", accent="#c9a45c", sub="#8d93a0", account="brand.origins.tw", folder="brand.origins.tw"),
     "camerakong":    dict(bg="#161616", fg="#efe9df", accent="#d6a23a", sub="#8f8a80", account="camerakong.tw", folder="camerakong"),
     "dessert":       dict(bg="#fbf8f3", fg="#2a2420", accent="#c2185b", sub="#8a817a", account="dessert.origins", folder="dessert"),

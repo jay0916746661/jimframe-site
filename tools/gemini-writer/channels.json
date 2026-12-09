@@ -14,6 +14,7 @@
   "mountainsea":  {"name": "台灣山與海", "accounts": ["taiwan.mountainsea", "love.manual.tw"]},
   "jimframe":     {"name": "JimFrame 拍照這件事", "accounts": ["jimframe"], "min_chars": 100, "max_chars": 160},
   "rent":         {"name": "房東沒說的事", "accounts": ["untold.rent"]},
+  "bubbletea":    {"name": "手搖飲的身世", "accounts": ["bubbletea.origins"]},
   "brand":        {"name": "品牌的身世", "accounts": ["brand.origins.tw"]},
   "camerakong":   {"name": "相機控", "accounts": ["camerakong.tw"]},
   "dessert":      {"name": "甜點的身世", "accounts": ["dessert.origins"]},

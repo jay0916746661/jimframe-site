@@ -1,0 +1,123 @@
+{
+ "id": "bt_a01_tech",
+ "brand": "手搖飲的身世",
+ "tag": "珍奶｜誰發明的",
+ "accent": [
+  "#f6d29a",
+  "#c8783a"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 98,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "珍珠奶茶是誰發明的？答案有兩個。",
+   "en": "Who invented bubble milk tea? There are two answers.",
+   "hl": [
+    "兩個"
+   ],
+   "v": [
+    "q",
+    "？",
+    "兩家店都說是自己"
+   ]
+  },
+  {
+   "zh": "台南翰林茶館說，1986 年，創辦人在鴨母寮市場買了白色粉圓，加進奶茶。",
+   "say": "台南翰林茶館說，一九八六年，創辦人在鴨母寮市場買了白色粉圓，加進奶茶。",
+   "en": "Hanlin Tea Room in Tainan says its founder added white tapioca balls to milk tea in 1986.",
+   "hl": [
+    "1986"
+   ],
+   "v": [
+    "year",
+    "1986",
+    "台南・翰林茶館的說法"
+   ]
+  },
+  {
+   "zh": "台中春水堂說，1987 年，20 歲的員工林秀慧把粉圓倒進冰奶茶。",
+   "say": "台中春水堂說，一九八七年，二十歲的員工林秀慧把粉圓倒進冰奶茶。",
+   "en": "Chun Shui Tang in Taichung says 20-year-old employee Lin Hsiu-hui did it in 1987.",
+   "hl": [
+    "1987"
+   ],
+   "v": [
+    "year",
+    "1987",
+    "台中・春水堂的說法"
+   ]
+  },
+  {
+   "zh": "兩家為了誰才是第一個，打過官司。",
+   "en": "The two chains went to court over who was first.",
+   "hl": [
+    "打過官司"
+   ],
+   "v": [
+    "cmp",
+    "翰林 1986",
+    "春水堂 1987",
+    "兩家都說自己是第一個"
+   ]
+  },
+  {
+   "zh": "但兩家都沒有替珍奶申請專利或商標。",
+   "en": "But neither patented or trademarked the drink.",
+   "hl": [
+    "沒有"
+   ],
+   "v": [
+    "word",
+    "沒有專利",
+    "No patent, no trademark"
+   ]
+  },
+  {
+   "zh": "所以到了 1990 年代中期，全台灣的茶店都能賣。",
+   "say": "所以到了一九九零年代中期，全台灣的茶店都能賣。",
+   "en": "So by the mid-1990s, tea shops all over Taiwan were selling it.",
+   "hl": [
+    "全台灣"
+   ],
+   "v": [
+    "word",
+    "人人都能賣",
+    "Anyone could sell it"
+   ]
+  },
+  {
+   "zh": "一杯沒人獨佔的飲料，後來紅到全世界。",
+   "en": "A drink nobody owned went on to conquer the world.",
+   "hl": [
+    "全世界"
+   ],
+   "v": [
+    "word",
+    "紅到全世界",
+    "Then it went global"
+   ]
+  },
+  {
+   "zh": "你站哪一邊？留言告訴我。",
+   "en": "Which side are you on? Tell me in the comments.",
+   "hl": [
+    "哪一邊"
+   ],
+   "v": [
+    "chips",
+    [
+     "翰林",
+     "春水堂"
+    ],
+    "留言選一邊"
+   ]
+  }
+ ]
+}

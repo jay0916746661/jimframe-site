@@ -1,0 +1,127 @@
+{
+ "id": "bt_b01_tech",
+ "brand": "手搖飲的身世",
+ "tag": "50嵐｜從路邊攤開始",
+ "accent": [
+  "#f6d29a",
+  "#c8783a"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 98,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "50嵐一開始，只是台南路邊的一個小攤。",
+   "en": "50 Lan started as a tiny street stall in Tainan.",
+   "hl": [
+    "小攤"
+   ],
+   "v": [
+    "word",
+    "台南路邊攤",
+    "A street stall"
+   ]
+  },
+  {
+   "zh": "1994 年，馬紹維和妹妹馬雅芬湊了 1 萬元開店。",
+   "say": "一九九四年，馬紹維和妹妹馬雅芬湊了一萬元開店。",
+   "en": "In 1994, Ma Shao-wei and his sister pooled NT$10,000.",
+   "hl": [
+    "1 萬元"
+   ],
+   "v": [
+    "num",
+    10000,
+    "$",
+    "元",
+    "兄妹湊出來的開店錢"
+   ]
+  },
+  {
+   "zh": "攤子擺在媽媽的雞排攤旁邊，木工是爸爸幫忙做的。",
+   "en": "Next to their mom's fried chicken stand; dad built the cart.",
+   "hl": [
+    "爸爸"
+   ],
+   "v": [
+    "word",
+    "一家人開的攤",
+    "A family stall"
+   ]
+  },
+  {
+   "zh": "店名，是他在雜誌上看到的日本姓氏「五十嵐」。",
+   "en": "The name came from a Japanese surname he saw in a magazine.",
+   "hl": [
+    "五十嵐"
+   ],
+   "v": [
+    "word",
+    "五十嵐",
+    "Igarashi"
+   ]
+  },
+  {
+   "zh": "他堅持用茶葉現泡、不用茶粉，價格比同業貴一倍。",
+   "en": "Freshly brewed leaves, no powder, at twice the usual price.",
+   "hl": [
+    "貴一倍"
+   ],
+   "v": [
+    "cmp",
+    "同業",
+    "貴一倍",
+    "賣得比別人貴"
+   ]
+  },
+  {
+   "zh": "2002 年到台中開第一家店，還是比當地貴 5 元。",
+   "say": "二零零二年到台中開第一家店，還是比當地貴五元。",
+   "en": "Its first Taichung store in 2002 still charged NT$5 more.",
+   "hl": [
+    "2002"
+   ],
+   "v": [
+    "year",
+    "2002",
+    "第一次離開台南"
+   ]
+  },
+  {
+   "zh": "現在，全台超過 600 家門市。",
+   "say": "現在，全台超過六百家門市。",
+   "en": "Today it has over 600 stores in Taiwan.",
+   "hl": [
+    "600"
+   ],
+   "v": [
+    "num",
+    600,
+    "",
+    "家",
+    "全台門市"
+   ]
+  },
+  {
+   "zh": "你在 50嵐都點什麼？",
+   "en": "What do you order at 50 Lan?",
+   "hl": [
+    "點什麼"
+   ],
+   "v": [
+    "chips",
+    [
+     "純茶",
+     "奶茶"
+    ],
+    "留言告訴我"
+   ]
+  }
+ ]
+}

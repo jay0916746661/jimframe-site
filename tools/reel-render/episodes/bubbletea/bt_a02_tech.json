@@ -1,0 +1,124 @@
+{
+ "id": "bt_a02_tech",
+ "brand": "手搖飲的身世",
+ "tag": "泡沫紅茶｜為什麼要搖",
+ "accent": [
+  "#f6d29a",
+  "#c8783a"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 98,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "手搖飲，為什麼要「搖」？",
+   "en": "Why do we shake Taiwanese tea drinks?",
+   "hl": [
+    "搖"
+   ],
+   "v": [
+    "q",
+    "？",
+    "不是只為了好看"
+   ]
+  },
+  {
+   "zh": "1980 年代，店家把泡好的紅茶加糖水和冰塊，用力搖。",
+   "say": "一九八零年代，店家把泡好的紅茶加糖水和冰塊，用力搖。",
+   "en": "In the 1980s, shops shook brewed tea with syrup and ice.",
+   "hl": [
+    "用力搖"
+   ],
+   "v": [
+    "year",
+    "1980s",
+    "泡沫紅茶出現"
+   ]
+  },
+  {
+   "zh": "搖出來的那一層泡沫，就是「泡沫紅茶」名字的由來。",
+   "en": "The foam on top gave 'foam black tea' its name.",
+   "hl": [
+    "泡沫"
+   ],
+   "v": [
+    "word",
+    "泡沫紅茶",
+    "Foam black tea"
+   ]
+  },
+  {
+   "zh": "一開始用手搖，後來才改用機器。",
+   "en": "First by hand, later by machine.",
+   "hl": [
+    "機器"
+   ],
+   "v": [
+    "cmp",
+    "手搖",
+    "機器",
+    "搖杯的進化"
+   ]
+  },
+  {
+   "zh": "那第一家是誰？台南雙全紅茶說，1949 年就開始賣。",
+   "say": "那第一家是誰？台南雙全紅茶說，一九四九年就開始賣。",
+   "en": "Who was first? Shuang Chuan in Tainan says it started in 1949.",
+   "hl": [
+    "1949"
+   ],
+   "v": [
+    "year",
+    "1949",
+    "台南・雙全紅茶的說法"
+   ]
+  },
+  {
+   "zh": "台中則說，1980 年代中國醫藥大學附近的茶行，改賣泡沫紅茶給學生。",
+   "say": "台中則說，一九八零年代中國醫藥大學附近的茶行，改賣泡沫紅茶給學生。",
+   "en": "Taichung says tea shops near China Medical University started it for students in the 1980s.",
+   "hl": [
+    "台中"
+   ],
+   "v": [
+    "cmp",
+    "台南 1949",
+    "台中 1980s",
+    "兩種起源說法"
+   ]
+  },
+  {
+   "zh": "到現在，兩邊都沒有確切證據。",
+   "en": "Neither side has solid proof.",
+   "hl": [
+    "沒有確切證據"
+   ],
+   "v": [
+    "word",
+    "沒有定論",
+    "Still unsettled"
+   ]
+  },
+  {
+   "zh": "你覺得起源在哪？留言選一個。",
+   "en": "Where do you think it started?",
+   "hl": [
+    "起源"
+   ],
+   "v": [
+    "chips",
+    [
+     "台南",
+     "台中"
+    ],
+    "留言選一個"
+   ]
+  }
+ ]
+}
