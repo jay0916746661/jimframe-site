@@ -881,6 +881,8 @@ GENDER_LABEL = {"F": "女", "M": "男", "U": "未知"}
 
 def fetch_audience(graph, result, out_dir, now, secrets):
     """粉絲輪廓（follower_demographics）：只抓追蹤 >= 100 的帳號；失敗只記在檔案裡，不影響主流程。"""
+    out_dir = pathlib.Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
     rows, notes = [], []
     date = f"{now:%Y-%m-%d}"
     for username, ig_id, token, followers in result.get("audience_src") or []:
@@ -889,7 +891,19 @@ def fetch_audience(graph, result, out_dir, now, secrets):
         except (TypeError, ValueError):
             fc = 0
         if fc < AUDIENCE_MIN:
-            notes.append((username, fc, f"追蹤未滿 {AUDIENCE_MIN}，Meta 不提供輪廓"))
+            reason = f"追蹤未滿 {AUDIENCE_MIN}，Meta 不提供輪廓"
+            notes.append((username, fc, reason))
+            rows.append(
+                {
+                    "date": date,
+                    "username": username,
+                    "followers_count": fc,
+                    "breakdown": "note",
+                    "key": "追蹤數不足100",
+                    "value": 0,
+                    "note": reason,
+                }
+            )
             continue
         for bd in AUDIENCE_BREAKDOWNS:
             try:
@@ -906,8 +920,11 @@ def fetch_audience(graph, result, out_dir, now, secrets):
                                  "breakdown": bd, "key": key, "value": item.get("value"), "note": ""})
             except Exception as exc:  # noqa: BLE001
                 msg = shorten(scrub(exc, secrets))
+                print(f"粉絲輪廓略過 {username}（{bd}）：{msg}", flush=True)
                 rows.append({"date": date, "username": username, "followers_count": fc,
                              "breakdown": bd, "key": "", "value": "", "note": msg})
+                if is_account_permission(msg):
+                    break
     buf = io.StringIO()
     w = csv.DictWriter(buf, fieldnames=AUDIENCE_COLUMNS, lineterminator="\n")
     w.writeheader()
@@ -923,6 +940,8 @@ def fetch_audience(graph, result, out_dir, now, secrets):
 def render_audience(rows, notes, now, csv_name):
     by_acct = {}
     for r in rows:
+        if r.get("breakdown") == "note":
+            continue
         by_acct.setdefault(r["username"], {"fc": r["followers_count"], "bd": {}, "err": set()})
         a = by_acct[r["username"]]
         if r["note"] and r["note"] != "沒有資料":
