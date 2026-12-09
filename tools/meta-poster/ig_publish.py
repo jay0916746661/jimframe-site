@@ -216,7 +216,11 @@ def main():
     for r in rows:
         if r["status"] != "待發":
             continue
-        at = datetime.strptime(r["publish_at"], "%Y-%m-%d %H:%M").replace(tzinfo=TPE)
+        try:  # 一列時間格式錯不能拖垮整個佇列（12/8 曾因 2027-01-12T21:00 全部卡住）
+            at = datetime.strptime(r["publish_at"].strip().replace("T", " ")[:16], "%Y-%m-%d %H:%M").replace(tzinfo=TPE)
+        except ValueError:
+            print(f"略過時間格式錯誤的列：{r.get('id')} {r.get('publish_at')!r}")
+            continue
         if at > now:
             continue
         if now - at > LATE:
