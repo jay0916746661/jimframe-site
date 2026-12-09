@@ -41,5 +41,15 @@
   > 主題：攝影小技巧｜快門速度
   > 完整相簿與更多作品在主頁連結 @jimframe
 
+## 第二版 S1（`jimframe-shutter-s1-v2`，對齊藝術101 mh64 標準）
+- **狀態**：產片腳本 `tools/video-styles/jimframe/render_s1_v2.py` 已就緒並通過全場景／轉場／音訊 dry-run 測試，**目前等待 4 支 Veo 素材放入 Google Drive**（依規則不以手繪圖示替代）。
+- **需放入位置**：`我的雲端硬碟/AI 共同大腦/20_Gemini交件/veo影片/`
+- **需放入 4 支檔名關鍵字**：含 `shutter`（快門簾特寫）、`splash`（凍結水花）、`waterfall`（絲絹流水）、`trails`（車燈光軌）的 `.mp4`／`.mov`。
+- **素材到位後一鍵產出**：
+  ```bash
+  python3 tools/video-styles/jimframe/render_s1_v2.py
+  ```
+  將自動裁切右下浮水印、左上加註「AI 動畫示意（Gemini Veo）」、採冷色高級配色（`#121214` 墨黑／`#1B2556` 靛藍／`#EDEDEA` 冷灰白＋單一強調色金 `#C9A24A`，無米黃紙板）與大號襯線快門數字（`1/1000`、`1/4″`、`1/50`），輸出 `jimframe-shutter-s1-v2.mp4` 與 4 張縮圖至 `T041/`。
+
 ## 備註
 - 本 PR 不含 `.mp4`／`.mp3`、未更動 `photos/`、`videos/` 或任何佇列 CSV；試用 Reel 排程待 Claude 審片確認後再寫入。

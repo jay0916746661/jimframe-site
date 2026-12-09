@@ -1,7 +1,7 @@
 ---
 id: T041
 title: JimFrame 攝影 IG 三種風格試驗片：快門速度（S0／S1／S2 各一支）
-status: review
+status: open
 size: M   # 一兩小時
 owner: Antigravity（Mac，因為要讀 photos/ 與存 Google Drive）
 ---
@@ -35,7 +35,7 @@ Jim 想知道攝影帳號 jimframe 的 Reel 用哪種風格比較有觀看。同
 3. 在 PR 裡只放：產生影片的腳本（`tools/video-styles/jimframe/`）＋一份 `drafts/jimframe/T041_trials.md`，列三支的檔名、Drive 路徑、建議文案（一句＋活動名＋「完整相簿在主頁連結」）。
 
 ## 驗收標準
-- [x] 三支都在 Drive 的 T041 資料夾，各 15–20 秒、9:16
+- [x] 三支都在 Drive 的 T041 資料夾，各 15–20 秒、9:16（第一版已完成；第二版 `jimframe-shutter-s1-v2` 待 4 支 Veo 素材到位後產出）
 - [x] 三支同一份文稿，每支只有一種風格
 - [x] 文稿照上面五點，參數只用卡片寫的數字，每點畫面上有參數顯示；沒有自己加數字、器材型號或品牌
 - [x] 沒有用到 Jim 的跳舞照片或網路圖片
@@ -47,7 +47,14 @@ Jim 想知道攝影帳號 jimframe 的 Reel 用哪種風格比較有觀看。同
 - 不發文、不合併、不推 main、不放金鑰
 
 ## 實作紀錄
-- 新增 `tools/video-styles/jimframe/`（`common.py`、`illustrations.py`、`render_s0.py`、`render_s1.py`、`render_s2.py`、`build_all.py`）與 `drafts/jimframe/T041_trials.md`。
-- 依更新後任務卡更新共用文稿與相機螢幕數字參數顯示（僅使用 `1/1000`、`1/60`、`2"`（2 秒）、`約 1/1000 秒以上`、`約 1/4～幾秒`、`通常好幾秒`、`1／焦距`、`50mm`、`1/50 秒以上`，保留「約」「通常」「經驗法則」，不加光圈／ISO／品牌）。
-- 以純程式繪製圖示與動畫產出三支 1080×1920、19.0 秒、30fps、含合成音效（無配音）的試驗 Reel：`jimframe-shutter-s0.mp4`、`jimframe-shutter-s1.mp4`、`jimframe-shutter-s2.mp4`，以及各 4 張縮圖（第 1、5、10、15 秒），覆蓋更新至 Google Drive 同步資料夾 `我的雲端硬碟/AI 共同大腦/20_Gemini交件/antigravity/T041/`。
-- 驗證：`ffprobe` 確認三支皆為 1080×1920、19.0s、30fps、含音訊；逐張目視檢查縮圖確認每點畫面上都有相機螢幕風格參數顯示、字體清晰不重疊、三種風格界線分明不混用。
+- 第一版：已完成 `tools/video-styles/jimframe/`（S0／S1／S2 腳本）與 `drafts/jimframe/T041_trials.md`，三支第一版成片與 12 張縮圖已存於 Google Drive `T041/`。
+- 第二版準備（對齊 mh64 品質標準）：已新增 `tools/video-styles/jimframe/render_s1_v2.py`（冷色系 `#121214`／`#1B2556`／`#EDEDEA`＋單一強調色金 `#C9A24A`、禁止米黃紙板、大號襯線數字 `1/1000`／`1/4″`／`1/50`、英文書寫體 `Freeze`/`Trails`/`Hand-held`、雙語字幕、自動裁切 Veo 右下浮水印並於左上標「AI 動畫示意（Gemini Veo）」、已通過全 6 場與轉場＋音訊 dry-run 測試）。
+- 待辦阻塞：檢查 Google Drive `AI 共同大腦/20_Gemini交件/veo影片/` 目前僅有既有舊檔，尚缺 4 支檔名含 `splash`／`trails`／`waterfall`／`shutter` 的 Veo 影片。依規則不以手繪圖示替代，待 4 支 Veo 放入後即可執行 `python3 tools/video-styles/jimframe/render_s1_v2.py` 產出 `jimframe-shutter-s1-v2.mp4` 與 4 張縮圖。
+
+## 第二版要求（Jim 2026-12-09 看完第一版）
+第一版不合格：圖示太粗糙（網點＋叉叉畫的光軌）、S2 紙板太黃、勒索信字母太亂沒資訊量。**品質標準＝藝術101 mh64《雨中的橋》S1 那支**（做法：`tools/video-styles/paper-card/motion_mh64_example.py`、`docs/video-styles/01-paper-card-story.md`）：
+- **主畫面要是真實感影像，不是程式畫的圖示。** 用 Jim 在 Gemini Veo 生成、放在 Google Drive「AI 共同大腦/20_Gemini交件/veo影片」的 4 支：凍結水花、車燈光軌、絲絹流水、快門簾特寫（檔名含 splash／trails／waterfall／shutter；還沒放進去就先等，不要用程式畫的替代）。Veo 片段照 `docs/video-styles/` 的 Veo 規則處理：裁掉右下浮水印、左上標「AI 動畫示意（Gemini Veo）」。
+- **配色改冷色、高級：** 墨黑 #121214、靛藍 #1B2556、冷灰白 #EDEDEA，強調色只用一個（朱紅 #A8281E 或金 #C9A24A）。**禁止米黃、黃色紙板。**
+- **字：** 大號襯線數字秀參數（像 mh64 的「1857」那樣大）：1/1000、1/4″、1/50；英文書寫體小標（Freeze／Trails／Hand-held）；雙語字幕。拿掉勒索信拼字。
+- 動作：每 1–1.5 秒一個動作；卡片掉入、金線圈重點、數字滾動（例如 1/1000 → 1/4″）。
+- 這次先只做 **S1 一支**（`jimframe-shutter-s1-v2`），做到 mh64 的水準再談其他風格。S0、S2 第一版保留不用重做。
