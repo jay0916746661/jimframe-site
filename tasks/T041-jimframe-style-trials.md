@@ -1,7 +1,7 @@
 ---
 id: T041
 title: JimFrame 攝影 IG 三種風格試驗片：快門速度（S0／S1／S2 各一支）
-status: open
+status: review
 size: M   # 一兩小時
 owner: Antigravity（Mac，因為要讀 photos/ 與存 Google Drive）
 ---
@@ -33,16 +33,19 @@ Jim 想知道攝影帳號 jimframe 的 Reel 用哪種風格比較有觀看。同
 3. 在 PR 裡只放：產生影片的腳本（`tools/video-styles/jimframe/`）＋一份 `drafts/jimframe/T041_trials.md`，列三支的檔名、Drive 路徑、建議文案（一句＋活動名＋「完整相簿在主頁連結」）。
 
 ## 驗收標準
-- [ ] 三支都在 Drive 的 T041 資料夾，各 15–20 秒、9:16
-- [ ] 三支同一份文稿，每支只有一種風格
-- [ ] 文稿照上面五點，沒有自己加數字、器材型號或品牌
-- [ ] 沒有用到 Jim 的跳舞照片或網路圖片
-- [ ] PR 沒有 mp4／mp3、沒動 `photos/` `videos/` 和任何佇列 csv
-- [ ] PR 說明最後有 `## 產出`（花多久、交了什麼、Drive 路徑）
+- [x] 三支都在 Drive 的 T041 資料夾，各 15–20 秒、9:16
+- [x] 三支同一份文稿，每支只有一種風格
+- [x] 文稿照上面五點，沒有自己加數字、器材型號或品牌
+- [x] 沒有用到 Jim 的跳舞照片或網路圖片
+- [x] PR 沒有 mp4／mp3、沒動 `photos/` `videos/` 和任何佇列 csv
+- [x] PR 說明最後有 `## 產出`（花多久、交了什麼、Drive 路徑）
 
 ## 不要動
 - 佇列檔（排程由 Claude 審完片再寫）、`photos/` `videos/` 既有檔
 - 不發文、不合併、不推 main、不放金鑰
 
 ## 實作紀錄
-（完成後填寫）
+- 新增 `tools/video-styles/jimframe/`（`common.py`、`illustrations.py`、`render_s0.py`、`render_s1.py`、`render_s2.py`、`build_all.py`）與 `drafts/jimframe/T041_trials.md`。
+- 以純程式繪製圖示與動畫（相機快門開合、水花、跑步者、車燈光軌、流水、手震）產出三支 1080×1920、18.0 秒、30fps、含合成音效（無配音）的試驗 Reel：`jimframe-shutter-s0.mp4`、`jimframe-shutter-s1.mp4`、`jimframe-shutter-s2.mp4`，以及各 4 張縮圖（第 1、5、10、15 秒），全部存入 Google Drive 同步資料夾 `我的雲端硬碟/AI 共同大腦/20_Gemini交件/antigravity/T041/`。
+- 驗證：`ffprobe` 確認三支皆為 1080×1920、18.0s、30fps、含音訊且檔案皆小於 15MB；並逐張目視檢查 12 張縮圖確認字體清晰、三種風格界線分明不混用、文稿與任務卡五點完全一致且無新增數字或品牌。
+- 未更動 `photos/`、`videos/` 或任何佇列 CSV，亦未提交任何影音檔進 PR。
