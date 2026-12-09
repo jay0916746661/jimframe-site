@@ -48,3 +48,11 @@ Jim 想知道攝影帳號 jimframe 的 Reel 用哪種風格比較有觀看。同
 
 ## 實作紀錄
 （完成後填寫）
+
+## 第二版要求（Jim 2026-12-09 看完第一版）
+第一版不合格：圖示太粗糙（網點＋叉叉畫的光軌）、S2 紙板太黃、勒索信字母太亂沒資訊量。**品質標準＝藝術101 mh64《雨中的橋》S1 那支**（做法：`tools/video-styles/paper-card/motion_mh64_example.py`、`docs/video-styles/01-paper-card-story.md`）：
+- **主畫面要是真實感影像，不是程式畫的圖示。** 用 Jim 在 Gemini Veo 生成、放在 Google Drive「AI 共同大腦/20_Gemini交件/veo影片」的 4 支：凍結水花、車燈光軌、絲絹流水、快門簾特寫（檔名含 splash／trails／waterfall／shutter；還沒放進去就先等，不要用程式畫的替代）。Veo 片段照 `docs/video-styles/` 的 Veo 規則處理：裁掉右下浮水印、左上標「AI 動畫示意（Gemini Veo）」。
+- **配色改冷色、高級：** 墨黑 #121214、靛藍 #1B2556、冷灰白 #EDEDEA，強調色只用一個（朱紅 #A8281E 或金 #C9A24A）。**禁止米黃、黃色紙板。**
+- **字：** 大號襯線數字秀參數（像 mh64 的「1857」那樣大）：1/1000、1/4″、1/50；英文書寫體小標（Freeze／Trails／Hand-held）；雙語字幕。拿掉勒索信拼字。
+- 動作：每 1–1.5 秒一個動作；卡片掉入、金線圈重點、數字滾動（例如 1/1000 → 1/4″）。
+- 這次先只做 **S1 一支**（`jimframe-shutter-s1-v2`），做到 mh64 的水準再談其他風格。S0、S2 第一版保留不用重做。
