@@ -68,7 +68,6 @@ def riser(d=2.0):
 
 SFX = {
     'photo': lambda: [(0, shutter()), (.05, whoosh(.35))],
-    'veo': lambda: [(0, whoosh(.35))],
     'num': lambda: [(k * .08, tick()) for k in range(14)] + [(1.2, pop()), (1.2, glass())],
     'year': lambda: [(0, boom()), (.1, glass())] + [(k * .1, tick()) for k in range(10)],
     'word': lambda: [(0, shimmer()), (.1, glass())],

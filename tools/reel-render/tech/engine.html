@@ -34,20 +34,12 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05060a;
 .cmp{display:flex;align-items:center;gap:40px}
 .cmp .l{font-size:100px;font-weight:900;white-space:nowrap;color:rgba(255,255,255,.35)}
 .arrow{width:120px;height:6px;border-radius:3px;transform-origin:0 50%}
-#vl{position:absolute;inset:0}
-.vv{position:absolute;inset:0;opacity:0;background:#000}
-.vv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.vv .shade{position:absolute;left:0;right:0;bottom:0;height:760px;background:linear-gradient(transparent,rgba(0,0,0,.72))}
-.vv .shade2{position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(rgba(0,0,0,.55),transparent)}
-.vv .ai{position:absolute;left:64px;top:92px;font-size:28px;font-weight:700;letter-spacing:2px;color:rgba(255,255,255,.92);
-  padding:8px 18px;border-radius:999px;background:rgba(0,0,0,.45);border:2px solid rgba(255,255,255,.3)}
 #cap{position:absolute;left:70px;right:70px;top:1400px;text-align:center}
 #zh{font-size:64px;font-weight:800;line-height:1.38;letter-spacing:1px;text-shadow:0 4px 24px rgba(0,0,0,.7)}
 #zh b{-webkit-background-clip:text;background-clip:text;color:transparent}
 #enc{margin-top:22px;font-size:34px;line-height:1.35;color:rgba(255,255,255,.62)}
 </style></head><body>
 <div id="bg"><div class="glow" id="g1"></div><div class="glow" id="g2"></div><div id="grid"></div><div id="vig"></div><div id="grain"></div></div>
-<div id="vl"></div>
 <div id="top"><div id="dot"></div><div id="tag"></div><div id="brand"></div></div>
 <div id="bar"><div id="barfill"></div></div>
 <div id="stage"></div>
@@ -93,11 +85,6 @@ function build(d){
       const r=el('div','big',v[2]);r.style.fontSize='120px';r.style.backgroundImage=grad();
       w.append(l,a,r);n.appendChild(w);if(v[3])n.appendChild(el('div','sub',v[3]));Object.assign(o,{l,a,r});
     }
-     if(k==='veo'){
-       // 影片片段：frames 是 Python 預先抽好的 JPG（已裁切、對時），這裡只負責逐格換圖
-       const w=el('div','vv');const im=el('img');w.appendChild(im);w.appendChild(el('div','shade2'));w.appendChild(el('div','shade'));
-       w.appendChild(el('div','ai','AI 動畫示意（Gemini Veo）'));$('vl').appendChild(w);Object.assign(o,{vv:w,vim:im});S.push(o);return;
-     }
     st.appendChild(n);S.push(o);
   });
   // 自動縮字：大字超過 960px 就縮
@@ -114,13 +101,6 @@ function render(t){
   $('barfill').style.width=(cl(t/DUR)*100)+'%';
   S.forEach((o,i)=>{
     const a=o.s.start,b=o.s.end,L=t-a,len=b-a;
-    if(o.k==='veo'){
-      if(t<a-.05||t>b+.3){o.vv.style.opacity=0;return}
-      const L2=Math.max(0,t-a),fr=o.v[3],n=Math.min(fr.count-1,Math.floor(L2*fr.fps));
-      o.vv.style.opacity=Math.min(eo((t-a+.05)/.25),1-cl((t-b)/.3));
-      const u=fr.pattern.replace('%04d',String(n).padStart(4,'0'));if(o.vim.dataset.u!==u){o.vim.src=u;o.vim.dataset.u=u}
-      return;
-    }
     if(t<a-.05||t>b+.3){o.n.style.opacity=0;return}
     const inn=eo(L/.4),out=1-cl((t-b)/.3);
     o.n.style.opacity=Math.min(inn,out);
