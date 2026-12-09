@@ -1,7 +1,7 @@
 ---
 id: T032
 title: 試驗片 72 小時自動對照（贏 1.5 倍就開 Issue 通知 Jim）
-status: backlog
+status: open
 size: M   # 一兩小時
 owner: Antigravity
 ---
