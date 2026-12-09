@@ -6,6 +6,9 @@ Jim 看過 `bt_a01` 珍奶 S1 版後說「這個版本非常好」，這個頻�
 ## 檔案
 | 檔 | 用途 |
 |---|---|
+| `bt_common.py` | a02 起的共用：示意圖（地圖小卡、泡沫杯、雪克杯、搖茶機、路邊攤、雜誌、長條圖）、字幕數字不拆行、通用 render；新集數 `from bt_common import *` |
+| `a02.py`、`b01.py` | 泡沫紅茶、50嵐 S1 版（檔頭寫出處） |
+| `sfx_bt.py` | a02／b01 合成音效：`python3 sfx_bt.py a02` |
 | `a01.py` | 珍奶誰發明的（bt_a01）的 S1 渲染程式，新集數複製一份改場景 |
 | `sfx_a01.py` | 這集的合成音效（時間點跟著 `T` 改） |
 | `ph/` | 這集用的 Wikimedia Commons 照片（作者、授權寫在 `a01.py` 的 `CRED`） |
@@ -31,4 +34,6 @@ Jim 看過 `bt_a01` 珍奶 S1 版後說「這個版本非常好」，這個頻�
 
 ## 已完成
 - bt_a01 珍奶誰發明的：S1 配樂版已換進佇列（12/10 20:00）
-- bt_a02 泡沫紅茶、bt_b01 50嵐：佇列裡還是 tech 版，待改成 S1
+- bt_a02 泡沫紅茶（12/12 20:00）、bt_b01 50嵐（12/14 20:00）：12/9 晚改成 S1 配樂版換進佇列（同檔名覆蓋）
+- 配音沿用 GitHub reel-render 的 artifact（配音配樂版＝v1、只有人聲版＝v3），對時用 v3 的停頓（silencedetect），不是 line_times.py
+- 容器直連 Commons API 常 429：用 Chrome 開 API 網址讀 JSON，再用 upload.wikimedia.org 標準寬度縮圖下載
