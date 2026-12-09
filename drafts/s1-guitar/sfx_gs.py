@@ -4,7 +4,12 @@ import sys
 EP=sys.argv[1]
 import json
 SR=48000
-_tm=json.load(open(f'/home/claude/g3/out/ep{EP}_s1timing.json')); T=[0.0]+[s-.15 for s in _tm['starts'][1:]]; DUR=_tm['dur']
+import os
+_EV=f'/home/claude/s1g/out/ev_{EP}.json'
+if EP not in ('46','47') and os.path.exists(_EV):
+    _j=json.load(open(_EV)); T=_j['T']; DUR=_j['DUR']
+else:
+    _tm=json.load(open(f'/home/claude/g3/out/ep{EP}_s1timing.json')); T=[0.0]+[s-.15 for s in _tm['starts'][1:]]; DUR=_tm['dur']
 L=int(DUR*SR); out=np.zeros(L)
 rng=np.random.default_rng(3)
 def add(t,s,g):
@@ -56,7 +61,8 @@ def stampfx(t): add(t,thud(),.6); add(t+.02,tick(),.4)
 def roll(t,d,n=14):
     for k in range(n): add(t+d*(k/n)**.6,tick(),.22)
 for t in T[1:]: add(t-.05,whoosh(.5),.35)
-E_={
+E_={EP:_j['ev']} if EP not in ('46','47') and os.path.exists(_EV) else {}
+E_.update({
 '46':[('pluck',.2,52),('roll',.2,1.0),('whoosh',.9),('thud',1.3),('pop',1.7),('pop',2.5),('scribble',2.8),
  ('whoosh',T[1]+.1),('thud',T[1]+.55),('pop',T[1]+.7),('roll',T[1]+1.6,2.0),('scribble',T[1]+3.8),
  ('roll',T[2]+.1,1.0),('rumble',T[2]+1.2),('stamp',T[2]+2.75),('scribble',T[2]+3.6),
@@ -74,7 +80,8 @@ E_={
  ('whoosh',T[5]+.05),('thud',T[5]+.45),('whoosh',T[5]+.65),('thud',T[5]+1.05),('ticks',T[5]+1.8,10,.1),('pop',T[5]+2.7),
  ('pop',T[6]+.1),('whoosh',T[6]+.3),('thud',T[6]+.75),('pop',T[6]+1.0),('scribble2',T[6]+1.6),('stamp',T[6]+2.55),('shimmer',T[6]+2.7),
  ('whoosh',T[7]+.2),('thud',T[7]+.65),('ticks',T[7]+1.0,3,.7),('scribble',T[7]+3.3),
- ('whoosh',T[8]+.05),('whoosh',T[8]+.35),('pop',T[8]+1.2),('pop',T[8]+1.7),('pop',T[8]+2.0),('pluck',T[8]+2.8,64),('shimmer',T[8]+2.9)]}
+ ('whoosh',T[8]+.05),('whoosh',T[8]+.35),('pop',T[8]+1.2),('pop',T[8]+1.7),('pop',T[8]+2.0),('pluck',T[8]+2.8,64),('shimmer',T[8]+2.9)]})
+if EP in E_ and EP not in ('46','47') and os.path.exists(_EV): E_[EP]=_j['ev']
 for ev in E_[EP]:
     k=ev[0]; t=ev[1]
     if k=='pluck': add(t,pluck(ev[2]),.35)

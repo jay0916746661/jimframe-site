@@ -27,3 +27,11 @@
 
 ## 已完成
 - EP46 Fender 差點只剩日本（12/15 20:00）、EP47 1965 年以前（12/16 20:00）：S1 配樂版同檔名覆蓋 `social/media/theguitarstory101/gs_ep46.mp4`、`gs_ep47.mp4`，佇列不動
+
+## 自動組裝（2026-12-09 起，EP41–104 全部用這個）
+- `auto.py <集數>`：從 `scripts/epNN.json` 自動排每句場景（年份／數字滾動、照片紙卡、重點膠囊、手繪圈／書寫體英文／第二張卡、地圖卡、效果示範「聽聽看」卡、結尾提問）
+- `auto_ep.sh <集數>`：音效＋兩段渲染＋配樂版／音效版混音（-14 LUFS）
+- `batch.sh 41 42 …`：等對時檔、出 16 格縮圖到 `sheets/`、逐集跑
+- `stage.sh "訊息" 41 42 …`：配樂版同檔名覆蓋 `social/media/theguitarstory101/gs_epNN.mp4` 並推上 main
+- 照片少的集數在 `extra_photos.json` 補同主題照片
+- 依賴（目前在 Claude 雲端工作區）：`/home/claude/g3/scripts`、`photos/meta.json`、`out/epNN_s1timing.json`、人聲與配樂床

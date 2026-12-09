@@ -99,7 +99,7 @@ def s5(t):  # 只好讓日本長野的富士弦代工
         place(b, pill('長野・富士弦 FujiGen', RED, WH, 46), 540, 830, back(pr(lt, .7, 1.1)))
         place(b, TL_('代工所有吉他', BLK, 84, CR), 540, 1000, 1, 0, eo(pr(lt, 1.3, 1.7)))
     else:
-        place(b, mapcard(pr(lt, 2.6, 6.0)), lerp(1500, 540, back(pr(lt, 2.6, 3.1))), 760, 1, -2)
+        place(b, mapcard(.3 + .7 * pr(lt, 2.6, 6.0)), lerp(1500, 540, back(pr(lt, 2.6, 3.1))), 760, 1, -2)
         place(b, TL_('跨海生產', BLK, 70, GOLD), 540, 1250, 1, 0, eo(pr(lt, 3.4, 3.8)))
     return b, keys
 

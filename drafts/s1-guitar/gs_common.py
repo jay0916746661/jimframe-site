@@ -25,7 +25,7 @@ PICK = (24, 14, 8)       # 撥片粒子（深色底用淡、淺色底用深）
 def _wrap1(txt, f, mw, d):
     toks = re.findall(r'[0-9A-Za-z.,&\'’]+|.', txt); out, cur = [], ''
     for tk in toks:
-        if d.textlength(cur + tk, font=f) > mw and cur.strip() and tk not in '，。、；：！？）」』':
+        if d.textlength(cur + tk, font=f) > mw and cur.strip() and tk not in '，。、；：！？）」』〉》':
             out.append(cur); cur = tk.lstrip()
         else: cur += tk
     if cur: out.append(cur)
