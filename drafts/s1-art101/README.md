@@ -28,3 +28,9 @@
 5. 分兩段渲染：`python3 mhNN.py 0 690 /dev/stdout | ffmpeg -f rawvideo -pix_fmt rgb24 -s 1080x1920 -r 30 -i - ...`
 6. 混音：配樂版＝v1 音軌＋音效 ×0.55；音效版＝v3 人聲＋音效 ×0.8；都 `loudnorm=I=-14`。
 7. 換進佇列：同檔名覆蓋 `social/media/art101/mh/mhNN.mp4`（配樂版）與 `covers/mhNN.jpg`（1.2 秒那格），佇列不用改。
+
+## 第二批（2026-12-09）：mh33 美國哥德式、mh36 梅杜莎之筏、mh40 名畫實際尺寸
+- 都當試驗片發（正片後 20／40 分鐘），正片不動。
+- 新示意圖（在 `art101_common.py` 後段）：`person_icon` 人形比例尺、`size_rect` 尺寸框、`dots_grid` 人數點陣、`window_icon` 哥德式尖窗、`ship_icon`、`raft_icon` 木筏模型、`easel_icon` 畫架、`num_roll` 數字滾動。
+- 還有版權的畫（達利《記憶的堅持》、畢卡索《格爾尼卡》）只畫尺寸框，不放畫面。
+- 音效：`sfx_generic.py '{"T":[...],"dur":秒數,"thud":[...],"out":"sfx.wav"}'`，換句 whoosh、每 1.15 秒一個 pop。

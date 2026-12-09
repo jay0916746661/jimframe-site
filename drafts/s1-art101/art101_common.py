@@ -31,7 +31,10 @@ def _wrap(txt, f, mw, d):
         if d.textlength(cur + tk, font=f) > mw and cur: out.append(cur); cur = tk
         else: cur += tk
     if cur: out.append(cur)
-    return out
+    for k in range(1, len(out)):  # 標點不放行首
+        while out[k] and out[k][0] in '，。、？！：；」）》':
+            out[k - 1] += out[k][0]; out[k] = out[k][1:]
+    return [o for o in out if o]
 R.wrap = _wrap
 
 
@@ -239,3 +242,92 @@ def run(g):
         a, b_, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
         with open(out, 'wb') as f:
             for n in range(a, b_): f.write(render(n / FPS).tobytes())
+
+
+# ---------- 第二批加的示意圖（mh33／36／40） ----------
+def num_roll(b, v0, v1, p, x, y, col, size=170, suffix='', font_=None):
+    v = lerp(v0, v1, eo(p)); s = (f'{v:,.1f}' if isinstance(v1, float) and v1 != int(v1) else f'{int(v):,}') + suffix
+    place(b, TL_(s, font_ or SER, size, col), x, y, 1, 0, min(1, p * 4))
+
+
+def person_icon(h, col=INK, arms=False):
+    """人形比例尺（h＝身高像素）。arms=True 為張開雙手。"""
+    w = int(h * (1.0 if arms else .42)); im = Image.new('RGBA', (w + 20, h + 10), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    cx = (w + 20) / 2; hr = h * .07
+    d.ellipse((cx - hr, 4, cx + hr, 4 + 2 * hr), fill=col + (255,))
+    d.rounded_rectangle((cx - h * .11, 6 + 2 * hr, cx + h * .11, h * .56), int(h * .05), fill=col + (255,))
+    lw = max(4, int(h * .06))
+    d.line((cx - h * .06, h * .54, cx - h * .08, h), fill=col + (255,), width=lw); d.line((cx + h * .06, h * .54, cx + h * .08, h), fill=col + (255,), width=lw)
+    if arms: d.line((cx - h * .5, h * .24, cx + h * .5, h * .24), fill=col + (255,), width=lw)
+    else:
+        d.line((cx - h * .11, h * .2, cx - h * .17, h * .5), fill=col + (255,), width=lw); d.line((cx + h * .11, h * .2, cx + h * .17, h * .5), fill=col + (255,), width=lw)
+    return im
+
+
+def size_rect(b, x, ybot, w, h, p, col, label=None, dash=False, lab_col=None, fill_a=0):
+    """底對齊的尺寸框（由下往上長出來）。"""
+    if p <= 0: return
+    hh = h * eo(p); d = ImageDraw.Draw(b)
+    if fill_a: 
+        lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(lay).rectangle((x - w / 2, ybot - hh, x + w / 2, ybot), fill=col + (fill_a,)); b.alpha_composite(lay)
+    if dash:
+        for (x0, y0, x1, y1) in [(x - w / 2, ybot - hh, x + w / 2, ybot - hh), (x - w / 2, ybot, x + w / 2, ybot), (x - w / 2, ybot - hh, x - w / 2, ybot), (x + w / 2, ybot - hh, x + w / 2, ybot)]:
+            L = math.hypot(x1 - x0, y1 - y0); n = max(1, int(L // 24))
+            for k in range(0, n, 2): d.line((lerp(x0, x1, k / n), lerp(y0, y1, k / n), lerp(x0, x1, min(1, (k + 1) / n)), lerp(y0, y1, min(1, (k + 1) / n))), fill=col, width=6)
+    else:
+        d.rectangle((x - w / 2, ybot - hh, x + w / 2, ybot), outline=col, width=8)
+    if label and p >= .9:
+        place(b, TL_(label, SANS, 34, lab_col or col), x, ybot - hh - 34, 1, 0, eo(pr(p, .9, 1)))
+
+
+def dots_grid(b, n, keep, p_fade, cx, cy, cols=14, gap=44, r=14, col=CR, keep_col=GOLD):
+    """n 個點（人），p_fade 0→1 時只剩前 keep 個亮著。"""
+    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay); rows = (n + cols - 1) // cols
+    for k in range(n):
+        x = cx + (k % cols - (cols - 1) / 2) * gap; y = cy + (k // cols - (rows - 1) / 2) * gap
+        if k < keep: c, a = keep_col, 255
+        else: c, a = col, int(255 * (1 - .85 * p_fade))
+        d.ellipse((x - r, y - r, x + r, y + r), fill=c + (a,))
+    b.alpha_composite(lay)
+
+
+def window_icon(p, col=INK, w=220, h=340):
+    """哥德式尖窗（p 0→1 一筆一筆畫出來）。"""
+    im = Image.new('RGBA', (w + 20, h + 20), (0, 0, 0, 0)); d = ImageDraw.Draw(im); o = 10
+    steps = [lambda: d.line((o, o + h * .42, o, o + h), fill=col + (255,), width=10),
+             lambda: d.line((o + w, o + h * .42, o + w, o + h), fill=col + (255,), width=10),
+             lambda: d.arc((o, o, o + w * 2, o + h * .84), 180, 240, fill=col + (255,), width=10),
+             lambda: d.arc((o - w, o, o + w, o + h * .84), 300, 360, fill=col + (255,), width=10),
+             lambda: d.line((o, o + h, o + w, o + h), fill=col + (255,), width=10),
+             lambda: d.line((o + w / 2, o + h * .2, o + w / 2, o + h), fill=col + (255,), width=6),
+             lambda: d.line((o, o + h * .62, o + w, o + h * .62), fill=col + (255,), width=6)]
+    for k, f in enumerate(steps):
+        if p * len(steps) > k: f()
+    return im
+
+
+def ship_icon(tilt=0, col=INK, s=1.0):
+    w, h = int(420 * s), int(320 * s); im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im); k = s
+    d.polygon([(30 * k, 200 * k), (390 * k, 200 * k), (340 * k, 270 * k), (80 * k, 270 * k)], fill=col + (255,))
+    for x in (130, 210, 290):
+        d.line((x * k, 200 * k, x * k, 30 * k), fill=col + (255,), width=int(8 * k))
+        d.polygon([(x * k + 4, 50 * k), (x * k + 60 * k, 70 * k), (x * k + 60 * k, 150 * k), (x * k + 4, 170 * k)], fill=(250, 244, 230, 255))
+    return im.rotate(tilt, Image.BICUBIC, expand=True)
+
+
+def raft_icon(p, col=(150, 104, 60), line=INK):
+    """木筏模型：木條一根一根疊上去（p 0→1）。"""
+    im = Image.new('RGBA', (560, 420), (0, 0, 0, 0)); d = ImageDraw.Draw(im); parts = []
+    for k in range(7): parts.append(lambda k=k: d.rounded_rectangle((40, 60 + k * 44, 520, 92 + k * 44), 8, fill=col + (255,), outline=line + (255,), width=3))
+    for x in (90, 280, 470): parts.append(lambda x=x: d.rounded_rectangle((x - 16, 40, x + 16, 380), 8, fill=(110, 74, 40, 255), outline=line + (255,), width=3))
+    parts.append(lambda: d.line((280, 40, 280, -200), fill=line + (255,), width=10))
+    for k, f in enumerate(parts):
+        if p * len(parts) > k: f()
+    return im
+
+
+def easel_icon(col=INK, canvas=PA):
+    im = Image.new('RGBA', (260, 360), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.line((130, 10, 40, 350), fill=col + (255,), width=12); d.line((130, 10, 220, 350), fill=col + (255,), width=12); d.line((130, 10, 130, 330), fill=col + (255,), width=10)
+    d.rectangle((40, 60, 220, 240), fill=canvas + (255,), outline=col + (255,), width=6); d.line((30, 245, 230, 245), fill=col + (255,), width=12)
+    return im
