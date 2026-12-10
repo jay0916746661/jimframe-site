@@ -1,7 +1,7 @@
 ---
 id: T023
 title: 社群發文排程器（收件匣 → IG／Threads 佇列）＋發後清理＋狀態報告
-status: backlog
+status: open
 size: M
 ---
 

@@ -1,7 +1,7 @@
 ---
 id: T025
 title: ig_insights 加抓粉絲所在地與年齡
-status: backlog
+status: open
 size: S
 ---
 

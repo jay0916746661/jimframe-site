@@ -14,7 +14,13 @@
   "bpm": 98,
   "mode": "major"
  },
- "images": {},
+ "images": {
+  "a02_top": {
+   "src": "tools/reel-render/episodes/bubbletea/img/a02_top.jpg",
+   "credit": "照片：Nandaro／Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Variations_of_Taiwanese_tapioca_pearls.JPG"
+  }
+ },
  "lines": [
   {
    "zh": "手搖飲，為什麼要「搖」？",
@@ -23,9 +29,10 @@
     "搖"
    ],
    "v": [
-    "q",
-    "？",
-    "不是只為了好看"
+    "photo",
+    "a02_top",
+    "台灣手搖飲的配料",
+    "wide"
    ]
   },
   {

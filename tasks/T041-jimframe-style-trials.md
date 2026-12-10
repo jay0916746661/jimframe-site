@@ -51,8 +51,15 @@ Jim 想知道攝影帳號 jimframe 的 Reel 用哪種風格比較有觀看。同
 
 ## 第二版要求（Jim 2026-12-09 看完第一版）
 第一版不合格：圖示太粗糙（網點＋叉叉畫的光軌）、S2 紙板太黃、勒索信字母太亂沒資訊量。**品質標準＝藝術101 mh64《雨中的橋》S1 那支**（做法：`tools/video-styles/paper-card/motion_mh64_example.py`、`docs/video-styles/01-paper-card-story.md`）：
-- **主畫面要是真實感影像，不是程式畫的圖示。** 用 Jim 在 Gemini Veo 生成、放在 Google Drive「AI 共同大腦/20_Gemini交件/veo影片」的 4 支：凍結水花、車燈光軌、絲絹流水、快門簾特寫（檔名含 splash／trails／waterfall／shutter；還沒放進去就先等，不要用程式畫的替代）。Veo 片段照 `docs/video-styles/` 的 Veo 規則處理：裁掉右下浮水印、左上標「AI 動畫示意（Gemini Veo）」。
+- **主畫面要是真實感影像，不是程式畫的圖示。** 用 Jim 在 Gemini Veo 生成、放在 Google Drive「AI 共同大腦/20_Gemini交件/veo影片」的 3 支：凍結水花、車燈光軌、快門簾特寫（檔名含 splash／trails／shutter；還沒放進去就先等，不要用程式畫的替代）。**不用流水（waterfall）**：慢快門那段只用車燈光軌，口白提到「流水變成絲」的地方用大字參數卡帶過。Veo 片段照 `docs/video-styles/` 的 Veo 規則處理：裁掉右下浮水印、左上標「AI 動畫示意（Gemini Veo）」。
 - **配色改冷色、高級：** 墨黑 #121214、靛藍 #1B2556、冷灰白 #EDEDEA，強調色只用一個（朱紅 #A8281E 或金 #C9A24A）。**禁止米黃、黃色紙板。**
 - **字：** 大號襯線數字秀參數（像 mh64 的「1857」那樣大）：1/1000、1/4″、1/50；英文書寫體小標（Freeze／Trails／Hand-held）；雙語字幕。拿掉勒索信拼字。
 - 動作：每 1–1.5 秒一個動作；卡片掉入、金線圈重點、數字滾動（例如 1/1000 → 1/4″）。
 - 這次先只做 **S1 一支**（`jimframe-shutter-s1-v2`），做到 mh64 的水準再談其他風格。S0、S2 第一版保留不用重做。
+
+## Claude 審第一版的補充（2026-12-09，第二版一起改）
+1. 字幕換行不可把數字拆開：`1/1000`、`1/60`、`1/50`、`2″`、`1/4″`、`50mm` 整段視為一個字，放不下就整段換到下一行；「1／焦距」連同引號也不可拆開。（第一版 S0／S1 把 1/1000 斷成「1/」＋「1000」。）
+2. 參數條不要寫 `1/4″ ~ s`，改成 `1/4″～數秒`；對照頁改成 `1/1000 以上 VS 1/4″～數秒`。
+3. `drafts/jimframe/T041_trials.md` 的建議文案不要寫活動名、不要寫「完整相簿在主頁連結」（jimframe 已改成攝影技巧帳號），改成「一句技巧重點＋每週一個攝影小技巧 @jimframe」，再加一行「片中 Veo 段落為 AI 動畫示意」。
+4. Veo 素材檔名：`jimframe-shutter_veo_splash.mp4`、`jimframe-shutter_veo_trails.mp4`、`jimframe-shutter_veo_shutter.mp4`（Jim 生好放進 veo影片 資料夾）。
+5. 做完 `jimframe-shutter-s1-v2` 存同一個 T041 資料夾，在 PR #41 留一則留言（檔名＋秒數），不要合併、不要動佇列。
