@@ -100,6 +100,11 @@ def main():
     os.makedirs(args.work, exist_ok=True)
     os.makedirs(args.out, exist_ok=True)
 
+    # 0. 確保 a44.wav 存在（若尚未轉檔就從 mp3 轉出）
+    w44 = os.path.join(args.work, 'a44.wav')
+    if not os.path.exists(w44):
+        run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', args.mp3, '-ar', '44100', '-ac', '1', w44])
+
     # 1. 混音
     run([py, audio_py, '--ep-dir', ep_dir, '--work', args.work])
 

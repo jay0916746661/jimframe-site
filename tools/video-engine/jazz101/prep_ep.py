@@ -25,7 +25,8 @@ def nhan(s):
 
 
 def normalize_ws(text):
-    # 移除換行與 CJK 之間的多餘空白，保留英文單字間的空白（例如 Second Line）
+    # 移除【待查】標記與換行、CJK 之間的多餘空白，保留英文單字間的空白（例如 Second Line）
+    text = re.sub(r'【待查】|\[待查\]', '', text)
     text = re.sub(r'[\r\n\t]+', '', text)
     text = re.sub(r' {2,}', ' ', text)
     text = re.sub(r'(?<![A-Za-z0-9]) (?![A-Za-z0-9])', '', text)

@@ -69,16 +69,14 @@ function FX_EXTRA(a, lt, d) {
       return svg(s);
     }
     case 'tempo': {
-      // 節奏切換：左慢右快（從哀傷轉狂歡）
-      var sw = lt > 1.2;
-      var p = e3((lt - 1.2) / 0.4);
-      var bpm = Math.round(62 + 128 * p);
-      // 左半慢、右半快指標
+      // 節奏切換：不顯示口白未提的 BPM 數字，只顯示 SLOW DIRGE -> TEMPO UP! 與律動節拍點
+      var sw = lt > 1.0;
+      var pulse = 1 + (sw ? 0.08 * Math.abs(Math.sin(lt * 9)) : 0);
       s += '<rect x="60" y="90" width="640" height="360" rx="28" fill="#131e2b" stroke="' + (sw ? A : G) + '" stroke-width="6"/>';
-      s += T(380, 175, sw ? 'TEMPO UP!' : 'SLOW DIRGE', 42, sw ? A : BL, 1, 800, 'DejaVu Sans');
-      s += T(380, 315, bpm + ' BPM', 106, sw ? A : I, 1, 900, 'DejaVu Sans');
-      // 底部節拍點
-      var spb = 60 / bpm, beat = Math.floor(lt / spb) % 4;
+      s += T(380, 170, sw ? '節奏加快' : '緩慢沉重', 38, sw ? A : BL, 1, 700);
+      s += '<g transform="translate(380 285) scale(' + pulse + ')">' + T(0, 12, sw ? 'TEMPO UP!' : 'SLOW DIRGE', 76, sw ? A : I, 1, 900, 'DejaVu Sans') + '</g>';
+      // 底部節拍點（後半段切換加快閃動）
+      var step = sw ? 0.32 : 0.9, beat = Math.floor(lt / step) % 4;
       for (var k = 0; k < 4; k++) {
         var on = k === beat;
         s += '<circle cx="' + (210 + k * 114) + '" cy="395" r="' + (on ? 24 : 16) + '" fill="' + (on ? (sw ? A : BL) : '#2a3847') + '"/>';
@@ -126,6 +124,28 @@ function FX_EXTRA(a, lt, d) {
       }
       s += T(380, 245, txt, fsz, '#F7DC8C', 1, 900, 'DejaVu Serif');
       if (o.sub) s += T(380, 305, o.sub, 34, I, 0.95, 700);
+      return svg(s);
+    }
+    case 'jbadge': {
+      // 深藍金色重點字卡（只顯示口白裡傳入的文字，不捏造任何數字或名稱）
+      var sc = 0.9 + 0.1 * eb(lt / 0.45);
+      var txt = o.t || '';
+      var fsz = txt.length > 10 ? 52 : (txt.length > 6 ? 76 : 104);
+      s += '<g transform="translate(380 270) scale(' + sc + ')">';
+      s += '<rect x="-305" y="-145" width="610" height="290" rx="26" fill="#131e2b" stroke="' + A + '" stroke-width="6"/>';
+      s += T(0, 18, txt, fsz, A, 1, 900, 'Noto Serif CJK TC');
+      if (o.sub) s += T(0, 96, o.sub, 36, I, 0.95, 700);
+      s += '</g>';
+      return svg(s);
+    }
+    case 'pin_city': {
+      // 可自訂城市名與副標的地圖釘（不寫死 NEW ORLEANS）
+      var p = eb((lt - 0.2) / 0.4);
+      s += '<path d="M80 420 C200 380 300 460 420 400 S640 380 700 420" stroke="' + BL + '" stroke-width="40" fill="none" opacity=".35" stroke-linecap="round"/>';
+      s += '<g transform="translate(380 ' + (330 - 40 * (1 - p)) + ') scale(' + Math.max(0, p) + ')">';
+      s += '<path d="M0 0 C-70 -90 -70 -200 0 -200 C70 -200 70 -90 0 0 Z" fill="' + R + '"/><circle cy="-135" r="26" fill="#F2E6CF"/></g>';
+      if (o.t) s += T(380, 495, o.t, 54, I, e3((lt - 0.45) / 0.3), 900, 'Noto Serif CJK TC');
+      if (o.sub) s += T(380, 542, o.sub, 28, A, e3((lt - 0.55) / 0.3), 700, 'DejaVu Sans');
       return svg(s);
     }
   }

@@ -13,7 +13,7 @@ window.EP_SCENE = {
     { c: '喝起來像<br><span class="acc">液態提拉米蘇</span>', a: { fx: 'dessert', t: '卡士達 · 液態提拉米蘇' }, s: [['spoon', 0.5], ['shimmer', 1.8]] },
     { c: '誕生背後<br><span class="acc">一場危機</span>', a: { fx: 'milkcrisis', t: '鮮奶短缺' }, s: [['stamp', 0.6]] },
     { c: '<span class="acc">1946</span> 河內<br>鮮奶短缺', a: { fx: 'year', v: 1946 }, s: [['tick', 0.2], ['tick', 0.7], ['tick', 1.2]] },
-    { c: '蛋黃取代鮮奶<br><span class="acc">一炮而紅</span>', a: { fx: 'coffeeshop', t: 'CAFÉ GIẢNG · 1946' }, s: [['shopbell', 0.4], ['cup', 2.8]] },
+    { c: '蛋黃取代鮮奶<br><span class="acc">一炮而紅</span>', a: { fx: 'coffeeshop', t: '1946 · 蛋咖啡店' }, s: [['shopbell', 0.4], ['cup', 2.8]] },
     { c: '你敢挑戰<br><span class="acc">蛋咖啡嗎？</span>', a: { fx: 'eggcoffee', label: false }, s: [['steam', 0.2]] }
   ]
 };
