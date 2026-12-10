@@ -103,7 +103,7 @@ function FX_COFFEE(a, lt, d) {
         var q = ((lt * 0.6) + k * 0.2) % 1;
         s += T(150 + k * 115, 160 + (k % 2) * 40, '✦', 36, A, 0.85 * Math.sin(q * Math.PI), 700, 'DejaVu Sans');
       }
-      s += T(380, 525, o.t || '液態提拉米蘇', 42, A, e3((lt - 0.5) / 0.4), 900, 'Noto Serif CJK TC');
+      s += T(380, 525, o.t || '', 42, A, e3((lt - 0.5) / 0.4), 900, 'Noto Serif CJK TC');
       return svg(s);
     }
 
@@ -120,7 +120,7 @@ function FX_COFFEE(a, lt, d) {
       // 瓶底只剩極少液體
       s += '<path d="M-88 155 L88 155 L88 165 C88 180 76 188 58 188 L-58 188 C-76 188 -88 180 -88 165 Z" fill="#E6DFD3"/>';
       s += '</g>';
-      s += stampG(o.t || '鮮奶短缺', lt, 380, 300);
+      s += stampG(o.t || '', lt, 380, 300);
       return svg(s);
     }
 
@@ -136,7 +136,7 @@ function FX_COFFEE(a, lt, d) {
       }
       // 招牌
       s += '<rect x="160" y="90" width="440" height="85" rx="12" fill="' + ESPR + '" stroke="' + A + '" stroke-width="5"/>';
-      s += T(380, 143, o.t || 'CAFÉ GIẢNG · 1946', 32, '#FCE5A2', 1, 900, 'DejaVu Sans');
+      s += T(380, 143, o.t || '', 32, '#FCE5A2', 1, 900, 'DejaVu Sans');
       // 門與溫暖窗光
       s += '<rect x="180" y="295" width="160" height="195" rx="8" fill="#6E4023" stroke="' + I + '" stroke-width="5"/>';
       s += '<rect x="200" y="315" width="120" height="85" rx="4" fill="#FCE5A2" opacity="' + (0.75 + 0.15 * Math.sin(lt * 4)) + '"/>';
@@ -159,8 +159,8 @@ function FX_COFFEE(a, lt, d) {
       s += '<path d="M0 0 C-70 -90 -70 -200 0 -200 C70 -200 70 -90 0 0 Z" fill="' + R + '" stroke="' + I + '" stroke-width="5"/>';
       s += '<circle cy="-135" r="28" fill="' + CREAM + '"/>';
       s += '</g>';
-      s += T(380, 505, o.t || '越南 · 河內', 54, I, e3((lt - 0.45) / 0.3), 900, 'Noto Serif CJK TC');
-      s += T(380, 548, o.sub || 'HANOI, VIETNAM', 28, A, e3((lt - 0.55) / 0.3), 700, 'DejaVu Sans');
+      s += T(380, 505, o.t || '', 54, I, e3((lt - 0.45) / 0.3), 900, 'Noto Serif CJK TC');
+      s += T(380, 548, o.sub || '', 28, A, e3((lt - 0.55) / 0.3), 700, 'DejaVu Sans');
       return svg(s);
     }
 
@@ -214,7 +214,7 @@ function FX_COFFEE(a, lt, d) {
       var p = eb((lt - 0.3) / 0.4);
       s += '<g transform="translate(380 260) scale(' + Math.max(0, p) + ')">';
       s += '<path d="M-280 -140 h560 a40 40 0 0 1 40 40 v160 a40 40 0 0 1 -40 40 h-380 l-80 70 l10 -70 h-110 a40 40 0 0 1 -40 -40 v-160 a40 40 0 0 1 40 -40 z" fill="' + CREAM + '" stroke="' + I + '" stroke-width="7"/>';
-      s += T(0, 30, o.t || '不會很腥嗎？', 76, I, 1, 900, 'Noto Serif CJK TC');
+      s += T(0, 30, o.t || '', 76, I, 1, 900, 'Noto Serif CJK TC');
       s += '</g>';
       return svg(s);
     }
@@ -224,19 +224,19 @@ function FX_COFFEE(a, lt, d) {
       for (var k = 0; k < 6; k++) {
         s += '<line x1="205" x2="555" y1="' + (140 + k * 50) + '" y2="' + (140 + k * 50) + '" stroke="#D9C8B2" stroke-width="3"/>';
       }
-      s += stampG(o.t || '完全不會', lt, 380, 270);
+      s += stampG(o.t || '', lt, 380, 270);
       return svg(s);
     }
 
     case 'truefalse': {
       var p1 = e3(lt / 0.45), p2 = e3((lt - 1.0) / 0.45);
       s += '<g opacity="' + p1 + '"><rect x="40" y="95" width="320" height="360" rx="22" fill="' + CREAM + '" stroke="' + G + '" stroke-width="5"/>';
-      s += T(200, 190, o.l1 || '第一反應', 36, G, 1, 700);
-      s += T(200, 300, o.a || '會很腥？', 56, I, 1, 900, 'Noto Serif CJK TC');
+      s += T(200, 190, o.l1 || '', 36, G, 1, 700);
+      s += T(200, 300, o.a || '', 56, I, 1, 900, 'Noto Serif CJK TC');
       s += T(200, 395, '✕', 64, R, 0.9, 900, 'DejaVu Sans') + '</g>';
       s += '<g opacity="' + p2 + '"><rect x="400" y="95" width="320" height="360" rx="22" fill="#FFF7E6" stroke="' + A + '" stroke-width="6"/>';
-      s += T(560, 190, o.l2 || '實際口感', 36, A, 1, 700);
-      s += T(560, 300, o.b || '完全不會！', 56, A, 1, 900, 'Noto Serif CJK TC');
+      s += T(560, 190, o.l2 || '', 36, A, 1, 700);
+      s += T(560, 300, o.b || '', 56, A, 1, 900, 'Noto Serif CJK TC');
       s += T(560, 395, '✓', 64, '#2E8B57', 0.95, 900, 'DejaVu Sans') + '</g>';
       return svg(s);
     }

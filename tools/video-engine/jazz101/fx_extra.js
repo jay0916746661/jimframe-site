@@ -88,14 +88,14 @@ function FX_EXTRA(a, lt, d) {
       var p1 = e3(lt / 0.45), p2 = e3((lt - 1.1) / 0.45);
       s += '<g opacity="' + p1 + '" transform="translate(0 ' + ((1 - p1) * 30) + ')">';
       s += '<rect x="40" y="80" width="320" height="400" rx="22" fill="#141e2a" stroke="' + BL + '" stroke-width="5"/>';
-      s += T(200, 210, o.l1 || '前半段', 38, BL, 1, 700);
-      s += T(200, 310, o.a || '哀悼死亡', 60, I, 1, 900, 'Noto Serif CJK TC');
+      s += T(200, 210, o.l1 || '', 38, BL, 1, 700);
+      s += T(200, 310, o.a || '', 60, I, 1, 900, 'Noto Serif CJK TC');
       s += T(200, 410, o.i1 || '♩', 64, BL, 0.85, 700, 'DejaVu Sans');
       s += '</g>';
       s += '<g opacity="' + p2 + '" transform="translate(0 ' + ((1 - p2) * 30) + ')">';
       s += '<rect x="400" y="80" width="320" height="400" rx="22" fill="#231c10" stroke="' + A + '" stroke-width="6"/>';
-      s += T(560, 210, o.l2 || '後半段', 38, A, 1, 700);
-      s += T(560, 310, o.b || '慶祝活過', 60, A, 1, 900, 'Noto Serif CJK TC');
+      s += T(560, 210, o.l2 || '', 38, A, 1, 700);
+      s += T(560, 310, o.b || '', 60, A, 1, 900, 'Noto Serif CJK TC');
       s += T(560, 410, o.i2 || '♫', 64, A, 0.95, 700, 'DejaVu Sans');
       s += '</g>';
       return svg(s);
@@ -112,7 +112,7 @@ function FX_EXTRA(a, lt, d) {
     }
     case 'marquee_fit': {
       // 自適應字距的劇院發光招牌，避免長英文超出框線
-      var txt = o.t || 'SECOND LINE';
+      var txt = o.t || '';
       var fsz = txt.length > 9 ? Math.round(520 / txt.length * 1.15) : 64;
       s += '<rect x="330" y="340" width="100" height="190" fill="#1b2633"/>';
       s += '<rect x="60" y="130" width="640" height="220" rx="16" fill="#4a1418" stroke="' + A + '" stroke-width="6"/>';
