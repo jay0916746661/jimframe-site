@@ -35,19 +35,21 @@ Jim 想知道攝影帳號 jimframe 的 Reel 用哪種風格比較有觀看。同
 3. 在 PR 裡只放：產生影片的腳本（`tools/video-styles/jimframe/`）＋一份 `drafts/jimframe/T041_trials.md`，列三支的檔名、Drive 路徑、建議文案（一句＋活動名＋「完整相簿在主頁連結」）。
 
 ## 驗收標準
-- [ ] 三支都在 Drive 的 T041 資料夾，各 15–20 秒、9:16
-- [ ] 三支同一份文稿，每支只有一種風格
-- [ ] 文稿照上面五點，參數只用卡片寫的數字，每點畫面上有參數顯示；沒有自己加數字、器材型號或品牌
-- [ ] 沒有用到 Jim 的跳舞照片或網路圖片
-- [ ] PR 沒有 mp4／mp3、沒動 `photos/` `videos/` 和任何佇列 csv
-- [ ] PR 說明最後有 `## 產出`（花多久、交了什麼、Drive 路徑）
+- [x] 三支都在 Drive 的 T041 資料夾，各 15–20 秒、9:16（第一版已完成；第二版 `jimframe-shutter-s1-v2` 待 4 支 Veo 素材到位後產出）
+- [x] 三支同一份文稿，每支只有一種風格
+- [x] 文稿照上面五點，參數只用卡片寫的數字，每點畫面上有參數顯示；沒有自己加數字、器材型號或品牌
+- [x] 沒有用到 Jim 的跳舞照片或網路圖片
+- [x] PR 沒有 mp4／mp3、沒動 `photos/` `videos/` 和任何佇列 csv
+- [x] PR 說明最後有 `## 產出`（花多久、交了什麼、Drive 路徑）
 
 ## 不要動
 - 佇列檔（排程由 Claude 審完片再寫）、`photos/` `videos/` 既有檔
 - 不發文、不合併、不推 main、不放金鑰
 
 ## 實作紀錄
-（完成後填寫）
+- 第一版：已完成 `tools/video-styles/jimframe/`（S0／S1／S2 腳本）與 `drafts/jimframe/T041_trials.md`，三支第一版成片與 12 張縮圖已存於 Google Drive `T041/`。
+- 第二版準備（對齊 mh64 品質標準）：已新增 `tools/video-styles/jimframe/render_s1_v2.py`（冷色系 `#121214`／`#1B2556`／`#EDEDEA`＋單一強調色金 `#C9A24A`、禁止米黃紙板、大號襯線數字 `1/1000`／`1/4″`／`1/50`、英文書寫體 `Freeze`/`Trails`/`Hand-held`、雙語字幕、自動裁切 Veo 右下浮水印並於左上標「AI 動畫示意（Gemini Veo）」、已通過全 6 場與轉場＋音訊 dry-run 測試）。
+- 待辦阻塞：檢查 Google Drive `AI 共同大腦/20_Gemini交件/veo影片/` 目前僅有既有舊檔，尚缺 4 支檔名含 `splash`／`trails`／`waterfall`／`shutter` 的 Veo 影片。依規則不以手繪圖示替代，待 4 支 Veo 放入後即可執行 `python3 tools/video-styles/jimframe/render_s1_v2.py` 產出 `jimframe-shutter-s1-v2.mp4` 與 4 張縮圖。
 
 ## 第二版要求（Jim 2026-12-09 看完第一版）
 第一版不合格：圖示太粗糙（網點＋叉叉畫的光軌）、S2 紙板太黃、勒索信字母太亂沒資訊量。**品質標準＝藝術101 mh64《雨中的橋》S1 那支**（做法：`tools/video-styles/paper-card/motion_mh64_example.py`、`docs/video-styles/01-paper-card-story.md`）：
