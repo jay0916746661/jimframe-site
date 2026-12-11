@@ -24,7 +24,7 @@
 1. **省配音**：沿用原片聲音（`ffmpeg -i 原片 -vn a.wav`），`scripts/line_times.py 原片.mp4` 抓每句起點，補片長當 T；文稿取集數 JSON（tools/reel-render/episodes/<頻道>/）。
 2. 每句一場，照上面動作庫配；轉場用「前一場最後一格、不含字幕」當底，字幕與頂欄只畫一次。
 3. 先出 16 格縮圖檢查（卡片不壓字幕 y≈1405 以下），再全渲；2 核心分兩段並行輸出 raw 再串 ffmpeg。
-4. 音效 `scripts/sfx_synth.py`（whoosh、落下、蓋章、滴答、翻牌、打雷、掃光、書寫沙沙），loudnorm -14 LUFS／TP -1.5，CRF 20、最高 5 Mbps、約 22MB。
+4. 音效 `scripts/sfx_synth.py`（whoosh、落下、蓋章、滴答、翻牌、打雷、掃光、書寫沙沙），loudnorm -14 LUFS／TP -2.0（AAC 編碼後真峰值穩壓在 -1.5 dBTP 以下），CRF 20、最高 5 Mbps、約 22MB。
 
 ## 用量
 第一次替新頻道建模板 3–5%；之後每集 0.5–1%（在對話裡渲染）；渲染搬到 GitHub 後更低。
@@ -33,4 +33,4 @@
 名畫、文物、物件類（藝術101、相機控、車史控）。
 
 ## 變體
-（尚無）
+- **影片紙卡**（`drafts/s1-paper/video_card.py`）：將 `.mp4` 實拍或公有領域片段以 ffmpeg 抽成 30fps JPG 序列，逐格即時套用米白紙邊與柔陰影（不快取影格），搭配 `easeOutBack` 掉入／滑入進場與左上角「影片：…」出處列。
