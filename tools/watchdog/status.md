@@ -1,8 +1,8 @@
-# 系統健康日報 2026-12-11 13:48（台北）
+# 系統健康日報 2026-12-11 23:01（台北）
 
 這份每天自動更新（watchdog.yml）。🚨 有「新」問題時才會在 GitHub Issue〈🚨 系統需要處理〉通知你。
 
-## 現在的問題（76 件，其中 24 件是新的）
+## 現在的問題（77 件，其中 9 件是新的）
 
 - 🔴 庫存：讀完之後 只排到 2026-11-05（剩 -36 天），補 22 集可回到 14 天
 - 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -37 天），補 22 集可回到 14 天
@@ -11,75 +11,76 @@
 - ❌ IG 逾時：bo-a11-r（brand.origins.tw，2026-12-08 00:00）— 超過 3 小時沒發（12-08 05:55 檢查），沒有自動補發
 - ❌ IG 失敗：ig-dessert-a05-c（dessert.origins，2026-12-06 23:00）— 12-06 23:28 第 3 次失敗：media_publish: Fatal -1 2207085 一般內部錯誤 發生內部伺服器錯誤，請稍後再試。
 - ❌ IG 逾時：ig-dessert-a15-r（dessert.origins，2026-12-08 00:00）— 超過 3 小時沒發（12-08 05:55 檢查），沒有自動補發
-- ❌ IG 逾時：ig-dessert-d02-c（dessert.origins，2026-12-11 00:00）— 超過 3 小時沒發（12-11 08:42 檢查），沒有自動補發 🆕
+- ❌ IG 逾時：ig-dessert-d02-c（dessert.origins，2026-12-11 00:00）— 超過 3 小時沒發（12-11 08:42 檢查），沒有自動補發
 - ❌ IG 失敗：perfume-s02-r（perfume101tw，2026-12-10 12:10）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）：
 - ❌ IG 失敗：perfume-c01-c（perfume101tw，2026-12-09 12:00）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）：
 - ❌ IG 失敗：perfume-s03-r（perfume101tw，2026-12-10 12:00）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）：
-- ❌ IG 失敗：perfume-b03-c（perfume101tw，2026-12-11 12:00）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）： 🆕
+- ❌ IG 失敗：perfume-b03-c（perfume101tw，2026-12-11 12:00）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）：
 - ❌ IG 逾時：zhinv-17-c（zhinv.diary，2026-12-08 00:00）— 超過 3 小時沒發（12-08 05:55 檢查），沒有自動補發
 - ❌ IG 逾時：zhinv-18-c（zhinv.diary，2026-12-08 01:00）— 超過 3 小時沒發（12-08 05:55 檢查），沒有自動補發
-- ❌ IG 逾時：zhinv-26-c（zhinv.diary，2026-12-11 00:00）— 超過 3 小時沒發（12-11 08:42 檢查），沒有自動補發 🆕
-- ❌ IG 逾時：zhinv-27-c（zhinv.diary，2026-12-11 01:00）— 超過 3 小時沒發（12-11 08:42 檢查），沒有自動補發 🆕
+- ❌ IG 逾時：zhinv-26-c（zhinv.diary，2026-12-11 00:00）— 超過 3 小時沒發（12-11 08:42 檢查），沒有自動補發
+- ❌ IG 逾時：zhinv-27-c（zhinv.diary，2026-12-11 01:00）— 超過 3 小時沒發（12-11 08:42 檢查），沒有自動補發
 - ❌ Threads 失敗：drink-ep29-thc（drinkstory.tw，2026-12-10 17:15）— 12-10 21:01 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
-- ⏸️ Threads 卡住：jazz-ep58-th（jazz101tw）預定 2026-12-10 20:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：jz-th-wd-walking-bass（jazz101tw）預定 2026-12-10 16:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：jazz-ep58-th（jazz101tw）預定 2026-12-10 20:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：untold-1211-ep44-c（untold.trip0）預定 2026-12-11 17:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：jz-th-wd-walking-bass（jazz101tw）預定 2026-12-10 16:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jz-th-tl-06（jazz101tw）預定 2026-12-11 10:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：jz-th-st-village-vanguard-1961-6（jazz101tw）預定 2026-12-11 16:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：cf-th-ep10-a（coffeestory101）預定 2026-12-11 15:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：sd-th-d28-cmp（socialdance101）預定 2026-12-11 16:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：book-th-06（tech101_ai）預定 2026-12-11 15:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
 - ❌ Threads 失敗：drink-tn-1209-01（drinkstory.tw，2026-12-09 21:00）— 12-10 02:54 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ⏸️ Threads 卡住：weekendmap-long-1203-1（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-2（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-3（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-4（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-5（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
-- ⏸️ Threads 卡住：weekendmap-long-1210-1（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：weekendmap-long-1210-2（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：weekendmap-long-1210-3（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：weekendmap-long-1210-4（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：weekendmap-long-1210-5（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：jazz101-long-1210-1（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：jazz101-long-1210-2（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：jazz101-long-1210-3（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：jazz101-long-1210-4（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：jazz101-long-1210-5（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：weekendmap-long-1210-1（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：weekendmap-long-1210-2（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：weekendmap-long-1210-3（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：weekendmap-long-1210-4（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：weekendmap-long-1210-5（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jazz101-long-1210-1（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jazz101-long-1210-2（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jazz101-long-1210-3（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jazz101-long-1210-4（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jazz101-long-1210-5（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1206-1（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1206-2（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1206-3（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1206-4（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1206-5（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
-- ⏸️ Threads 卡住：jazz-ep302-th（jazz101tw）預定 2026-12-10 21:40，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：jazz-ep43-thv（jazz101tw）預定 2026-12-10 19:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：jazz-ep45-thv（jazz101tw）預定 2026-12-11 07:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：jazz-ep302-th（jazz101tw）預定 2026-12-10 21:40，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jazz-ep43-thv（jazz101tw）預定 2026-12-10 19:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jazz-ep45-thv（jazz101tw）預定 2026-12-11 07:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：jazz-top100-026-th（jazz101tw）預定 2026-12-10 11:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：jazz-ep602-th（jazz101tw）預定 2026-12-10 14:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ❌ YouTube 失敗：yt-ig-ck-a04-r（camerakong，2026-12-06 21:00）— 找不到檔案 social/media/camerakong/a04_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a05-r（camerakong，2026-12-08 20:00）— 找不到檔案 social/media/camerakong/a05_reel.mp4
 - ❌ YouTube 失敗：yt-bo-a04-r（brand，2026-12-08 21:00）— 找不到檔案 social/media/brand.origins.tw/bo_a04.mp4
 - ❌ YouTube 失敗：yt-bo-a09-r（brand，2026-12-09 21:00）— 找不到檔案 social/media/brand.origins.tw/bo_a09.mp4
-- ❌ YouTube 失敗：yt-ig-ck-a06-r（camerakong，2026-12-10 21:00）— 找不到檔案 social/media/camerakong/a06_reel.mp4 🆕
-- ❌ YouTube 失敗：yt-bo-a08-r（brand，2026-12-10 22:00）— 找不到檔案 social/media/brand.origins.tw/bo_a08.mp4 🆕
+- ❌ YouTube 失敗：yt-ig-ck-a06-r（camerakong，2026-12-10 21:00）— 找不到檔案 social/media/camerakong/a06_reel.mp4
+- ❌ YouTube 失敗：yt-bo-a08-r（brand，2026-12-10 22:00）— 找不到檔案 social/media/brand.origins.tw/bo_a08.mp4
+- ❌ YouTube 失敗：yt-ig-ck-a07-r（camerakong，2026-12-11 21:00）— 找不到檔案 social/media/camerakong/a07_reel.mp4 🆕
 - ❌ YouTube 失敗：yt-repost-b-jazz-rollins-r（jazz，2026-12-06 17:00）— 找不到檔案 social/media/jazz101/repost/rollins.mp4
 - ❌ YouTube 失敗：yt-jazz-ep51-t（jazz，2026-12-07 17:00）— 找不到檔案 social/media/jazz101/trial/jazz-ep51_t.mp4
 - ❌ YouTube 失敗：yt-jazz-d02-t（jazz，2026-12-08 17:00）— 找不到檔案 social/media/jazz101/bcd/jazz_d02_t.mp4
 - ❌ YouTube 失敗：yt-repost-b-jazz-giantsteps-r（jazz，2026-12-09 17:00）— 找不到檔案 social/media/jazz101/repost/giantsteps.mp4
 - ❌ YouTube 失敗：yt-jazz-ep52-short-t（jazz，2026-12-10 17:00）— 找不到檔案 social/media/jazz101/jazz_ep52_short.mp4
+- ❌ YouTube 失敗：yt-jazz-b03-t（jazz，2026-12-11 17:00）— 找不到檔案 social/media/jazz101/bcd/jazz_b03_t.mp4 🆕
 - ❌ YouTube 失敗：yt-coffee-ep8-r（coffee，2026-12-05 13:00）— 找不到檔案 social/media/coffeestory101/ep08.mp4
 - ❌ YouTube 失敗：yt-coffee-ep9-r（coffee，2026-12-06 13:00）— 找不到檔案 social/media/coffeestory101/ep09.mp4
 - ❌ YouTube 失敗：yt-coffee-ep10-r（coffee，2026-12-07 13:00）— 找不到檔案 social/media/coffeestory101/ep10.mp4
 - ❌ YouTube 失敗：yt-coffee-ep15-r（coffee，2026-12-08 13:00）— 找不到檔案 social/media/coffeestory101/ep15.mp4
 - ❌ YouTube 失敗：yt-coffee-ep16-r（coffee，2026-12-09 13:00）— 找不到檔案 social/media/coffeestory101/ep16.mp4
 - ❌ YouTube 失敗：yt-coffee-ep19-r（coffee，2026-12-10 13:00）— 找不到檔案 social/media/coffeestory101/ep19.mp4
-- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 4 則（例如 jazz-ep601-th）→ 帳號端可能出問題，先排 1 則影片測試
+- ❌ YouTube 失敗：yt-coffee-ep20-r（coffee，2026-12-11 13:00）— 找不到檔案 social/media/coffeestory101/ep20.mp4 🆕
 - 🔑 IG 帳號對不上：perfume101tw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 IG 帳號對不上：untold.rent：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 Threads 權杖：drinkstory.tw: 失敗 HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com 
 - 📅 Claude 從 Max 降到 Pro：2026-12-13（還有 2 天）— 照 Drive「20 美金操作手冊」第七節把降級前準備做完
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-11 05:09 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48718594106 🆕
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-10 23:31 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48673145443 🆕
-- 🛑 Actions 失敗：IG 定時發文（2026-12-10 07:40 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48497641403 🆕
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-10 06:34 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48488496571
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-10 05:54 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48483107130
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-10 05:16 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48478316470
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-10 04:46 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48474442311
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-10 04:45 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48474383991
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-10 04:31 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48472572971
+- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-11 05:09 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48718594106
+- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-10 23:31 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48673145443
 
 ## 各頻道庫存
 
