@@ -16,15 +16,14 @@ LINES=[('搖擺之王，在 Savoy 輸了。','The King of Swing lost at the Savo
 OR=(255,122,26);NV=(20,33,61);TL=(15,139,141);CO=(232,71,47);IK=(22,22,26);PU=(91,42,134);PA=(251,246,238);WH=(255,255,255);GD=(255,200,90)
 BG=[OR,NV,TL,CO,IK,OR,PU,NV,OR,TL]; LIGHT=[True,False,False,False,False,True,False,False,True,False]
 CIRC=[NV,TL,NV,IK,(60,60,70),NV,(60,30,90),(40,60,100),NV,NV]
-SANS='/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'; BLK='/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'
-SER='/usr/share/fonts/opentype/noto/NotoSerifCJK-Black.ttc'
-IT='/usr/share/fonts/truetype/google-fonts/Lora-Italic-Variable.ttf'
+SANS='/Users/jimlin/Library/Fonts/NotoSansCJKtc-Bold.otf'; BLK='/Users/jimlin/Library/Fonts/NotoSansCJKtc-Black.otf'
+SER='/Users/jimlin/Library/Fonts/NotoSerifCJKtc-Black.otf'
+IT='/Users/jimlin/Library/Fonts/Lora-Italic[wght].ttf'
 _f={}
 def font(p,s):
     k=(p,s)
     if k not in _f:
-        try: _f[k]=ImageFont.truetype(p,s,index=3) if p.endswith('.ttc') else ImageFont.truetype(p,s)
-        except Exception: _f[k]=ImageFont.truetype(p,s)
+        _f[k]=ImageFont.truetype(p,s)
     return _f[k]
 def cl(x,a=0.,b=1.): return max(a,min(b,x))
 def pr(t,a,b): return cl((t-a)/(b-a)) if b>a else float(t>=a)
