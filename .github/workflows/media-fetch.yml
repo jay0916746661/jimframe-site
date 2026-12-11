@@ -1,0 +1,26 @@
+name: media-fetch
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "space-separated file URLs (Wikimedia Commons / archive.org)"
+        required: true
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download
+        run: |
+          mkdir -p out
+          for u in ${{ inputs.urls }}; do
+            case "$u" in https://upload.wikimedia.org/*|https://archive.org/*) ;; *) echo "skip $u"; continue;; esac
+            curl -sSL --retry 5 --retry-delay 10 -A "jimframe-media-fetch/1.0 (https://github.com/jay0916746661/jimframe-site)" -o "out/$(basename "${u%%\?*}")" "$u"
+          done
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: media-fetch
+          path: out/
+          retention-days: 3
