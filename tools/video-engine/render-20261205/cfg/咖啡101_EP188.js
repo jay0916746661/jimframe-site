@@ -1,0 +1,35 @@
+/* 咖啡101 EP188｜低因咖啡（音檔 84.16 秒，用重配的 EP188.mp3；11/27 核准刪掉的 Decaf 翻譯那句不在音檔，字幕也不放；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時） */
+var CFG={channel:'咖啡101',ep:'EP188',short:'低因咖啡',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP188_timing.json',
+sc:[
+ {k:0,c:C2('怕失眠','點杯低因咖啡？'),a:{fx:'cup',fill:'#5a3520',label:'DECAF'},s:[['glass',0.4]]},
+ {k:2,c:C2('一丁點','咖啡因都沒有？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:4,c:C2('那可能','誤會大了'),a:{fx:'stamp',t:'誤會'},s:[['stamp',0.4]]},
+ {k:5,c:C2('水洗法','二氧化碳法'),a:{fx:'cards',items:[{t:'水洗法',at_k:6},{t:'二氧化碳法',at:1.4}]},s:[['pop','k6'],['pop',1.5]]},
+ {k:7,c:C2('很難','百分之百清乾淨'),a:{fx:'gauge',v:97,max:100,u:'%',t:'去除約 97–99%',mark:[{v:99,col:'#B86A2B'}]},s:[['tick',0.4]]},
+ {k:9,c:C2('美國：去除 97%','實務慣例'),a:{fx:'mappin',t:'美國',sub:'至少去除 97%'},s:[['pin2',0.4]]},
+ {k:10,c:C2('歐盟','限制殘留比例'),a:{fx:'bars',max:0.3,items:[{t:'即溶低因',v:0.3,lab:'≤ 0.3%',at_k:12},{t:'烘焙豆',v:0.1,lab:'≤ 0.1%',at:3.4}]},s:[['ding','k12'],['ding',3.5]]},
+ {k:13,c:C2('這代表','什麼？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:14,c:C2('240 毫升低因','還有 2–15 mg'),a:{fx:'bars',max:15,items:[{t:'低因沖煮 240ml',v:15,lab:'約 2–15 mg',at_k:16}]},s:[['ding','k16']]},
+ {k:17,c:C2('低因美式','單份 3–15 mg'),a:{fx:'bars',max:15,items:[{t:'單份濃縮',v:15,lab:'約 3–15 mg',at_k:18},{t:'雙份',v:15,lab:'更高',at_k:19}]},s:[['ding','k18'],['ding','k19']]},
+ {k:20,c:C2('一般咖啡','80–100 mg'),a:{fx:'bars',max:100,items:[{t:'一般咖啡',v:100,lab:'80–100 mg',at:0.4},{t:'低因',v:15,lab:'約 2–15 mg',at_k:21}]},s:[['ding',0.5],['ding','k21']]},
+ {k:22,c:C2('多數人','不影響睡眠'),a:{fx:'list',items:[{t:'大多數人：不影響睡眠',at:0.3,mark:'✓'},{t:'極度敏感體質',at_k:23,mark:'!'},{t:'醫療原因要零攝取',at_k:24,mark:'!'}]},s:[['ding',0.4],['buzz','k23'],['buzz','k24']]},
+ {k:25,c:C2('好幾杯','還是會累積'),a:{fx:'cup',fill:'#5a3520',adds:[{t:'+1',at:0.4,col:'#5a3520'},{t:'+1',at:1.2,col:'#5a3520'}]},s:[['pour',0.4],['pour',1.2]]},
+ {k:26,c:C2('晚上嘴饞','低因還是忍住？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'Want coffee at night but worried about sleep, so you order a "decaf"?'],
+ [2,'Hold on. If you think it has no caffeine at all, you may be badly mistaken!'],
+ [5,'With today\'s commercial decaffeination methods, whether the water process or the CO2 process,'],
+ [7,'it\'s very hard to remove 100% of the caffeine; usually only about 97% to 99% is removed.'],
+ [9,'In the U.S., the coffee industry commonly uses "at least 97% removed" as a practical standard,'],
+ [10,'but regulations differ by country. The EU and many European countries limit the residue directly,'],
+ [12,'for example, no more than 0.3% of dry weight for instant decaf, and no more than 0.1% for roasted beans.'],
+ [13,'What does that mean?'],
+ [14,'According to U.S. FDA data, a 240 ml cup of brewed decaf usually still contains about 2 to 15 mg of caffeine;'],
+ [17,'for a decaf Americano made from espresso and water, a single shot may measure about 3 to 15 mg, and a double even more.'],
+ [20,'Compared with regular coffee at 80 to 100 mg, that\'s far less,'],
+ [22,'and for most people it really won\'t affect sleep;'],
+ [23,'but if you\'re extremely sensitive to caffeine, or must have "zero intake" for medical reasons,'],
+ [25,'drinking several cups of decaf could still add up enough to feel it!'],
+ [26,'When you crave coffee at night, do you switch to decaf, or just hold off?']
+]};
