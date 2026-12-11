@@ -1,7 +1,7 @@
 // 單集渲染：node shot.js <cfg 名稱> stills|frames <工作目錄> [worker序號 worker總數]
 // 不寫死路徑：Playwright 用 require('playwright')，可用 PW_CHROMIUM 指定瀏覽器路徑
 const fs=require('fs'),path=require('path'),vm=require('vm');
-const {chromium}=require(process.env.PW_MODULE||'playwright');
+let chromium=null; try{chromium=require(process.env.PW_MODULE||'playwright').chromium;}catch(e){}
 const [name,mode,work,wk='0',wn='1']=process.argv.slice(2);
 const HERE=__dirname,JAZZ=path.join(HERE,'../jazz101');
 function load(name){const ctx={};vm.createContext(ctx);const common=path.join(HERE,'cfg','_common.js');vm.runInContext((fs.existsSync(common)?fs.readFileSync(common,'utf8'):'')+fs.readFileSync(path.join(HERE,'cfg',name+'.js'),'utf8')+';this.CFG=CFG;',ctx);
