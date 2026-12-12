@@ -1,0 +1,38 @@
+{
+ "v60": {
+  "file": "v60.jpg",
+  "credit": "Olgierd Rudak｜Hario V60 dripper｜CC BY 2.0｜Wikimedia Commons"
+ },
+ "flask": {
+  "file": "flask.jpg",
+  "credit": "CSIRO｜flasks｜CC BY 3.0｜Wikimedia Commons"
+ },
+ "funnel": {
+  "file": "funnel.jpg",
+  "credit": "Lilly_M｜Sintered glass funnel｜CC BY-SA 3.0｜Wikimedia Commons"
+ },
+ "trapezoid": {
+  "file": "trapezoid.jpg",
+  "credit": "Olga Ernst｜Melitta 梯形濾杯｜CC BY-SA 4.0｜Wikimedia Commons"
+ },
+ "pour": {
+  "file": "pour.jpg",
+  "credit": "HungryHuy｜Brewing pour over coffee｜CC BY 2.0｜Wikimedia Commons"
+ },
+ "pourover": {
+  "file": "pourover.jpg",
+  "credit": "Cerebral726｜Coffee Pour Over Setup｜CC BY-SA 4.0｜Wikimedia Commons"
+ },
+ "bloom": {
+  "file": "bloom.jpg",
+  "credit": "Indigo.udm｜V60 bloom｜CC BY 4.0｜Wikimedia Commons"
+ },
+ "london": {
+  "file": "london.jpg",
+  "credit": "The Cosmonaut｜Tower Bridge｜CC BY-SA 2.5 ca｜Wikimedia Commons"
+ },
+ "beans": {
+  "file": "beans.jpg",
+  "credit": "Daniel Ruswick｜Roasted coffee beans｜CC0｜Wikimedia Commons"
+ }
+}
