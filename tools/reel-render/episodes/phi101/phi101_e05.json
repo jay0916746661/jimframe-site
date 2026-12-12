@@ -1,0 +1,119 @@
+{
+ "id": "phi101_e05",
+ "brand": "哲學101",
+ "tag": "龍樹｜失敗的人",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "e05_ill0": {
+   "src": "img/e05_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e05_ill1": {
+   "src": "img/e05_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e05_ill2": {
+   "src": "img/e05_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e05_ill3": {
+   "src": "img/e05_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "被裁員那天，你可能會想：我就是個失敗的人。",
+   "say": "被裁員那天，你可能會想：我就是個失敗的人。",
+   "en": "The day you're laid off, you may think: I'm a failure.",
+   "hl": [
+    "失敗的人"
+   ],
+   "v": [
+    "word",
+    "失敗的人",
+    ""
+   ]
+  },
+  {
+   "zh": "龍樹會請你檢查這句話。",
+   "say": "龍樹會請你檢查這句話。",
+   "en": "Nagarjuna would ask you to inspect that sentence.",
+   "hl": [
+    "檢查"
+   ],
+   "v": [
+    "photo",
+    "e05_ill0",
+    "檢查",
+    "wide"
+   ]
+  },
+  {
+   "zh": "營收、部門調整、景氣、主管判斷，加上你的表現，一堆條件湊出這個結果。",
+   "say": "營收、部門調整、景氣、主管判斷，加上你的表現，一堆條件湊出這個結果。",
+   "en": "Revenue, restructuring, the economy, a boss's call, and your work produced it.",
+   "hl": [
+    "一堆條件"
+   ],
+   "v": [
+    "photo",
+    "e05_ill1",
+    "一堆條件",
+    "wide"
+   ]
+  },
+  {
+   "zh": "沒有東西是自己單獨成立的，包括失敗的你。",
+   "say": "沒有東西是自己單獨成立的，包括失敗的你。",
+   "en": "Nothing stands on its own, including the failed you.",
+   "hl": [
+    "單獨成立"
+   ],
+   "v": [
+    "photo",
+    "e05_ill2",
+    "單獨成立",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他還說：連「空」也不要抓著。",
+   "say": "他還說：連空也不要抓著。",
+   "en": "He added: don't even cling to emptiness.",
+   "hl": [
+    "不要抓著"
+   ],
+   "v": [
+    "photo",
+    "e05_ill3",
+    "不要抓著",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

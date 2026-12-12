@@ -1,0 +1,118 @@
+{
+ "id": "phi101_e01",
+ "brand": "哲學101",
+ "tag": "海德格｜大家都這樣",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "e01_ill0": {
+   "src": "img/e01_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e01_ill1": {
+   "src": "img/e01_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e01_ill2": {
+   "src": "img/e01_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e01_ill3": {
+   "src": "img/e01_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "滑了兩小時別人的生活，突然覺得自己也該轉職。",
+   "say": "滑了兩小時別人的生活，突然覺得自己也該轉職。",
+   "en": "Two hours of other people's lives, and suddenly you think you should switch jobs.",
+   "hl": [
+    "也該"
+   ],
+   "v": [
+    "word",
+    "也該",
+    ""
+   ]
+  },
+  {
+   "zh": "1927 年，海德格在《存在與時間》寫到「常人」。",
+   "say": "一九二七年，海德格在《存在與時間》寫到常人。",
+   "en": "In 1927, Heidegger's Being and Time described \"the They.\"",
+   "hl": [
+    "常人"
+   ],
+   "v": [
+    "year",
+    "1927",
+    "海德格《存在與時間》"
+   ]
+  },
+  {
+   "zh": "大家怎麼想、怎麼過，你就跟著那樣過。",
+   "say": "大家怎麼想、怎麼過，你就跟著那樣過。",
+   "en": "However everyone thinks and lives, you just follow along.",
+   "hl": [
+    "跟著"
+   ],
+   "v": [
+    "photo",
+    "e01_ill0",
+    "跟著",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他說，正因為時間有限，才要活出自己。",
+   "say": "他說，正因為時間有限，才要活出自己。",
+   "en": "Because time is finite, he said, you must live as yourself.",
+   "hl": [
+    "時間有限"
+   ],
+   "v": [
+    "photo",
+    "e01_ill1",
+    "時間有限",
+    "wide"
+   ]
+  },
+  {
+   "zh": "大家都這樣，不代表你也得這樣。",
+   "say": "大家都這樣，不代表你也得這樣。",
+   "en": "Everyone does it doesn't mean you have to.",
+   "hl": [
+    "不代表"
+   ],
+   "v": [
+    "photo",
+    "e01_ill2",
+    "不代表",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

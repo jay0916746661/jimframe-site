@@ -1,0 +1,119 @@
+{
+ "id": "phi101_e16",
+ "brand": "哲學101",
+ "tag": "奧坎｜剃刀",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "e16_ill0": {
+   "src": "img/e16_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e16_ill1": {
+   "src": "img/e16_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e16_ill2": {
+   "src": "img/e16_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e16_ill3": {
+   "src": "img/e16_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "想太多的時候，拿出一把剃刀。",
+   "say": "想太多的時候，拿出一把剃刀。",
+   "en": "Overthinking? Take out a razor.",
+   "hl": [
+    "剃刀"
+   ],
+   "v": [
+    "word",
+    "剃刀",
+    ""
+   ]
+  },
+  {
+   "zh": "奧坎剃刀：沒有必要，就不應假定更多。",
+   "say": "奧坎剃刀：沒有必要，就不應假定更多。",
+   "en": "Ockham's razor: don't assume more than necessary.",
+   "hl": [
+    "沒有必要"
+   ],
+   "v": [
+    "photo",
+    "e16_ill0",
+    "沒有必要",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他沒回訊息，最簡單的解釋可能是他在忙。",
+   "say": "他沒回訊息，最簡單的解釋可能是他在忙。",
+   "en": "No reply? The simplest explanation may be he's busy.",
+   "hl": [
+    "最簡單"
+   ],
+   "v": [
+    "photo",
+    "e16_ill1",
+    "最簡單",
+    "wide"
+   ]
+  },
+  {
+   "zh": "有趣的是，「如無必要，勿增實體」這個最有名的版本，不是他寫的。",
+   "say": "有趣的是，如無必要，勿增實體這個最有名的版本，不是他寫的。",
+   "en": "Funny thing: the famous \"entities must not be multiplied\" isn't his wording.",
+   "hl": [
+    "不是他寫的"
+   ],
+   "v": [
+    "photo",
+    "e16_ill2",
+    "不是他寫的",
+    "wide"
+   ]
+  },
+  {
+   "zh": "沒必要就別多放；真有必要，也別捨不得加。",
+   "say": "沒必要就別多放；真有必要，也別捨不得加。",
+   "en": "Don't add without need; when needed, don't hold back.",
+   "hl": [
+    "別多放"
+   ],
+   "v": [
+    "photo",
+    "e16_ill3",
+    "別多放",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

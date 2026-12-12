@@ -1,0 +1,123 @@
+{
+ "id": "phi101_e10",
+ "brand": "哲學101",
+ "tag": "普羅泰戈拉｜尺度",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "e10_art0": {
+   "src": "img/e10_art0.jpg",
+   "credit": "William Pether〈Democritus and Protagoras〉｜芝加哥藝術博物館・公有領域"
+  },
+  "e10_ill0": {
+   "src": "img/e10_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e10_ill1": {
+   "src": "img/e10_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e10_ill2": {
+   "src": "img/e10_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e10_ill3": {
+   "src": "img/e10_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "你覺得沒什麼，他覺得被冒犯，兩個都是真的？",
+   "say": "你覺得沒什麼，他覺得被冒犯，兩個都是真的？",
+   "en": "You think it's nothing, they feel offended. Both true?",
+   "hl": [
+    "都是真的"
+   ],
+   "v": [
+    "word",
+    "都是真的",
+    ""
+   ]
+  },
+  {
+   "zh": "普羅泰戈拉說：人是萬物的尺度。",
+   "say": "普羅泰戈拉說：人是萬物的尺度。",
+   "en": "Protagoras: man is the measure of all things.",
+   "hl": [
+    "萬物的尺度"
+   ],
+   "v": [
+    "photo",
+    "e10_art0",
+    "萬物的尺度",
+    "wide"
+   ]
+  },
+  {
+   "zh": "對方的感受，對他來說確實是真的。",
+   "say": "對方的感受，對他來說確實是真的。",
+   "en": "Their feeling is real to them.",
+   "hl": [
+    "確實是真的"
+   ],
+   "v": [
+    "photo",
+    "e10_ill0",
+    "確實是真的",
+    "wide"
+   ]
+  },
+  {
+   "zh": "與其爭有沒有冒犯，不如問怎麼讓狀況變好。",
+   "say": "與其爭有沒有冒犯，不如問怎麼讓狀況變好。",
+   "en": "Instead of arguing offense, ask how to make it better.",
+   "hl": [
+    "變好"
+   ],
+   "v": [
+    "photo",
+    "e10_ill1",
+    "變好",
+    "wide"
+   ]
+  },
+  {
+   "zh": "每個人都有尺度，但不代表所有尺度一樣好。",
+   "say": "每個人都有尺度，但不代表所有尺度一樣好。",
+   "en": "Everyone has a measure, but not all measures are equal.",
+   "hl": [
+    "一樣好"
+   ],
+   "v": [
+    "photo",
+    "e10_ill2",
+    "一樣好",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "phi101_e02",
+ "brand": "哲學101",
+ "tag": "阿多諾｜這是我選的嗎",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "e02_ill0": {
+   "src": "img/e02_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e02_ill1": {
+   "src": "img/e02_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e02_ill2": {
+   "src": "img/e02_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e02_ill3": {
+   "src": "img/e02_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "你花半小時選片，最後看了一部跟上週差不多的。",
+   "say": "你花半小時選片，最後看了一部跟上週差不多的。",
+   "en": "Half an hour choosing, and you watch something like last week's.",
+   "hl": [
+    "差不多"
+   ],
+   "v": [
+    "word",
+    "差不多",
+    ""
+   ]
+  },
+  {
+   "zh": "阿多諾逃到好萊塢，看見電影像工廠一樣生產。",
+   "say": "阿多諾逃到好萊塢，看見電影像工廠一樣生產。",
+   "en": "Adorno fled to Hollywood and saw films made like factory goods.",
+   "hl": [
+    "工廠"
+   ],
+   "v": [
+    "photo",
+    "e02_ill0",
+    "工廠",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他叫它文化工業：讓你放鬆，也讓你不再思考。",
+   "say": "他叫它文化工業：讓你放鬆，也讓你不再思考。",
+   "en": "He called it the culture industry: it relaxes you, and stops you thinking.",
+   "hl": [
+    "文化工業"
+   ],
+   "v": [
+    "photo",
+    "e02_ill1",
+    "文化工業",
+    "wide"
+   ]
+  },
+  {
+   "zh": "今天的推薦演算法，就是新的工廠。",
+   "say": "今天的推薦演算法，就是新的工廠。",
+   "en": "Today's recommendation algorithm is the new factory.",
+   "hl": [
+    "演算法"
+   ],
+   "v": [
+    "photo",
+    "e02_ill2",
+    "演算法",
+    "wide"
+   ]
+  },
+  {
+   "zh": "偶爾問一句：這是我選的嗎？",
+   "say": "偶爾問一句：這是我選的嗎？",
+   "en": "Sometimes ask: did I choose this?",
+   "hl": [
+    "我選的嗎"
+   ],
+   "v": [
+    "photo",
+    "e02_ill3",
+    "我選的嗎",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

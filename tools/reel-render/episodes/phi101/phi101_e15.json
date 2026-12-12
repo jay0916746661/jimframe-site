@@ -1,0 +1,122 @@
+{
+ "id": "phi101_e15",
+ "brand": "哲學101",
+ "tag": "阿奎那｜像稻草",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "e15_art0": {
+   "src": "img/e15_art0.jpg",
+   "credit": "Erri〈Saint Thomas Aquinas Aide…〉｜大都會博物館・公有領域"
+  },
+  "e15_ill0": {
+   "src": "img/e15_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e15_ill1": {
+   "src": "img/e15_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e15_ill2": {
+   "src": "img/e15_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e15_ill3": {
+   "src": "img/e15_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "寫了幾百萬字的人，最後說：都像稻草。",
+   "say": "寫了幾百萬字的人，最後說：都像稻草。",
+   "en": "After millions of words, he said: it's all like straw.",
+   "hl": [
+    "稻草"
+   ],
+   "v": [
+    "word",
+    "稻草",
+    ""
+   ]
+  },
+  {
+   "zh": "阿奎那年輕時想當修士，家人把他關在城堡裡一年。",
+   "say": "阿奎那年輕時想當修士，家人把他關在城堡裡一年。",
+   "en": "Wanting to be a friar, he was locked in a castle by family for a year.",
+   "hl": [
+    "關在城堡"
+   ],
+   "v": [
+    "year",
+    "1273",
+    "阿奎那停筆"
+   ]
+  },
+  {
+   "zh": "他一輩子想讓理性和信仰對話。",
+   "say": "他一輩子想讓理性和信仰對話。",
+   "en": "He spent his life making reason and faith talk.",
+   "hl": [
+    "理性和信仰"
+   ],
+   "v": [
+    "photo",
+    "e15_art0",
+    "理性和信仰",
+    "wide"
+   ]
+  },
+  {
+   "zh": "1273 年，他經歷了一件事，從此停筆。",
+   "say": "一二七三年，他經歷了一件事，從此停筆。",
+   "en": "In 1273, after some experience, he stopped writing.",
+   "hl": [
+    "停筆"
+   ],
+   "v": [
+    "photo",
+    "e15_ill0",
+    "停筆",
+    "wide"
+   ]
+  },
+  {
+   "zh": "問得越清楚，越知道理性的邊界在哪。",
+   "say": "問得越清楚，越知道理性的邊界在哪。",
+   "en": "The clearer you ask, the better you see reason's limits.",
+   "hl": [
+    "邊界"
+   ],
+   "v": [
+    "photo",
+    "e15_ill1",
+    "邊界",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "phi101_e19",
+ "brand": "哲學101",
+ "tag": "胡塞爾｜回到事物本身",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "e19_ill0": {
+   "src": "img/e19_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e19_ill1": {
+   "src": "img/e19_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e19_ill2": {
+   "src": "img/e19_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e19_ill3": {
+   "src": "img/e19_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "你覺得很好用，是因為你早就會了。",
+   "say": "你覺得很好用，是因為你早就會了。",
+   "en": "It feels easy because you already know how.",
+   "hl": [
+    "早就會了"
+   ],
+   "v": [
+    "word",
+    "早就會了",
+    ""
+   ]
+  },
+  {
+   "zh": "胡塞爾喊：回到事物本身！",
+   "say": "胡塞爾喊：回到事物本身！",
+   "en": "Husserl's call: back to the things themselves!",
+   "hl": [
+    "回到事物本身"
+   ],
+   "v": [
+    "photo",
+    "e19_ill0",
+    "回到事物本身",
+    "wide"
+   ]
+  },
+  {
+   "zh": "先把你知道的放進括號，像第一次看到那樣重新看。",
+   "say": "先把你知道的放進括號，像第一次看到那樣重新看。",
+   "en": "Bracket what you know; look as if for the first time.",
+   "hl": [
+    "放進括號"
+   ],
+   "v": [
+    "photo",
+    "e19_ill1",
+    "放進括號",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他留下四萬多頁速記，被一位神父偷運出納粹德國。",
+   "say": "他留下四萬多頁速記，被一位神父偷運出納粹德國。",
+   "en": "His 40,000+ pages of shorthand were smuggled out of Nazi Germany by a priest.",
+   "hl": [
+    "偷運"
+   ],
+   "v": [
+    "photo",
+    "e19_ill2",
+    "偷運",
+    "wide"
+   ]
+  },
+  {
+   "zh": "急著下結論前，先看清楚它怎麼出現在你眼前。",
+   "say": "急著下結論前，先看清楚它怎麼出現在你眼前。",
+   "en": "Before concluding, see how it actually appears to you.",
+   "hl": [
+    "看清楚"
+   ],
+   "v": [
+    "photo",
+    "e19_ill3",
+    "看清楚",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

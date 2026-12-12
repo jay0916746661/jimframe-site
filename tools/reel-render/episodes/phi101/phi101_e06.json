@@ -1,0 +1,123 @@
+{
+ "id": "phi101_e06",
+ "brand": "哲學101",
+ "tag": "朱熹｜活水",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "e06_art0": {
+   "src": "img/e06_art0.jpg",
+   "credit": "Tani Bunchō〈Portrait of Zhu Xi〉｜大都會博物館・公有領域"
+  },
+  "e06_ill0": {
+   "src": "img/e06_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e06_ill1": {
+   "src": "img/e06_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e06_ill2": {
+   "src": "img/e06_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e06_ill3": {
+   "src": "img/e06_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "轉行學新東西，要先打底還是直接做？",
+   "say": "轉行學新東西，要先打底還是直接做？",
+   "en": "Switching fields: build basics first, or just dive in?",
+   "hl": [
+    "先打底"
+   ],
+   "v": [
+    "word",
+    "先打底",
+    ""
+   ]
+  },
+  {
+   "zh": "朱熹會說：一件一件弄懂。",
+   "say": "朱熹會說：一件一件弄懂。",
+   "en": "Zhu Xi would say: understand one thing at a time.",
+   "hl": [
+    "一件一件"
+   ],
+   "v": [
+    "photo",
+    "e06_art0",
+    "一件一件",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他寫：問渠那得清如許，為有源頭活水來。",
+   "say": "他寫：問渠那得清如許，為有源頭活水來。",
+   "en": "He wrote: how is the pond so clear? Fresh water flows from its source.",
+   "hl": [
+    "源頭活水"
+   ],
+   "v": [
+    "photo",
+    "e06_ill0",
+    "源頭活水",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他註的四書被考了六百年，生前卻被朝廷禁成偽學。",
+   "say": "他註的四書被考了六百年，生前卻被朝廷禁成偽學。",
+   "en": "His Four Books notes were examined for 600 years, yet banned in his life.",
+   "hl": [
+    "偽學"
+   ],
+   "v": [
+    "photo",
+    "e06_ill1",
+    "偽學",
+    "wide"
+   ]
+  },
+  {
+   "zh": "每天一點，日子久了，總會豁然貫通。",
+   "say": "每天一點，日子久了，總會豁然貫通。",
+   "en": "A little each day, and one day it all clicks.",
+   "hl": [
+    "豁然貫通"
+   ],
+   "v": [
+    "photo",
+    "e06_ill2",
+    "豁然貫通",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

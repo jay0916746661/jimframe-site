@@ -1,0 +1,119 @@
+{
+ "id": "phi101_e09",
+ "brand": "哲學101",
+ "tag": "恩培多克勒｜愛與爭",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "e09_art0": {
+   "src": "img/e09_art0.jpg",
+   "credit": "René Boyvin〈Empedocles, standing fron…〉｜大都會博物館・公有領域"
+  },
+  "e09_ill0": {
+   "src": "img/e09_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e09_ill1": {
+   "src": "img/e09_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e09_ill2": {
+   "src": "img/e09_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e09_ill3": {
+   "src": "img/e09_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "一個團隊只有和氣，也會壞掉。",
+   "say": "一個團隊只有和氣，也會壞掉。",
+   "en": "A team with only harmony breaks too.",
+   "hl": [
+    "只有和氣"
+   ],
+   "v": [
+    "word",
+    "只有和氣",
+    ""
+   ]
+  },
+  {
+   "zh": "恩培多克勒說，萬物由土、水、氣、火組成。",
+   "say": "恩培多克勒說，萬物由土、水、氣、火組成。",
+   "en": "Empedocles said all things are earth, water, air, and fire.",
+   "hl": [],
+   "v": [
+    "photo",
+    "e09_art0",
+    "土水氣火",
+    "wide"
+   ]
+  },
+  {
+   "zh": "讓它們聚的叫愛，讓它們散的叫爭。",
+   "say": "讓它們聚的叫愛，讓它們散的叫爭。",
+   "en": "What joins them is Love; what parts them is Strife.",
+   "hl": [],
+   "v": [
+    "photo",
+    "e09_ill0",
+    "愛與爭",
+    "wide"
+   ]
+  },
+  {
+   "zh": "只有愛，大家都不敢講話；只有爭，很快就散了。",
+   "say": "只有愛，大家都不敢講話；只有爭，很快就散了。",
+   "en": "Only love, no one speaks up. Only strife, it falls apart.",
+   "hl": [
+    "很快就散"
+   ],
+   "v": [
+    "photo",
+    "e09_ill1",
+    "很快就散",
+    "wide"
+   ]
+  },
+  {
+   "zh": "有生命力的關係，兩種都要有。",
+   "say": "有生命力的關係，兩種都要有。",
+   "en": "A living relationship needs both.",
+   "hl": [
+    "兩種都要"
+   ],
+   "v": [
+    "photo",
+    "e09_ill2",
+    "兩種都要",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

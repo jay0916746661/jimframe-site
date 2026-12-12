@@ -1,0 +1,118 @@
+{
+ "id": "phi101_e07",
+ "brand": "哲學101",
+ "tag": "西田｜心流",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "e07_ill0": {
+   "src": "img/e07_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e07_ill1": {
+   "src": "img/e07_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e07_ill2": {
+   "src": "img/e07_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e07_ill3": {
+   "src": "img/e07_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "最累的不是做事，是旁邊那個一直打分數的你。",
+   "say": "最累的不是做事，是旁邊那個一直打分數的你。",
+   "en": "The tiring part isn't the work. It's the you grading it.",
+   "hl": [
+    "打分數"
+   ],
+   "v": [
+    "word",
+    "打分數",
+    ""
+   ]
+  },
+  {
+   "zh": "1911 年，西田幾多郎出版《善的研究》。",
+   "say": "一九一一年，西田幾多郎出版《善的研究》。",
+   "en": "In 1911, Nishida Kitaro published An Inquiry into the Good.",
+   "hl": [
+    "善的研究"
+   ],
+   "v": [
+    "year",
+    "1911",
+    "西田幾多郎《善的研究》"
+   ]
+  },
+  {
+   "zh": "他說：不是先有個人才有經驗，而是先有經驗才有個人。",
+   "say": "他說：不是先有個人才有經驗，而是先有經驗才有個人。",
+   "en": "Not individual first then experience; experience first, then individual.",
+   "hl": [
+    "先有經驗"
+   ],
+   "v": [
+    "photo",
+    "e07_ill0",
+    "先有經驗",
+    "wide"
+   ]
+  },
+  {
+   "zh": "全心投入、忘了時間的那一刻，他叫純粹經驗。",
+   "say": "全心投入、忘了時間的那一刻，他叫純粹經驗。",
+   "en": "Fully absorbed, time forgotten: he called it pure experience.",
+   "hl": [
+    "純粹經驗"
+   ],
+   "v": [
+    "photo",
+    "e07_ill1",
+    "純粹經驗",
+    "wide"
+   ]
+  },
+  {
+   "zh": "今天找一件事，做到忘了自己。",
+   "say": "今天找一件事，做到忘了自己。",
+   "en": "Find one thing today to do until you forget yourself.",
+   "hl": [
+    "忘了自己"
+   ],
+   "v": [
+    "photo",
+    "e07_ill2",
+    "忘了自己",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}

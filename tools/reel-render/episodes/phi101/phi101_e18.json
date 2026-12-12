@@ -1,0 +1,119 @@
+{
+ "id": "phi101_e18",
+ "brand": "哲學101",
+ "tag": "柏克萊｜被感知",
+ "accent": [
+  "#9fd3ff",
+  "#c9a6ff"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "e18_ill0": {
+   "src": "img/e18_ill0.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e18_ill1": {
+   "src": "img/e18_ill1.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e18_ill2": {
+   "src": "img/e18_ill2.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  },
+  "e18_ill3": {
+   "src": "img/e18_ill3.jpg",
+   "credit": "圖：哲學101 原創插圖"
+  }
+ },
+ "lines": [
+  {
+   "zh": "VR 裡摸到的桌子，算真的嗎？",
+   "say": "VR 裡摸到的桌子，算真的嗎？",
+   "en": "Is the table you touch in VR real?",
+   "hl": [
+    "算真的嗎"
+   ],
+   "v": [
+    "word",
+    "算真的嗎",
+    ""
+   ]
+  },
+  {
+   "zh": "柏克萊說：存在就是被感知。",
+   "say": "柏克萊說：存在就是被感知。",
+   "en": "Berkeley: to be is to be perceived.",
+   "hl": [
+    "被感知"
+   ],
+   "v": [
+    "photo",
+    "e18_ill0",
+    "被感知",
+    "wide"
+   ]
+  },
+  {
+   "zh": "他認為根本沒有看不見的物質在背後。",
+   "say": "他認為根本沒有看不見的物質在背後。",
+   "en": "He held there's no unseen matter behind it all.",
+   "hl": [
+    "看不見的物質"
+   ],
+   "v": [
+    "photo",
+    "e18_ill1",
+    "看不見的物質",
+    "wide"
+   ]
+  },
+  {
+   "zh": "有人踢一顆石頭說：我這樣就反駁他了。",
+   "say": "有人踢一顆石頭說：我這樣就反駁他了。",
+   "en": "Someone kicked a stone: I refute it thus.",
+   "hl": [
+    "踢一顆石頭"
+   ],
+   "v": [
+    "photo",
+    "e18_ill2",
+    "踢一顆石頭",
+    "wide"
+   ]
+  },
+  {
+   "zh": "加州的柏克萊，就是用他的名字命名的。",
+   "say": "加州的柏克萊，就是用他的名字命名的。",
+   "en": "Berkeley, California, is named after him.",
+   "hl": [
+    "命名"
+   ],
+   "v": [
+    "photo",
+    "e18_ill3",
+    "命名",
+    "wide"
+   ]
+  },
+  {
+   "zh": "追蹤哲學101，每天想通一件事。",
+   "say": "追蹤哲學一零一，每天想通一件事。",
+   "en": "Follow Philosophy 101: one thing figured out each day.",
+   "hl": [
+    "哲學101"
+   ],
+   "v": [
+    "word",
+    "哲學101",
+    "One thing a day"
+   ]
+  }
+ ]
+}
