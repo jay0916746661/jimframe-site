@@ -181,7 +181,12 @@ def parse_line(line, i, n, ep):
         parts = re.split(r"[，,。.：:？?！!]", s)
         first = parts[0].strip()
         if L["kind"] == "item" and yr and len(first) > 8: L["big"] = yr.group(1)
-        else: L["big"] = first if len(first) <= 14 else first[:13] + "…"
+        elif is_cjk(first): L["big"] = first if len(first) <= 14 else first[:13] + "…"
+        else:
+            if len(first) <= 42: L["big"] = first
+            else:
+                cut = first[:42].rsplit(" ", 1)[0]
+                L["big"] = cut.rstrip(" ,;:") + "…"
         rest = s[len(parts[0]):].lstrip("，,：: ")
         L.setdefault("small", rest.rstrip("。. ")[:44])
     return L
