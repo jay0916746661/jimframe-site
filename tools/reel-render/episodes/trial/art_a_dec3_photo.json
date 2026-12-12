@@ -1,0 +1,148 @@
+{
+ "id": "art_a_dec3_photo",
+ "brand": "藝術101",
+ "tag": "十二月看展｜Taipei",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "images": {
+  "art_tfam2_2": {
+   "src": "img/art_a_dec3_art_tfam2_2.jpg",
+   "credit": "照片：m-louis .®／Wikimedia Commons（CC BY-SA 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:South_Entrance,_Taipei_Fine_Arts_Museum_20141227_night.jpg"
+  },
+  "art_fubon_1": {
+   "src": "img/art_a_dec3_art_fubon_1.jpg",
+   "credit": "照片：阿道／Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Fubon_Art_Museum-24.2024-11-27.jpg"
+  },
+  "art_montue_0": {
+   "src": "img/art_a_dec3_art_montue_0.jpg",
+   "credit": "照片：Yu tptw／Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Museum_of_NTUE_20240715.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "十二月在台北看展，三個地方先記下來。",
+   "en": "Three Taipei shows to note down this December.",
+   "v": [
+    "num",
+    3,
+    "",
+    "個",
+    "十二月台北看展"
+   ],
+   "hl": [
+    "三個地方"
+   ]
+  },
+  {
+   "zh": "第一，北美館的坂本龍一《觀音．聽時》。",
+   "en": "One: Ryuichi Sakamoto at Taipei Fine Arts Museum.",
+   "v": [
+    "photo",
+    "art_tfam2_2",
+    "臺北市立美術館",
+    "wide"
+   ],
+   "hl": [
+    "坂本龍一"
+   ]
+  },
+  {
+   "zh": "七組大型裝置，把聲音變成看得見的東西。",
+   "en": "Seven large installations that make sound visible.",
+   "v": [
+    "num",
+    7,
+    "",
+    "組",
+    "大型聲音裝置"
+   ],
+   "hl": [
+    "看得見"
+   ],
+   "say": "七組大型裝置，把聲音變成看得見的東西。"
+  },
+  {
+   "zh": "一般票 30 元，但一定要先上 OPENTIX 預約。",
+   "en": "Tickets NT$30, but book on OPENTIX first.",
+   "v": [
+    "num",
+    30,
+    "NT$",
+    "",
+    "一般票，要先預約"
+   ],
+   "hl": [
+    "先預約"
+   ],
+   "say": "一般票三十元，但一定要先上 OPENTIX 預約。"
+  },
+  {
+   "zh": "第二，富邦美術館，莫內到馬諦斯，12 月 12 日剛開展。",
+   "en": "Two: Monet to Matisse at Fubon Art Museum, opened Dec 12.",
+   "v": [
+    "photo",
+    "art_fubon_1",
+    "富邦美術館",
+    "wide"
+   ],
+   "hl": [
+    "莫內到馬諦斯"
+   ],
+   "say": "第二，富邦美術館，莫內到馬諦斯，十二月十二號剛開展。"
+  },
+  {
+   "zh": "第三，北師美術館的《共流》台灣金澤工藝展，免費。",
+   "en": "Three: the Taiwan–Kanazawa craft show at MoNTUE, free.",
+   "v": [
+    "photo",
+    "art_montue_0",
+    "北師美術館",
+    "wide"
+   ],
+   "hl": [
+    "免費"
+   ]
+  },
+  {
+   "zh": "一個要搶票、一個要買票、一個直接走進去。",
+   "en": "One to book, one to buy, one to just walk into.",
+   "v": [
+    "chips",
+    [
+     "先預約",
+     "買票",
+     "免費"
+    ],
+    "三種看法"
+   ],
+   "hl": [
+    "直接走進去"
+   ]
+  },
+  {
+   "zh": "分享給想一起去看展的朋友。",
+   "en": "Share this with a friend to go with.",
+   "v": [
+    "q",
+    "？",
+    "你會先去哪一個？"
+   ],
+   "hl": [
+    "分享"
+   ]
+  }
+ ]
+}

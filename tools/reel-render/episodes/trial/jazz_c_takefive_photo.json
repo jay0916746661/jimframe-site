@@ -1,0 +1,146 @@
+{
+ "id": "jazz_c_takefive_photo",
+ "brand": "爵士101",
+ "tag": "猜猜看｜Take Five",
+ "accent": [
+  "#ffd36b",
+  "#ff9f45"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 53,
+  "bpm": 88,
+  "mode": "minor"
+ },
+ "images": {
+  "jz_bass_3": {
+   "src": "img/jazz_c_takefive_jz_bass_3.jpg",
+   "credit": "照片：Yukihare／Wikimedia Commons（Public domain）",
+   "page": "https://commons.wikimedia.org/wiki/File:MUSA%27s_Quartet_at_Riverside_Caf%C3%A9_Taipei,_Aug_31_2013.jpg"
+  },
+  "jz_sax_0": {
+   "src": "img/jazz_c_takefive_jz_sax_0.jpg",
+   "credit": "照片：RandomKatze／Wikimedia Commons（CC BY 2.5 ca）",
+   "page": "https://commons.wikimedia.org/wiki/File:Close-up_of_the_curve_of_a_tenor_saxophone.jpg"
+  },
+  "jz_bass_1": {
+   "src": "img/jazz_c_takefive_jz_bass_1.jpg",
+   "credit": "照片：Photograph Henryk Kotowski／Wikimedia Commons（CC BY 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:WiKi_Tygmont20110118a.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "這首爵士名曲為什麼叫 Take Five？",
+   "en": "Why is this jazz classic called Take Five?",
+   "v": [
+    "chips",
+    [
+     "休息五分鐘",
+     "一小節五拍"
+    ],
+    "先猜再看答案"
+   ],
+   "hl": [
+    "Take Five"
+   ]
+  },
+  {
+   "zh": "聽起來像「休息五分鐘」，對吧？",
+   "en": "Sounds like 'take a five-minute break', right?",
+   "v": [
+    "photo",
+    "jz_bass_3",
+    "台北 Riverside Café 爵士現場｜2013",
+    "wide"
+   ],
+   "hl": [
+    "休息五分鐘"
+   ]
+  },
+  {
+   "zh": "答案是：它一小節有五拍。",
+   "en": "The answer: five beats in every bar.",
+   "v": [
+    "num",
+    5,
+    "",
+    "拍",
+    "一小節"
+   ],
+   "hl": [
+    "五拍"
+   ]
+  },
+  {
+   "zh": "大部分流行歌是一小節四拍，五拍很少見。",
+   "en": "Most pop songs have four beats. Five is rare.",
+   "v": [
+    "cmp",
+    "4/4",
+    "5/4",
+    "一般歌 vs Take Five"
+   ],
+   "hl": [
+    "很少見"
+   ],
+   "say": "大部分流行歌是一小節四拍，五拍很少見。"
+  },
+  {
+   "zh": "它是 1959 年，Dave Brubeck 四重奏錄的。",
+   "en": "Recorded in 1959 by the Dave Brubeck Quartet.",
+   "v": [
+    "year",
+    "1959",
+    "Dave Brubeck Quartet"
+   ],
+   "hl": [
+    "1959 年"
+   ],
+   "say": "它是一九五九年，Dave Brubeck 四重奏錄的。"
+  },
+  {
+   "zh": "寫這首歌的是薩克斯風手 Paul Desmond。",
+   "en": "Written by saxophonist Paul Desmond.",
+   "v": [
+    "photo",
+    "jz_sax_0",
+    "薩克斯風",
+    "tall"
+   ],
+   "hl": [
+    "Paul Desmond"
+   ]
+  },
+  {
+   "zh": "下次聽的時候，跟著數：一、二、三、四、五。",
+   "en": "Next time, count along: one, two, three, four, five.",
+   "v": [
+    "photo",
+    "jz_bass_1",
+    "華沙 Tygmont 爵士俱樂部",
+    "wide"
+   ],
+   "hl": [
+    "一、二、三、四、五"
+   ]
+  },
+  {
+   "zh": "你剛剛猜對了嗎？留言告訴我。",
+   "en": "Did you guess right?",
+   "v": [
+    "chips",
+    [
+     "猜對",
+     "猜錯"
+    ],
+    "留言告訴我"
+   ],
+   "hl": [
+    "猜對"
+   ]
+  }
+ ]
+}

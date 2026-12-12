@@ -1,0 +1,140 @@
+{
+ "id": "art_c_scream_photo",
+ "brand": "藝術101",
+ "tag": "猜猜看｜The Scream",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "images": {
+  "art_scream_0": {
+   "src": "img/art_c_scream_art_scream_0.jpg",
+   "credit": "作品：Edvard Munch／Wikimedia Commons（Public domain）",
+   "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+  },
+  "art_scream2_0": {
+   "src": "img/art_c_scream_art_scream2_0.jpg",
+   "credit": "作品：Edvard Munch／Wikimedia Commons（Public domain）",
+   "page": "https://commons.wikimedia.org/wiki/File:Munch_The_Scream_lithography.gif"
+  },
+  "art_ekeberg_2": {
+   "src": "img/art_c_scream_art_ekeberg_2.jpg",
+   "credit": "照片：Trutat, Eugène (1840-1910). Photographe／Wikimedia Commons（Public domain）",
+   "page": "https://commons.wikimedia.org/wiki/File:Vue_g%C3%A9n%C3%A9rale_du_fjord_de_Christiania_(Norv%C3%A8ge)_-_btv1b10578125d.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "孟克的《吶喊》，畫裡那個人到底在叫什麼？",
+   "en": "In Munch's The Scream, what is the figure screaming?",
+   "v": [
+    "photo",
+    "art_scream_0",
+    "孟克《吶喊》1893",
+    "tall"
+   ],
+   "hl": [
+    "吶喊"
+   ]
+  },
+  {
+   "zh": "幾乎所有人都以為，是他自己在尖叫。",
+   "en": "Almost everyone thinks he is the one screaming.",
+   "v": [
+    "q",
+    "？",
+    "大部分人這樣看"
+   ],
+   "hl": [
+    "自己在尖叫"
+   ]
+  },
+  {
+   "zh": "但孟克寫過：他聽見一聲穿過大自然的尖叫。",
+   "en": "But Munch wrote he heard a scream passing through nature.",
+   "v": [
+    "photo",
+    "art_scream2_0",
+    "《吶喊》石版畫 1895",
+    "tall"
+   ],
+   "hl": [
+    "聽見"
+   ]
+  },
+  {
+   "zh": "所以他不是在叫，是在摀住耳朵。",
+   "en": "So he isn't screaming. He's covering his ears.",
+   "v": [
+    "cmp",
+    "在尖叫",
+    "在摀耳朵",
+    "重新看一次"
+   ],
+   "hl": [
+    "摀住耳朵"
+   ]
+  },
+  {
+   "zh": "那天傍晚，他走在奧斯陸附近，天空忽然變成血紅色。",
+   "en": "That evening near Oslo, the sky turned blood red.",
+   "v": [
+    "photo",
+    "art_ekeberg_2",
+    "19 世紀的奧斯陸峽灣",
+    "wide"
+   ],
+   "hl": [
+    "血紅色"
+   ]
+  },
+  {
+   "zh": "這幅畫第一個版本完成在 1893 年。",
+   "en": "The first version was made in 1893.",
+   "v": [
+    "year",
+    "1893",
+    "《吶喊》第一版"
+   ],
+   "hl": [
+    "1893 年"
+   ],
+   "say": "這幅畫第一個版本完成在一八九三年。"
+  },
+  {
+   "zh": "下次再看，看他的手，不是看他的嘴。",
+   "en": "Next time, look at his hands, not his mouth.",
+   "v": [
+    "word",
+    "看手，不是看嘴",
+    "hands, not mouth"
+   ],
+   "hl": [
+    "看他的手"
+   ]
+  },
+  {
+   "zh": "你剛剛猜對了嗎？留言告訴我。",
+   "en": "Did you guess right?",
+   "v": [
+    "chips",
+    [
+     "猜對",
+     "猜錯"
+    ],
+    "留言告訴我"
+   ],
+   "hl": [
+    "猜對"
+   ]
+  }
+ ]
+}

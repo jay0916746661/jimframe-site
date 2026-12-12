@@ -1,0 +1,144 @@
+{
+ "id": "coffee_c_caffeine_photo",
+ "brand": "咖啡101",
+ "tag": "猜猜看｜Caffeine",
+ "accent": [
+  "#e9b384",
+  "#b5562c"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 92,
+  "mode": "major"
+ },
+ "images": {
+  "cf_espresso2_1": {
+   "src": "img/coffee_c_caffeine_cf_espresso2_1.jpg",
+   "credit": "照片：massage-techniques／Wikimedia Commons（CC BY-SA 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Pulling_a_triple_espresso_shot_with_a_naked_portafilter.jpg"
+  },
+  "cf_drip_3": {
+   "src": "img/coffee_c_caffeine_cf_drip_3.jpg",
+   "credit": "照片：Personal Creations／Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Pouring_drip_croffee_into_coffee_mug_(26195835913).jpg"
+  },
+  "cf_espresso3_2": {
+   "src": "img/coffee_c_caffeine_cf_espresso3_2.jpg",
+   "credit": "照片：Frettie／Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Cup_with_picollo_coffee_in_T%C5%99eb%C3%AD%C4%8D,_T%C5%99eb%C3%AD%C4%8D_District.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "一杯濃縮，跟一杯手沖，哪一杯咖啡因比較多？",
+   "en": "Espresso or pour-over: which cup has more caffeine?",
+   "v": [
+    "chips",
+    [
+     "濃縮",
+     "手沖"
+    ],
+    "先猜再看答案"
+   ],
+   "hl": [
+    "哪一杯"
+   ]
+  },
+  {
+   "zh": "大部分人都猜濃縮，因為它喝起來最濃。",
+   "en": "Most people guess espresso. It tastes strongest.",
+   "v": [
+    "q",
+    "？",
+    "大部分人猜錯"
+   ],
+   "hl": [
+    "最濃"
+   ]
+  },
+  {
+   "zh": "答案是：一整杯手沖。",
+   "en": "The answer: a full cup of pour-over.",
+   "v": [
+    "word",
+    "手沖贏",
+    "Pour-over wins"
+   ],
+   "hl": [
+    "一整杯手沖"
+   ]
+  },
+  {
+   "zh": "一份濃縮大約 30 毫升，咖啡因大約 60 多毫克。",
+   "en": "A single shot is about 30 ml, roughly 60-odd mg.",
+   "v": [
+    "photo",
+    "cf_espresso2_1",
+    "一份濃縮",
+    "wide"
+   ],
+   "hl": [
+    "60 多毫克"
+   ],
+   "say": "一份濃縮大約三十毫升，咖啡因大約六十多毫克。"
+  },
+  {
+   "zh": "一杯 240 毫升的濾泡咖啡，大約 90 多毫克。",
+   "en": "A 240 ml drip coffee is about 90-odd mg.",
+   "v": [
+    "photo",
+    "cf_drip_3",
+    "一杯濾泡",
+    "tall"
+   ],
+   "hl": [
+    "90 多毫克"
+   ],
+   "say": "一杯兩百四十毫升的濾泡咖啡，大約九十多毫克。"
+  },
+  {
+   "zh": "濃縮是每一口比較濃，但手沖的量大得多。",
+   "en": "Espresso is denser per sip, but drip is much bigger.",
+   "v": [
+    "cmp",
+    "每一口",
+    "整杯",
+    "濃縮 vs 手沖"
+   ],
+   "hl": [
+    "量大得多"
+   ]
+  },
+  {
+   "zh": "所以晚上怕睡不著，一小杯濃縮反而比較安全。",
+   "en": "So at night, a small espresso can be the safer pick.",
+   "v": [
+    "photo",
+    "cf_espresso3_2",
+    "一小杯濃縮",
+    "wide"
+   ],
+   "hl": [
+    "比較安全"
+   ]
+  },
+  {
+   "zh": "你剛剛猜對了嗎？留言告訴我。",
+   "en": "Did you guess right?",
+   "v": [
+    "chips",
+    [
+     "猜對",
+     "猜錯"
+    ],
+    "留言告訴我"
+   ],
+   "hl": [
+    "猜對"
+   ]
+  }
+ ]
+}

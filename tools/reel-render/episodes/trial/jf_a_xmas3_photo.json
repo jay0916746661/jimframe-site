@@ -1,0 +1,153 @@
+{
+ "id": "jf_a_xmas3_photo",
+ "brand": "拍照這件事",
+ "tag": "聖誕燈｜Taipei",
+ "accent": [
+  "#fff1c1",
+  "#f2a65a"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {
+  "jf_tree_3": {
+   "src": "img/jf_a_xmas3_jf_tree_3.jpg",
+   "credit": "照片：阿道／Wikimedia Commons（CC BY-SA 4.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:SKM_Christmas_tree_at_SKM_Taipei_Xinyi_Place_A11_03_20251215.jpg"
+  },
+  "jf_tree_0": {
+   "src": "img/jf_a_xmas3_jf_tree_0.jpg",
+   "credit": "照片：midnightbreakfastcafe／Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Giant_Christmas_Tree_at_SKM_Taipei_Xinyi_Place_A11_20211218.jpg"
+  },
+  "jf_daan_0": {
+   "src": "img/jf_a_xmas3_jf_daan_0.jpg",
+   "credit": "照片：Tzuhsun Hsu／Wikimedia Commons（CC BY-SA 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:20211211_Christmas_tree_in_Daan_Forest_Park,_Taipei.jpg"
+  },
+  "jf_banqiao2_1": {
+   "src": "img/jf_a_xmas3_jf_banqiao2_1.jpg",
+   "credit": "照片：xiangyang17／Wikimedia Commons（CC BY 2.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Christmasland_in_New_Taipei_City_(54181221382).jpg"
+  },
+  "jf_banqiao_1": {
+   "src": "img/jf_a_xmas3_jf_banqiao_1.jpg",
+   "credit": "照片：lienyuan lee／Wikimedia Commons（CC BY 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Banqiao_Station_and_Christmas_tree,_Christmasland_in_New_Taipei_City_20131201.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "十二月在台北拍聖誕燈，三個地方先記下來。",
+   "en": "Three places to shoot Christmas lights in Taipei.",
+   "v": [
+    "num",
+    3,
+    "",
+    "個",
+    "聖誕燈拍照點"
+   ],
+   "hl": [
+    "三個地方"
+   ]
+  },
+  {
+   "zh": "第一，信義新光三越 A11 前，20 公尺的香檳金聖誕樹。",
+   "en": "One: the 20 m champagne-gold tree at Shin Kong A11.",
+   "v": [
+    "photo",
+    "jf_tree_3",
+    "新光三越 A11｜2025 年",
+    "tall"
+   ],
+   "hl": [
+    "20 公尺"
+   ],
+   "say": "第一，信義新光三越 A 十一館前，二十公尺的香檳金聖誕樹。"
+  },
+  {
+   "zh": "整點和半點有飄雪大秀，快門開快一點，雪才會停在空中。",
+   "en": "Snow shows on the hour and half hour. Use a faster shutter.",
+   "v": [
+    "photo",
+    "jf_tree_0",
+    "A11 聖誕樹｜2021 年",
+    "tall"
+   ],
+   "hl": [
+    "飄雪大秀"
+   ]
+  },
+  {
+   "zh": "第二，大安森林公園，每天 5 點亮燈到 10 點。",
+   "en": "Two: Daan Forest Park, lit 5 to 10 pm daily.",
+   "v": [
+    "photo",
+    "jf_daan_0",
+    "大安森林公園｜2021 年",
+    "tall"
+   ],
+   "hl": [
+    "大安森林公園"
+   ],
+   "say": "第二，大安森林公園，每天五點亮燈到十點。"
+  },
+  {
+   "zh": "天還沒全黑的藍調時刻最好拍，燈和天空一起有顏色。",
+   "en": "Shoot at blue hour, when lights and sky both glow.",
+   "v": [
+    "cmp",
+    "全黑",
+    "藍調時刻",
+    "什麼時候拍"
+   ],
+   "hl": [
+    "藍調時刻"
+   ]
+  },
+  {
+   "zh": "第三，板橋的新北歡樂耶誕城，只到 12 月 27 日。",
+   "en": "Three: New Taipei Christmasland in Banqiao, until Dec 27.",
+   "v": [
+    "photo",
+    "jf_banqiao2_1",
+    "新北歡樂耶誕城｜2024 年",
+    "wide"
+   ],
+   "hl": [
+    "12 月 27 日"
+   ],
+   "say": "第三，板橋的新北歡樂耶誕城，只到十二月二十七號。"
+  },
+  {
+   "zh": "人很多，鏡頭往上拍，把人頭留在畫面外。",
+   "en": "It's crowded. Shoot upward, keep heads out of frame.",
+   "v": [
+    "photo",
+    "jf_banqiao_1",
+    "板橋車站前｜2013 年",
+    "tall"
+   ],
+   "hl": [
+    "往上拍"
+   ]
+  },
+  {
+   "zh": "分享給想一起去拍照的朋友。",
+   "en": "Share this with a friend to shoot with.",
+   "v": [
+    "q",
+    "？",
+    "你會先去哪一個？"
+   ],
+   "hl": [
+    "分享"
+   ]
+  }
+ ]
+}

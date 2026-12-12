@@ -1,0 +1,151 @@
+{
+ "id": "coffee_c_latte_photo",
+ "brand": "咖啡101",
+ "tag": "猜猜看｜Latte",
+ "accent": [
+  "#e9b384",
+  "#b5562c"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 92,
+  "mode": "major"
+ },
+ "images": {
+  "cf_espresso3_0": {
+   "src": "img/coffee_c_latte_cf_espresso3_0.jpg",
+   "credit": "照片：Takeaway／Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Crema_espresso_Akha_Ama.jpg"
+  },
+  "cf_latte_2": {
+   "src": "img/coffee_c_latte_cf_latte_2.jpg",
+   "credit": "照片：Tamorlan／Wikimedia Commons（CC BY 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Caffe-Latte-Prague.JPG"
+  },
+  "cf_cappuccino_0": {
+   "src": "img/coffee_c_latte_cf_cappuccino_0.jpg",
+   "credit": "照片：Jazzbobrown／Wikimedia Commons（CC BY-SA 3.0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Cappuccino_topped_with_dry_milk_foam,_as_being_served_at_Bakeshop,_Prague.jpg"
+  },
+  "cf_italybar_0": {
+   "src": "img/coffee_c_latte_cf_italybar_0.jpg",
+   "credit": "照片：Wilfredo Rodríguez (Wilfredor)／Wikimedia Commons（CC0）",
+   "page": "https://commons.wikimedia.org/wiki/File:Espresso_machine_and_counter_of_a_coffee_bar_in_Rome.jpg"
+  }
+ },
+ "lines": [
+  {
+   "zh": "拿鐵跟卡布奇諾，差在哪裡？",
+   "en": "Latte vs cappuccino: what's the difference?",
+   "v": [
+    "chips",
+    [
+     "咖啡不同",
+     "奶泡不同"
+    ],
+    "先猜再看答案"
+   ],
+   "hl": [
+    "差在哪裡"
+   ]
+  },
+  {
+   "zh": "很多人以為是咖啡不一樣，其實底都是濃縮。",
+   "en": "Many think the coffee differs. Both start with espresso.",
+   "v": [
+    "photo",
+    "cf_espresso3_0",
+    "底都是濃縮",
+    "tall"
+   ],
+   "hl": [
+    "都是濃縮"
+   ]
+  },
+  {
+   "zh": "差別在牛奶和奶泡的比例。",
+   "en": "The difference is milk and foam.",
+   "v": [
+    "cmp",
+    "拿鐵",
+    "卡布奇諾",
+    "牛奶 vs 奶泡"
+   ],
+   "hl": [
+    "比例"
+   ]
+  },
+  {
+   "zh": "拿鐵牛奶多，上面只有薄薄一層奶泡，喝起來比較順。",
+   "en": "Latte: more milk, a thin foam layer, smoother.",
+   "v": [
+    "photo",
+    "cf_latte_2",
+    "拿鐵",
+    "wide"
+   ],
+   "hl": [
+    "比較順"
+   ]
+  },
+  {
+   "zh": "卡布奇諾奶泡厚，杯子通常比較小，咖啡味比較明顯。",
+   "en": "Cappuccino: thick foam, smaller cup, more coffee taste.",
+   "v": [
+    "photo",
+    "cf_cappuccino_0",
+    "卡布奇諾",
+    "wide"
+   ],
+   "hl": [
+    "咖啡味"
+   ]
+  },
+  {
+   "zh": "在義大利，很多人只在早上點卡布奇諾。",
+   "en": "In Italy, many only order cappuccino in the morning.",
+   "v": [
+    "photo",
+    "cf_italybar_0",
+    "羅馬的咖啡吧檯",
+    "wide"
+   ],
+   "hl": [
+    "早上"
+   ]
+  },
+  {
+   "zh": "下次點之前想一下：你要順口，還是要咖啡味？",
+   "en": "Next time: do you want smooth, or more coffee?",
+   "v": [
+    "chips",
+    [
+     "順口",
+     "咖啡味"
+    ],
+    "你要哪一種"
+   ],
+   "hl": [
+    "順口"
+   ]
+  },
+  {
+   "zh": "你剛剛猜對了嗎？留言告訴我。",
+   "en": "Did you guess right?",
+   "v": [
+    "chips",
+    [
+     "猜對",
+     "猜錯"
+    ],
+    "留言告訴我"
+   ],
+   "hl": [
+    "猜對"
+   ]
+  }
+ ]
+}
