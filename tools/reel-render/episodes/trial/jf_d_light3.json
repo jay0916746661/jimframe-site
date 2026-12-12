@@ -1,0 +1,125 @@
+{
+ "id": "jf_d_light3",
+ "brand": "拍照這件事",
+ "tag": "三種光｜Light",
+ "accent": [
+  "#fff1c1",
+  "#f2a65a"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "同一個人，換一個站的方向，照片就差很多。",
+   "en": "Same person, different angle to the light, a whole new photo.",
+   "v": [
+    "num",
+    3,
+    "",
+    "種",
+    "光一次搞懂"
+   ],
+   "hl": [
+    "站的方向"
+   ]
+  },
+  {
+   "zh": "順光：太陽在你背後，臉很亮，但比較平。",
+   "en": "Front light: sun behind you, bright but flat.",
+   "v": [
+    "word",
+    "順光",
+    "Front light"
+   ],
+   "hl": [
+    "比較平"
+   ]
+  },
+  {
+   "zh": "側光：太陽在旁邊，臉一半亮一半暗，最有立體感。",
+   "en": "Side light: half lit, half shadow, the most depth.",
+   "v": [
+    "word",
+    "側光",
+    "Side light"
+   ],
+   "hl": [
+    "立體感"
+   ]
+  },
+  {
+   "zh": "逆光：太陽在對方背後，頭髮會發光，很有氣氛。",
+   "en": "Backlight: sun behind them, glowing hair, lots of mood.",
+   "v": [
+    "word",
+    "逆光",
+    "Backlight"
+   ],
+   "hl": [
+    "頭髮會發光"
+   ]
+  },
+  {
+   "zh": "逆光臉太暗，就把曝光往上調一點。",
+   "en": "If the face is too dark, raise the exposure a bit.",
+   "v": [
+    "cmp",
+    "臉太暗",
+    "曝光 +1",
+    "逆光救法"
+   ],
+   "hl": [
+    "往上調"
+   ]
+  },
+  {
+   "zh": "最好拍的時間，是日落前一個小時。",
+   "en": "The best time: the hour before sunset.",
+   "v": [
+    "num",
+    1,
+    "",
+    "小時",
+    "日落前"
+   ],
+   "hl": [
+    "日落前一個小時"
+   ]
+  },
+  {
+   "zh": "下次拍人，先看太陽在哪，再決定站哪。",
+   "en": "Next time, find the sun first, then pick where to stand.",
+   "v": [
+    "q",
+    "？",
+    "先看太陽"
+   ],
+   "hl": [
+    "先看太陽"
+   ]
+  },
+  {
+   "zh": "你最常拍哪一種？留言告訴我。",
+   "en": "Which light do you shoot most?",
+   "v": [
+    "chips",
+    [
+     "順光",
+     "側光",
+     "逆光"
+    ],
+    "你最常拍哪一種"
+   ],
+   "hl": [
+    "哪一種"
+   ]
+  }
+ ]
+}

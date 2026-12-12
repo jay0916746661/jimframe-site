@@ -1,0 +1,126 @@
+{
+ "id": "jazz_d_swing",
+ "brand": "爵士101",
+ "tag": "一次搞懂｜Swing",
+ "accent": [
+  "#ffd36b",
+  "#ff9f45"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 53,
+  "bpm": 88,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "爵士樂聽起來會晃，祕密只有一個：搖擺。",
+   "en": "Jazz sways for one reason: swing.",
+   "v": [
+    "word",
+    "Swing",
+    "搖擺"
+   ],
+   "hl": [
+    "搖擺"
+   ]
+  },
+  {
+   "zh": "把兩個八分音符，彈成一長一短。",
+   "en": "Play two eighth notes as long-short.",
+   "v": [
+    "cmp",
+    "一樣長",
+    "一長一短",
+    "直的 vs 搖擺"
+   ],
+   "hl": [
+    "一長一短"
+   ]
+  },
+  {
+   "zh": "大概像「噠——噠、噠——噠」，這就是 swing。",
+   "en": "Like 'daa-da, daa-da'. That's swing.",
+   "v": [
+    "word",
+    "噠——噠",
+    "daa-da"
+   ],
+   "hl": [
+    "swing"
+   ],
+   "say": "大概像「噠，噠、噠，噠」，這就是 swing。"
+  },
+  {
+   "zh": "再來，腳不要踩在一、三拍，要踩在二、四拍。",
+   "en": "Then tap on beats two and four, not one and three.",
+   "v": [
+    "cmp",
+    "1・3",
+    "2・4",
+    "腳踩哪一拍"
+   ],
+   "hl": [
+    "二、四拍"
+   ]
+  },
+  {
+   "zh": "鼓手的腳踏鈸，就是在二、四拍「恰」一聲。",
+   "en": "The drummer's hi-hat clicks on two and four.",
+   "v": [
+    "num",
+    2,
+    "",
+    "・4 拍",
+    "腳踏鈸的位置"
+   ],
+   "hl": [
+    "二、四拍"
+   ]
+  },
+  {
+   "zh": "把這兩件事放在一起，任何旋律都會開始搖擺。",
+   "en": "Put both together, and any melody starts to swing.",
+   "v": [
+    "word",
+    "長短 ＋ 二四拍",
+    "long-short + 2 & 4"
+   ],
+   "hl": [
+    "開始搖擺"
+   ]
+  },
+  {
+   "zh": "現在跟著拍：二、四，二、四。",
+   "en": "Clap along now: two, four, two, four.",
+   "v": [
+    "num",
+    4,
+    "",
+    "",
+    "跟著拍"
+   ],
+   "hl": [
+    "二、四"
+   ]
+  },
+  {
+   "zh": "你拍得出來嗎？留言告訴我。",
+   "en": "Can you clap it? Tell me.",
+   "v": [
+    "chips",
+    [
+     "拍得出來",
+     "還在練"
+    ],
+    "留言告訴我"
+   ],
+   "hl": [
+    "拍得出來"
+   ]
+  }
+ ]
+}

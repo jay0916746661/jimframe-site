@@ -1,0 +1,127 @@
+{
+ "id": "art_c_monalisa",
+ "brand": "藝術101",
+ "tag": "猜猜看｜Mona Lisa",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "世界上最有名的畫，曾經從羅浮宮消失兩年。",
+   "en": "The world's most famous painting once vanished for two years.",
+   "v": [
+    "num",
+    2,
+    "",
+    "年",
+    "蒙娜麗莎失蹤"
+   ],
+   "hl": [
+    "消失兩年"
+   ]
+  },
+  {
+   "zh": "猜猜看，是誰把它偷走的？",
+   "en": "Guess who took it?",
+   "v": [
+    "chips",
+    [
+     "職業大盜",
+     "館內工人"
+    ],
+    "先猜再看答案"
+   ],
+   "hl": [
+    "是誰"
+   ]
+  },
+  {
+   "zh": "1911 年 8 月，蒙娜麗莎從牆上不見了。",
+   "en": "August 1911: the Mona Lisa was gone from the wall.",
+   "v": [
+    "year",
+    "1911",
+    "羅浮宮"
+   ],
+   "hl": [
+    "不見了"
+   ],
+   "say": "一九一一年八月，蒙娜麗莎從牆上不見了。"
+  },
+  {
+   "zh": "小偷是曾在羅浮宮做過工的義大利人，佩魯賈。",
+   "en": "The thief: Vincenzo Peruggia, who had worked at the Louvre.",
+   "v": [
+    "word",
+    "Peruggia",
+    "佩魯賈"
+   ],
+   "hl": [
+    "做過工"
+   ]
+  },
+  {
+   "zh": "他把畫藏在衣服底下，直接走出去。",
+   "en": "He hid it under his clothes and walked out.",
+   "v": [
+    "q",
+    "？",
+    "就這樣走出去"
+   ],
+   "hl": [
+    "直接走出去"
+   ]
+  },
+  {
+   "zh": "兩年後，他想在佛羅倫斯把畫賣掉，才被抓到。",
+   "en": "Two years later, he tried to sell it in Florence and was caught.",
+   "v": [
+    "year",
+    "1913",
+    "佛羅倫斯"
+   ],
+   "hl": [
+    "被抓到"
+   ],
+   "say": "兩年後，他想在佛羅倫斯把畫賣掉，才被抓到。"
+  },
+  {
+   "zh": "失蹤那兩年，報紙天天報，它才變成全世界都認得的畫。",
+   "en": "Two years of headlines made it the face everyone knows.",
+   "v": [
+    "cmp",
+    "名畫",
+    "全世界都認得",
+    "失竊之後"
+   ],
+   "hl": [
+    "全世界都認得"
+   ]
+  },
+  {
+   "zh": "你剛剛猜對了嗎？留言告訴我。",
+   "en": "Did you guess right?",
+   "v": [
+    "chips",
+    [
+     "猜對",
+     "猜錯"
+    ],
+    "留言告訴我"
+   ],
+   "hl": [
+    "猜對"
+   ]
+  }
+ ]
+}
