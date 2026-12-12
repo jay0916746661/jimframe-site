@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # 守完 5 小時後自己排下一班（GitHub 定時常漏跑，12/11–12/12 曾空窗 10 小時）
 
 concurrency:
   group: threads-poster-${{ github.event.inputs.mode == 'check' && 'check' || 'post' }}
@@ -49,7 +50,10 @@ jobs:
           if [ "$MODE" = "check" ]; then python poster.py --check; exit $?; fi
           if [ "$MODE" = "dry-run" ]; then python poster.py --dry-run; exit 0; fi
           ROUNDS=1; if [ "${{ github.event_name }}" != "workflow_dispatch" ] || [ "$MODE" = "loop" ]; then ROUNDS=60; fi
+          START=$(date +%s)
           for i in $(seq 1 $ROUNDS); do
+            # 守到 5 小時就收工，不撞 330 分鐘逾時
+            if [ $(( $(date +%s) - START )) -ge 18000 ]; then echo "已守滿 5 小時，收工"; break; fi
             git pull -q --rebase || true
             python poster.py
             git add queue.csv
@@ -59,3 +63,8 @@ jobs:
             fi
             if [ $i -lt $ROUNDS ]; then sleep 300; fi
           done
+      - name: 排下一班（接力守，不靠 GitHub 定時）
+        if: always() && (github.event_name != 'workflow_dispatch' || github.event.inputs.mode == 'loop')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run threads-poster.yml --repo "${{ github.repository }}" --ref main -f mode=loop || echo "排下一班失敗，等定時觸發"
