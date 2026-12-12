@@ -1,0 +1,46 @@
+{
+ "id": "trial_p08_s3",
+ "style": "S3",
+ "lang": "zh",
+ "title": "第一張拍到人的照片",
+ "brand": "拍照這件事",
+ "handle": "",
+ "motif": "camera",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "第一張拍到人的照片，主角是一個在擦鞋的人。",
+   "en": "The first photo of a person shows a man getting his shoes shined."
+  },
+  {
+   "zh": "一八三八年，達蓋爾在巴黎拍下一條大街。",
+   "en": "In 1838, Daguerre photographed a Paris boulevard."
+  },
+  {
+   "zh": "曝光要好幾分鐘，路上走來走去的人都沒被拍到。",
+   "en": "The exposure took minutes, so people walking by vanished."
+  },
+  {
+   "zh": "只有一個停下來擦鞋的人，站得夠久，留在了左下角。",
+   "en": "Only a man standing still for a shoeshine stayed, bottom left."
+  },
+  {
+   "zh": "他不知道，自己成了照片裡的第一個人。",
+   "en": "He never knew he became the first person in a photograph."
+  }
+ ],
+ "images": {
+  "p08_daguerre_0": {
+   "src": "social/media/jimframe/trial/styles/src/p08_daguerre_0.jpg",
+   "credit": "Boulevard du Temple by Daguerre／Louis Daguerre／Public domain／Wikimedia Commons"
+  },
+  "p08_daguerre_portrait_2": {
+   "src": "social/media/jimframe/trial/styles/src/p08_daguerre_portrait_2.jpg",
+   "credit": "Louis Daguerre 1／／Public domain／Wikimedia Commons"
+  }
+ }
+}

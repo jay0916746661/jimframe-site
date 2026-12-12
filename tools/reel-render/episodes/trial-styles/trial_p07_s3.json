@@ -1,0 +1,46 @@
+{
+ "id": "trial_p07_s3",
+ "style": "S3",
+ "lang": "zh",
+ "title": "世界上第一張照片",
+ "brand": "拍照這件事",
+ "handle": "",
+ "motif": "camera",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "世界上第一張留下來的照片，拍了好幾個小時。",
+   "en": "The oldest surviving photograph took hours to take."
+  },
+  {
+   "zh": "一八二六年左右，法國的尼埃普斯，從自家樓上的窗戶拍出去。",
+   "en": "Around 1826 in France, Niépce shot it from an upstairs window."
+  },
+  {
+   "zh": "那時候的感光材料很慢，要曝光好幾個小時，甚至更久。",
+   "en": "Materials were so slow it needed hours of exposure, maybe more."
+  },
+  {
+   "zh": "所以照片裡，兩邊的牆都被太陽照亮了。",
+   "en": "That's why the sun lights the walls on both sides."
+  },
+  {
+   "zh": "今天我們按一下，只要幾千分之一秒。",
+   "en": "Today a click takes a few thousandths of a second."
+  }
+ ],
+ "images": {
+  "p07_niepce_0": {
+   "src": "social/media/jimframe/trial/styles/src/p07_niepce_0.jpg",
+   "credit": "View from the Window at Le Gras, Joseph ／Joseph Nicéphore Niépce／Public domain／Wikimedia Commons"
+  },
+  "p07_portrait_0": {
+   "src": "social/media/jimframe/trial/styles/src/p07_portrait_0.jpg",
+   "credit": "Posthumous portrait of Nicéphore Niépce／Léonard François Berger／Public domain／Wikimedia Commons"
+  }
+ }
+}

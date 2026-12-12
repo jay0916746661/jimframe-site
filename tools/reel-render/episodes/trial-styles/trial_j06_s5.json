@@ -1,0 +1,37 @@
+{
+ "id": "trial_j06_s5",
+ "style": "S5",
+ "lang": "zh",
+ "title": "腳踏鈸踩在哪兩拍？",
+ "brand": "爵士101 JAZZ 101",
+ "handle": "jazz101tw",
+ "motif": "record",
+ "tag": "猜猜看",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "聽爵士的時候，鼓手的腳踏鈸，通常踩在哪兩拍？",
+   "en": "At a jazz gig, which two beats does the drummer's hi-hat usually close on?"
+  },
+  {
+   "zh": "A，一跟三。B，二跟四。C，每一拍。",
+   "en": "A: one and three. B: two and four. C: every beat."
+  },
+  {
+   "zh": "答案是 B，二跟四。",
+   "en": "The answer is B, two and four."
+  },
+  {
+   "zh": "所以聽爵士要在二、四拍拍手，拍在一、三拍，會被笑像在聽進行曲。",
+   "en": "So clap on two and four. Clap on one and three and people will tease you for marching."
+  },
+  {
+   "zh": "下次聽爵士，跟著腳踏鈸拍拍看。答對留言。",
+   "en": "Next time, clap along with the hi-hat. Comment if you got it."
+  }
+ ],
+ "question": "聽爵士的時候，鼓手的腳踏鈸，通常踩在哪兩拍？"
+}

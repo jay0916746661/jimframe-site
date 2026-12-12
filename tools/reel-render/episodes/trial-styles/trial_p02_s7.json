@@ -1,0 +1,46 @@
+{
+ "id": "trial_p02_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "三分法是誰寫的？",
+ "brand": "拍照這件事",
+ "handle": "",
+ "motif": "camera",
+ "tag": "猜猜看",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "拍照的三分法，最早是誰寫下來的？",
+   "en": "Who first wrote down the rule of thirds?"
+  },
+  {
+   "zh": "A，一位攝影師。B，一位版畫家。C，一位數學家。",
+   "en": "A: a photographer. B: a printmaker. C: a mathematician."
+  },
+  {
+   "zh": "答案是 B。",
+   "en": "The answer is B."
+  },
+  {
+   "zh": "一七九七年，英國版畫家約翰．湯瑪斯．史密斯在書裡寫下它，那時候連相機都還沒有。",
+   "en": "In 1797, English engraver John Thomas Smith wrote it in a book, before cameras even existed."
+  },
+  {
+   "zh": "所以它是建議，不是規定。猜對留言。",
+   "en": "So it's advice, not law. Comment if you got it."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#FF6C2F",
+   "#3255A4"
+  ]
+ },
+ "music": {
+  "kind": "swing"
+ },
+ "question": "拍照的三分法，最早是誰寫下來的？"
+}

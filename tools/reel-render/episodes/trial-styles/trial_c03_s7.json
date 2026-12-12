@@ -1,0 +1,46 @@
+{
+ "id": "trial_c03_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "三種處理法，一次搞懂",
+ "brand": "咖啡101 COFFEE 101",
+ "handle": "coffeestory101",
+ "motif": "cup",
+ "tag": "一次搞懂",
+ "numbered": true,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "咖啡豆的三種處理法，一次搞懂。",
+   "en": "Three coffee processing methods, explained at once."
+  },
+  {
+   "zh": "水洗，把果肉洗掉再曬乾，味道乾淨、偏酸亮。",
+   "en": "Washed: fruit washed off, then dried. Clean and bright."
+  },
+  {
+   "zh": "日曬，整顆果實直接曬，果香、甜，像水果酒。",
+   "en": "Natural: the whole cherry dried in the sun. Fruity and sweet, like wine."
+  },
+  {
+   "zh": "蜜處理，留一點果膠再曬，介在兩個中間。",
+   "en": "Honey: some sticky fruit left on. In between the two."
+  },
+  {
+   "zh": "下次買豆子，看標籤就知道會喝到什麼。存起來。",
+   "en": "Next time you buy beans, the label will tell you what to expect. Save this."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#B5452E",
+   "#1F4D3A",
+   "#E0A526"
+  ]
+ },
+ "music": {
+  "kind": "bossa"
+ }
+}

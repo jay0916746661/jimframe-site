@@ -1,0 +1,50 @@
+{
+ "id": "trial_c07_s3",
+ "style": "S3",
+ "lang": "zh",
+ "title": "乾旱裡活下來的樹",
+ "brand": "咖啡101 COFFEE 101",
+ "handle": "coffeestory101",
+ "motif": "cup",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "你喝的肯亞咖啡，可能來自一棵差點渴死的樹。",
+   "en": "Your Kenyan coffee may come from a tree that nearly died of thirst."
+  },
+  {
+   "zh": "一九三零年代，肯亞的史考特實驗室，到處挑耐旱的咖啡樹。",
+   "en": "In the 1930s, Kenya's Scott Laboratories searched for drought-tolerant coffee trees."
+  },
+  {
+   "zh": "其中一棵，在乾旱裡活了下來。",
+   "en": "One of them survived the drought."
+  },
+  {
+   "zh": "從它選出的品種，叫 SL28。",
+   "en": "The variety selected from it is called SL28."
+  },
+  {
+   "zh": "今天肯亞那種像黑醋栗的酸甜，很多就是從它開始的。",
+   "en": "Much of Kenya's blackcurrant-like sweetness started there."
+  }
+ ],
+ "images": {
+  "c07_cherries_0": {
+   "src": "social/media/coffeestory101/trial/styles/src/c07_cherries_0.jpg",
+   "credit": "Kenyan farmers sorting coffee cherries／Kamweti wa Mutu／CC BY-SA 4.0／Wikimedia Commons"
+  },
+  "c07_cherries_1": {
+   "src": "social/media/coffeestory101/trial/styles/src/c07_cherries_1.jpg",
+   "credit": "Coffee cherries on bush at Fairview Esta／Daniel Case／CC BY-SA 4.0／Wikimedia Commons"
+  },
+  "c07_farm_0": {
+   "src": "social/media/coffeestory101/trial/styles/src/c07_farm_0.jpg",
+   "credit": "Karen Blixen Museum coffee farm machine／さえぼー／CC0／Wikimedia Commons"
+  }
+ }
+}

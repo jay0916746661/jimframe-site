@@ -1,0 +1,45 @@
+{
+ "id": "trial_p03_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "三種焦段怎麼選",
+ "brand": "拍照這件事",
+ "handle": "",
+ "motif": "camera",
+ "tag": "一次搞懂",
+ "numbered": true,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "手機上的零點五倍、一倍、三倍，其實是三種焦段。",
+   "en": "The 0.5x, 1x and 3x on your phone are really three focal lengths."
+  },
+  {
+   "zh": "廣角，裝得多，適合風景和室內，但太靠近人臉會變形。",
+   "en": "Wide: fits more in, great for landscapes and rooms, but distorts faces up close."
+  },
+  {
+   "zh": "標準，最像眼睛看到的，街拍和日常都好用。",
+   "en": "Normal: closest to what your eyes see, good for street and everyday."
+  },
+  {
+   "zh": "望遠，把背景拉近、壓縮，拍人像最好看。",
+   "en": "Telephoto: pulls the background closer and compresses it, best for portraits."
+  },
+  {
+   "zh": "下次拍之前，先想要裝多少。存起來。",
+   "en": "Before you shoot, decide how much to fit in. Save this."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#FF6C2F",
+   "#3255A4"
+  ]
+ },
+ "music": {
+  "kind": "swing"
+ }
+}

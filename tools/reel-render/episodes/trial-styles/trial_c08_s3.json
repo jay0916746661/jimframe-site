@@ -1,0 +1,42 @@
+{
+ "id": "trial_c08_s3",
+ "style": "S3",
+ "lang": "zh",
+ "title": "咖啡館變成保險公司",
+ "brand": "咖啡101 COFFEE 101",
+ "handle": "coffeestory101",
+ "motif": "cup",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "全世界最有名的保險市場，一開始是一間咖啡館。",
+   "en": "The world's most famous insurance market began as a coffee house."
+  },
+  {
+   "zh": "一六八八年左右，倫敦，愛德華．勞埃德開了一家咖啡館。",
+   "en": "Around 1688 in London, Edward Lloyd opened a coffee house."
+  },
+  {
+   "zh": "船長和商人都來這裡喝咖啡、交換船的消息。",
+   "en": "Ship captains and merchants came for coffee and shipping news."
+  },
+  {
+   "zh": "慢慢有人在這裡幫船做保險。",
+   "en": "Slowly, people started insuring ships there."
+  },
+  {
+   "zh": "後來，它變成了勞合社，現在還在倫敦。",
+   "en": "It became Lloyd's of London, still there today."
+  }
+ ],
+ "images": {
+  "c08_london_0": {
+   "src": "social/media/coffeestory101/trial/styles/src/c08_london_0.jpg",
+   "credit": "Interior of a London Coffee-house, 17th ／AnonymousUnknown author／Public domain／Wikimedia Commons"
+  }
+ }
+}

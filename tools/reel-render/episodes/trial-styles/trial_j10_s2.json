@@ -1,0 +1,51 @@
+{
+ "id": "trial_j10_s2",
+ "style": "S2",
+ "lang": "zh",
+ "title": "Blue Note 原本是什麼？",
+ "brand": "爵士101 JAZZ 101",
+ "handle": "jazz101tw",
+ "motif": "record",
+ "tag": "猜猜看",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "Blue Note 這個名字，原本是指什麼？",
+   "en": "What did the name Blue Note originally mean?"
+  },
+  {
+   "zh": "A，一家唱片公司。B，一個音。C，一間酒吧。",
+   "en": "A: a record label. B: a note. C: a bar."
+  },
+  {
+   "zh": "答案是 B。",
+   "en": "The answer is B."
+  },
+  {
+   "zh": "藍調音，是故意唱低一點點的音，聽起來有點憂鬱。",
+   "en": "A blue note is sung a little flat on purpose. It sounds a bit sad."
+  },
+  {
+   "zh": "後來唱片公司和爵士酒吧，都借了這個名字。猜對留言。",
+   "en": "Later, a record label and jazz clubs borrowed the name. Comment if you got it."
+  }
+ ],
+ "question": "Blue Note 這個名字，原本是指什麼？",
+ "images": {
+  "j10_singer_1": {
+   "src": "social/media/jazz101/trial/styles/src/j10_singer_1.jpg",
+   "credit": "Billie Holiday, Downbeat, New York, N.Y.／William P. Gottlieb／Public domain／Wikimedia Commons"
+  },
+  "j10_singer_2": {
+   "src": "social/media/jazz101/trial/styles/src/j10_singer_2.jpg",
+   "credit": "Billie Holiday 0001 original／William P. Gottlieb／Public domain／Wikimedia Commons"
+  },
+  "j10_trumpet_2": {
+   "src": "social/media/jazz101/trial/styles/src/j10_trumpet_2.jpg",
+   "credit": "Ella Fitzgerald with Dizzy Gillespie at ／William P. Gottlieb.／Public domain／Wikimedia Commons"
+  }
+ }
+}

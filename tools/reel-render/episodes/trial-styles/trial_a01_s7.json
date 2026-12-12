@@ -1,0 +1,45 @@
+{
+ "id": "trial_a01_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "夜巡畫的其實是白天",
+ "brand": "藝術101 ART 101",
+ "handle": "art101.tw",
+ "motif": "frame",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "林布蘭最有名的夜巡，畫的其實是白天。",
+   "en": "Rembrandt's most famous painting, The Night Watch, actually shows daytime."
+  },
+  {
+   "zh": "一六四二年，他畫一支民兵隊出發的樣子，光線很亮。",
+   "en": "In 1642 he painted a militia company setting out, in bright light."
+  },
+  {
+   "zh": "後來一層一層的亮光漆變黃、變暗，整幅畫看起來像晚上。",
+   "en": "Later, layer after layer of varnish turned yellow and dark, so it looked like night."
+  },
+  {
+   "zh": "十八世紀，大家就叫它夜巡，名字一直用到今天。",
+   "en": "By the 18th century people called it the Night Watch, and the name stuck."
+  },
+  {
+   "zh": "你看到的黑，是時間塗上去的。",
+   "en": "The darkness you see was painted on by time."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#F15060",
+   "#00838A"
+  ]
+ },
+ "music": {
+  "kind": "ballad"
+ }
+}

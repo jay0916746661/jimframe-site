@@ -1,0 +1,46 @@
+{
+ "id": "trial_a10_s2",
+ "style": "S2",
+ "lang": "zh",
+ "title": "印象派原本是罵人的",
+ "brand": "藝術101 ART 101",
+ "handle": "art101.tw",
+ "motif": "frame",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "印象派這三個字，一開始是用來罵人的。",
+   "en": "The word Impressionism started out as an insult."
+  },
+  {
+   "zh": "一八七四年，莫內和朋友在巴黎自己辦了一場展。",
+   "en": "In 1874, Monet and his friends held their own show in Paris."
+  },
+  {
+   "zh": "莫內有一幅港口日出，叫做印象。",
+   "en": "Monet had a painting of a harbor at sunrise called Impression."
+  },
+  {
+   "zh": "有個評論家看完，寫文章笑他們只是印象派，畫都沒畫完。",
+   "en": "A critic mocked them as mere impressionists, with unfinished paintings."
+  },
+  {
+   "zh": "沒想到他們乾脆收下這個名字，用了一百五十年。",
+   "en": "They kept the name anyway, and it has lasted 150 years."
+  }
+ ],
+ "images": {
+  "a10_impression_0": {
+   "src": "social/media/art101/trial/styles/src/a10_impression_0.jpg",
+   "credit": "Monet - Impression, Sunrise／Claude Monet／Public domain／Wikimedia Commons"
+  },
+  "a10_monet_0": {
+   "src": "social/media/art101/trial/styles/src/a10_monet_0.jpg",
+   "credit": "Claude Monet 1899 Nadar crop／Nadar／Public domain／Wikimedia Commons"
+  }
+ }
+}

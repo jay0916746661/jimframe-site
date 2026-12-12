@@ -1,0 +1,53 @@
+{
+ "id": "trial_j02_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "一次聽懂五種爵士",
+ "brand": "爵士101 JAZZ 101",
+ "handle": "jazz101tw",
+ "motif": "record",
+ "tag": "一次搞懂",
+ "numbered": true,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "爵士不是一種音樂，至少有五種。",
+   "en": "Jazz isn't one kind of music. There are at least five."
+  },
+  {
+   "zh": "搖擺，三零年代的大樂團，讓人想跳舞。",
+   "en": "Swing: 1930s big bands that make you want to dance."
+  },
+  {
+   "zh": "比波普，四零年代，又快又難，給人坐下來聽。",
+   "en": "Bebop: 1940s, fast and hard, made for listening."
+  },
+  {
+   "zh": "酷派，五零年代，慢下來，很放鬆。",
+   "en": "Cool: 1950s, slower and relaxed."
+  },
+  {
+   "zh": "硬式比波普，把藍調和福音加回來。",
+   "en": "Hard bop: blues and gospel brought back in."
+  },
+  {
+   "zh": "自由爵士，六零年代，連規則都拆掉。",
+   "en": "Free jazz: 1960s, even the rules come apart."
+  },
+  {
+   "zh": "存起來，下次就知道自己在聽哪一種。",
+   "en": "Save this, and next time you'll know which one you're hearing."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#FF48B0",
+   "#0078BF"
+  ]
+ },
+ "music": {
+  "kind": "swing"
+ }
+}

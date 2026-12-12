@@ -1,0 +1,45 @@
+{
+ "id": "trial_a04_s7",
+ "style": "S7",
+ "lang": "en",
+ "title": "The pearl may be glass",
+ "brand": "藝術101 ART 101",
+ "handle": "art101.tw",
+ "motif": "frame",
+ "tag": "ENGLISH",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "en": "The most famous pearl in art may not be a pearl at all.",
+   "zh": "藝術史上最有名的珍珠，可能根本不是珍珠。"
+  },
+  {
+   "en": "Vermeer painted the Girl with a Pearl Earring around 1665.",
+   "zh": "維梅爾大約在 1665 年畫下《戴珍珠耳環的少女》。"
+  },
+  {
+   "en": "The earring is too big for a real pearl, and there is no hook.",
+   "zh": "那顆耳環大得不像真珍珠，而且沒有掛鉤。"
+  },
+  {
+   "en": "Many experts think it was glass, or polished tin.",
+   "zh": "很多專家認為它是玻璃，或磨亮的錫。"
+  },
+  {
+   "en": "A few brushstrokes of light, and we all saw a pearl.",
+   "zh": "幾筆光線，我們就全都看見了一顆珍珠。"
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#F15060",
+   "#00838A"
+  ]
+ },
+ "music": {
+  "kind": "ballad"
+ }
+}

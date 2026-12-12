@@ -1,0 +1,46 @@
+{
+ "id": "trial_p01_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "ISO 原本是什麼？",
+ "brand": "拍照這件事",
+ "handle": "",
+ "motif": "camera",
+ "tag": "猜猜看",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "相機上的 ISO，這三個字母原本是什麼？",
+   "en": "What do the three letters ISO on a camera originally stand for?"
+  },
+  {
+   "zh": "A，一種感光元件。B，一個國際組織。C，一個測光單位。",
+   "en": "A: a sensor part. B: an international organization. C: a light-meter unit."
+  },
+  {
+   "zh": "答案是 B。",
+   "en": "The answer is B."
+  },
+  {
+   "zh": "ISO 是國際標準化組織，感光度的標準是它訂的，相機就直接用它的名字。",
+   "en": "ISO is the International Organization for Standardization. It set the sensitivity standard, so cameras use its name."
+  },
+  {
+   "zh": "下次調 ISO，你就知道是誰在管了。猜對留言。",
+   "en": "Now you know who's in charge when you change ISO. Comment if you got it."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#FF6C2F",
+   "#3255A4"
+  ]
+ },
+ "music": {
+  "kind": "swing"
+ },
+ "question": "相機上的 ISO，這三個字母原本是什麼？"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "trial_a09_s2",
+ "style": "S2",
+ "lang": "zh",
+ "title": "名畫裡的五個暗號",
+ "brand": "藝術101 ART 101",
+ "handle": "art101.tw",
+ "motif": "frame",
+ "tag": "一次搞懂",
+ "numbered": true,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "名畫裡常見的五個暗號，看懂就能讀畫。",
+   "en": "Five common codes in old paintings. Know them and you can read a painting."
+  },
+  {
+   "zh": "骷髏，提醒人總有一天會死。",
+   "en": "A skull: a reminder that we all die someday."
+  },
+  {
+   "zh": "沙漏，時間正在流走。",
+   "en": "An hourglass: time running out."
+  },
+  {
+   "zh": "狗，代表忠誠。",
+   "en": "A dog: loyalty."
+  },
+  {
+   "zh": "百合，代表純潔。",
+   "en": "A lily: purity."
+  },
+  {
+   "zh": "熄掉的蠟燭，生命已經結束。存起來，下次看展用得到。",
+   "en": "A snuffed-out candle: a life that has ended. Save this for your next exhibition."
+  }
+ ],
+ "images": {
+  "a09_vanitas_2": {
+   "src": "social/media/art101/trial/styles/src/a09_vanitas_2.jpg",
+   "credit": "Pieter Claesz - Vanitas still life with ／Pieter Claesz／Public domain／Wikimedia Commons"
+  },
+  "a09_vanitas_1": {
+   "src": "social/media/art101/trial/styles/src/a09_vanitas_1.jpg",
+   "credit": "Pieter Claesz - Vanitas still life with ／Pieter Claesz／Public domain／Wikimedia Commons"
+  },
+  "a09_dog_2": {
+   "src": "social/media/art101/trial/styles/src/a09_dog_2.jpg",
+   "credit": "Van Eyck, Arnolfini Portrait, detail – t／Jan van Eyck／Public domain／Wikimedia Commons"
+  },
+  "a09_lily_0": {
+   "src": "social/media/art101/trial/styles/src/a09_lily_0.jpg",
+   "credit": "(Venice) Annunciation by Giambattista Pi／Didier Descouens／Public domain／Wikimedia Commons"
+  },
+  "a09_vanitas_0": {
+   "src": "social/media/art101/trial/styles/src/a09_vanitas_0.jpg",
+   "credit": "Pieter Claesz - Still life vanitas with ／Pieter Claesz／Public domain／Wikimedia Commons"
+  }
+ }
+}

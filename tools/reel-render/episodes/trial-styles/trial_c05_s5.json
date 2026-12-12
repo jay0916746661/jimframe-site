@@ -1,0 +1,37 @@
+{
+ "id": "trial_c05_s5",
+ "style": "S5",
+ "lang": "zh",
+ "title": "濃縮咖啡要多大壓力？",
+ "brand": "咖啡101 COFFEE 101",
+ "handle": "coffeestory101",
+ "motif": "cup",
+ "tag": "猜猜看",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "一杯濃縮咖啡，萃取的時候大約要多大的壓力？",
+   "en": "How much pressure does it take to pull an espresso shot?"
+  },
+  {
+   "zh": "A，兩大氣壓。B，九大氣壓。C，二十大氣壓。",
+   "en": "A: two bar. B: nine bar. C: twenty bar."
+  },
+  {
+   "zh": "答案是 B，大約九大氣壓。",
+   "en": "The answer is B, about nine bar."
+  },
+  {
+   "zh": "差不多是你腳踏車輪胎的兩到三倍，所以二十幾秒就能萃完。",
+   "en": "That's two to three times your bike tire, so it's done in about 25 seconds."
+  },
+  {
+   "zh": "答對的留言。",
+   "en": "Comment if you got it."
+  }
+ ],
+ "question": "一杯濃縮咖啡，萃取的時候大約要多大的壓力？"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "trial_j08_s3",
+ "style": "S3",
+ "lang": "en",
+ "title": "The first jazz record",
+ "brand": "爵士101 JAZZ 101",
+ "handle": "jazz101tw",
+ "motif": "record",
+ "tag": "ENGLISH",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "en": "The first jazz record did not even spell the word jazz.",
+   "zh": "第一張爵士唱片，連 jazz 都沒拼對。"
+  },
+  {
+   "en": "In 1917, in New York, the Original Dixieland Jass Band made the first jazz recording.",
+   "zh": "1917 年在紐約，Original Dixieland Jass Band 錄下第一張爵士唱片。"
+  },
+  {
+   "en": "It sold far better than anyone expected.",
+   "zh": "賣得比所有人預期的好太多。"
+  },
+  {
+   "en": "Soon, jass became jazz.",
+   "zh": "很快，jass 就變成了 jazz。"
+  },
+  {
+   "en": "One letter changed the name of a whole music.",
+   "zh": "一個字母，換掉了一整種音樂的名字。"
+  }
+ ],
+ "images": {
+  "j07_band_0": {
+   "src": "social/media/jazz101/trial/styles/src/j07_band_0.jpg",
+   "credit": "ODJBcard／Unknown author／Public domain／Wikimedia Commons"
+  },
+  "j07_band_2": {
+   "src": "social/media/jazz101/trial/styles/src/j07_band_2.jpg",
+   "credit": "Clarinet Marmalade Blues ODJB 78 18513B／／Public domain／Wikimedia Commons"
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "trial_c06_s5",
+ "style": "S5",
+ "lang": "zh",
+ "title": "手沖的四個數字",
+ "brand": "咖啡101 COFFEE 101",
+ "handle": "coffeestory101",
+ "motif": "cup",
+ "tag": "一次搞懂",
+ "numbered": true,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "手沖咖啡，先記住這四個數字。",
+   "en": "For pour-over coffee, remember these four numbers."
+  },
+  {
+   "zh": "粉，十五克。",
+   "en": "Coffee: 15 grams."
+  },
+  {
+   "zh": "水，兩百二十五到兩百五十五克，大約是粉的十五到十七倍。",
+   "en": "Water: 225 to 255 grams, about 15 to 17 times the coffee."
+  },
+  {
+   "zh": "水溫，九十到九十六度。",
+   "en": "Water temperature: 90 to 96 degrees Celsius."
+  },
+  {
+   "zh": "時間，兩分半到三分鐘。",
+   "en": "Time: two and a half to three minutes."
+  },
+  {
+   "zh": "照這樣沖一次，再慢慢調成你喜歡的味道。存起來。",
+   "en": "Brew it like this once, then adjust to taste. Save this."
+  }
+ ]
+}

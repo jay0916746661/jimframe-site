@@ -1,0 +1,46 @@
+{
+ "id": "trial_j01_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "Kind of Blue 錄了多久？",
+ "brand": "爵士101 JAZZ 101",
+ "handle": "jazz101tw",
+ "motif": "record",
+ "tag": "猜猜看",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "史上最暢銷的爵士專輯，Kind of Blue，錄了多久？",
+   "en": "How long did it take to record Kind of Blue, the best-selling jazz album ever?"
+  },
+  {
+   "zh": "A，兩天。B，兩個禮拜。C，兩個月。",
+   "en": "A: two days. B: two weeks. C: two months."
+  },
+  {
+   "zh": "答案是 A。",
+   "en": "The answer is A."
+  },
+  {
+   "zh": "一九五九年，邁爾士．戴維斯只進錄音室兩次，很多曲子只錄一次就成了。",
+   "en": "In 1959, Miles Davis went into the studio just twice. Many tunes were done in one take."
+  },
+  {
+   "zh": "你猜對了嗎？答案留言給我。",
+   "en": "Did you get it? Tell me in the comments."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#FF48B0",
+   "#0078BF"
+  ]
+ },
+ "music": {
+  "kind": "swing"
+ },
+ "question": "史上最暢銷的爵士專輯，Kind of Blue，錄了多久？"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "trial_c02_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "卡布奇諾名字從哪來？",
+ "brand": "咖啡101 COFFEE 101",
+ "handle": "coffeestory101",
+ "motif": "cup",
+ "tag": "猜猜看",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "卡布奇諾這個名字，是從哪裡來的？",
+   "en": "Where does the name cappuccino come from?"
+  },
+  {
+   "zh": "A，一座義大利城市。B，修士的衣服。C，發明它的人。",
+   "en": "A: an Italian city. B: a monk's robe. C: the inventor."
+  },
+  {
+   "zh": "答案是 B。",
+   "en": "The answer is B."
+  },
+  {
+   "zh": "嘉布遣會的修士，穿的是咖啡色長袍。",
+   "en": "Capuchin friars wore brown robes."
+  },
+  {
+   "zh": "咖啡加了牛奶的顏色，跟他們的衣服很像。你猜對了嗎？留言告訴我。",
+   "en": "Coffee with milk looked like the color of their robes. Did you get it?"
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#B5452E",
+   "#1F4D3A",
+   "#E0A526"
+  ]
+ },
+ "music": {
+  "kind": "bossa"
+ },
+ "question": "卡布奇諾這個名字，是從哪裡來的？"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "trial_c09_s2",
+ "style": "S2",
+ "lang": "zh",
+ "title": "為了相親的高椅背",
+ "brand": "咖啡101 COFFEE 101",
+ "handle": "coffeestory101",
+ "motif": "cup",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "大稻埕有一家餐廳，椅背特別高，據說是為了相親。",
+   "en": "A restaurant in Dadaocheng has extra-tall chairs, said to be for matchmaking."
+  },
+  {
+   "zh": "波麗路，一九三四年開到今天。",
+   "en": "Bolero, open since 1934."
+  },
+  {
+   "zh": "以前很多人在這裡相親，高高的椅背，讓兩家人說話不會被隔壁聽到。",
+   "en": "Many families met here for matchmaking. Tall chair backs kept their talk private."
+  },
+  {
+   "zh": "一杯咖啡，見證了很多台北人的婚事。",
+   "en": "One cup of coffee witnessed many Taipei marriages."
+  },
+  {
+   "zh": "分享給一個該去相親的朋友。",
+   "en": "Share with a friend who should go on a blind date."
+  }
+ ],
+ "images": {
+  "c09_dadaocheng_1": {
+   "src": "social/media/coffeestory101/trial/styles/src/c09_dadaocheng_1.jpg",
+   "credit": "Street in Twatutia／李火增／Public domain／Wikimedia Commons"
+  },
+  "c09_dadaocheng_2": {
+   "src": "social/media/coffeestory101/trial/styles/src/c09_dadaocheng_2.jpg",
+   "credit": "保安街葉金塗古宅 Baoan street Yejintu Old Mansio／lienyuan lee／CC BY 3.0／Wikimedia Commons"
+  },
+  "c09_bolero_0": {
+   "src": "social/media/coffeestory101/trial/styles/src/c09_bolero_0.jpg",
+   "credit": "Food 波麗路雞排飯, 波麗路西餐廳, BOLERO, 台北 (2335300／bryan... from Taipei, Taiwan／CC BY-SA 2.0／Wikimedia Commons"
+  }
+ }
+}

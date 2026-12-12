@@ -1,0 +1,51 @@
+{
+ "id": "trial_c10_s2",
+ "style": "S2",
+ "lang": "zh",
+ "title": "拍賣最貴的咖啡是哪種？",
+ "brand": "咖啡101 COFFEE 101",
+ "handle": "coffeestory101",
+ "motif": "cup",
+ "tag": "猜猜看",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "拍賣紀錄裡最貴的咖啡豆，是哪一種？",
+   "en": "Which coffee holds the auction price record?"
+  },
+  {
+   "zh": "A，麝香貓咖啡。B，藝妓。C，藍山。",
+   "en": "A: civet coffee. B: Geisha. C: Blue Mountain."
+  },
+  {
+   "zh": "答案是 B，藝妓。",
+   "en": "The answer is B, Geisha."
+  },
+  {
+   "zh": "二零二五年，一批巴拿馬的藝妓，拍出一公斤三萬零兩百零四美元。",
+   "en": "In 2025, a lot of Panama Geisha sold for 30,204 US dollars per kilogram."
+  },
+  {
+   "zh": "很多人猜麝香貓，你猜對了嗎？",
+   "en": "Lots of people guess civet coffee. Did you get it?"
+  }
+ ],
+ "question": "拍賣紀錄裡最貴的咖啡豆，是哪一種？",
+ "images": {
+  "c10_pourover_0": {
+   "src": "social/media/coffeestory101/trial/styles/src/c10_pourover_0.jpg",
+   "credit": "Drip Coffee Bangkok／Takeaway／CC BY-SA 3.0／Wikimedia Commons"
+  },
+  "c07_cherries_1": {
+   "src": "social/media/coffeestory101/trial/styles/src/c07_cherries_1.jpg",
+   "credit": "Coffee cherries on bush at Fairview Esta／Daniel Case／CC BY-SA 4.0／Wikimedia Commons"
+  },
+  "c10_pourover_2": {
+   "src": "social/media/coffeestory101/trial/styles/src/c10_pourover_2.jpg",
+   "credit": "Café coado／Melsj／CC BY-SA 4.0／Wikimedia Commons"
+  }
+ }
+}

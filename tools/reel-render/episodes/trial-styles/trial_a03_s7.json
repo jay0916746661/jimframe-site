@@ -1,0 +1,46 @@
+{
+ "id": "trial_a03_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "西斯汀天花板畫了幾年？",
+ "brand": "藝術101 ART 101",
+ "handle": "art101.tw",
+ "motif": "frame",
+ "tag": "猜猜看",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "米開朗基羅畫西斯汀禮拜堂的天花板，花了幾年？",
+   "en": "How many years did Michelangelo spend painting the Sistine Chapel ceiling?"
+  },
+  {
+   "zh": "A，四個月。B，四年。C，四十年。",
+   "en": "A: four months. B: four years. C: forty years."
+  },
+  {
+   "zh": "答案是 B。",
+   "en": "The answer is B."
+  },
+  {
+   "zh": "一五零八到一五一二年，他站在鷹架上，仰著頭畫了四年。",
+   "en": "From 1508 to 1512 he stood on scaffolding and painted looking up, for four years."
+  },
+  {
+   "zh": "而且他一直說，自己是雕刻家，不是畫家。猜對留言。",
+   "en": "And he always said he was a sculptor, not a painter. Comment if you got it."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#F15060",
+   "#00838A"
+  ]
+ },
+ "music": {
+  "kind": "ballad"
+ },
+ "question": "米開朗基羅畫西斯汀禮拜堂的天花板，花了幾年？"
+}

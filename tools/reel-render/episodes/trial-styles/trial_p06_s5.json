@@ -1,0 +1,37 @@
+{
+ "id": "trial_p06_s5",
+ "style": "S5",
+ "lang": "zh",
+ "title": "手持不糊的最慢快門",
+ "brand": "拍照這件事",
+ "handle": "",
+ "motif": "camera",
+ "tag": "猜猜看",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "用五十毫米鏡頭手持拍照，快門最慢大約多少，才不容易手震？",
+   "en": "Handheld with a 50mm lens, what's the slowest shutter before shake shows?"
+  },
+  {
+   "zh": "A，二分之一秒。B，五十分之一秒。C，一千分之一秒。",
+   "en": "A: 1/2 second. B: 1/50. C: 1/1000."
+  },
+  {
+   "zh": "答案是 B。",
+   "en": "The answer is B."
+  },
+  {
+   "zh": "有一個老口訣，快門至少是一除以焦距。",
+   "en": "The old rule: shutter at least one over the focal length."
+  },
+  {
+   "zh": "五十毫米，就用五十分之一秒以上。猜對留言。",
+   "en": "With 50mm, use 1/50 or faster. Comment if you got it."
+  }
+ ],
+ "question": "用五十毫米鏡頭手持拍照，快門最慢大約多少，才不容易手震？"
+}

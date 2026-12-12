@@ -1,0 +1,46 @@
+{
+ "id": "trial_p10_s2",
+ "style": "S2",
+ "lang": "zh",
+ "title": "別叫人自然一點",
+ "brand": "拍照這件事",
+ "handle": "",
+ "motif": "camera",
+ "tag": "實用",
+ "numbered": true,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "叫人自然一點，是最沒用的一句話。",
+   "en": "\"Just be natural\" is the most useless thing to say."
+  },
+  {
+   "zh": "給他一件事做，比說什麼都有用。",
+   "en": "Give them something to do. It works better than any words."
+  },
+  {
+   "zh": "撥頭髮，整理袖子，看遠方的一個人，往前走三步。",
+   "en": "Fix their hair, adjust a sleeve, look at someone far away, take three steps."
+  },
+  {
+   "zh": "手有事做，臉就會放鬆。",
+   "en": "When the hands are busy, the face relaxes."
+  },
+  {
+   "zh": "存起來，下次幫朋友拍照用。",
+   "en": "Save this for the next time you shoot a friend."
+  }
+ ],
+ "images": {
+  "p10_portrait_0": {
+   "src": "social/media/jimframe/trial/styles/src/p10_portrait_0.jpg",
+   "credit": "Steppin Into The Groove (105386881)／Fleeting Pix／CC BY-SA 3.0／Wikimedia Commons"
+  },
+  "p10_portrait_2": {
+   "src": "social/media/jimframe/trial/styles/src/p10_portrait_2.jpg",
+   "credit": "Hugs and Kisses (14606303144)／micadew／CC BY-SA 2.0／Wikimedia Commons"
+  }
+ }
+}

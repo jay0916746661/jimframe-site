@@ -1,0 +1,45 @@
+{
+ "id": "trial_j03_s7",
+ "style": "S7",
+ "lang": "en",
+ "title": "He never read music",
+ "brand": "爵士101 JAZZ 101",
+ "handle": "jazz101tw",
+ "motif": "record",
+ "tag": "ENGLISH",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "en": "The man who wrote Misty could not read music.",
+   "zh": "寫出 Misty 的人，不會看譜。"
+  },
+  {
+   "en": "His name was Erroll Garner, born in Pittsburgh in 1921.",
+   "zh": "他叫 Erroll Garner，1921 年生在匹茲堡。"
+  },
+  {
+   "en": "He played everything by ear, and he never learned to read a score.",
+   "zh": "他全靠耳朵彈，一輩子沒學會看譜。"
+  },
+  {
+   "en": "Misty became one of the most recorded songs in jazz.",
+   "zh": "Misty 成了爵士史上最常被錄音的歌之一。"
+  },
+  {
+   "en": "Send this to a friend who says they are not musical.",
+   "zh": "分享給說自己沒有音樂細胞的朋友。"
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#FF48B0",
+   "#0078BF"
+  ]
+ },
+ "music": {
+  "kind": "swing"
+ }
+}

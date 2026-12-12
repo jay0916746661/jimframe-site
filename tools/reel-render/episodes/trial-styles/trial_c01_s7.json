@@ -1,0 +1,46 @@
+{
+ "id": "trial_c01_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "台北三間老咖啡館",
+ "brand": "咖啡101 COFFEE 101",
+ "handle": "coffeestory101",
+ "motif": "cup",
+ "tag": "台北．本月",
+ "numbered": true,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "在台北喝老派咖啡，三個地方先記下來。",
+   "en": "Old-school coffee in Taipei: three places to note down."
+  },
+  {
+   "zh": "第一，大稻埕的波麗路，一九三四年開到現在。",
+   "en": "One: Bolero in Dadaocheng, open since 1934."
+  },
+  {
+   "zh": "第二，武昌街的明星咖啡館，一九四九年開業，很多作家在這裡寫稿。",
+   "en": "Two: Astoria Café on Wuchang Street, since 1949. Many writers worked here."
+  },
+  {
+   "zh": "第三，西門町的蜂大咖啡，一九五六年就開始自己烘豆。",
+   "en": "Three: Fong Da Coffee in Ximending, roasting its own beans since 1956."
+  },
+  {
+   "zh": "分享給想一起去走走的朋友。",
+   "en": "Share with a friend you'd go with."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#B5452E",
+   "#1F4D3A",
+   "#E0A526"
+  ]
+ },
+ "music": {
+  "kind": "bossa"
+ }
+}

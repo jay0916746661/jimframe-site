@@ -1,0 +1,50 @@
+{
+ "id": "trial_a08_s3",
+ "style": "S3",
+ "lang": "en",
+ "title": "A signature in the leaves",
+ "brand": "藝術101 ART 101",
+ "handle": "art101.tw",
+ "motif": "frame",
+ "tag": "ENGLISH",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "en": "For nine hundred years, nobody found the painter's name.",
+   "zh": "九百年來，沒有人找到畫家的名字。"
+  },
+  {
+   "en": "Travelers among Mountains and Streams is a great Song dynasty painting by Fan Kuan, now in the National Palace Museum in Taipei.",
+   "zh": "《谿山行旅圖》是北宋范寬的名作，現在在台北故宮。"
+  },
+  {
+   "en": "In 1958, a researcher, Li Lin-tsan, looked closely at the leaves in the lower right.",
+   "zh": "1958 年，研究員李霖燦仔細看右下角的樹葉。"
+  },
+  {
+   "en": "Hidden there was the signature, Fan Kuan.",
+   "zh": "裡面藏著簽名：范寬。"
+  },
+  {
+   "en": "Next time, look at the leaves.",
+   "zh": "下次，記得看看樹葉。"
+  }
+ ],
+ "images": {
+  "a08_full_0": {
+   "src": "social/media/art101/trial/styles/src/a08_full_0.jpg",
+   "credit": "Fan Kuan - Travelers Among Mountains and／Fan Kuan／Public domain／Wikimedia Commons"
+  },
+  "a08_detail_0": {
+   "src": "social/media/art101/trial/styles/src/a08_detail_0.jpg",
+   "credit": "Fan Kuan - Travelers Among Mountains and／Fan Kuan／Public domain／Wikimedia Commons"
+  },
+  "a08_detail_2": {
+   "src": "social/media/art101/trial/styles/src/a08_detail_2.jpg",
+   "credit": "Travelers Among Mountains and Streams／Fan Kuan／Public domain／Wikimedia Commons"
+  }
+ }
+}

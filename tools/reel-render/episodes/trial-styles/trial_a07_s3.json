@@ -1,0 +1,50 @@
+{
+ "id": "trial_a07_s3",
+ "style": "S3",
+ "lang": "zh",
+ "title": "永遠少一顆的石頭",
+ "brand": "藝術101 ART 101",
+ "handle": "art101.tw",
+ "motif": "frame",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "京都有十五顆石頭，你永遠只看得到十四顆。",
+   "en": "Kyoto has fifteen stones. You can only ever see fourteen."
+  },
+  {
+   "zh": "龍安寺的方丈石庭，一片白砂，放了十五顆石頭。",
+   "en": "The rock garden at Ryoan-ji: white gravel and fifteen stones."
+  },
+  {
+   "zh": "不管你坐在走廊的哪裡，總有一顆被別的石頭擋住。",
+   "en": "Wherever you sit on the veranda, one stone is always hidden behind another."
+  },
+  {
+   "zh": "有人說，這是在說人永遠看不到全部。",
+   "en": "Some say it means we can never see the whole."
+  },
+  {
+   "zh": "下次去京都，坐下來數數看。",
+   "en": "Next time in Kyoto, sit down and count."
+  }
+ ],
+ "images": {
+  "a07_garden_0": {
+   "src": "social/media/art101/trial/styles/src/a07_garden_0.jpg",
+   "credit": "RyoanJi-Dry garden／Stephane D'Alu／CC BY-SA 3.0／Wikimedia Commons"
+  },
+  "a07_garden_1": {
+   "src": "social/media/art101/trial/styles/src/a07_garden_1.jpg",
+   "credit": "Ninna-ji and Ryoan-ji, Kyoto - Ryoanji77／lumoplank／CC0／Wikimedia Commons"
+  },
+  "a07_garden_2": {
+   "src": "social/media/art101/trial/styles/src/a07_garden_2.jpg",
+   "credit": "Ryōan-ji rock garden with silhouettes of／DimiTalen／CC0／Wikimedia Commons"
+  }
+ }
+}

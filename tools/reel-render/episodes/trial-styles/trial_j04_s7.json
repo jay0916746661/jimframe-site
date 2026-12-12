@@ -1,0 +1,45 @@
+{
+ "id": "trial_j04_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "Misty 是在飛機上寫的",
+ "brand": "爵士101 JAZZ 101",
+ "handle": "jazz101tw",
+ "motif": "record",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "Misty 這首歌，是在飛機上寫出來的。",
+   "en": "Misty was written on a plane."
+  },
+  {
+   "zh": "一九五四年，Erroll Garner 搭飛機，窗外起霧，看見一道彩虹。",
+   "en": "In 1954, Erroll Garner looked out a misty plane window and saw a rainbow."
+  },
+  {
+   "zh": "他不會看譜，只能一直在腦子裡哼，怕下飛機就忘了。",
+   "en": "He couldn't read music, so he kept humming it in his head so he wouldn't forget."
+  },
+  {
+   "zh": "一落地，他衝去找鋼琴，把旋律彈出來。",
+   "en": "As soon as he landed, he rushed to a piano and played it out."
+  },
+  {
+   "zh": "下次聽 Misty，想想那扇起霧的窗。",
+   "en": "Next time you hear Misty, think of that misty window."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#FF48B0",
+   "#0078BF"
+  ]
+ },
+ "music": {
+  "kind": "swing"
+ }
+}

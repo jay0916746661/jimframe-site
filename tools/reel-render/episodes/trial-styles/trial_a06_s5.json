@@ -1,0 +1,37 @@
+{
+ "id": "trial_a06_s5",
+ "style": "S5",
+ "lang": "zh",
+ "title": "最貴的畫賣多少？",
+ "brand": "藝術101 ART 101",
+ "handle": "art101.tw",
+ "motif": "frame",
+ "tag": "猜猜看",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "世界上拍賣最貴的一幅畫，賣了多少錢？",
+   "en": "How much did the most expensive painting ever sold at auction go for?"
+  },
+  {
+   "zh": "A，一億美元。B，四億五千萬美元。C，十億美元。",
+   "en": "A: 100 million dollars. B: 450 million. C: one billion."
+  },
+  {
+   "zh": "答案是 B。",
+   "en": "The answer is B."
+  },
+  {
+   "zh": "二零一七年，傳為達文西的救世主，拍出大約四億五千萬美元。",
+   "en": "In 2017, Salvator Mundi, attributed to Leonardo, sold for about 450 million dollars."
+  },
+  {
+   "zh": "到今天，它是不是達文西親手畫的，還有人在吵。你猜對了嗎？",
+   "en": "People still argue whether Leonardo painted it himself. Did you guess right?"
+  }
+ ],
+ "question": "世界上拍賣最貴的一幅畫，賣了多少錢？"
+}

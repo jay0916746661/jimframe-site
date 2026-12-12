@@ -1,0 +1,46 @@
+{
+ "id": "trial_c04_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "曼特寧的土味",
+ "brand": "咖啡101 COFFEE 101",
+ "handle": "coffeestory101",
+ "motif": "cup",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "曼特寧那股土味，其實是天氣逼出來的。",
+   "en": "That earthy taste in Mandheling? The weather made it."
+  },
+  {
+   "zh": "印尼很潮濕，豆子很難曬乾。",
+   "en": "Indonesia is humid, and beans are hard to dry."
+  },
+  {
+   "zh": "農民乾脆在豆子還濕濕的時候，就把殼剝掉，再繼續曬。",
+   "en": "So farmers hull the beans while they're still wet, then keep drying."
+  },
+  {
+   "zh": "這叫濕剝法，豆子會變深綠色，喝起來厚、低酸，帶一點泥土和草本味。",
+   "en": "It's called wet-hulling. The beans turn dark green and taste heavy, low-acid, earthy and herbal."
+  },
+  {
+   "zh": "不是壞掉，是印尼的味道。",
+   "en": "It's not spoiled. It's the taste of Indonesia."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#B5452E",
+   "#1F4D3A",
+   "#E0A526"
+  ]
+ },
+ "music": {
+  "kind": "bossa"
+ }
+}

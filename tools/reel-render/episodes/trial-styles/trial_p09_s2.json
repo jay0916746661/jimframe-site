@@ -1,0 +1,46 @@
+{
+ "id": "trial_p09_s2",
+ "style": "S2",
+ "lang": "zh",
+ "title": "對焦要對哪隻眼睛",
+ "brand": "拍照這件事",
+ "handle": "",
+ "motif": "camera",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "拍人像，對焦先對眼睛。",
+   "en": "For portraits, focus on the eyes first."
+  },
+  {
+   "zh": "而且是靠近鏡頭的那一隻。",
+   "en": "And on the eye closer to the camera."
+  },
+  {
+   "zh": "眼睛清楚了，其他地方有點糊，照片看起來還是銳利的。",
+   "en": "If the eye is sharp, the photo still looks sharp even if other parts are soft."
+  },
+  {
+   "zh": "手機也一樣，在螢幕上點一下他的眼睛。",
+   "en": "Same on your phone: tap their eye on the screen."
+  },
+  {
+   "zh": "存起來，下次拍朋友用得到。",
+   "en": "Save this for the next time you shoot a friend."
+  }
+ ],
+ "images": {
+  "p10_portrait_1": {
+   "src": "social/media/jimframe/trial/styles/src/p10_portrait_1.jpg",
+   "credit": "Street photography 1 (5461525978)／Logan Campbell／CC BY-SA 2.0／Wikimedia Commons"
+  },
+  "p10_portrait_0": {
+   "src": "social/media/jimframe/trial/styles/src/p10_portrait_0.jpg",
+   "credit": "Steppin Into The Groove (105386881)／Fleeting Pix／CC BY-SA 3.0／Wikimedia Commons"
+  }
+ }
+}

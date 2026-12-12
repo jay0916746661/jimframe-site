@@ -1,0 +1,40 @@
+{
+ "id": "trial_a05_s5",
+ "style": "S5",
+ "lang": "zh",
+ "title": "四種畫材怎麼分",
+ "brand": "藝術101 ART 101",
+ "handle": "art101.tw",
+ "motif": "frame",
+ "tag": "一次搞懂",
+ "numbered": true,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "看展的時候，四種畫材這樣分。",
+   "en": "At an exhibition, here's how to tell four paints apart."
+  },
+  {
+   "zh": "蛋彩，用蛋黃調顏料，乾得快，顏色霧霧的。",
+   "en": "Tempera: pigment mixed with egg yolk. Dries fast, looks soft and matte."
+  },
+  {
+   "zh": "油彩，乾得慢，可以一層一層疊，很亮。",
+   "en": "Oil: dries slowly, builds up in layers, very glossy."
+  },
+  {
+   "zh": "水彩，透明，看得到紙的白。",
+   "en": "Watercolor: transparent, you can see the white paper."
+  },
+  {
+   "zh": "壓克力，二十世紀才有，顏色飽，乾得最快。",
+   "en": "Acrylic: only from the 20th century. Rich color, dries fastest."
+  },
+  {
+   "zh": "存起來，下次看標籤就懂了。",
+   "en": "Save this, and the wall labels will make sense."
+  }
+ ]
+}

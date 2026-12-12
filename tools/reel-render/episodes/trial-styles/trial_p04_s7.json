@@ -1,0 +1,45 @@
+{
+ "id": "trial_p04_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "拍照為什麼要說 cheese",
+ "brand": "拍照這件事",
+ "handle": "",
+ "motif": "camera",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "拍照為什麼要說 cheese？",
+   "en": "Why do we say cheese for photos?"
+  },
+  {
+   "zh": "因為說 cheese 的時候，嘴角會往兩邊拉開，看起來就像在笑。",
+   "en": "Saying cheese pulls the corners of your mouth apart, so it looks like a smile."
+  },
+  {
+   "zh": "早期拍照要曝光很久，大家其實很少笑，也覺得笑不夠莊重。",
+   "en": "Early photos needed long exposures, people rarely smiled, and smiling felt too casual."
+  },
+  {
+   "zh": "後來相機變快，大家才開始對著鏡頭笑。",
+   "en": "Only when cameras got faster did people start smiling at the lens."
+  },
+  {
+   "zh": "下次幫人拍，試試讓他說一個好笑的字。",
+   "en": "Next time, have them say a funny word instead."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#FF6C2F",
+   "#3255A4"
+  ]
+ },
+ "music": {
+  "kind": "swing"
+ }
+}

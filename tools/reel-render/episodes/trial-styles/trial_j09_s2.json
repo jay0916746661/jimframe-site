@@ -1,0 +1,54 @@
+{
+ "id": "trial_j09_s2",
+ "style": "S2",
+ "lang": "zh",
+ "title": "爵士現場什麼時候拍手",
+ "brand": "爵士101 JAZZ 101",
+ "handle": "jazz101tw",
+ "motif": "record",
+ "tag": "實用",
+ "numbered": true,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "第一次去爵士現場，什麼時候可以拍手？",
+   "en": "First time at a jazz gig: when can you clap?"
+  },
+  {
+   "zh": "第一個時機，有人獨奏完，大家會拍手給他。",
+   "en": "One: after someone finishes a solo, people clap for them."
+  },
+  {
+   "zh": "第二個，整首曲子結束。",
+   "en": "Two: when the whole tune ends."
+  },
+  {
+   "zh": "第三個，聽到很厲害的一句，喊一聲也可以。",
+   "en": "Three: when you hear a great line, a shout is fine too."
+  },
+  {
+   "zh": "爵士不用正襟危坐。分享給第一次要去聽的朋友。",
+   "en": "Jazz isn't stiff. Share this with a friend going for the first time."
+  }
+ ],
+ "images": {
+  "j09_club_0": {
+   "src": "social/media/jazz101/trial/styles/src/j09_club_0.jpg",
+   "credit": "(Portrait of Sam Donahue, Stan Kenton, N／The Library of Congress／Public domain／Wikimedia Commons"
+  },
+  "j09_solo_1": {
+   "src": "social/media/jazz101/trial/styles/src/j09_solo_1.jpg",
+   "credit": "(Portrait of Ben Webster, Famous Door, N／The Library of Congress／Public domain／Wikimedia Commons"
+  },
+  "j09_solo_2": {
+   "src": "social/media/jazz101/trial/styles/src/j09_solo_2.jpg",
+   "credit": "Coleman Hawkins, Miles Davis (Gottlieb 0／William P. Gottlieb／Public domain／Wikimedia Commons"
+  },
+  "j09_club_2": {
+   "src": "social/media/jazz101/trial/styles/src/j09_club_2.jpg",
+   "credit": "(Portrait of Dizzy Gillespie, Downbeat, ／The Library of Congress／Public domain／Wikimedia Commons"
+  }
+ }
+}

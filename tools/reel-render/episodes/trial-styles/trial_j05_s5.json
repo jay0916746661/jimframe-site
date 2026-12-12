@@ -1,0 +1,36 @@
+{
+ "id": "trial_j05_s5",
+ "style": "S5",
+ "lang": "zh",
+ "title": "黑膠上的三個數字",
+ "brand": "爵士101 JAZZ 101",
+ "handle": "jazz101tw",
+ "motif": "record",
+ "tag": "一次搞懂",
+ "numbered": true,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "黑膠唱片上的七十八、四十五、三十三又三分之一，是什麼意思？",
+   "en": "What do 78, 45 and 33⅓ on vinyl records mean?"
+  },
+  {
+   "zh": "七十八轉，最早的蟲膠唱片，一面大概只能放三分鐘。",
+   "en": "78 rpm: the earliest shellac records, about three minutes per side."
+  },
+  {
+   "zh": "三十三又三分之一轉，一九四八年的長時間唱片，一面可以放二十分鐘以上。",
+   "en": "33⅓ rpm: the long-playing record of 1948, over twenty minutes per side."
+  },
+  {
+   "zh": "四十五轉，一九四九年的小唱片，拿來放單曲。",
+   "en": "45 rpm: the small record of 1949, used for singles."
+  },
+  {
+   "zh": "有了長時間唱片，爵士才有空間錄更長的即興。存起來。",
+   "en": "With long-playing records, jazz finally had room for longer solos. Save this."
+  }
+ ]
+}

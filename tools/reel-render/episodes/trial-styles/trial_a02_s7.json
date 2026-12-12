@@ -1,0 +1,45 @@
+{
+ "id": "trial_a02_s7",
+ "style": "S7",
+ "lang": "zh",
+ "title": "畫錯的犀牛",
+ "brand": "藝術101 ART 101",
+ "handle": "art101.tw",
+ "motif": "frame",
+ "tag": "",
+ "numbered": false,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "一張畫錯的犀牛，歐洲人相信了兩百多年。",
+   "en": "A rhinoceros drawn wrong, and Europe believed it for over 200 years."
+  },
+  {
+   "zh": "一五一五年，一頭犀牛從印度被運到里斯本。",
+   "en": "In 1515, a rhino was shipped from India to Lisbon."
+  },
+  {
+   "zh": "杜勒在德國，從沒見過牠，只靠一封信和一張草圖，就刻出了這頭犀牛。",
+   "en": "Dürer, in Germany, never saw it. From one letter and one sketch, he carved this rhino."
+  },
+  {
+   "zh": "身上像穿盔甲，背上還多一根角。",
+   "en": "It wears what looks like armor, with an extra horn on its back."
+  },
+  {
+   "zh": "這張版畫印了好幾千張，成了歐洲人心中犀牛的樣子。",
+   "en": "The print sold thousands of copies and became Europe's idea of a rhino."
+  }
+ ],
+ "palette": {
+  "inks": [
+   "#F15060",
+   "#00838A"
+  ]
+ },
+ "music": {
+  "kind": "ballad"
+ }
+}

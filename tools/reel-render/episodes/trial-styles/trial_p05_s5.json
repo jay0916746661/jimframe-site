@@ -1,0 +1,36 @@
+{
+ "id": "trial_p05_s5",
+ "style": "S5",
+ "lang": "zh",
+ "title": "曝光三角，一張圖看懂",
+ "brand": "拍照這件事",
+ "handle": "",
+ "motif": "camera",
+ "tag": "一次搞懂",
+ "numbered": true,
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "lines": [
+  {
+   "zh": "曝光三角，用一張圖看懂。",
+   "en": "The exposure triangle in one picture."
+  },
+  {
+   "zh": "光圈，開越大，進光越多，背景越糊。",
+   "en": "Aperture: wider lets in more light, and blurs the background more."
+  },
+  {
+   "zh": "快門，越慢，進光越多，動的東西越糊。",
+   "en": "Shutter: slower lets in more light, and blurs motion more."
+  },
+  {
+   "zh": "ISO，越高，畫面越亮，但雜訊越多。",
+   "en": "ISO: higher is brighter, but noisier."
+  },
+  {
+   "zh": "三個一起調，照片才會剛好。存起來慢慢看。",
+   "en": "Balance all three for the right photo. Save this."
+  }
+ ]
+}

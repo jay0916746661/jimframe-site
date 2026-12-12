@@ -1,0 +1,123 @@
+name: 風格試驗片批次渲染（手動）
+
+# 讀 tools/reel-render/episodes/<dir>/<id>.json，在 runner 上平行出片：
+# ElevenLabs 配音（eleven_v4）→ faster-whisper 對時 → render_styles.py（S7／S5／S3／S2）→ 配音配樂版＋人聲音效版。
+# 兩版都傳到 Release「trial-styles」；配音配樂版另外 commit 到 social/media/<頻道>/trial/styles/ 給佇列用。
+# 不發文、不改佇列。每集消耗一次 ElevenLabs credits。
+
+on:
+  workflow_dispatch:
+    inputs:
+      dir:
+        description: "episodes 底下的資料夾"
+        required: true
+        default: "trial-styles"
+      ids:
+        description: "要出片的集 id，空白分隔（空的就是整個資料夾）"
+        required: false
+        default: ""
+      commit:
+        description: "配音配樂版要不要 commit 回 repo"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: styles-render-${{ inputs.dir }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools/reel-render/episodes
+          persist-credentials: false
+      - id: p
+        run: |
+          if [ -n "${{ inputs.ids }}" ]; then list="${{ inputs.ids }}"; else list=$(ls tools/reel-render/episodes/${{ inputs.dir }}/*.json | xargs -n1 basename | sed 's/\.json$//'); fi
+          echo "ids=$(printf '%s\n' $list | jq -R . | jq -cs .)" >> $GITHUB_OUTPUT
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/reel-render
+            tools/elevenlabs-tts
+          persist-credentials: false
+      - name: 安裝 ffmpeg 與中文字型
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-cjk-extra
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow numpy scipy soundfile opencv-python-headless faster-whisper requests
+      - name: 渲染
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+          WHISPER_MODEL: small
+        run: python -u tools/reel-render/styles/render_styles.py "tools/reel-render/episodes/${{ inputs.dir }}/${{ matrix.id }}.json" --outdir out --workdir /tmp/rs
+      - name: 預覽縮圖
+        run: |
+          f=$(ls out/*配音配樂版.mp4 | head -1); d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+          ffmpeg -v error -i "$f" -vf "fps=8/$d,scale=270:-1,tile=8x1" -frames:v 1 "out/${{ matrix.id }}_sheet.jpg"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: st-${{ matrix.id }}
+          path: out/
+          retention-days: 7
+      - name: 傳到 Release 附件
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release view trial-styles >/dev/null 2>&1 || gh release create trial-styles --title "風格試驗片（S7／S5／S3／S2）" --notes "styles-render.yml 自動產生；兩版都在這裡" --prerelease || true
+          for f in out/*.mp4 out/*.jpg; do
+            b=$(basename "$f"); a="${b//配音配樂版/music}"; a="${a//人聲音效版/sfx}"; cp "$f" "/tmp/$a"
+            for k in 1 2 3; do gh release upload trial-styles "/tmp/$a" --clobber && break; sleep 10; done
+          done
+
+  commit:
+    needs: render
+    if: ${{ always() && inputs.commit }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/reel-render/episodes/${{ inputs.dir }}
+            social/media/README.md
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: st-*
+          path: arts
+      - name: 放進 social/media 並推上
+        run: |
+          set -e
+          for d in arts/st-*; do
+            id=${d#arts/st-}
+            ch=$(echo "$id" | sed -E 's/^trial_([a-z])[0-9]+_.*/\1/')
+            case "$ch" in j) dir=jazz101;; a) dir=art101;; c) dir=coffeestory101;; p) dir=jimframe;; *) dir=misc;; esac
+            mkdir -p "social/media/$dir/trial/styles"
+            f=$(ls "$d"/*配音配樂版.mp4 2>/dev/null | head -1) || true
+            [ -n "$f" ] && cp "$f" "social/media/$dir/trial/styles/${id}.mp4"
+          done
+          git config user.name "styles-render-bot"; git config user.email "actions@users.noreply.github.com"
+          git sparse-checkout add social/media >/dev/null 2>&1 || true
+          git add social/media/*/trial/styles/*.mp4
+          git commit -m "風格試驗片：${{ inputs.dir }} 配音配樂版" || exit 0
+          for k in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 15; done
