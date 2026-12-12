@@ -104,7 +104,10 @@ jobs:
         with:
           sparse-checkout: |
             tools/reel-render/episodes/${{ inputs.dir }}
-            social/media/README.md
+            social/media/jazz101/trial/styles
+            social/media/art101/trial/styles
+            social/media/coffeestory101/trial/styles
+            social/media/jimframe/trial/styles
       - uses: actions/download-artifact@v4
         with:
           pattern: st-*
@@ -121,7 +124,6 @@ jobs:
             [ -n "$f" ] && cp "$f" "social/media/$dir/trial/styles/${id}.mp4"
           done
           git config user.name "styles-render-bot"; git config user.email "actions@users.noreply.github.com"
-          git sparse-checkout add social/media >/dev/null 2>&1 || true
-          git add social/media/*/trial/styles/*.mp4
+          git add --sparse social/media/*/trial/styles/*.mp4
           git commit -m "風格試驗片：${{ inputs.dir }} 配音配樂版" || exit 0
           for k in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 15; done
