@@ -36,11 +36,10 @@ for s in T:  # each poster "printed": two ink passes + paper slide
 fx.add(A.horn([72, 76, 79], 0.5, 0.25, 2600), 0.5, -0.2)          # trumpet stab on title
 fx.add(A.sfx('ding'), 1.9, 0.3, 0.6)                                # 三個地方
 fx.add(A.sfx('whoosh'), T[1] + 0.4, 0.4, 0.6)                       # date slides in
-for r in range(3): fx.add(A.sfx('tick'), T[1] + 0.6 + r * 0.35, -0.3, 0.6)   # stands rise
+for r in range(3): fx.add(A.sfx('tick'), T[1] + 3.9 + r * 0.35, -0.3, 0.6)   # stands rise
 for k in range(9): fx.add(A.sfx('pop'), T[1] + 6.4 + k * 0.07, -0.4 + k * 0.1, 0.35)  # choir heads
 fx.add(A.sfx('chord'), T[1] + 6.45, 0, 0.5)
-fx.add(A.sfx('whoosh'), T[2] + 0.4, 0.4, 0.6); fx.add(A.sfx('ding'), T[2] + 0.5, 0, 0.7)  # star
-fx.add(A.piano([72, 76, 79, 84], 1.2, 0.35), T[2] + 1.2, 0.2)       # piano keys
+fx.add(A.piano([72, 76, 79, 84], 1.2, 0.35), T[2] + 2.3, 0.2)       # label chord
 fx.add(A.sfx('whoosh'), T[3] + 0.4, 0.4, 0.6)
 def boom():
     n = int(SR * 0.8); tt = np.arange(n) / SR
@@ -53,6 +52,14 @@ for k in range(10): fx.add(A.sfx('tick'), T[3] + 3.0 + k / 3.4, 0.2, 0.5)   # co
 fx.add(A.sfx('whoosh'), T[4] + 0.2, -0.3, 0.8); fx.add(A.sfx('pop'), T[4] + 0.5, 0, 0.5)
 F = A.reverb(fx.st(), 1.0, 0.12)[:len(vv)]
 
+# map scenes: whoosh in, road slide, two ticks for label, whoosh out to illustration
+def slide(d=1.4):
+    n = int(SR * d); tt = np.arange(n) / SR; f = 300 + 500 * tt / d
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / d) * 0.25
+for s0, has_out in ((T[1], True), (T[2], False)):
+    fx.add(A.sfx('whoosh'), s0 + 0.05, 0.3, 0.7); fx.add(slide(), s0 + 0.8, -0.2, 0.7)
+    fx.add(A.sfx('tick'), s0 + 2.2, 0.3, 0.7); fx.add(A.sfx('tick'), s0 + 2.32, 0.3, 0.6)
+    if has_out: fx.add(A.sfx('whoosh'), s0 + 3.5, -0.3, 0.7); fx.add(press(), s0 + 3.65, 0, 0.8)
 # ---- mix (same rules as jazz101 audio.py) ----
 e = np.abs(vv); k = int(SR * 0.08); e = np.convolve(e, np.ones(k) / k, 'same'); e /= e.max() + 1e-9
 duck = 1 - 0.35 * np.clip(e * 4, 0, 1); duck = np.convolve(duck, np.ones(int(SR * .15)) / int(SR * .15), 'same')
