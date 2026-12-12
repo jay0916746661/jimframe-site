@@ -1,13 +1,15 @@
-# 系統健康日報 2026-12-12 13:47（台北）
+# 系統健康日報 2026-12-12 22:45（台北）
 
 這份每天自動更新（watchdog.yml）。🚨 有「新」問題時才會在 GitHub Issue〈🚨 系統需要處理〉通知你。
 
-## 現在的問題（75 件，其中 12 件是新的）
+## 現在的問題（83 件，其中 12 件是新的）
 
 - 🔴 庫存：讀完之後 只排到 2026-11-05（剩 -37 天），補 22 集可回到 14 天
 - 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -38 天），補 23 集可回到 14 天
-- ⚠️ 庫存：品牌的身世 只排到 2026-12-18（剩 6 天），補 8 集可回到 14 天
 - ⚠️ 庫存：台灣山與海 只排到 2026-12-19（剩 7 天），補 14 集可回到 14 天
+- ❌ IG 逾時：coffee-tp4-c（coffeestory101，2026-12-12 12:00）— 超過 3 小時沒發（12-12 15:13 檢查），沒有自動補發 🆕
+- ❌ IG 逾時：guitar-ep43-c（theguitarstory101，2026-12-12 12:00）— 超過 3 小時沒發（12-12 15:13 檢查），沒有自動補發 🆕
+- ❌ IG 逾時：art-mh30-g（art101.tw，2026-12-12 12:00）— 超過 3 小時沒發（12-12 15:13 檢查），沒有自動補發 🆕
 - ❌ IG 逾時：bo-a11-r（brand.origins.tw，2026-12-08 00:00）— 超過 3 小時沒發（12-08 05:55 檢查），沒有自動補發
 - ❌ IG 失敗：ig-dessert-a05-c（dessert.origins，2026-12-06 23:00）— 12-06 23:28 第 3 次失敗：media_publish: Fatal -1 2207085 一般內部錯誤 發生內部伺服器錯誤，請稍後再試。
 - ❌ IG 逾時：ig-dessert-a15-r（dessert.origins，2026-12-08 00:00）— 超過 3 小時沒發（12-08 05:55 檢查），沒有自動補發
@@ -20,10 +22,15 @@
 - ❌ IG 逾時：zhinv-18-c（zhinv.diary，2026-12-08 01:00）— 超過 3 小時沒發（12-08 05:55 檢查），沒有自動補發
 - ❌ IG 逾時：zhinv-26-c（zhinv.diary，2026-12-11 00:00）— 超過 3 小時沒發（12-11 08:42 檢查），沒有自動補發
 - ❌ IG 逾時：zhinv-27-c（zhinv.diary，2026-12-11 01:00）— 超過 3 小時沒發（12-11 08:42 檢查），沒有自動補發
+- ❌ IG 逾時：wm-03-c（taipei.weekendmap，2026-12-12 12:00）— 超過 3 小時沒發（12-12 15:13 檢查），沒有自動補發 🆕
+- 🖼️ IG 素材不見：jazz-c02-v2-main（2026-12-14 21:40）缺 2 個檔，例如 social/media/jazz101/jazz_c02_v2_t.mp4 🆕
 - ❌ Threads 失敗：drink-ep29-thc（drinkstory.tw，2026-12-10 17:15）— 12-10 21:01 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
-- ❌ Threads 失敗：drink-ep30-thc（drinkstory.tw，2026-12-11 17:15）— 12-12 02:03 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til 🆕
-- ⏸️ Threads 卡住：jazz-ep59-th（jazz101tw）預定 2026-12-11 20:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ❌ Threads 失敗：drink-ep30-thc（drinkstory.tw，2026-12-11 17:15）— 12-12 02:03 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
+- ⏸️ Threads 卡住：jazz-ep59-th（jazz101tw）預定 2026-12-11 20:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ❌ Threads 失敗：drink-ep31-thc（drinkstory.tw，2026-12-12 17:15）— 12-12 22:18 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til 🆕
 - ⏸️ Threads 卡住：jz-th-st-village-vanguard-1961-6（jazz101tw）預定 2026-12-11 16:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jz-th-pp-miles-davis（jazz101tw）預定 2026-12-12 10:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：jz-th-wd-comping（jazz101tw）預定 2026-12-12 16:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
 - ❌ Threads 失敗：drink-tn-1209-01（drinkstory.tw，2026-12-09 21:00）— 12-10 02:54 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ⏸️ Threads 卡住：weekendmap-long-1203-1（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-2（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
@@ -35,10 +42,10 @@
 - ⏸️ Threads 卡住：weekendmap-long-1210-3（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1210-4（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1210-5（taipei.weekendmap）預定 2026-12-10 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
-- ⏸️ Threads 卡住：drinkstory-long-1211-1（drinkstory.tw）預定 2026-12-11 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：drinkstory-long-1211-2（drinkstory.tw）預定 2026-12-11 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：drinkstory-long-1211-3（drinkstory.tw）預定 2026-12-11 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：drinkstory-long-1211-4（drinkstory.tw）預定 2026-12-11 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ❌ Threads 失敗：drinkstory-long-1211-1（drinkstory.tw，2026-12-11 22:15）— 12-12 17:24 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til 🆕
+- ⏸️ Threads 卡住：drinkstory-long-1211-2（drinkstory.tw）預定 2026-12-11 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：drinkstory-long-1211-3（drinkstory.tw）預定 2026-12-11 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：drinkstory-long-1211-4（drinkstory.tw）預定 2026-12-11 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：jazz101-long-1210-1（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：jazz101-long-1210-2（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：jazz101-long-1210-3（jazz101tw）預定 2026-12-10 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
@@ -49,9 +56,10 @@
 - ⏸️ Threads 卡住：perfume101-long-1206-3（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1206-4（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1206-5（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
-- ⏸️ Threads 卡住：jazz-ep303-th（jazz101tw）預定 2026-12-11 21:40，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：jazz-ep38-thv（jazz101tw）預定 2026-12-11 19:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：jazz-ep44-thv（jazz101tw）預定 2026-12-11 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：jazz-ep303-th（jazz101tw）預定 2026-12-11 21:40，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jazz-ep38-thv（jazz101tw）預定 2026-12-11 19:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jazz-ep44-thv（jazz101tw）預定 2026-12-11 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jazz-ep603-th（jazz101tw）預定 2026-12-12 14:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
 - ❌ YouTube 失敗：yt-ig-ck-a04-r（camerakong，2026-12-06 21:00）— 找不到檔案 social/media/camerakong/a04_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a05-r（camerakong，2026-12-08 20:00）— 找不到檔案 social/media/camerakong/a05_reel.mp4
 - ❌ YouTube 失敗：yt-bo-a04-r（brand，2026-12-08 21:00）— 找不到檔案 social/media/brand.origins.tw/bo_a04.mp4
@@ -65,20 +73,20 @@
 - ❌ YouTube 失敗：yt-repost-b-jazz-giantsteps-r（jazz，2026-12-09 17:00）— 找不到檔案 social/media/jazz101/repost/giantsteps.mp4
 - ❌ YouTube 失敗：yt-jazz-ep52-short-t（jazz，2026-12-10 17:00）— 找不到檔案 social/media/jazz101/jazz_ep52_short.mp4
 - ❌ YouTube 失敗：yt-jazz-b03-t（jazz，2026-12-11 17:00）— 找不到檔案 social/media/jazz101/bcd/jazz_b03_t.mp4
+- ❌ YouTube 失敗：yt-jazz-ep33-r（jazz，2026-12-12 12:00）— 找不到檔案 social/media/jazz101/jazz_ep33.mp4 🆕
 - ❌ YouTube 失敗：yt-coffee-ep9-r（coffee，2026-12-06 13:00）— 找不到檔案 social/media/coffeestory101/ep09.mp4
 - ❌ YouTube 失敗：yt-coffee-ep10-r（coffee，2026-12-07 13:00）— 找不到檔案 social/media/coffeestory101/ep10.mp4
 - ❌ YouTube 失敗：yt-coffee-ep15-r（coffee，2026-12-08 13:00）— 找不到檔案 social/media/coffeestory101/ep15.mp4
 - ❌ YouTube 失敗：yt-coffee-ep16-r（coffee，2026-12-09 13:00）— 找不到檔案 social/media/coffeestory101/ep16.mp4
 - ❌ YouTube 失敗：yt-coffee-ep19-r（coffee，2026-12-10 13:00）— 找不到檔案 social/media/coffeestory101/ep19.mp4
 - ❌ YouTube 失敗：yt-coffee-ep20-r（coffee，2026-12-11 13:00）— 找不到檔案 social/media/coffeestory101/ep20.mp4
-- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 4 則（例如 jazz-ep602-th）→ 帳號端可能出問題，先排 1 則影片測試 🆕
+- ❌ YouTube 失敗：yt-coffee-ep21-r（coffee，2026-12-12 13:00）— 找不到檔案 social/media/coffeestory101/ep21.mp4 🆕
+- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 3 則（例如 jazz-ep602-th）→ 帳號端可能出問題，先排 1 則影片測試
 - 🔑 IG 帳號對不上：perfume101tw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 IG 帳號對不上：untold.rent：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 Threads 權杖：drinkstory.tw: 失敗 HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com 
 - 📅 Claude 從 Max 降到 Pro：2026-12-13（還有 1 天）— 照 Drive「20 美金操作手冊」第七節把降級前準備做完
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-11 15:45 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48817255707 🆕
-- 🛑 Actions 失敗：IG 定時發文（2026-12-11 06:55 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48732095587 🆕
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-11 05:09 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48718594106
+- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-11 15:45 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/48817255707
 
 ## 各頻道庫存
 
@@ -86,8 +94,8 @@
 |---|---|---|---|---|
 | 🔴 | 愛情說明書 | 2026-11-04 | -38 天 | 23 |
 | 🔴 | 讀完之後 | 2026-11-05 | -37 天 | 22 |
-| ⚠️ | 品牌的身世 | 2026-12-18 | 6 天 | 8 |
 | ⚠️ | 台灣山與海 | 2026-12-19 | 7 天 | 14 |
+| ✅ | 品牌的身世 | 2026-12-28 | 16 天 | — |
 | ✅ | JimFrame 拍照這件事 | 2026-12-31 | 19 天 | — |
 | ✅ | 雙北週末地圖 | 2027-01-21 | 40 天 | — |
 | ✅ | 社交舞101 | 2027-01-23 | 42 天 | — |
