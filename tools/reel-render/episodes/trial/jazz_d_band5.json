@@ -1,0 +1,124 @@
+{
+ "id": "jazz_d_band5",
+ "brand": "爵士101",
+ "tag": "樂團分工｜Band",
+ "accent": [
+  "#ffd36b",
+  "#ff9f45"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 53,
+  "bpm": 88,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "爵士樂團看起來很亂，其實每個人都有自己的工作。",
+   "en": "A jazz band looks loose, but everyone has a job.",
+   "v": [
+    "word",
+    "各有分工",
+    "Everyone has a job"
+   ],
+   "hl": [
+    "自己的工作"
+   ]
+  },
+  {
+   "zh": "鼓手管時間，大家靠他知道現在在哪一拍。",
+   "en": "The drummer keeps time. Everyone follows the beat.",
+   "v": [
+    "word",
+    "鼓｜時間",
+    "Drums keep time"
+   ],
+   "hl": [
+    "管時間"
+   ]
+  },
+  {
+   "zh": "低音提琴每一拍走一個音，這叫 walking bass。",
+   "en": "The bass walks one note per beat: walking bass.",
+   "v": [
+    "num",
+    4,
+    "",
+    "步",
+    "一小節走四個音"
+   ],
+   "hl": [
+    "walking bass"
+   ]
+  },
+  {
+   "zh": "鋼琴在旁邊補和弦，讓獨奏的人站得穩。",
+   "en": "Piano fills chords so the soloist stands steady.",
+   "v": [
+    "word",
+    "鋼琴｜和弦",
+    "Piano comps"
+   ],
+   "hl": [
+    "補和弦"
+   ]
+  },
+  {
+   "zh": "薩克斯風和小號先吹主旋律，再輪流即興。",
+   "en": "Sax and trumpet play the melody, then take turns improvising.",
+   "v": [
+    "cmp",
+    "主旋律",
+    "即興",
+    "管樂的兩件事"
+   ],
+   "hl": [
+    "輪流即興"
+   ]
+  },
+  {
+   "zh": "每個人獨奏完，最後再一起回到主旋律。",
+   "en": "After the solos, everyone returns to the melody.",
+   "v": [
+    "word",
+    "回到主旋律",
+    "Back to the head"
+   ],
+   "hl": [
+    "一起回到"
+   ]
+  },
+  {
+   "zh": "下次聽現場，先盯著貝斯手的手，就不會迷路。",
+   "en": "Next live show, watch the bassist's hands. You won't get lost.",
+   "v": [
+    "q",
+    "？",
+    "先看誰"
+   ],
+   "hl": [
+    "貝斯手"
+   ]
+  },
+  {
+   "zh": "你最愛哪個樂器？留言告訴我。",
+   "en": "Which instrument is your favorite?",
+   "v": [
+    "chips",
+    [
+     "鼓",
+     "貝斯",
+     "鋼琴",
+     "管樂"
+    ],
+    "你最愛哪個"
+   ],
+   "hl": [
+    "哪個樂器"
+   ]
+  }
+ ]
+}

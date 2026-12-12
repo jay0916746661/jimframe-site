@@ -1,0 +1,133 @@
+{
+ "id": "coffee_d_brew5",
+ "brand": "咖啡101",
+ "tag": "五種沖法｜Brew",
+ "accent": [
+  "#e9b384",
+  "#b5562c"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 55,
+  "bpm": 92,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "同一包豆子，五種沖法，喝起來是五杯不一樣的咖啡。",
+   "en": "One bag of beans, five methods, five different cups.",
+   "v": [
+    "num",
+    5,
+    "",
+    "種",
+    "沖法一次搞懂"
+   ],
+   "hl": [
+    "五杯不一樣"
+   ]
+  },
+  {
+   "zh": "手沖：熱水慢慢繞圈，大約兩到三分鐘，喝得到乾淨的酸香。",
+   "en": "Pour-over: two to three minutes, clean and bright.",
+   "v": [
+    "word",
+    "手沖",
+    "Pour-over"
+   ],
+   "hl": [
+    "乾淨"
+   ]
+  },
+  {
+   "zh": "法式濾壓：粉泡在水裡四分鐘再壓下去，口感最厚。",
+   "en": "French press: four minutes of steeping, the heaviest body.",
+   "v": [
+    "num",
+    4,
+    "",
+    "分鐘",
+    "法式濾壓浸泡"
+   ],
+   "hl": [
+    "口感最厚"
+   ],
+   "say": "法式濾壓：粉泡在水裡四分鐘再壓下去，口感最厚。"
+  },
+  {
+   "zh": "義式濃縮：用 9 個大氣壓，二十幾秒擠出一小杯。",
+   "en": "Espresso: nine bars of pressure, in about 25 seconds.",
+   "v": [
+    "num",
+    9,
+    "",
+    "bar",
+    "義式濃縮的壓力"
+   ],
+   "hl": [
+    "9 個大氣壓"
+   ],
+   "say": "義式濃縮：用九個大氣壓，二十幾秒擠出一小杯。"
+  },
+  {
+   "zh": "愛樂壓：像大針筒，一兩分鐘就好，最適合帶出門。",
+   "en": "AeroPress: a big syringe, done in a minute or two.",
+   "v": [
+    "word",
+    "愛樂壓",
+    "AeroPress"
+   ],
+   "hl": [
+    "帶出門"
+   ]
+  },
+  {
+   "zh": "冷萃：冷水泡 12 小時以上，苦味最少。",
+   "en": "Cold brew: 12+ hours in cold water, the least bitter.",
+   "v": [
+    "num",
+    12,
+    "",
+    "小時+",
+    "冷萃浸泡時間"
+   ],
+   "hl": [
+    "苦味最少"
+   ],
+   "say": "冷萃：冷水泡十二小時以上，苦味最少。"
+  },
+  {
+   "zh": "記一句就好：泡越久，粉磨越粗。",
+   "en": "Remember: the longer it steeps, the coarser the grind.",
+   "v": [
+    "cmp",
+    "泡得短",
+    "泡得久",
+    "磨細 → 磨粗"
+   ],
+   "hl": [
+    "泡越久"
+   ]
+  },
+  {
+   "zh": "你家現在用的是哪一種？留言告訴我。",
+   "en": "Which one do you use at home?",
+   "v": [
+    "chips",
+    [
+     "手沖",
+     "濾壓",
+     "濃縮",
+     "冷萃"
+    ],
+    "你家用哪一種"
+   ],
+   "hl": [
+    "哪一種"
+   ]
+  }
+ ]
+}

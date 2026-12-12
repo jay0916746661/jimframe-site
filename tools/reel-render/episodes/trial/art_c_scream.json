@@ -1,0 +1,124 @@
+{
+ "id": "art_c_scream",
+ "brand": "藝術101",
+ "tag": "猜猜看｜The Scream",
+ "accent": [
+  "#f2e3c6",
+  "#c79a5b"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 84,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "孟克的《吶喊》，畫裡那個人到底在叫什麼？",
+   "en": "In Munch's The Scream, what is the figure screaming?",
+   "v": [
+    "chips",
+    [
+     "他在尖叫",
+     "他在摀耳朵"
+    ],
+    "先猜再看答案"
+   ],
+   "hl": [
+    "吶喊"
+   ]
+  },
+  {
+   "zh": "幾乎所有人都以為，是他自己在尖叫。",
+   "en": "Almost everyone thinks he is the one screaming.",
+   "v": [
+    "q",
+    "？",
+    "大部分人這樣看"
+   ],
+   "hl": [
+    "自己在尖叫"
+   ]
+  },
+  {
+   "zh": "但孟克寫過：他聽見一聲穿過大自然的尖叫。",
+   "en": "But Munch wrote he heard a scream passing through nature.",
+   "v": [
+    "word",
+    "穿過大自然的尖叫",
+    "a scream through nature"
+   ],
+   "hl": [
+    "聽見"
+   ]
+  },
+  {
+   "zh": "所以他不是在叫，是在摀住耳朵。",
+   "en": "So he isn't screaming. He's covering his ears.",
+   "v": [
+    "cmp",
+    "在尖叫",
+    "在摀耳朵",
+    "重新看一次"
+   ],
+   "hl": [
+    "摀住耳朵"
+   ]
+  },
+  {
+   "zh": "那天傍晚，他走在奧斯陸附近，天空忽然變成血紅色。",
+   "en": "That evening near Oslo, the sky turned blood red.",
+   "v": [
+    "word",
+    "血紅色的天空",
+    "a blood-red sky"
+   ],
+   "hl": [
+    "血紅色"
+   ]
+  },
+  {
+   "zh": "這幅畫第一個版本完成在 1893 年。",
+   "en": "The first version was made in 1893.",
+   "v": [
+    "year",
+    "1893",
+    "《吶喊》第一版"
+   ],
+   "hl": [
+    "1893 年"
+   ],
+   "say": "這幅畫第一個版本完成在一八九三年。"
+  },
+  {
+   "zh": "下次再看，看他的手，不是看他的嘴。",
+   "en": "Next time, look at his hands, not his mouth.",
+   "v": [
+    "word",
+    "看手，不是看嘴",
+    "hands, not mouth"
+   ],
+   "hl": [
+    "看他的手"
+   ]
+  },
+  {
+   "zh": "你剛剛猜對了嗎？留言告訴我。",
+   "en": "Did you guess right?",
+   "v": [
+    "chips",
+    [
+     "猜對",
+     "猜錯"
+    ],
+    "留言告訴我"
+   ],
+   "hl": [
+    "猜對"
+   ]
+  }
+ ]
+}

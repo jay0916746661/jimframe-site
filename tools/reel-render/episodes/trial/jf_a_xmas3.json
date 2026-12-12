@@ -1,0 +1,127 @@
+{
+ "id": "jf_a_xmas3",
+ "brand": "拍照這件事",
+ "tag": "聖誕燈｜Taipei",
+ "accent": [
+  "#fff1c1",
+  "#f2a65a"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 60,
+  "bpm": 96,
+  "mode": "major"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "十二月在台北拍聖誕燈，三個地方先記下來。",
+   "en": "Three places to shoot Christmas lights in Taipei.",
+   "v": [
+    "num",
+    3,
+    "",
+    "個",
+    "聖誕燈拍照點"
+   ],
+   "hl": [
+    "三個地方"
+   ]
+  },
+  {
+   "zh": "第一，信義新光三越 A11 前，20 公尺的香檳金聖誕樹。",
+   "en": "One: the 20 m champagne-gold tree at Shin Kong A11.",
+   "v": [
+    "num",
+    20,
+    "",
+    "公尺",
+    "香檳金聖誕樹"
+   ],
+   "hl": [
+    "20 公尺"
+   ],
+   "say": "第一，信義新光三越 A 十一館前，二十公尺的香檳金聖誕樹。"
+  },
+  {
+   "zh": "整點和半點有飄雪大秀，快門開快一點，雪才會停在空中。",
+   "en": "Snow shows on the hour and half hour. Use a faster shutter.",
+   "v": [
+    "word",
+    "整點・半點",
+    "snow show"
+   ],
+   "hl": [
+    "飄雪大秀"
+   ]
+  },
+  {
+   "zh": "第二，大安森林公園，每天 5 點亮燈到 10 點。",
+   "en": "Two: Daan Forest Park, lit 5 to 10 pm daily.",
+   "v": [
+    "word",
+    "17:00 – 22:00",
+    "Daan Forest Park"
+   ],
+   "hl": [
+    "大安森林公園"
+   ],
+   "say": "第二，大安森林公園，每天五點亮燈到十點。"
+  },
+  {
+   "zh": "天還沒全黑的藍調時刻最好拍，燈和天空一起有顏色。",
+   "en": "Shoot at blue hour, when lights and sky both glow.",
+   "v": [
+    "cmp",
+    "全黑",
+    "藍調時刻",
+    "什麼時候拍"
+   ],
+   "hl": [
+    "藍調時刻"
+   ]
+  },
+  {
+   "zh": "第三，板橋的新北歡樂耶誕城，只到 12 月 27 日。",
+   "en": "Three: New Taipei Christmasland in Banqiao, until Dec 27.",
+   "v": [
+    "word",
+    "只到 12/27",
+    "Christmasland"
+   ],
+   "hl": [
+    "12 月 27 日"
+   ],
+   "say": "第三，板橋的新北歡樂耶誕城，只到十二月二十七號。"
+  },
+  {
+   "zh": "人很多，鏡頭往上拍，把人頭留在畫面外。",
+   "en": "It's crowded. Shoot upward, keep heads out of frame.",
+   "v": [
+    "chips",
+    [
+     "往上拍",
+     "等人走"
+    ],
+    "人多怎麼拍"
+   ],
+   "hl": [
+    "往上拍"
+   ]
+  },
+  {
+   "zh": "分享給想一起去拍照的朋友。",
+   "en": "Share this with a friend to shoot with.",
+   "v": [
+    "q",
+    "？",
+    "你會先去哪一個？"
+   ],
+   "hl": [
+    "分享"
+   ]
+  }
+ ]
+}

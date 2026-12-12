@@ -1,0 +1,129 @@
+{
+ "id": "jazz_c_takefive",
+ "brand": "爵士101",
+ "tag": "猜猜看｜Take Five",
+ "accent": [
+  "#ffd36b",
+  "#ff9f45"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 53,
+  "bpm": 88,
+  "mode": "minor"
+ },
+ "images": {},
+ "lines": [
+  {
+   "zh": "這首爵士名曲為什麼叫 Take Five？",
+   "en": "Why is this jazz classic called Take Five?",
+   "v": [
+    "chips",
+    [
+     "休息五分鐘",
+     "一小節五拍"
+    ],
+    "先猜再看答案"
+   ],
+   "hl": [
+    "Take Five"
+   ]
+  },
+  {
+   "zh": "聽起來像「休息五分鐘」，對吧？",
+   "en": "Sounds like 'take a five-minute break', right?",
+   "v": [
+    "q",
+    "？",
+    "很多人這樣猜"
+   ],
+   "hl": [
+    "休息五分鐘"
+   ]
+  },
+  {
+   "zh": "答案是：它一小節有五拍。",
+   "en": "The answer: five beats in every bar.",
+   "v": [
+    "num",
+    5,
+    "",
+    "拍",
+    "一小節"
+   ],
+   "hl": [
+    "五拍"
+   ]
+  },
+  {
+   "zh": "大部分流行歌是一小節四拍，五拍很少見。",
+   "en": "Most pop songs have four beats. Five is rare.",
+   "v": [
+    "cmp",
+    "4/4",
+    "5/4",
+    "一般歌 vs Take Five"
+   ],
+   "hl": [
+    "很少見"
+   ],
+   "say": "大部分流行歌是一小節四拍，五拍很少見。"
+  },
+  {
+   "zh": "它是 1959 年，Dave Brubeck 四重奏錄的。",
+   "en": "Recorded in 1959 by the Dave Brubeck Quartet.",
+   "v": [
+    "year",
+    "1959",
+    "Dave Brubeck Quartet"
+   ],
+   "hl": [
+    "1959 年"
+   ],
+   "say": "它是一九五九年，Dave Brubeck 四重奏錄的。"
+  },
+  {
+   "zh": "寫這首歌的是薩克斯風手 Paul Desmond。",
+   "en": "Written by saxophonist Paul Desmond.",
+   "v": [
+    "word",
+    "Paul Desmond",
+    "composer"
+   ],
+   "hl": [
+    "Paul Desmond"
+   ]
+  },
+  {
+   "zh": "下次聽的時候，跟著數：一、二、三、四、五。",
+   "en": "Next time, count along: one, two, three, four, five.",
+   "v": [
+    "num",
+    5,
+    "",
+    "",
+    "跟著數"
+   ],
+   "hl": [
+    "一、二、三、四、五"
+   ]
+  },
+  {
+   "zh": "你剛剛猜對了嗎？留言告訴我。",
+   "en": "Did you guess right?",
+   "v": [
+    "chips",
+    [
+     "猜對",
+     "猜錯"
+    ],
+    "留言告訴我"
+   ],
+   "hl": [
+    "猜對"
+   ]
+  }
+ ]
+}
