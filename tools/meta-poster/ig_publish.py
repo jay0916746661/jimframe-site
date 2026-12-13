@@ -73,8 +73,12 @@ def wait_ready(cid, tok, tries=40):
 def publish(row, igid, tok):
     urls = [meta.live_url(BASE + m) for m in row["media"].split()]
     cap = row["caption"]
+    extra = {}
+    collab = [u.strip().lstrip("@") for u in (row.get("collab") or "").replace(",", " ").split() if u.strip()]
+    if collab:
+        # 協作貼文：對方帳號要在 IG App 按「接受」才會出現在對方格子裡（最多 3 個）
+        extra["collaborators"] = json.dumps(collab[:3])
     if row["type"] == "reel":
-        extra = {}
         if len(urls) > 1 and urls[1].lower().endswith((".jpg", ".jpeg", ".png")):
             extra["cover_url"] = urls[1]  # media 第二個是圖片＝Reel 封面
         trial = (row.get("trial") or "").strip().upper()
@@ -84,10 +88,6 @@ def publish(row, igid, tok):
             extra["trial_params"] = {"graduation_strategy": trial if trial == "SS_PERFORMANCE" else "MANUAL"}
         else:
             extra["share_to_feed"] = "true"
-        collab = [u.strip().lstrip("@") for u in (row.get("collab") or "").replace(",", " ").split() if u.strip()]
-        if collab:
-            # 協作貼文：對方帳號要在 IG App 按「接受」才會出現在對方格子裡（最多 3 個）
-            extra["collaborators"] = json.dumps(collab[:3])
         c = meta.post(f"{igid}/media", tok, media_type="REELS", video_url=urls[0], caption=cap, **extra)
         wait_ready(c["id"], tok)
         cid = c["id"]
@@ -98,7 +98,7 @@ def publish(row, igid, tok):
             kids.append(k["id"])
         for k in kids:
             wait_ready(k, tok)
-        c = meta.post(f"{igid}/media", tok, media_type="CAROUSEL", children=",".join(kids), caption=cap)
+        c = meta.post(f"{igid}/media", tok, media_type="CAROUSEL", children=",".join(kids), caption=cap, **extra)
         wait_ready(c["id"], tok)
         cid = c["id"]
     elif row["type"] == "story":
