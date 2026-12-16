@@ -3,22 +3,49 @@
 *{box-sizing:border-box}body{background:#0e1217;color:#eef4f4;font:15px system-ui;margin:auto;max-width:990px;padding:12px 12px 60px;--a:#9af3d4;--b:#ffad75}header,.row{display:flex;align-items:center;justify-content:space-between;gap:5px;margin:9px 0}b{color:var(--a)}small,output{color:#bac5cc;font-size:12px}button,label,a{border:none;color:inherit;background:#222c35;border-radius:11px;cursor:pointer;font:500 14px system-ui;padding:10px;text-decoration:none;text-align:center}button:hover{filter:brightness(1.2)}.on,label{background:var(--a);color:#092e2a}header strong{font-size:20px}#list{display:flex;gap:7px;overflow:auto;padding-bottom:6px}#list button{display:flex;align-items:center;gap:8px;white-space:nowrap;padding:5px 10px 5px 5px}#list img{width:34px;height:37px;object-fit:cover;border-radius:6px}
 #stage{display:grid;grid-template-columns:1fr 1fr;gap:5px}figure{margin:0;position:relative;border-radius:15px;overflow:hidden;background:#05080a;min-width:0}video,canvas{display:block;width:100%;height:clamp(204px,44vw,440px);object-fit:contain}canvas{touch-action:none;background:radial-gradient(ellipse at bottom,#21383f,#101920)}figcaption{position:absolute;bottom:5px;left:5px;font-size:11px;background:#081019ce;border-radius:6px;padding:4px 7px;pointer-events:none}input[type=range]{accent-color:var(--a);flex:1;min-width:0;margin:0}#stage.mirror video,#stage.mirror canvas{transform:scaleX(-1)}.row button{flex:1;padding:10px 2px}.mono{font:12px monospace}.strip{display:grid;grid-template-columns:repeat(9,1fr);gap:5px}#shots button{position:relative;overflow:hidden;padding:0;background:#172128;border:2px solid transparent}#shots img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}#shots span{position:absolute;bottom:3px;left:3px;color:white;font:12px monospace;background:#000a;padding:3px;border-radius:4px}#shots .sel{border-color:var(--a)}#shots .sel span{background:var(--a);color:black}#film{display:flex;gap:4px}#film img{width:calc(20% - 3.2px);cursor:pointer;border-radius:7px;object-fit:contain;background:black;max-height:173px}#stage.single{grid-template-columns:1fr}#stage.single figure:last-child{display:none}#stage.single video{height:42dvh}#blank{padding:64px 15px;text-align:center;background:#192630;border-radius:16px}footer{margin-top:24px}#status{display:block;margin:9px 0}#remove{background:none;color:#c5cdd1;font-size:12px}#stage.only figure:first-child{display:none}#stage.only{grid-template-columns:1fr}#stage.only canvas{height:47dvh}button:disabled{opacity:.45} [hidden]{display:none!important}@media(max-width:620px){.strip{grid-template-columns:repeat(3,1fr)}#shots img{aspect-ratio:1.42;object-position:center 37%}.row button{font-size:13px}header strong{font-size:17px}}
 </style>
-<header><strong><b>J</b>　Bachata 動作室</strong><label>＋ 加入影片<input id="add" type="file" accept="video/*,.html" multiple hidden></label></header>
+<header><strong><b>J</b>　Bachata 動作室</strong><label>＋ 本機試播<input id="add" type="file" accept="video/*,.html" multiple hidden></label></header>
 <div id="list"></div><output id="status"></output>
-<div id="blank">選取 Bachata3D.html 匯入跟練影片<br>或直接加入手機中的影片<br><br><small>只在這台裝置讀取和儲存</small></div>
+<div id="blank" style="padding:14px"><b>001　環繞、收放與換位</b><p><small>點選動作看練法，或用本機試播加入影片。</small></p>
+<div id="demo" class="strip"></div><h3 id="name"></h3><div id="tips"></div><p id="hand"></p><small>Leader 腳步練法 · 實心承重 · 原片未見腳掌</small><div id="feetDemo" style="max-width:440px;margin:auto"></div><div id="leg"></div></div>
 <main hidden>
 <div id="stage"><figure><video playsinline preload="auto"></video><figcaption>原片</figcaption></figure><figure><canvas width="600" height="660"></canvas><figcaption>3D 示意 · 拖曳旋轉</figcaption></figure></div>
 <div class="row mono"><span id="now"></span><input type="range" step=".01" min="0" value="0" aria-label="時間"><span id="end"></span></div>
 <div class="row"><button id="prev">❮</button><button id="play" class="on" style="flex:2">▶ 播放</button><button id="next">❯</button><button id="loop" class="on">↻ 循環</button><button id="flip">鏡像</button></div>
 <div class="row" id="speed"><button>0.25×</button><button class="on">0.5×</button><button>0.75×</button><button>1×</button><button id="less">−0.1</button><button id="more">+0.1</button></div>
 <div class="row" id="views"><button>原片</button><button class="on">並排</button><button>3D</button><button>正面</button><button>側面</button></div>
+<style>
+#teach{margin:10px 0 20px;border-top:1px solid #36434b;padding-top:10px}
+#teach h2{margin:0;font-size:19px}#teach em{font-size:12px;color:#abc3c8;font-style:normal}
+#teach .trip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:7px 0}
+#teach .trip button{background:#1b252c;padding:0;overflow:hidden;color:white;font-size:14px;border:2px solid transparent}
+#teach .trip button.live{border-color:#9af3d4;color:#9af3d4}
+#teach svg{width:100%;display:block}#teach .trip span{display:block;padding:4px 0}
+#teach p{margin:6px 0;font-size:14px;line-height:1.55}
+#teach .feet{background:#18232b;border-radius:13px;padding:6px 10px;margin-top:9px}
+#teach .feet svg{max-width:480px;margin:auto}
+#teach .trip svg{max-height:235px}#teach .trip svg image{filter:brightness(1.15)}
+#shots button i{display:block;color:white;background:#18232a;font:normal 13px system-ui;padding:5px 0}
+#shots button:has(i) span{bottom:31px}
+#teach summary{font-size:12px;color:#b6c8d1;margin-top:9px;cursor:pointer}
+#teach .focus{font-size:12px;color:#ffbe81}#teach .footActive{fill:#9af3d4}
+#stage.single:has(~ #teach:not([hidden])) video{height:clamp(205px,32dvh,390px)}
+</style>
+<section id="teach" hidden>
+<div class="row"><h2 id="moveName"></h2><button id="repeatMove" style="flex:none;padding:8px 12px">↻ 練這段</button></div>
+<div class="focus">◎ 看圈內位置　·　點圖定格</div>
+<div id="steps" class="trip"></div>
+<p id="handCue"></p>
+<div class="feet"><div class="row"><b>Leader 腳步練法</b><small>實心承重 · 原片未見腳掌</small></div>
+<div id="shoe"></div><p id="legCue"></p></div>
+<details><summary>動作名稱與圖例</summary><p>中文依畫面取名，英文是可查的相關舞蹈詞彙。圈出手臂、手位或肩線，遮住時不推定握法。圖中左、右以領舞者自身為準。實心為承重，空心為輕點或空腳。三張圖代表動作階段，沒有對應音樂拍數。</p></details>
+</section>
 <div class="row"><small id="caption"></small><button id="whole" style="flex:none;padding:7px 15px">全片</button></div>
 <div class="strip" id="shots"></div>
 <header><strong id="seg">連拍</strong><button id="mark">✓ 已練</button></header><div id="film"></div>
-<footer><small id="info"></small><div class="row"><a href="https://jay0916746661.github.io/jimframe-site/dance/">學習面板 ↗</a><button id="remove">移除本機影片</button></div></footer></main>
-<script id="pack" type="application/json">null</script>
+<footer><small id="info"></small><div class="row"><small>JIMFRAME　/　BACHATA</small><button id="remove">移除本機影片</button></div></footer></main>
+
 <script>
-const $=s=>document.querySelector(s),v=$('video'),c=$('canvas'),g=c.getContext('2d'),rng=$('[type=range]'),stage=$('#stage'),items=[],pack=JSON.parse($('#pack').textContent);
+const $=s=>document.querySelector(s),v=$('video'),c=$('canvas'),g=c.getContext('2d'),rng=$('[type=range]'),stage=$('#stage'),items=[],pack=[];
 let cur,index=-1,angle=0,tilt=.08,loop=true,rate=.5,db,serial=0,shotId=0,src='',drag,stamp=0;
 const colors=['#96f6d6','#ffac79'],say=t=>$('#status').textContent=t,btn=(el,on)=>el.classList.toggle('on',on);
 function point(p){let [x,y,z]=p,X=x-80,Y=y-89,Z=z||0,r=X*Math.cos(angle)+Z*Math.sin(angle),d=Z*Math.cos(angle)-X*Math.sin(angle);return [300+r*3.05,328+(Y*Math.cos(tilt)-d*Math.sin(tilt))*3.05]}
@@ -48,7 +75,55 @@ c.onlostpointercapture=()=>drag=null;
 function mode(k){stage.classList.toggle('single',k===0);stage.classList.toggle('only',k===2);[...$('#views').children].forEach((e,i)=>btn(e,i===k))}
 Array.from($('#views').children).forEach((b,k)=>b.onclick=()=>{if(k>2){angle=k===3?0:Math.PI/2;tilt=.08;render();if(stage.classList.contains('single'))mode(1)}else mode(k)});
 function bounds(){return index<0?[0,cur.end]:cur.times.slice(index,index+2)}
-function update(){rng.value=v.currentTime;$('#now').textContent=v.currentTime.toFixed(2);render();let k=cur.times.findLastIndex(x=>x<=v.currentTime);[...$('#shots').children].forEach((b,i)=>b.classList.toggle('sel',i===(index<0?k:index)))}
+const lessons=[
+['高位開展','Arm styling',[0,1,2],'手抬高 讓出空間 轉向側邊','高位手畫小弧，另一手留在身側。','左移半步，右腳靠近輕點。','L'],
+['上身環繞','Body roll · 環繞變化',[3,4,5],'肩線傾斜 繞過前方 回到面對面','跟著對方肩線移動手臂，讓她自己完成環繞。','雙腳留地，重心從左移到右。','W'],
+['胸腔收放','Chest isolation',[7,8,9],'手肘收近 胸口打開 手肘放回','手肘跟著胸口開合，手掌保持放鬆。','兩腳穩定，膝蓋放鬆，先單練胸口。','S'],
+['後向延伸','Back extension',[10,11,12],'手臂收近 手位上升 留出空間','手臂上移，讓舞伴自行選擇幅度。先練直立版。','兩腳分開站穩，重心放中間。','S'],
+['抬手回正','Recovery',[33,13,14],'維持高位 肩線上升 回到直立','等舞伴回正後，再改變手的方向。','站穩，先不加轉步。','S'],
+['下沉拉開','Open break 練習',[15,16,17],'抬手 屈膝 手向外開','手肘保留彎度，靠身體退開創造距離。','右腳小退，重心回左，右腳收近輕點。','B'],
+['雙手高低換位','Two-hand turn 準備',[18,19,20],'一高一低 上手畫弧 低手留腰側','上手畫弧，低手留腰側。轉身後握法被遮住。','左跨 → 右併換重 → 左跨。','T'],
+['並肩轉回','Open position',[23,24,25],'並肩 手位放低 面對面','手先放低，身體轉回來，再接下一個方向。','小步轉向左側，右腳跟上。','P'],
+['轉向接環繞','Head roll · 轉向變化',[28,30,32],'上手畫弧 肩線下沉 回正收手','先只練畫弧和回正，頭頸讓舞伴自己控制。','原地左右換重，保持小幅度。','W']
+];
+const snap=[[.1,58,34],[.65,69,48],[1.05,88,62],[1.4,94,80],[2,100,98],[2.8,122,106],[3.15,81,114],[3.65,79,114],[4,98,73],[4.5,104,104],[4.9,85,99],[5.25,65,56],[5.65,49,19],[6.05,56,29],[6.4,59,23],[6.8,47,33],[7.3,49,30],[7.9,95,75],[8.35,73,137],[8.9,80,16],[9.3,104,118],[10.55,0,0],[11,0,0],[11.7,87,105],[12.3,87,99],[12.7,96,141],[13.2,0,0],[13.65,50,104],[14.2,74,40],[14.75,0,0],[15.2,69,126],[15.6,0,0],[15.95,60,151],[5.85,54,21]];
+const footPlans={
+ L:[[0,0,0,0,2],[-19,0,0,0,1],[-19,0,-14,0,1]],
+ S:[[0,0,0,0,3],[0,0,0,0,3],[0,0,0,0,3]],
+ W:[[0,0,0,0,1],[0,0,0,0,3],[0,0,0,0,2]],
+ B:[[0,0,0,18,2],[0,0,0,18,1],[0,0,-6,0,1]],
+ T:[[-13,0,0,0,1],[-13,0,-20,0,2],[-29,0,-20,0,1]],
+ P:[[-10,-9,0,0,1,-28,0],[-10,-9,-4,6,2,-28,-28],[-14,-12,-4,6,1,-42,-28]]
+};
+function feet(type){
+ const shoe=(x,y,load,side,rot=0)=>'<g transform="translate('+x+' '+y+') rotate('+rot+')"><rect x="-8" y="-15" width="16" height="29" rx="8" fill="'+(load?'#9af3d4':'none')+'" stroke="#9af3d4" stroke-width="1.5"/><text text-anchor="middle" y="4" font-size="11" fill="'+(load?'#112321':'#9af3d4')+'">'+side+'</text></g>';
+ return '<svg viewBox="0 0 330 76">'+footPlans[type].map(([x,y,q,r,n,l,h],i)=>'<g transform="translate('+110*i+' 0)"><path d="M55 8v56" stroke="#40525b" stroke-dasharray="2 4"/>'+shoe(43+x,32+y,n&1,'左',l)+shoe(69+q,32+r,n&2,'右',h)+(i<2?'<path d="M99 34h16l-5 -5m5 5l-5 5" fill="none" stroke="#84979e" stroke-width="2"/>':'')+'</g>').join('')+'</svg>'
+}
+let chapter=-1;
+let frames={};
+function demo(k){
+ const [n,en,ids,cues,hand,leg,type]=lessons[k];
+ $('#name').textContent=n+' · '+en;$('#tips').textContent=cues.split(' ').join(' → ');$('#hand').textContent=hand;
+ $('#feetDemo').innerHTML=feet(type);$('#leg').textContent=leg;
+ Array.from($('#demo').children).forEach((b,i)=>btn(b,i===k))
+}
+lessons.forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name;b.style.cssText='padding:9px 1px;font-size:13px';b.onclick=()=>demo(i);$('#demo').append(b)});demo(0);
+function coach(k){
+ if(cur?.id!=='social001'||!cur.manual){$('#teach').hidden=true;chapter=-1;return}
+ k=Math.min(8,Math.max(0,k));$('#teach').hidden=false;
+ let [name,en,ids,cues,hand,leg,type]=lessons[k];
+ if(chapter!==k){
+ chapter=k;$('#moveName').innerHTML='0'+(k+1)+'　'+name+'<br><em>'+en+'</em>';
+ $('#handCue').innerHTML='<b>手　</b>'+hand;$('#shoe').innerHTML=feet(type);$('#legCue').textContent=leg;
+ $('#steps').innerHTML=ids.map((id,i)=>{let [t,x,y]=snap[id];return '<button data-time="'+t+'"><svg viewBox="0 0 160 192"><image data-key="'+id+'" href="'+(frames[id]||'')+'" width="160" height="192"/><circle cx="'+x+'" cy="'+y+'" r="15" fill="#ffbf5812" stroke="#251805" stroke-width="5"/><circle cx="'+x+'" cy="'+y+'" r="15" fill="none" stroke="#ffcf6d" stroke-width="3"/>'+(id===18?'<circle cx="110" cy="70" r="14" fill="none" stroke="#ffcf6d" stroke-width="3"/>':'')+'<text x="9" y="182" fill="white" stroke="#050505" stroke-width="3" paint-order="stroke" font-size="15">'+t+'s</text></svg><span>'+cues.split(' ')[i]+'</span></button>'}).join('');
+ }
+ let nearest=ids.reduce((a,b)=>Math.abs(snap[b][0]-v.currentTime)<Math.abs(snap[a][0]-v.currentTime)?b:a);
+ Array.from($('#steps').children).forEach((el,i)=>el.classList.toggle('live',ids[i]===nearest));
+}
+$('#steps').onclick=e=>{let el=e.target.closest('button');if(!el)return;let t=+el.dataset.time;v.pause();if(index!==chapter)pick(chapter);seek(t)};
+$('#repeatMove').onclick=()=>{pick(chapter);btn($('#loop'),loop=true);v.play()};
+
+function update(){rng.value=v.currentTime;$('#now').textContent=v.currentTime.toFixed(2);render();let k=cur.times.findLastIndex(x=>x<=v.currentTime);coach(index<0?k:index);[...$('#shots').children].forEach((b,i)=>b.classList.toggle('sel',i===(index<0?k:index)))}
 function tick(){if(!cur||v.paused)return;if(v.currentTime>=bounds()[1]-.012){if(loop)v.currentTime=bounds()[0];else v.pause()}update();if(!v.paused)stamp=requestAnimationFrame(tick)}
 v.onplay=()=>{$('#play').textContent='Ⅱ 暫停';cancelAnimationFrame(stamp);tick()};v.onpause=()=>{$('#play').textContent='▶ 播放';cancelAnimationFrame(stamp)};v.onseeked=()=>cur&&update();
 v.onended=()=>{if(loop&&cur){v.currentTime=bounds()[0];v.play()}};
@@ -72,20 +147,29 @@ function pick(k){
  capture(src,Array.from({length:5},(_,i)=>a+(b-a)*(.05+i*.225)),(url,t)=>{if(n!==shotId)return false;let im=new Image;im.src=url;im.onclick=()=>seek(t);$('#film').append(im)})
 }
 function save(it){if(!db||it.builtin)return;try{db.transaction('clips','readwrite').objectStore('clips').put(it).onerror=()=>say('儲存空間不足，只能在本次開啟時使用')}catch{say('未能儲存，僅本次使用')}}
-function thumbs(){let list=$('#list');list.replaceChildren();items.forEach((it,i)=>{let b=document.createElement('button');if(it.cover){let im=new Image;im.src=it.cover;b.append(im)}b.append('Bachata '+String(i+1).padStart(3,'0'));btn(b,it===cur);b.onclick=()=>openClip(it);list.append(b)})}
+function thumbs(){let list=$('#list');list.replaceChildren();items.forEach((it,i)=>{let b=document.createElement('button');if(it.cover){let im=new Image;im.src=it.cover;b.append(im)}b.append(it.date?it.date+'　'+it.title:'本機 '+String(i+1).padStart(3,'0'));btn(b,it===cur);b.onclick=()=>openClip(it);list.append(b)})}
 function marks(){[...$('#shots').children].forEach((el,i)=>el.querySelector('span').textContent=(cur.done.includes(i)?'✓ ':'')+cur.times[i].toFixed(1)+'s')}
-$('#mark').onclick=()=>{cur.done=cur.done.includes(index)?cur.done.filter(k=>k!==index):cur.done.concat(index);btn($('#mark'),cur.done.includes(index));marks();if(cur.builtin){try{localStorage.setItem('bachata.motion.001',JSON.stringify(cur.done))}catch{}}else save(cur)};
-function openClip(it){
- v.pause();if(src)URL.revokeObjectURL(src);cur=it;let n=++serial;thumbs();$('#blank').hidden=true;$('main').hidden=false;$('#remove').hidden=!!it.builtin;src=URL.createObjectURL(it.blob);say('');
- v.onloadeddata=()=>{if(n!==serial)return;it.end=Math.min(it.end||v.duration,v.duration);it.times=it.times||Array.from({length:10},(_,i)=>it.end*i/9);rng.max=it.end;$('#end').textContent=it.end.toFixed(2);
- v.playbackRate=rate;$('#shots').replaceChildren();it.times.slice(0,9).forEach((x,k)=>{let b=document.createElement('button');b.innerHTML='<img alt=""><span></span>';b.onclick=()=>pick(k);$('#shots').append(b)});
+$('#mark').onclick=()=>{cur.done=cur.done.includes(index)?cur.done.filter(k=>k!==index):cur.done.concat(index);btn($('#mark'),cur.done.includes(index));marks();if(cur.builtin){try{localStorage.setItem('bachata.motion.'+cur.id,JSON.stringify(cur.done))}catch{}}else save(cur)};
+async function openClip(it){
+ v.pause();if(src.startsWith('blob:'))URL.revokeObjectURL(src);cur=it;let n=++serial;thumbs();$('#blank').hidden=true;$('main').hidden=false;$('#remove').hidden=!!it.builtin;if(it.url&&!it.blob){try{let response=await fetch(it.url);if(!response.ok)throw Error();it.blob=await response.blob()}catch{say('影片載入失敗，請重新整理');return}}if(serial!==n)return;src=URL.createObjectURL(it.blob);say(it.builtin?'私人影片庫　·　已收錄 '+pack.length+' 支':'本機試播　·　僅存於這個瀏覽器');
+ v.onloadeddata=()=>{if(n!==serial)return;if(it.id==="social001")it.times=[0,1.2,3.5,4.8,5.8,6.5,8,10.8,12.9,16];it.end=Math.min(it.end||v.duration,v.duration);it.times=it.times||Array.from({length:10},(_,i)=>it.end*i/9);rng.max=it.end;$('#end').textContent=it.end.toFixed(2);
+ v.playbackRate=rate;$('#shots').replaceChildren();it.times.slice(0,9).forEach((x,k)=>{let b=document.createElement('button');b.innerHTML='<img alt=""><span></span>';b.onclick=()=>pick(k);if(it.id==='social001')b.insertAdjacentHTML('beforeend','<i>'+lessons[k][0]+'</i>');$('#shots').append(b)});
+ chapter=-1;frames={};
+ if(it.id==='social001'){
+  let ids=lessons.flatMap(l=>l[2]),i=0;
+  capture(src,ids.map(id=>snap[id][0]),url=>{
+   if(n!==serial)return false;
+   let key=ids[i++];frames[key]=url;
+   document.querySelectorAll('#steps image[data-key="'+key+'"]').forEach(el=>el.setAttribute('href',url))
+  })
+ }
  marks();showTrack();pick(-1);let k=0;
  capture(src,it.times.slice(0,9).map((t,i)=>(t+it.times[i+1])/2),url=>{if(serial!==n)return false;$('#shots').children[k++].firstChild.src=url;if(k===1){it.cover=url;thumbs();save(it)}})
  };
  v.onerror=()=>say('無法播放此格式，請改選 MP4');v.src=src
 }
 function showTrack(){
- let has=!!cur.track?.length;mode(has?1:0);$('#views').hidden=!has;$('#caption').textContent=has?'● 頭部軌跡　肩線 · 骨盆線':'九等分連拍';
+ let has=!!cur.track?.length;mode(cur.id==='social001'?0:has?1:0);$('#views').hidden=!has;$('#caption').textContent=has?'點圖選段':'九等分連拍';
  $('#info').textContent=cur.manual?'雙人關鍵姿勢手動標記，深度與轉向為估算。遮擋處留空。':has?'單鏡頭姿態估算，可能追蹤到背景人物。':'選擇 3D 分析，可在本機偵測動作。';
  $('#analyse').hidden=has;render()
 }
@@ -104,9 +188,10 @@ ai.onclick=async()=>{
  it.track=out;it.fps=fps;save(it);showTrack();say('')
  }catch(err){console.warn(String(err));if(n===serial)say('未能辨識動作或載入模型，仍可使用連拍')}finally{model?.close();w.removeAttribute('src');w.load();ai.disabled=false}
 };
-function decode(p){return {id:'social001',end:16,times:[0,1.2,3.5,5,6.5,8,10.8,12.5,14,16],track:p.track,fps:2,manual:true,done:[],blob:new Blob([Uint8Array.from(atob(p.video),a=>a.charCodeAt(0))],{type:'video/mp4'})}}
+function decode(p){return {id:'social001',end:16,times:[0,1.2,3.5,4.8,5.8,6.5,8,10.8,12.9,16],track:p.track,fps:2,manual:true,done:[],blob:new Blob([Uint8Array.from(atob(p.video),a=>a.charCodeAt(0))],{type:'video/mp4'})}}
 $('#add').onchange=async e=>{let first;for(let f of e.target.files){try{let it;if(/\.html$/i.test(f.name)){let m=(await f.text()).match(/<script id="pack" type="application\/json">([^<]+)/);it=decode(JSON.parse(m[1]))}else it={id:f.name+f.size+f.lastModified,blob:f,done:[]};let old=items.find(x=>x.id===it.id);if(!old){items.push(it);save(it)}first??=old||it}catch{say('請選擇動作室私人版或影片')}}if(first)openClip(first);e.target.value=''};
 $('#remove').onclick=()=>{if(!confirm('從本機影片庫移除此片？'))return;db?.transaction('clips','readwrite').objectStore('clips').delete(cur.id);items.splice(items.indexOf(cur),1);if(items.length)openClip(items[0]);else{serial++;shotId++;v.pause();v.removeAttribute('src');URL.revokeObjectURL(src);cur=null;thumbs();$('main').hidden=true;$('#blank').hidden=false}};
-if(pack){let it=decode(pack);it.builtin=true;try{it.done=JSON.parse(localStorage.getItem('bachata.motion.001')||'[]')}catch{}items.push(it);openClip(it)}
+for(let entry of pack){let it={...entry,builtin:true,manual:true,fps:2,done:[]};try{it.done=JSON.parse(localStorage.getItem('bachata.motion.'+it.id)||'[]')}catch{}items.push(it)}
+if(items.length)openClip(items[0]);
 try{let req=indexedDB.open('jim-motion-local',1);req.onupgradeneeded=()=>req.result.createObjectStore('clips',{keyPath:'id'});req.onsuccess=()=>{db=req.result;let read=db.transaction('clips').objectStore('clips').getAll();read.onsuccess=()=>{for(let it of read.result)if(!items.some(x=>x.id===it.id))items.push(it);if(!cur&&items.length)openClip(items[0]);else thumbs()}};req.onerror=()=>say('瀏覽器無法保存影片，僅本次使用')}catch{say('無法存取本機資料庫')}
 </script></html>
