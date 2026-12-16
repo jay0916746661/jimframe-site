@@ -1,8 +1,8 @@
-# 系統健康日報 2026-12-16 13:53（台北）
+# 系統健康日報 2026-12-16 19:45（台北）
 
 這份每天自動更新（watchdog.yml）。🚨 有「新」問題時才會在 GitHub Issue〈🚨 系統需要處理〉通知你。
 
-## 現在的問題（136 件，其中 0 件是新的）
+## 現在的問題（136 件，其中 10 件是新的）
 
 - 🔴 庫存：讀完之後 只排到 2026-11-05（剩 -41 天），補 24 集可回到 14 天
 - 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -42 天），補 24 集可回到 14 天
@@ -10,21 +10,20 @@
 - ❌ IG 逾時：coffee-tp4-c（coffeestory101，2026-12-12 12:00）— 超過 3 小時沒發（12-12 15:13 檢查），沒有自動補發
 - ❌ IG 失敗：coffee-tp4-r（coffeestory101，2026-12-14 12:00）— 12-14 12:31 第 1 次失敗：media: An unknown error has occurred. 1
 - ❌ IG 逾時：coffee-ep84-r（coffeestory101，2026-12-15 17:30）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
-- ❌ IG 逾時：jazz-ep62-c（jazz101tw，2026-12-14 21:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 失敗：sd-genre06-r（socialdance101，2026-12-14 12:30）— 12-14 12:31 第 1 次失敗：media: An unknown error has occurred. 1
-- ❌ IG 逾時：jazz-ep62-r（jazz101tw，2026-12-14 20:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：untold-1214-ep47-r（untold.trip0，2026-12-14 21:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：drink-ep34-c（drinkstory.tw，2026-12-15 17:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：untold-1215-ep48-c（untold.trip0，2026-12-15 17:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
+- ❌ IG 逾時：coffee-tp5-r（coffeestory101，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發 🆕
 - ❌ IG 逾時：sd-genre07-r（socialdance101，2026-12-15 12:30）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：jazz-ep63-r（jazz101tw，2026-12-15 20:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：coffee-tp6-c（coffeestory101，2026-12-15 12:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
+- ❌ IG 逾時：guitar-ep47-c（theguitarstory101，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發 🆕
 - ❌ IG 逾時：guitar-ep46-c（theguitarstory101，2026-12-15 12:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：guitar-ep46-r（theguitarstory101，2026-12-15 20:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：guitar-ep43-c（theguitarstory101，2026-12-12 12:00）— 超過 3 小時沒發（12-12 15:13 檢查），沒有自動補發
 - ❌ IG 失敗：guitar-ep45-c（theguitarstory101，2026-12-14 12:00）— 12-14 12:31 第 1 次失敗：media: An unknown error has occurred. 1
 - ❌ IG 逾時：guitar-ep45-r（theguitarstory101，2026-12-14 20:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
-- ❌ IG 逾時：coffee-ep49-t（coffeestory101，2026-12-14 20:15）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：coffee-ep70-t（coffeestory101，2026-12-15 20:15）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 失敗：coffee-tp4-t（coffeestory101，2026-12-14 12:15）— 12-14 12:32 第 1 次失敗：media: An unknown error has occurred. 1
 - ❌ IG 失敗：psy-s1-ep08-c（philosophy101.tw，2026-12-14 12:00）— 12-14 12:37 第 1 次失敗：media: An unknown error occurred 1 99
@@ -47,7 +46,6 @@
 - ❌ IG 失敗：perfume-b03-c（perfume101tw，2026-12-11 12:00）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）：
 - ❌ IG 失敗：perfume-s04-r（perfume101tw，2026-12-13 12:00）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）：
 - ❌ IG 失敗：perfume-b04-c（perfume101tw，2026-12-14 12:00）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）：
-- ❌ IG 逾時：art-mh32-r（art101.tw，2026-12-14 20:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：art-mh33-r（art101.tw，2026-12-15 20:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：phi-a02-r（philosophy101.tw，2026-12-14 21:30）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：zhinv-26-c（zhinv.diary，2026-12-11 00:00）— 超過 3 小時沒發（12-11 08:42 檢查），沒有自動補發
@@ -58,21 +56,20 @@
 - ❌ IG 逾時：ig-ck-a27-r（camerakong.tw，2026-12-14 23:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：ms-hot-spring-trails-c（taiwan.mountainsea，2026-12-14 20:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：ms-north-coast-winter-c（taiwan.mountainsea，2026-12-15 20:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
-- ❌ IG 逾時：coffee-ep49-exp-t（coffeestory101，2026-12-14 20:30）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：coffee-ep70-exp-t（coffeestory101，2026-12-15 20:30）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
+- ❌ IG 逾時：perfume-d01-c（perfume101tw，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發 🆕
 - ❌ IG 逾時：coffee-basics-b1-c（coffeestory101，2026-12-15 20:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
-- ❌ IG 逾時：coffee-basics-b2-r（coffeestory101，2026-12-14 20:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 失敗：bo-c17-r（brand.origins.tw，2026-12-14 12:00）— 12-14 12:37 第 1 次失敗：media: An unknown error has occurred. 1
 - ❌ IG 逾時：bo-7eleven-r（brand.origins.tw，2026-12-15 12:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
+- ❌ IG 逾時：bo-ikea-r（brand.origins.tw，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發 🆕
 - ❌ IG 逾時：wm-03-c（taipei.weekendmap，2026-12-12 12:00）— 超過 3 小時沒發（12-12 15:13 檢查），沒有自動補發
 - ❌ IG 失敗：wm-04-c（taipei.weekendmap，2026-12-14 12:00）— 12-14 12:43 第 1 次失敗：media: An unknown error has occurred. 1
 - ❌ IG 逾時：wm-04-r（taipei.weekendmap，2026-12-14 20:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
+- ❌ IG 逾時：wm-05-c（taipei.weekendmap，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發 🆕
 - ❌ IG 逾時：bt-b01-c（bubbletea.origins，2026-12-15 12:30）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：bt-b01-r（bubbletea.origins，2026-12-14 20:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
-- ❌ IG 逾時：art-mh32-s1-t（art101.tw，2026-12-14 20:20）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：art-mh33-s1-t（art101.tw，2026-12-15 20:20）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：wm-c02-c（taipei.weekendmap，2026-12-15 12:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
-- ❌ IG 逾時：coffee-agy-ep175-t（coffeestory101，2026-12-14 21:45）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：sd-swingnight-c（socialdance101，2026-12-14 21:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：repost-d-art-mh17-r（art101.tw，2026-12-15 15:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：repost-d-coffee-ep47-r（coffeestory101，2026-12-15 13:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
@@ -89,7 +86,7 @@
 - ❌ Threads 失敗：sd-th-d15-tl（socialdance101，2026-12-14 10:00）— 12-14 13:39 第 1 次失敗：HTTP 500: An unknown error has occurred.
 - ❌ Threads 失敗：drink-tn-1209-01（drinkstory.tw，2026-12-09 21:00）— 12-10 02:54 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-tn-1212-01（drinkstory.tw，2026-12-12 21:00）— 12-13 17:18 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
-- ⏸️ Threads 卡住：drink-tn-1215-01（drinkstory.tw）預定 2026-12-15 21:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ❌ Threads 失敗：drink-tn-1215-01（drinkstory.tw，2026-12-15 21:00）— 12-16 17:16 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til 🆕
 - ⏸️ Threads 卡住：weekendmap-long-1203-1（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-2（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-3（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
@@ -119,22 +116,25 @@
 - ❌ YouTube 失敗：yt-bo-a08-r（brand，2026-12-10 22:00）— 找不到檔案 social/media/brand.origins.tw/bo_a08.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a07-r（camerakong，2026-12-11 21:00）— 找不到檔案 social/media/camerakong/a07_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a08-r（camerakong，2026-12-13 21:00）— 找不到檔案 social/media/camerakong/a08_reel.mp4
-- ❌ YouTube 失敗：yt-repost-b-jazz-giantsteps-r（jazz，2026-12-09 17:00）— 找不到檔案 social/media/jazz101/repost/giantsteps.mp4
 - ❌ YouTube 失敗：yt-jazz-ep52-short-t（jazz，2026-12-10 17:00）— 找不到檔案 social/media/jazz101/jazz_ep52_short.mp4
 - ❌ YouTube 失敗：yt-jazz-b03-t（jazz，2026-12-11 17:00）— 找不到檔案 social/media/jazz101/bcd/jazz_b03_t.mp4
 - ❌ YouTube 失敗：yt-jazz-ep53-r（jazz，2026-12-13 17:00）— 找不到檔案 social/media/jazz101/jazz_ep53.mp4
+- ❌ YouTube 失敗：yt-jazz-ep54-r（jazz，2026-12-16 17:00）— 找不到檔案 social/media/jazz101/jazz_ep54.mp4 🆕
 - ❌ YouTube 失敗：yt-repost-b-art-mh01-r（art，2026-12-14 18:00）— 找不到檔案 social/media/art101/mh/repost/mh01.mp4
 - ❌ YouTube 失敗：yt-art-mh-monet100-r（art，2026-12-15 18:00）— 找不到檔案 social/media/art101/mh/monet100.mp4
+- ❌ YouTube 失敗：yt-art-mh23-r（art，2026-12-16 18:00）— 找不到檔案 social/media/art101/mh/mh23_v2.mp4 🆕
 - ❌ YouTube 失敗：yt-ig-ck-b01-r（camerakong，2026-12-14 21:00）— 找不到檔案 social/media/camerakong/b01_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-c03-r（camerakong，2026-12-15 21:00）— 找不到檔案 social/media/camerakong/c03_reel.mp4
 - ❌ YouTube 失敗：yt-bo-a05-r（brand，2026-12-12 22:00）— 找不到檔案 social/media/brand.origins.tw/bo_a05.mp4
 - ❌ YouTube 失敗：yt-jazz-ep33-r（jazz，2026-12-12 12:00）— 找不到檔案 social/media/jazz101/jazz_ep33.mp4
+- ❌ YouTube 失敗：yt-jazz-ep37-r（jazz，2026-12-16 12:00）— 找不到檔案 social/media/jazz101/jazz_ep37.mp4 🆕
 - ❌ YouTube 失敗：yt-coffee-ep19-r（coffee，2026-12-10 13:00）— 找不到檔案 social/media/coffeestory101/ep19.mp4
 - ❌ YouTube 失敗：yt-coffee-ep20-r（coffee，2026-12-11 13:00）— 找不到檔案 social/media/coffeestory101/ep20.mp4
 - ❌ YouTube 失敗：yt-coffee-ep21-r（coffee，2026-12-12 13:00）— 找不到檔案 social/media/coffeestory101/ep21.mp4
 - ❌ YouTube 失敗：yt-coffee-ep22-r（coffee，2026-12-13 13:00）— 找不到檔案 social/media/coffeestory101/ep22.mp4
 - ❌ YouTube 失敗：yt-coffee-ep23-r（coffee，2026-12-14 13:00）— 找不到檔案 social/media/coffeestory101/ep23.mp4
 - ❌ YouTube 失敗：yt-coffee-docu127-r（coffee，2026-12-15 13:00）— 找不到檔案 social/media/coffeestory101/docu127.mp4
+- ❌ YouTube 失敗：yt-coffee-docu113-r（coffee，2026-12-16 13:00）— 找不到檔案 social/media/coffeestory101/docu113.mp4 🆕
 - 🎞️ Threads 影片變純文字：jazz101tw 3 天內 5 則（例如 jazz-ep604-th）→ 帳號端可能出問題，先排 1 則影片測試
 - 🔑 IG 帳號對不上：perfume101tw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 IG 帳號對不上：untold.rent：找不到（粉專沒綁這個 IG 或權杖沒勾它）
