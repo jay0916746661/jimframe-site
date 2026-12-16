@@ -1,0 +1,124 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bachata 跟練室｜Jimframe</title>
+<style>*{box-sizing:border-box}body{margin:0 auto;max-width:1080px;padding:0 10px 32px;background:#091013;color:#e1e9e9;font:15px system-ui}header,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 6px}header strong{font-size:18px}a{color:#a2f0d1;text-decoration:none;font-size:14px}nav{justify-content:space-around}a:hover{text-decoration:underline}</style>
+<header><strong>Jimframe　跟練室</strong><a href="./index.html#today">回學習面板 ↗</a></header>
+<main class="app" data-style="bachata"><div class="view">
+<style>
+.app:not([data-style=bachata]) #studio{display:none}
+#studio{scroll-margin-top:105px;--mint:#a2f0d1;--dim:#bbc5c7;background:#12191d;color:#f6f8f6;border-radius:24px;padding:22px;font:15px/1.48 system-ui;min-width:0}
+#studio .pair{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#studio small{font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+#studio .cap{letter-spacing:2px;color:var(--mint);font:600 11px monospace}
+#studio h2{font:700 clamp(21px,3vw,30px)/1.4 system-ui;margin:4px 0 12px;color:inherit}
+#studio .layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:22px}
+#studio button,#studio label{border:0;cursor:pointer;color:inherit;font:500 14px system-ui;background:#263136;min-height:40px;border-radius:11px;padding:7px;flex:1;white-space:nowrap}
+#studio button:hover{filter:brightness(1.18)}
+#studio button.on,#studio label{background:var(--mint);color:#102622;font-weight:650}
+#studio .screen{position:relative;border-radius:16px;overflow:hidden;background:#080d10}
+#studio video{display:block;width:100%;height:clamp(280px,48dvh,500px);cursor:pointer;object-fit:contain;transform:scaleX(var(--mirror,1)) scale(var(--zoom,1));transform-origin:50% 47%}
+#studio .labEmpty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;background:radial-gradient(ellipse at 40% 90%,#295954,transparent 70%),linear-gradient(140deg,#091015,#25393f);text-align:center}
+#studio .labEmpty[hidden],#studio [hidden]{display:none}
+#studio label{flex:none;display:inline-grid;place-items:center;padding:10px 20px}
+#studio .labEmpty input{position:absolute;opacity:0;width:1px;height:1px}
+#studio .labEmpty:focus-within label{outline:2px solid white}
+#studio input[type=range]{accent-color:var(--mint);width:100%;min-width:0;margin:0;height:30px}
+#studio .trail{display:flex;gap:3px;margin:0 0 16px}
+#studio .trail i{height:4px;flex:1;background:#405054;border-radius:3px}
+#studio .trail i.ok{background:var(--mint)}
+#studio .keys{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}
+#studio .keys button{text-align:left;padding:10px 8px}
+#studio .keys small{display:block;font:12px monospace;margin-bottom:4px;color:inherit;opacity:.8}
+#studio .note{padding:13px;background:#1c282c;border-radius:14px;margin-top:12px;line-height:1.6}
+#studio .note b{color:var(--mint);font-size:13px;margin-right:8px}
+#studio .note div{margin-top:6px}
+#studio .actions{margin-top:7px}
+#studio .actions button{font-size:13px}
+#studio button:disabled{opacity:.45;cursor:default}
+#studio .swap{flex:none;background:transparent;color:var(--mint);font-size:12px}
+#studio .clock{min-width:42px;text-align:center}
+#studio .labPlay{flex:1.6}
+#studio .notice{display:block;margin-top:10px}
+#today .hero h1{font-size:30px}
+#today .hero-copy{max-width:60ch}
+#today .hero{border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:1000px){#studio .layout{grid-template-columns:minmax(0,1fr);gap:14px}#studio{padding:13px;border-radius:18px}#studio video{height:clamp(210px,32dvh,360px)}#studio .keys button{padding:7px;font-size:13px}#studio .trail{margin-bottom:10px}#studio .labEmpty{gap:9px}#studio .keys small{font-size:11px}#studio .labEmpty small{max-width:245px}main.views{padding-top:10px}}
+@media(max-width:400px){#studio .actions button{padding:4px;font-size:12px}#studio .keys button{padding:5px;font-size:12px}}
+</style>
+<section id="studio">
+<div class="pair"><span class="cap">BACHATA / 001</span><small id="countLab"></small></div>
+<div class="pair"><h2>環繞、收放與換位</h2><button class="swap" hidden>換影片</button></div>
+<div class="trail"></div>
+<div class="layout"><div>
+<div class="screen"><video playsinline preload="auto"></video>
+<div class="labEmpty"><svg width="108" height="52" viewBox="0 0 108 52" fill="none" stroke="#a2f0d1" stroke-width="2"><path d="M5 26C5-4 35-4 54 26S103 56 103 26 73-4 54 26 5 56 5 26Z"/><circle cx="54" cy="26" r="5" fill="#a2f0d1"/></svg>
+<label>＋ 選取原片<input type="file" accept="video/*"></label><small>選取這支舞會錄影，練習前 16 秒<br>影片只在本機播放，不會上傳</small></div></div>
+<div class="pair"><small class="clock">0.00</small><input type="range" min="0" max="16" value="0" step=".01" aria-label="影片秒數"><small>16.00</small></div>
+<div class="pair"><button>−0.1 秒</button><button class="labPlay on">▶ 播放</button><button>+0.1 秒</button></div>
+<div class="pair actions"><button>0.25×</button><button>0.5×</button><button>0.75×</button><button>1×</button><button>循環</button><button>鏡像</button></div>
+</div><div>
+<div class="pair"><strong>選段練習</strong><button style="flex:none;padding-inline:16px">全段</button></div>
+<div class="keys"></div>
+<div class="pair"><button>‹ 上一段</button><button>練完這段</button><button>下一段 ›</button></div>
+<div class="note"></div>
+<small class="notice">分段依畫面估算。先練轉向與重心，頭頸由舞者自己控制。進度保存在此瀏覽器。</small>
+</div></div></section>
+<script>
+(()=>{
+const root=document.querySelector('#studio'),get=x=>root.querySelector(x),v=get('video'),file=get('[type=file]'),range=get('[type=range]'),note=get('.note'),keys=get('.keys');
+const [swap,back,play,ahead,...other]=root.querySelectorAll('button'),[slow,half,medium,normal,repeat,mirror,all,prev,mark,next]=other;
+const data=[
+[0,'全段連看'],[0,'高位開展','觀察手臂抬高時，兩人肩膀之間留了多少空間。','手臂延伸後，留意胸口何時轉向側面。'],
+[1.2,'上身環繞','對照手從高位移到舞伴背側的時機，以及自己屈膝的時間。','看肩線從側傾、往前到回正的弧線。先只練肩線。'],
+[3.5,'胸腔收放','留意手肘向外打開時，胸口也跟著向前。','比較胸口與骨盆向前移動的時間差。'],
+[5,'後向延伸','留意雙手升高和雙方距離改變的順序。','看胸口從打開回到直立的時間。練習只做小幅開胸。'],
+[6.5,'沉降與拉開','觀察膝蓋彎曲後，雙手何時從高位落下。','觀察距離拉開後手肘仍保有的彎曲角度。'],
+[8,'雙手交替換位','追蹤高低手交換，找到自己背向鏡頭的瞬間。','只追蹤一隻手，觀察前臂交叉和解開的順序。'],
+[10.8,'打開距離','看兩人何時轉成朝同一方向，再轉回面對面。','留意手臂放低時，身體如何繼續移動。'],
+[12.5,'手臂畫圓','對照上方那隻手的弧線和低位手的落點。','留意肩膀轉向與手臂升高的先後。'],
+[14,'轉向接環繞','觀察轉身前留出的空間。先練換位，手不要帶動對方頭頸。','慢放觀察肩線繞回正面的路徑，先保持頭頸中立。'],[16]];
+let i=0,loop=true,done=[],rate=.5,url='',ready=false,frame;
+const storage='jim.bachata.001.done',end=()=>i?data[i+1][0]:16;
+try{done=JSON.parse(localStorage.getItem(storage)||'[]').filter(n=>n>0&&n<10)}catch{}
+function active(b,x){b.classList.toggle('on',x);b.setAttribute('aria-pressed',x)}
+function render(){
+ get('#countLab').textContent='已練 '+done.length+' / 9 段';
+ get('.trail').innerHTML=data.slice(1,10).map((_,k)=>'<i class="'+(done.includes(k+1)?'ok':'')+'"></i>').join('');
+ active(all,!i);active(mark,done.includes(i));mark.textContent=done.includes(i)?'✓ 已練過':'練完這段';
+ Array.from(keys.children).forEach((el,k)=>{active(el,i===k+1);el.innerHTML='<small>'+(done.includes(k+1)?'✓ ':'0'+(k+1)+' · ')+data[k+1][0]+'s</small>'+data[k+1][1]})
+}
+function display(x){
+ range.value=x;get('.clock').textContent=x.toFixed(2);
+ let j=1;while(j<9&&data[j+1][0]<=x)j++;
+ if(note.dataset.id==j)return;
+ note.dataset.id=j;note.innerHTML='<strong>0'+j+'　'+data[j][1]+'</strong>　<small>'+data[j][0]+'–'+data[j+1][0]+' 秒</small><div><b>Leader</b>'+data[j][2]+'</div><div><b>Follower</b>'+data[j][3]+'</div>';
+}
+function seek(x){if(ready)v.currentTime=x;display(x)}
+function pick(k){i=k;render();seek(data[i][0])}
+for(let k=1;k<=9;k++){let el=document.createElement('button');el.onclick=()=>pick(k);keys.append(el)}
+all.onclick=()=>pick(0);prev.onclick=()=>pick(i<=1?9:i-1);next.onclick=()=>pick(i===9?1:i+1);
+mark.onclick=()=>{let n=i||Number(note.dataset.id);done=done.includes(n)?done.filter(x=>x!==n):done.concat(n);if(!i)pick(n);render();try{localStorage.setItem(storage,JSON.stringify(done))}catch{}};
+[slow,half,medium,normal].forEach((el,k,arr)=>el.onclick=()=>{rate=(k+1)/4;v.playbackRate=rate;arr.forEach(b=>active(b,b===el))});
+half.click();active(repeat,true);repeat.onclick=()=>active(repeat,loop=!loop);
+mirror.onclick=()=>{let m=!mirror.classList.contains('on');active(mirror,m);v.style.transform=m?'scaleX(-1)':''};
+function available(ok){ready=ok;get('.labEmpty').hidden=ok;swap.hidden=!ok;[back,play,ahead,mirror].forEach(b=>b.disabled=!ok)}
+function fail(msg){v.pause();available(false);get('.labEmpty small').textContent=msg}
+file.onchange=()=>{let f=file.files[0];if(!f)return;v.pause();if(url)URL.revokeObjectURL(url);v.src=url=URL.createObjectURL(f);file.value=''};
+swap.onclick=()=>file.click();
+v.onerror=()=>fail('無法播放，請選擇瀏覽器支援的影片');
+v.onloadedmetadata=()=>{if(v.duration<15.98)return fail('影片太短，請選擇至少 16 秒的原片');v.style.setProperty("--zoom",v.videoWidth===480&&v.videoHeight===800?1.94:1);available(true);v.playbackRate=rate;seek(+range.value)};
+function tick(){
+ if(v.paused)return;
+ if(v.currentTime>=end()){if(loop)seek(data[i][0]);else{v.pause();seek(end()-.01);return}}
+ display(v.currentTime);frame=requestAnimationFrame(tick)
+}
+v.onplay=()=>{play.textContent='Ⅱ 暫停';cancelAnimationFrame(frame);tick()};
+v.onpause=()=>{play.textContent='▶ 播放';cancelAnimationFrame(frame)};
+v.onended=()=>{if(loop){seek(data[i][0]);v.play()}};
+play.onclick=v.onclick=()=>{if(!ready)return;if(!v.paused)return v.pause();if(v.currentTime>=end()-.015)seek(data[i][0]);v.play().catch(()=>{play.textContent='重試播放'})};
+[back,ahead].forEach((el,k)=>el.onclick=()=>{v.pause();seek(Math.max(data[i][0],Math.min(end()-.01,+range.value+(k?.1:-.1))))});
+range.oninput=()=>{let x=+range.value;if(x<data[i][0]||x>=end()){i=0;render()}seek(x)};
+const observer=new MutationObserver(()=>{if(!root.getClientRects().length)v.pause()});
+for(let el of [root.closest('.app'),root.closest('.view')])observer.observe(el,{attributes:true,attributeFilter:['data-style','class']});
+available(false);pick(0);if(v.readyState>=1)v.onloadedmetadata()
+})()
+</script>
+</div></main><nav><a href="./index.html#classVideos">上課影片</a><a href="./index.html#path">課綱與招式</a><a href="./index.html#library">影片庫</a></nav></html>
