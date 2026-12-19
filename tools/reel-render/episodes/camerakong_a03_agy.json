@@ -1,0 +1,158 @@
+{
+ "id": "camerakong_a03_agy",
+ "brand": "相機控",
+ "tag": "Kodak｜1975",
+ "accent": [
+  "#ffd27a",
+  "#ff7a3d"
+ ],
+ "tts": {
+  "engine": "elevenlabs"
+ },
+ "look": {
+  "key": 57,
+  "bpm": 100,
+  "mode": "major",
+  "music_db": 11.5
+ },
+ "images": {
+  "proto": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Kodak_Sasson_BL.jpg",
+   "license": "CC BY-SA 4.0",
+   "credit": "照片：Bertrand Labévue／Wikimedia Commons（CC BY-SA 4.0）"
+  },
+  "sasson": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Steve_sasson.jpg",
+   "license": "CC BY 3.0",
+   "credit": "照片：Aljawad／Wikimedia Commons（CC BY 3.0）"
+  },
+  "kodak": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kodak_Building%2C_State_Street%2C_Brown_Square%2C_Rochester%2C_NY_%2854420096024%29.jpg/1920px-Kodak_Building%2C_State_Street%2C_Brown_Square%2C_Rochester%2C_NY_%2854420096024%29.jpg",
+   "license": "CC BY-SA 2.0",
+   "credit": "照片：Warren LeMay／Wikimedia Commons（CC BY-SA 2.0）"
+  }
+ },
+ "lines": [
+  {
+   "zh": "發明數位相機的公司，最後被數位相機打敗。",
+   "en": "The company that invented the digital camera was defeated by it.",
+   "v": [
+    "year",
+    "1975",
+    "第一張數位照片誕生"
+   ],
+   "hl": [
+    "數位相機",
+    "打敗"
+   ]
+  },
+  {
+   "zh": "1975 年 12 月，24 歲的柯達工程師史蒂夫．薩森，用一台像烤麵包機的原型機拍下第一張數位照片。",
+   "en": "Dec 1975: 24-year-old Kodak engineer Steven Sasson shot the first digital photo on a toaster-sized prototype.",
+   "v": [
+    "photo",
+    "proto",
+    "1975 數位相機原型",
+    "sq"
+   ],
+   "hl": [
+    "史蒂夫．薩森",
+    "第一張數位照片"
+   ],
+   "say": "一九七五年十二月，二十四歲的柯達工程師史蒂夫薩森，用一台像烤麵包機的原型機拍下第一張數位照片。"
+  },
+  {
+   "zh": "3.6 公斤、0.01 百萬畫素。",
+   "en": "3.6 kg, 0.01 megapixels.",
+   "v": [
+    "num",
+    3.6,
+    "",
+    " kg",
+    "0.01 百萬畫素原型機"
+   ],
+   "hl": [
+    "3.6 公斤",
+    "0.01 百萬畫素"
+   ],
+   "say": "三點六公斤、零點零一百萬畫素。"
+  },
+  {
+   "zh": "16 顆電池、超八攝影機的鏡頭、100×100 黑白。",
+   "en": "16 batteries, a Super 8 lens, 100×100 black and white.",
+   "v": [
+    "photo",
+    "sasson",
+    "Steven Sasson",
+    "tall"
+   ],
+   "hl": [
+    "16 顆電池",
+    "100×100 黑白"
+   ],
+   "say": "十六顆電池、超八攝影機的鏡頭、一百乘一百黑白。"
+  },
+  {
+   "zh": "存一張要 23 秒，還得接電視才看得到。",
+   "en": "23 seconds to save one image—and you needed a TV to see it.",
+   "v": [
+    "num",
+    23,
+    "",
+    " 秒",
+    "存一張照片的時間"
+   ],
+   "hl": [
+    "23 秒",
+    "接電視"
+   ],
+   "say": "存一張要二十三秒，還得接電視才看得到。"
+  },
+  {
+   "zh": "薩森估計 15–20 年會變成商品；柯達大約 25 年後才真正靠數位賺錢。",
+   "en": "Sasson predicted 15–20 years; Kodak took about 25 to profit from digital.",
+   "v": [
+    "cmp",
+    "15–20 年",
+    "等了 25 年",
+    "柯達的數位轉型"
+   ],
+   "hl": [
+    "15–20 年",
+    "25 年後"
+   ],
+   "say": "薩森估計十五到二十年會變成商品；柯達大約二十五年後才真正靠數位賺錢。"
+  },
+  {
+   "zh": "2012 年 1 月，柯達申請破產保護。",
+   "en": "January 2012: Kodak filed for bankruptcy.",
+   "v": [
+    "photo",
+    "kodak",
+    "Eastman Kodak・2012",
+    "wide"
+   ],
+   "hl": [
+    "2012 年 1 月",
+    "破產保護"
+   ],
+   "say": "二零一二年一月，柯達申請破產保護。"
+  },
+  {
+   "zh": "你用過的第一台數位相機是什麼？",
+   "en": "What was your very first digital camera?",
+   "v": [
+    "chips",
+    [
+     "傻瓜數位",
+     "數位單眼",
+     "直接用手機"
+    ],
+    "你的第一台數位相機？"
+   ],
+   "hl": [
+    "第一台數位相機"
+   ]
+  }
+ ]
+}
