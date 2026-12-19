@@ -36,6 +36,7 @@ jobs:
       - name: 發文（定時觸發時連續守 5 小時，每 5 分鐘檢查一次）
         timeout-minutes: 330
         env:
+          HC_PING_URL: ${{ secrets.HC_PING_THREADS }}
           THREADS_TOKENS: ${{ secrets.THREADS_TOKENS }}
           THREADS_TOKENS_EXTRA: ${{ secrets.THREADS_TOKENS_EXTRA }}
           THREADS_TOKENS_DRINK: ${{ secrets.THREADS_TOKENS_DRINK }}
@@ -57,5 +58,12 @@ jobs:
               git commit -q -m "Threads 發文結果 $(date -u +%F' '%H:%M)"
               git pull -q --rebase && git push -q || true
             fi
+            if [ -n "$HC_PING_URL" ]; then curl -fsS -m 10 --retry 3 -o /dev/null "$HC_PING_URL" || true; fi  # Healthchecks 心跳
             if [ $i -lt $ROUNDS ]; then sleep 300; fi
           done
+      - name: Healthchecks 失敗告警
+        if: failure() || cancelled()
+        env:
+          HC_PING_URL: ${{ secrets.HC_PING_THREADS }}
+        run: |
+          if [ -n "$HC_PING_URL" ]; then curl -fsS -m 10 --retry 3 -o /dev/null "$HC_PING_URL/fail" || true; fi
