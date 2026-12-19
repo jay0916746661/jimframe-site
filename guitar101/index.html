@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>名琴清單｜六弦101</title>
+  <meta name="description" content="這是六弦101 的名琴與吉他故事整理清單，收錄頻道裡介紹過的經典吉他與冷知識。">
+  <style>
+    :root {
+      --bg: #f2f2f7;
+      --surface: #ffffff;
+      --label: #1d1d1f;
+      --label-2: rgba(60, 60, 67, 0.68);
+      --separator: rgba(60, 60, 67, 0.16);
+      --fill: rgba(118, 118, 128, 0.12);
+      --tint: #007aff;
+      --tint-soft: rgba(0, 122, 255, 0.12);
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 6px 20px rgba(0, 0, 0, 0.04);
+      --font-text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+      --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+      --radius-l: 18px;
+      --radius-m: 12px;
+      --gutter: 18px;
+      --content: 760px;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --surface: #1c1c1e;
+        --label: #f5f5f7;
+        --label-2: rgba(235, 235, 245, 0.68);
+        --separator: rgba(84, 84, 88, 0.6);
+        --fill: rgba(118, 118, 128, 0.24);
+        --tint: #0a84ff;
+        --tint-soft: rgba(10, 132, 255, 0.2);
+        --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+        color-scheme: dark;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--label);
+      font-family: var(--font-text);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: var(--tint); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    :focus-visible { outline: 3px solid var(--tint); outline-offset: 2px; border-radius: 6px; }
+
+    .wrap {
+      width: min(100% - 2 * var(--gutter), var(--content));
+      margin: 0 auto;
+      padding: 36px 0 56px;
+    }
+    header { margin-bottom: 20px; }
+    .eyebrow {
+      margin: 0 0 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--label-2);
+      letter-spacing: 0.02em;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font: 700 clamp(28px, 6vw, 40px)/1.15 var(--font-display);
+      letter-spacing: -0.025em;
+    }
+    .lead {
+      margin: 0 0 12px;
+      color: var(--label-2);
+      font-size: 16px;
+    }
+    .meta {
+      margin: 0;
+      font-size: 13px;
+      color: var(--label-2);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .search-wrap {
+      margin: 16px 0 20px;
+    }
+    .search-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: var(--radius-m);
+      border: 0.5px solid var(--separator);
+      background: var(--surface);
+      color: var(--label);
+      font: inherit;
+      font-size: 15px;
+    }
+    .search-input::placeholder { color: var(--label-2); }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 22px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 0.5px solid var(--separator);
+      color: var(--label);
+      font-size: 13px;
+      font-weight: 500;
+      max-width: 100%;
+    }
+    .pill span {
+      color: var(--label-2);
+      font-variant-numeric: tabular-nums;
+    }
+    .pill:hover {
+      text-decoration: none;
+      border-color: var(--tint);
+      color: var(--tint);
+    }
+
+    .group {
+      margin-bottom: 22px;
+    }
+    .group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 0 4px 10px;
+    }
+    .group-head h2 {
+      margin: 0;
+      font: 700 20px/1.25 var(--font-display);
+      letter-spacing: -0.015em;
+    }
+    .group-count {
+      font-size: 13px;
+      color: var(--label-2);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      background: var(--surface);
+      border: 0.5px solid var(--separator);
+      border-radius: var(--radius-l);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border-bottom: 0.5px solid var(--separator);
+      min-width: 0;
+    }
+    .item:last-child { border-bottom: 0; }
+    .item-title {
+      flex: 1 1 auto;
+      min-width: 0;
+      font-size: 15px;
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+    }
+    .item-link {
+      flex: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--tint-soft);
+      color: var(--tint);
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .item-link:hover { text-decoration: none; opacity: 0.85; }
+    .item-badge {
+      flex: none;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--fill);
+      color: var(--label-2);
+      font-size: 12px;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .empty-msg {
+      display: none;
+      margin: 16px 0;
+      text-align: center;
+      color: var(--label-2);
+      font-size: 14px;
+    }
+
+    .cta-box {
+      margin-top: 28px;
+      padding: 20px;
+      background: var(--surface);
+      border: 0.5px solid var(--separator);
+      border-radius: var(--radius-l);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .cta-text {
+      margin: 0;
+      font-size: 15px;
+      color: var(--label-2);
+    }
+    .follow-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      align-self: flex-start;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--tint);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .follow-btn:hover { text-decoration: none; opacity: 0.92; }
+    #subscribe { min-height: 0; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="eyebrow">六弦101｜@theguitarstory101</p>
+      <h1>名琴清單</h1>
+      <p class="lead">這是六弦101 的名琴與吉他故事整理清單，收錄頻道裡介紹過的經典吉他與冷知識。</p>
+      <p class="meta">共 93 則（已上線 27 則）</p>
+    </header>
+
+    <div class="search-wrap">
+      <input class="search-input" id="q" type="search" placeholder="輸入關鍵字篩選標題…" aria-label="篩選標題">
+    </div>
+
+    <section class="group">
+      <ul class="list">
+      <li class="item" data-title="公認第一把賣得成功的電吉他，長得像一支平底鍋。🍳">
+        <span class="item-title">公認第一把賣得成功的電吉他，長得像一支平底鍋。🍳</span>
+        <a class="item-link" href="https://www.instagram.com/reel/DfhO3M4EXdO/" data-post-id="18443206699182095" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="比 Fender 早兩年，就有人把 6 個弦鈕，全排在琴頭的同一邊。🎸">
+        <span class="item-title">比 Fender 早兩年，就有人把 6 個弦鈕，全排在琴頭的同一邊。🎸</span>
+        <a class="item-link" href="https://www.instagram.com/reel/DfjzaRojBJN/" data-post-id="18119181581043110" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="有一種吉他，是為了在沒有擴大機的年代，跟小喇叭比大聲才發明的。🎺">
+        <span class="item-title">有一種吉他，是為了在沒有擴大機的年代，跟小喇叭比大聲才發明的。🎺</span>
+        <a class="item-link" href="https://www.instagram.com/reel/DfmYYW4AmrH/" data-post-id="18125140699947452" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="有一把傳奇的古典吉他，背板和側板是用紙做的。📜">
+        <span class="item-title">有一把傳奇的古典吉他，背板和側板是用紙做的。📜</span>
+        <a class="item-link" href="https://www.instagram.com/reel/Dfo9AKmGZRe/" data-post-id="17922594243453346" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="古典吉他的弦，以前是用羊的腸子做的。🧵">
+        <span class="item-title">古典吉他的弦，以前是用羊的腸子做的。🧵</span>
+        <a class="item-link" href="https://www.instagram.com/p/DfyxVLyly3X/" data-post-id="18130059814863146" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="一把 12 弦電吉他，催生了一整種新的搖滾。🎶">
+        <span class="item-title">一把 12 弦電吉他，催生了一整種新的搖滾。🎶</span>
+        <a class="item-link" href="https://www.instagram.com/p/Df1B-_iDUDn/" data-post-id="18390262687234964" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="搖滾史上最有名的方形吉他，最早是一個少年自己做的。⬛">
+        <span class="item-title">搖滾史上最有名的方形吉他，最早是一個少年自己做的。⬛</span>
+        <a class="item-link" href="https://www.instagram.com/p/Df3mkvNDWvm/" data-post-id="18278494471306752" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="有一把吉他，是在空心的肚子裡塞進一塊木頭，才紅起來的。🪵">
+        <span class="item-title">有一把吉他，是在空心的肚子裡塞進一塊木頭，才紅起來的。🪵</span>
+        <a class="item-link" href="https://www.instagram.com/p/Df6LPHPDQjy/" data-post-id="18219268573347803" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="有一把吉他掛著 Les Paul 的名字，可是 Les Paul 本人不喜歡它。😈">
+        <span class="item-title">有一把吉他掛著 Les Paul 的名字，可是 Les Paul 本人不喜歡它。😈</span>
+        <a class="item-link" href="https://www.instagram.com/p/Df8wU5WkwRT/" data-post-id="18149561521586749" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="世界上最貴的木吉他之一，是一個牛仔歌手訂做的。🤠">
+        <span class="item-title">世界上最貴的木吉他之一，是一個牛仔歌手訂做的。🤠</span>
+        <a class="item-link" href="https://www.instagram.com/p/Df_U_sgF8P2/" data-post-id="18127430263933027" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="有一把吉他，是一間做直升機的公司做出來的。🚁">
+        <span class="item-title">有一把吉他，是一間做直升機的公司做出來的。🚁</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgB6AaSDS9H/" data-post-id="17889563583624866" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="有一把電吉他，沒有琴頭，看起來像一支板球拍。✂️">
+        <span class="item-title">有一把電吉他，沒有琴頭，看起來像一支板球拍。✂️</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgEelzuknIw/" data-post-id="17976973074151357" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="有一批吉他因為被告過，現在反而有人搶著收藏。⚖️">
+        <span class="item-title">有一批吉他因為被告過，現在反而有人搶著收藏。⚖️</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgHFPcqjcsX/" data-post-id="17920302954260093" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="史上最有名的一把 Strat，主人叫它第一任老婆。💍">
+        <span class="item-title">史上最有名的一把 Strat，主人叫它第一任老婆。💍</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgJn3JKl4bX/" data-post-id="18112478554919334" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="搖滾史上最有名的吉他手之一，故意少裝一根弦。5️⃣">
+        <span class="item-title">搖滾史上最有名的吉他手之一，故意少裝一根弦。5️⃣</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgMNCE0jVnM/" data-post-id="18115162736349167" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="搖滾史上最有名的砸吉他，起因是一片太矮的天花板。💥">
+        <span class="item-title">搖滾史上最有名的砸吉他，起因是一片太矮的天花板。💥</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgOxiqBoKr6/" data-post-id="17941862166122246" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="為了在台上彈好一首歌，他背上了一把有兩個琴頸的吉他。🎸">
+        <span class="item-title">為了在台上彈好一首歌，他背上了一把有兩個琴頸的吉他。🎸</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgRWgZVl-C-/" data-post-id="17935063350165955" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="世界上最有名的一朵雲，其實是一把吉他。☁️">
+        <span class="item-title">世界上最有名的一朵雲，其實是一把吉他。☁️</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgT7CSbHarN/" data-post-id="17993078154085784" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="有一種電吉他，琴身是便宜的纖維板，卻讓一整代人開始玩搖滾。💄">
+        <span class="item-title">有一種電吉他，琴身是便宜的纖維板，卻讓一整代人開始玩搖滾。💄</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgWf-efGn9F/" data-post-id="18125667487944388" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="藍調史上最有名的一筆交易，對象是魔鬼，不過這只是傳說。🌙">
+        <span class="item-title">藍調史上最有名的一筆交易，對象是魔鬼，不過這只是傳說。🌙</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgZEoLOl21W/" data-post-id="18211058782372973" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="史上第一顆破音效果器，起點是錄音室裡一顆燒壞的變壓器。🐝">
+        <span class="item-title">史上第一顆破音效果器，起點是錄音室裡一顆燒壞的變壓器。🐝</span>
+        <a class="item-link" href="https://www.instagram.com/p/Dgbp1cnmu5g/" data-post-id="18049584479833185" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="有一把好聽的木吉他，是用工廠後面撿來的廢棄棧板做的。🪵">
+        <span class="item-title">有一把好聽的木吉他，是用工廠後面撿來的廢棄棧板做的。🪵</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgeO16tm1of/" data-post-id="17969857208984019" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="南美洲有一種小吉他，琴身傳統上是用犰狳的殼做的。🐚">
+        <span class="item-title">南美洲有一種小吉他，琴身傳統上是用犰狳的殼做的。🐚</span>
+        <a class="item-link" href="https://www.instagram.com/p/DggzR0DGM9m/" data-post-id="18091857260704345" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="1958 年賣不掉的吉他，現在一把老琴可以賣到台幣上千萬。⚡">
+        <span class="item-title">1958 年賣不掉的吉他，現在一把老琴可以賣到台幣上千萬。⚡</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgjYPmYDoxK/" data-post-id="18136154230766756" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="有一把吉他被逼著拿掉名字，收藏家後來乾脆叫它「沒名字」。✂️">
+        <span class="item-title">有一把吉他被逼著拿掉名字，收藏家後來乾脆叫它「沒名字」。✂️</span>
+        <a class="item-link" href="https://www.instagram.com/p/Dgl85_WjLJw/" data-post-id="18169931527494702" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="搖滾吉他的祖師之一，是一位在教會唱詩歌長大的女歌手。⛪">
+        <span class="item-title">搖滾吉他的祖師之一，是一位在教會唱詩歌長大的女歌手。⛪</span>
+        <a class="item-link" href="https://www.instagram.com/p/DgohuVxDEp9/" data-post-id="18150685135598505" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="Strat 的琴身背面被削掉一塊，是因為一位樂手嫌琴角一直頂到他的肋骨。🪚">
+        <span class="item-title">Strat 的琴身背面被削掉一塊，是因為一位樂手嫌琴角一直頂到他的肋骨。🪚</span>
+        <a class="item-link" href="https://www.instagram.com/theguitarstory101/" data-post-id="17873207361686454" target="_blank" rel="noopener noreferrer">看 IG 貼文</a>
+      </li>
+      <li class="item" data-title="一個民謠歌手換上電吉他，台下傳來一片噓聲。🔌">
+        <span class="item-title">一個民謠歌手換上電吉他，台下傳來一片噓聲。🔌</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="美國最老牌的吉他廠 Martin，起點是創辦人在德國被提琴工會找麻煩。🚢">
+        <span class="item-title">美國最老牌的吉他廠 Martin，起點是創辦人在德國被提琴工會找麻煩。🚢</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="1968 年，Fender 把一種原本拿來貼冰箱的花紋貼紙，貼在吉他上賣。🌸">
+        <span class="item-title">1968 年，Fender 把一種原本拿來貼冰箱的花紋貼紙，貼在吉他上賣。🌸</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="吉他迷都說 1965 年以前的 Fender 比較好，關鍵其實是一筆公司收購。🕰️">
+        <span class="item-title">吉他迷都說 1965 年以前的 Fender 比較好，關鍵其實是一筆公司收購。🕰️</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="Fender 為了一個一直燒壞音箱的人，硬是做出了更大的音箱。🌊">
+        <span class="item-title">Fender 為了一個一直燒壞音箱的人，硬是做出了更大的音箱。🌊</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="1985 年，賣出去的 Fender 吉他，大多數其實是在日本做的。🇯🇵">
+        <span class="item-title">1985 年，賣出去的 Fender 吉他，大多數其實是在日本做的。🇯🇵</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="倫敦一條只有 108 公尺的小街，藏著半部英國搖滾史。🇬🇧">
+        <span class="item-title">倫敦一條只有 108 公尺的小街，藏著半部英國搖滾史。🇬🇧</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="一把黑色 Strat 在拍賣會賣了近 400 萬美元，錢全部捐了出去。🖤">
+        <span class="item-title">一把黑色 Strat 在拍賣會賣了近 400 萬美元，錢全部捐了出去。🖤</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="你彈的細弦，是一個樂器行老闆看客人推不動弦，才做出來的。🎸">
+        <span class="item-title">你彈的細弦，是一個樂器行老闆看客人推不動弦，才做出來的。🎸</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="Gibson 搬走以後，一群老員工留在原廠，繼續做吉他。🏭">
+        <span class="item-title">Gibson 搬走以後，一群老員工留在原廠，繼續做吉他。🏭</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="披頭四的一把 Strat，被主人熬夜漆成了螢光迷幻彩繪。🌈">
+        <span class="item-title">披頭四的一把 Strat，被主人熬夜漆成了螢光迷幻彩繪。🌈</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="死之華的吉他手，有兩把吉他，一把叫狼，一把叫老虎。🐺">
+        <span class="item-title">死之華的吉他手，有兩把吉他，一把叫狼，一把叫老虎。🐺</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="有一種吉他木頭，就算你只是揹著吉他出國，都可能在海關被沒收。🛃">
+        <span class="item-title">有一種吉他木頭，就算你只是揹著吉他出國，都可能在海關被沒收。🛃</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="吉他界傳說中的聖杯 Moderne，很可能根本沒有被做出來過。👻">
+        <span class="item-title">吉他界傳說中的聖杯 Moderne，很可能根本沒有被做出來過。👻</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="一把被停產的吉他，因為一個英國人，又活了回來。🔥">
+        <span class="item-title">一把被停產的吉他，因為一個英國人，又活了回來。🔥</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="搖滾最有名的音箱品牌，起點是倫敦一間賣鼓的小店。🥁">
+        <span class="item-title">搖滾最有名的音箱品牌，起點是倫敦一間賣鼓的小店。🥁</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="披頭四還沒紅的時候，在德國漢堡買了一把後來跟著他們紅遍全球的吉他。🎸">
+        <span class="item-title">披頭四還沒紅的時候，在德國漢堡買了一把後來跟著他們紅遍全球的吉他。🎸</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="有把吉他寫著「這台機器殺法西斯」，這句話原本是貼在工廠機器上的。✊">
+        <span class="item-title">有把吉他寫著「這台機器殺法西斯」，這句話原本是貼在工廠機器上的。✊</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="搖滾史上最有名的滑音之一，是用一個感冒藥空瓶彈出來的。💊">
+        <span class="item-title">搖滾史上最有名的滑音之一，是用一個感冒藥空瓶彈出來的。💊</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="貓王的第一張唱片，錄音室裡只有三個人，連鼓手都沒有。🎙️">
+        <span class="item-title">貓王的第一張唱片，錄音室裡只有三個人，連鼓手都沒有。🎙️</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="墨西哥有個小鎮，幾乎每條街上都有人在做吉他，到處掛滿了琴。🇲🇽">
+        <span class="item-title">墨西哥有個小鎮，幾乎每條街上都有人在做吉他，到處掛滿了琴。🇲🇽</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="夏威夷的烏克麗麗，其實是葡萄牙移民帶過去的。🌺">
+        <span class="item-title">夏威夷的烏克麗麗，其實是葡萄牙移民帶過去的。🌺</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="有一把搖滾吉他，是幫克萊斯勒畫車的設計師畫出來的。🚗">
+        <span class="item-title">有一把搖滾吉他，是幫克萊斯勒畫車的設計師畫出來的。🚗</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="搖桿一壓吉他就走音，一個做珠寶的人，乾脆把弦鎖死。💎">
+        <span class="item-title">搖桿一壓吉他就走音，一個做珠寶的人，乾脆把弦鎖死。💎</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="以前最高級的吉他撥片，是用玳瑁的殼一片片磨出來的。🐢">
+        <span class="item-title">以前最高級的吉他撥片，是用玳瑁的殼一片片磨出來的。🐢</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="哇哇效果器，是工程師在改音箱的開關時，意外做出來的。🦶">
+        <span class="item-title">哇哇效果器，是工程師在改音箱的開關時，意外做出來的。🦶</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="有一把電吉他，彈起來的聲音，像印度的西塔琴。🌀">
+        <span class="item-title">有一把電吉他，彈起來的聲音，像印度的西塔琴。🌀</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="夏威夷有個少年，把吉他平放在腿上彈，發明了一種新聲音。🌺">
+        <span class="item-title">夏威夷有個少年，把吉他平放在腿上彈，發明了一種新聲音。🌺</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="葡萄牙有一種吉他，琴頭長得像一把打開的小扇子。🇵🇹">
+        <span class="item-title">葡萄牙有一種吉他，琴頭長得像一把打開的小扇子。🇵🇹</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="Gibson 的創辦人，最早其實是做曼陀林的。🪵">
+        <span class="item-title">Gibson 的創辦人，最早其實是做曼陀林的。🪵</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="古典吉他能站上音樂廳，幾乎是靠一個人。🎼">
+        <span class="item-title">古典吉他能站上音樂廳，幾乎是靠一個人。🎼</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="搖滾巨星自己拿起顏料，在吉他上畫了一條龍。🐉">
+        <span class="item-title">搖滾巨星自己拿起顏料，在吉他上畫了一條龍。🐉</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="Les Paul 剛推出時整片漆成金色，是想讓它一眼看起來就很高級。✨">
+        <span class="item-title">Les Paul 剛推出時整片漆成金色，是想讓它一眼看起來就很高級。✨</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="俄羅斯有一種吉他，標準配備不是六根弦，而是七根。🎸">
+        <span class="item-title">俄羅斯有一種吉他，標準配備不是六根弦，而是七根。🎸</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="有一種吉他，琴身旁邊多長出一根手臂，掛著一排像豎琴的弦。🪕">
+        <span class="item-title">有一種吉他，琴身旁邊多長出一根手臂，掛著一排像豎琴的弦。🪕</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="一把消失 50 年的貝斯，最後在一間閣樓裡被找到。🔍">
+        <span class="item-title">一把消失 50 年的貝斯，最後在一間閣樓裡被找到。🔍</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="一把只打算拿來擺攤展示的花俏吉他，結果被經銷商逼著量產。🦅">
+        <span class="item-title">一把只打算拿來擺攤展示的花俏吉他，結果被經銷商逼著量產。🦅</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="Fender 做給爵士樂手的吉他，最後被衝浪和龐克樂手搶走了。🏄">
+        <span class="item-title">Fender 做給爵士樂手的吉他，最後被衝浪和龐克樂手搶走了。🏄</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="有一首吉他搖滾，現在正在飛出太陽系。🚀">
+        <span class="item-title">有一首吉他搖滾，現在正在飛出太陽系。🚀</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="一個做吉他的年輕人跑去後台堵偶像，結果帶回了一張訂單。🤝">
+        <span class="item-title">一個做吉他的年輕人跑去後台堵偶像，結果帶回了一張訂單。🤝</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="黑色安息日的吉他手，指尖被機器切斷後，用塑膠瓶自己做了指套。🤘">
+        <span class="item-title">黑色安息日的吉他手，指尖被機器切斷後，用塑膠瓶自己做了指套。🤘</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="車禍之後，他請醫生把手臂固定成剛好能彈吉他的角度。🩼">
+        <span class="item-title">車禍之後，他請醫生把手臂固定成剛好能彈吉他的角度。🩼</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="她因為小兒麻痺左手沒力，乾脆發明了 50 多種自己的調弦法。🎶">
+        <span class="item-title">她因為小兒麻痺左手沒力，乾脆發明了 50 多種自己的調弦法。🎶</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="他把吉他上切換拾音器的開關，當成 DJ 的刷碟在用。🎧">
+        <span class="item-title">他把吉他上切換拾音器的開關，當成 DJ 的刷碟在用。🎧</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="白色條紋樂團那把紅吉他，琴身不是木頭，是塑膠做的。🎸">
+        <span class="item-title">白色條紋樂團那把紅吉他，琴身不是木頭，是塑膠做的。🎸</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="U2 那種閃閃發亮的吉他聲，有一半是回音效果器彈出來的。🔁">
+        <span class="item-title">U2 那種閃閃發亮的吉他聲，有一半是回音效果器彈出來的。🔁</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="傳說中英國的第一把 Strat，是從美國加州直接寄過去的。📦">
+        <span class="item-title">傳說中英國的第一把 Strat，是從美國加州直接寄過去的。📦</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="讓電吉他從伴奏變成舞台主角的人，只活了 25 歲。⚡">
+        <span class="item-title">讓電吉他從伴奏變成舞台主角的人，只活了 25 歲。⚡</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="他是左撇子，卻把右手吉他整把翻過來彈，弦的順序也不改。🙃">
+        <span class="item-title">他是左撇子，卻把右手吉他整把翻過來彈，弦的順序也不改。🙃</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="一首傳唱全世界的民謠，是一個 12 歲女孩用倒拿的吉他寫的。🚂">
+        <span class="item-title">一首傳唱全世界的民謠，是一個 12 歲女孩用倒拿的吉他寫的。🚂</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="國際太空站上的那把吉他，是被當成心理健康用品送上去的。🚀">
+        <span class="item-title">國際太空站上的那把吉他，是被當成心理健康用品送上去的。🚀</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="有一把電吉他從側面看就是一頭大象，喇叭就是牠的耳朵。🐘">
+        <span class="item-title">有一把電吉他從側面看就是一頭大象，喇叭就是牠的耳朵。🐘</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="尼爾．楊，Neil Young，最愛的那把 Les Paul，心臟是從別把吉他拆來的。🖤">
+        <span class="item-title">尼爾．楊，Neil Young，最愛的那把 Les Paul，心臟是從別把吉他拆來的。🖤</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="吉他上那圈夕陽漸層，一開始有一部分是為了把瑕疵藏起來。🌅">
+        <span class="item-title">吉他上那圈夕陽漸層，一開始有一部分是為了把瑕疵藏起來。🌅</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="你手上那把鋼弦吉他，琴頸裡幾乎都藏著一根鐵條。🔧">
+        <span class="item-title">你手上那把鋼弦吉他，琴頸裡幾乎都藏著一根鐵條。🔧</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="雙線圈拾音器會被發明，只是為了消滅一個煩人的嗡嗡聲。🔇">
+        <span class="item-title">雙線圈拾音器會被發明，只是為了消滅一個煩人的嗡嗡聲。🔇</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="全世界有一個比賽，比的是彈一把根本不存在的吉他。🤘">
+        <span class="item-title">全世界有一個比賽，比的是彈一把根本不存在的吉他。🤘</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="一個電動遊戲，讓全世界的客廳多出了一把塑膠吉他。🎮">
+        <span class="item-title">一個電動遊戲，讓全世界的客廳多出了一把塑膠吉他。🎮</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="AC/DC 的節奏吉他手，一把琴彈了四十年，還把它拆到只剩一顆拾音器。⚡">
+        <span class="item-title">AC/DC 的節奏吉他手，一把琴彈了四十年，還把它拆到只剩一顆拾音器。⚡</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="皇后樂團的吉他手不用撥片，手上捏的是一枚英國硬幣。🪙">
+        <span class="item-title">皇后樂團的吉他手不用撥片，手上捏的是一枚英國硬幣。🪙</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="台灣也有自己的「吉他」，琴身圓得像滿月，常見只有兩根弦。🧧">
+        <span class="item-title">台灣也有自己的「吉他」，琴身圓得像滿月，常見只有兩根弦。🧧</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="他用小提琴的弓去拉電吉他，可是第一個這樣做的人其實不是他。🎻">
+        <span class="item-title">他用小提琴的弓去拉電吉他，可是第一個這樣做的人其實不是他。🎻</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="第一把量產的七弦電吉他，是為了一個吉他手量身做的。7️⃣">
+        <span class="item-title">第一把量產的七弦電吉他，是為了一個吉他手量身做的。7️⃣</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="傳說他靠唱歌讓州長放他出獄，還成功了兩次，但只有一次是真的。⛓️">
+        <span class="item-title">傳說他靠唱歌讓州長放他出獄，還成功了兩次，但只有一次是真的。⛓️</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="有一把吉他會自己轉弦鈕，不用你動手就把音調好。🤖">
+        <span class="item-title">有一把吉他會自己轉弦鈕，不用你動手就把音調好。🤖</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      <li class="item" data-title="在大樂隊裡，吉他手原本是聽不見的那個人。">
+        <span class="item-title">在大樂隊裡，吉他手原本是聽不見的那個人。</span>
+        <span class="item-badge">即將上線</span>
+      </li>
+      </ul>
+    </section>
+
+    <p class="empty-msg" id="empty-msg">找不到符合的項目。</p>
+
+    <footer class="cta-box">
+      <p class="cta-text">想看更多吉他故事與名琴介紹，歡迎追蹤 Instagram。</p>
+      <a class="follow-btn" href="https://www.instagram.com/theguitarstory101/" target="_blank" rel="noopener noreferrer">追蹤 @theguitarstory101</a>
+      <div id="subscribe"></div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var input = document.getElementById("q");
+      var empty = document.getElementById("empty-msg");
+      if (!input) return;
+      input.addEventListener("input", function () {
+        var kw = input.value.trim().toLowerCase();
+        var visible = 0;
+        document.querySelectorAll(".group").forEach(function (group) {
+          var shownInGroup = 0;
+          group.querySelectorAll(".item").forEach(function (el) {
+            var text = (el.getAttribute("data-title") || "").toLowerCase();
+            var match = !kw || text.indexOf(kw) !== -1;
+            el.style.display = match ? "" : "none";
+            if (match) {
+              shownInGroup++;
+              visible++;
+            }
+          });
+          group.style.display = shownInGroup > 0 ? "" : "none";
+        });
+        if (empty) empty.style.display = visible === 0 ? "block" : "none";
+      });
+    })();
+  </script>
+</body>
+</html>
