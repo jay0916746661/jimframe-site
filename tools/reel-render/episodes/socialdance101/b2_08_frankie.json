@@ -1,0 +1,217 @@
+{
+  "id": "sd101_b2_08_frankie",
+  "tag": "1935 Savoy Ballroom｜第一個空中動作",
+  "channel": "Social Dance 101",
+  "audio": "social/media/socialdance101/b2_08_frankie.mp4",
+  "T": {
+    "starts": [0.0, 3.3, 5.6, 10.1, 12.9, 15.7, 18.4, 21.6, 24.6, 29.0],
+    "duration": 33.5
+  },
+  "palette": {
+    "OR": "#ff7a1a",
+    "NV": "#14213d",
+    "TL": "#0f8b8d",
+    "CO": "#e8472f",
+    "IK": "#16161a",
+    "PU": "#5b2a86",
+    "PA": "#fbf6ee",
+    "WH": "#ffffff",
+    "GD": "#ffc85a"
+  },
+  "photos": {
+    "sv": {
+      "file": "sv.jpg",
+      "author": "佚名",
+      "title": "Savoy Ballroom 舞池 (刊於 Life)",
+      "year": "1936",
+      "license": "公有領域",
+      "source": "Wikimedia Commons: File:Dancing at the Savoy Ballroom 1936.jpg"
+    },
+    "frankie": {
+      "file": "frankie_manning.jpg",
+      "author": "The Riz (Rich Werden)",
+      "title": "Frankie Manning",
+      "year": "2008",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons: File:Frankie Manning.png"
+    }
+  },
+  "lines": [
+    {
+      "zh": "第一個把舞伴拋上天的人，是誰？",
+      "en": "Who was the first to throw his partner into the air?",
+      "hl": ["拋上天"]
+    },
+    {
+      "zh": "在那之前，Lindy Hop 還沒有任何空中動作。",
+      "en": "Before him, Lindy Hop had no aerials.",
+      "hl": ["空中動作"]
+    },
+    {
+      "zh": "1935 年，Harlem 的 Savoy 舞廳。",
+      "en": "1935, the Savoy Ballroom in Harlem.",
+      "hl": ["1935 年"]
+    },
+    {
+      "zh": "Frankie Manning 準備參加一場舞蹈比賽。",
+      "en": "Frankie Manning was entering a contest.",
+      "hl": ["Frankie Manning"]
+    },
+    {
+      "zh": "對手是 Shorty Snowden 和 Big Bea。",
+      "en": "His rivals: Shorty Snowden and Big Bea.",
+      "hl": ["Shorty Snowden", "Big Bea"]
+    },
+    {
+      "zh": "他和舞伴 Frieda Washington 背靠背。",
+      "en": "He and partner Frieda Washington went back to back.",
+      "hl": ["背靠背"]
+    },
+    {
+      "zh": "一個翻身，就把她從自己背上翻過去。",
+      "en": "One roll, and he flipped her over his back.",
+      "hl": ["翻過去"]
+    },
+    {
+      "zh": "這被認為是第一個 Lindy 空中動作。",
+      "en": "It's considered the first Lindy aerial.",
+      "hl": ["第一個"]
+    },
+    {
+      "zh": "後來他幫 Whitey's Lindy Hoppers 編舞，卻沒掛上編舞頭銜。",
+      "en": "He later choreographed Whitey's Lindy Hoppers, never officially credited.",
+      "hl": ["沒掛上編舞頭銜"]
+    },
+    {
+      "zh": "收藏起來，下次看到拋舉就會想起他。",
+      "en": "Save this, and think of him next time you see an aerial.",
+      "hl": ["收藏起來"]
+    }
+  ],
+  "scenes": [
+    {
+      "type": "stamp_title",
+      "params": {
+        "bg": "OR",
+        "light": true,
+        "circle": "NV",
+        "mode": "slam",
+        "title": "拋上天",
+        "title_size": 210,
+        "sub": "Who was the first?",
+        "sub_color": "NV"
+      }
+    },
+    {
+      "type": "strike_pulse",
+      "params": {
+        "bg": "NV",
+        "light": false,
+        "strike_text": "空中動作",
+        "pulse_text": "1935 前"
+      }
+    },
+    {
+      "type": "photo_card",
+      "params": {
+        "bg": "TL",
+        "light": false,
+        "circle": "NV",
+        "photo": "sv",
+        "enter": "top",
+        "angle": -4,
+        "card_height": 520,
+        "title": "1935 SAVOY",
+        "title_size": 84,
+        "sub": "Harlem, New York"
+      }
+    },
+    {
+      "type": "crowd_dots",
+      "params": {
+        "bg": "CO",
+        "light": false,
+        "circle": "IK",
+        "box_label": "比賽",
+        "title": "FRANKIE",
+        "title_size": 100,
+        "sub": "Manning 準備上場"
+      }
+    },
+    {
+      "type": "vs_cards",
+      "params": {
+        "bg": "IK",
+        "light": false,
+        "circle": [50, 50, 62],
+        "left": ["FRANKIE", "MANNING"],
+        "right_top": "SHORTY",
+        "right_mid": "& BIG BEA",
+        "right_sub": "rivals"
+      }
+    },
+    {
+      "type": "big_word",
+      "params": {
+        "bg": "PU",
+        "light": false,
+        "circle": "NV",
+        "card": true,
+        "word": "背靠背",
+        "caption": "Frieda Washington",
+        "sub": "Back to Back"
+      }
+    },
+    {
+      "type": "stamp_title",
+      "params": {
+        "bg": "OR",
+        "light": true,
+        "circle": "NV",
+        "mode": "stamp",
+        "title": "OVER THE BACK",
+        "title_size": 76,
+        "stamp": "翻過去",
+        "stamp_size": 220,
+        "stamp_color": "CO",
+        "confetti": true
+      }
+    },
+    {
+      "type": "photo_card",
+      "params": {
+        "bg": "NV",
+        "light": false,
+        "circle": "TL",
+        "photo": "frankie",
+        "enter": "left",
+        "angle": 4,
+        "card_height": 580,
+        "title": "FIRST AERIAL",
+        "title_size": 78,
+        "sub": "Frankie Manning"
+      }
+    },
+    {
+      "type": "strike_pulse",
+      "params": {
+        "bg": "CO",
+        "light": false,
+        "strike_text": "編舞頭銜",
+        "pulse_text": "幕後編舞"
+      }
+    },
+    {
+      "type": "question_cta",
+      "params": {
+        "bg": "TL",
+        "light": false,
+        "circle": "NV",
+        "symbol": "★",
+        "symbol_size": 300,
+        "options": ["收藏這段歷史", "下次看拋舉"],
+        "handle": "@socialdance101"
+      }
+    }
+  ]
+}
