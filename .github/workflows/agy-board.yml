@@ -1,0 +1,64 @@
+name: Antigravity 產出看板更新
+
+# 每天台北 08:00、20:00（＋手動觸發）以內建 GITHUB_TOKEN 抓取 agy/、antigravity/ PR，
+# 產出 agy-board/data.json。只在資料有變時 commit（唯一允許直接寫 main 的檔案）。
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # UTC 00:00 = 台北 08:00
+    - cron: "0 12 * * *"  # UTC 12:00 = 台北 20:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: agy-board
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /agy-board/
+            /tools/agy-board/
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取 Antigravity PR 並更新 data.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 tools/agy-board/fetch.py
+
+      - name: 只在資料有變時提交 agy-board/data.json
+        run: |
+          set -euo pipefail
+          git config user.name "agy-board"
+          git config user.email "agy-board@users.noreply.github.com"
+          git add -- agy-board/data.json
+          bad=$(git diff --cached --name-only | grep -vE '^agy-board/data\.json$' || true)
+          if [ -n "$bad" ]; then
+            echo "拒絕提交其他檔案：$bad"
+            exit 1
+          fi
+          if git diff --cached --quiet; then
+            echo "沒有變動"
+            exit 0
+          fi
+          git commit -q -m "agy-board: update"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 15
+          done
+          exit 1

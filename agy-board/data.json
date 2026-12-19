@@ -1,0 +1,54 @@
+{
+  "updated_at": "2026-12-09T00:09:51+08:00",
+  "repo": "jay0916746661/jimframe-site",
+  "items": [
+    {
+      "number": 37,
+      "task_id": "T037",
+      "title": "T037：相機控 A03 出片對照測試（camerakong_a03_agy）",
+      "branch": "agy/T037",
+      "status": "等合併",
+      "url": "https://github.com/jay0916746661/jimframe-site/pull/37",
+      "created_at": "2026-12-08T16:03:25Z",
+      "merged_at": null,
+      "changed_files": 3,
+      "output": {
+        "duration": "",
+        "summary": "",
+        "link": ""
+      }
+    },
+    {
+      "number": 36,
+      "task_id": "T036",
+      "title": "[T036] 庫存表補上新頻道＋修正假警報",
+      "branch": "antigravity/T036",
+      "status": "等合併",
+      "url": "https://github.com/jay0916746661/jimframe-site/pull/36",
+      "created_at": "2026-12-08T11:06:11Z",
+      "merged_at": null,
+      "changed_files": 3,
+      "output": {
+        "duration": "",
+        "summary": "",
+        "link": ""
+      }
+    },
+    {
+      "number": 35,
+      "task_id": "T035",
+      "title": "[T035] YouTube 上片線健檢＋72 集上片方案",
+      "branch": "antigravity/T035",
+      "status": "等合併",
+      "url": "https://github.com/jay0916746661/jimframe-site/pull/35",
+      "created_at": "2026-12-06T03:23:48Z",
+      "merged_at": null,
+      "changed_files": 3,
+      "output": {
+        "duration": "",
+        "summary": "",
+        "link": ""
+      }
+    }
+  ]
+}
