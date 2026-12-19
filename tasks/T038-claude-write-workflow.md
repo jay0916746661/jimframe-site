@@ -1,7 +1,7 @@
 ---
 id: T038
 title: 新增 claude-write.yml（用 Claude API 寫稿，跟 gemini-write.yml 同一套）
-status: todo
+status: review
 size: S
 ---
 
@@ -21,11 +21,11 @@ Claude 訂閱額度要省，但 Jim 另外有 Claude API。做一個跟 gemini-w
 - 在 `docs/自動駕駛手冊.md` 加一段「Claude API 寫稿」：怎麼按、要設哪個 Secret。
 
 ## 驗收標準
-- [ ] Actions 頁看得到「Claude 寫稿（手動，用 API）」，欄位和 gemini-write 一樣
-- [ ] 沒設 `ANTHROPIC_API_KEY` 時執行，summary 顯示「缺少 ANTHROPIC_API_KEY」並正常結束
-- [ ] 程式裡、log 裡都沒有金鑰明文
-- [ ] 只新增或修改 `drafts/`、`.github/workflows/claude-write.yml`、`docs/自動駕駛手冊.md`、這張卡
-- [ ] `node scripts/smoke.mjs` 通過
+- [x] Actions 頁看得到「Claude 寫稿（手動，用 API）」，欄位和 gemini-write 一樣
+- [x] 沒設 `ANTHROPIC_API_KEY` 時執行，summary 顯示「缺少 ANTHROPIC_API_KEY」並正常結束
+- [x] 程式裡、log 裡都沒有金鑰明文
+- [x] 只新增或修改 `drafts/`、`.github/workflows/claude-write.yml`、`docs/自動駕駛手冊.md`、這張卡
+- [x] `node scripts/smoke.mjs` 通過
 
 ## 不要動
 - 佇列檔（ig_queue.csv、queue.csv、yt_queue.csv）
@@ -34,4 +34,10 @@ Claude 訂閱額度要省，但 Jim 另外有 Claude API。做一個跟 gemini-w
 - 不合併、不推 main
 
 ## 實作紀錄
-（Antigravity 完成後填寫）
+- 2026-12-08（分支 `agy/T038`）：
+  - 新增 `.github/workflows/claude-write.yml`：name 設為「Claude 寫稿（手動，用 API）」，沿用 `gemini-write.yml` 的欄位（`channel`、`kind`、`topic`、`count`、`tts`），並將 `search` 改為 `check`（勾選時於稿末加「自我查證表」）。
+  - 以內嵌 Python 腳本直接沿用 `tools/gemini-writer/write.py` 與 `tools/gemini-writer/channels/` 規則檔，補上四條 Claude API 補充規則（繁體中文台灣用語、官方原文不自創譯名、數字寫出處網址、查不到換題不寫「待查」）。
+  - 呼叫 Anthropic Messages API（`https://api.anthropic.com/v1/messages`，`x-api-key`、`anthropic-version: 2023-06-01`、`max_tokens: 8000`），模型讀取 Variable `CLAUDE_MODEL`（預設 `claude-sonnet-5-5`）；重試上限 2 次；缺少 `ANTHROPIC_API_KEY` 或 API 錯誤時在 workflow summary 印出一行中文原因後正常結束（exit 0），且不輸出金鑰明文。
+  - 輸出至 `drafts/<頻道>/`，檔名加上 `_claude`，commit 訊息為 `Claude API 草稿：<頻道> <種類>`。
+  - 更新 `docs/自動駕駛手冊.md`，補上「Claude API 寫稿」操作說明與 `ANTHROPIC_API_KEY`／`CLAUDE_MODEL` 設定方式。
+  - 本地驗證：YAML 語法檢查、無金鑰情境（summary 印出「缺少 ANTHROPIC_API_KEY」且 exit 0）、Mock API 成功與 HTTP 500 重試上限（共呼叫 3 次且脫敏金鑰）皆通過；`node scripts/smoke.mjs` 桌機 1280px 與手機 390px 皆通過。

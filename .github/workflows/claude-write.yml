@@ -1,0 +1,282 @@
+name: Claude 寫稿（手動，用 API）
+
+# 用 Claude API 寫稿或自我查證（不吃 Claude 訂閱對話額度）：在 Actions 頁按 Run workflow，選頻道、選種類、填題目，草稿會存進 drafts/<頻道>/（檔名加 _claude）。
+# 需要 Secret：ANTHROPIC_API_KEY（Anthropic Console 申請，Jim 自己貼）。可選 Variable：CLAUDE_MODEL（不填用 claude-sonnet-5-5）。
+# 只寫 drafts/，不改佇列、不發文、不刪檔。勾「順便配音」才會呼叫 ElevenLabs（會扣點數，一次只配第一集）。
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "頻道"
+        required: true
+        type: choice
+        options: [coffee101, jazz101, art101, guitar101, sd101, perfume101, drink, untold, reading, philosophy101, psychology101, weekendmap, mountainsea, jimframe, rent, brand, camerakong, dessert, flower, zhinv]
+      kind:
+        description: "種類"
+        required: true
+        type: choice
+        default: 選題
+        options: [選題, 單集稿, 文案, Threads, 輪播]
+      topic:
+        description: "題目（單集稿必填；多集用 ；分隔，一次最多 10 集）"
+        required: false
+        default: ""
+        type: string
+      count:
+        description: "選題要幾個／Threads 要幾則"
+        required: false
+        default: "10"
+        type: string
+      check:
+        description: "在稿子後面加一段「自我查證表」（則數｜可疑說法｜理由｜建議）"
+        required: false
+        default: true
+        type: boolean
+      tts:
+        description: "順便配音（只配第一集口白，會扣 ElevenLabs 點數）"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: claude-write
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/gemini-writer/
+            /tools/meta-poster/ig_queue.csv
+            /tools/threads-poster/queue.csv
+            /drafts/
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Claude 寫稿
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          IN_CHANNEL: ${{ inputs.channel }}
+          IN_KIND: ${{ inputs.kind }}
+          IN_TOPIC: ${{ inputs.topic }}
+          IN_COUNT: ${{ inputs.count }}
+          IN_CHECK: ${{ inputs.check }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import sys
+          import time
+          import urllib.error
+          import urllib.request
+          from datetime import datetime
+          from pathlib import Path
+
+          ROOT = Path.cwd()
+          SUMMARY_PATH = os.environ.get("GITHUB_STEP_SUMMARY", "")
+          LIST_FILE = Path("/tmp/made.txt")
+
+          def write_summary(text):
+              if SUMMARY_PATH:
+                  with open(SUMMARY_PATH, "a", encoding="utf-8") as f:
+                      f.write(text)
+
+          def stop_with_reason(reason):
+              line = re.sub(r"\s+", " ", str(reason)).strip()
+              print(line)
+              write_summary(line + "\n")
+              sys.exit(0)
+
+          api_key = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
+          if not api_key:
+              stop_with_reason("缺少 ANTHROPIC_API_KEY，請到 GitHub → Settings → Secrets and variables → Actions 新增。")
+
+          sys.path.insert(0, str(ROOT / "tools/gemini-writer"))
+          import write as gw  # noqa: E402
+
+          channel = (os.environ.get("IN_CHANNEL") or "").strip()
+          kind = (os.environ.get("IN_KIND") or "").strip()
+          topic_raw = os.environ.get("IN_TOPIC") or ""
+          try:
+              count = int((os.environ.get("IN_COUNT") or "10").strip() or "10")
+          except ValueError:
+              count = 10
+          check = (os.environ.get("IN_CHECK") or "true").strip().lower() != "false"
+          model = (os.environ.get("CLAUDE_MODEL") or "").strip() or "claude-sonnet-5-5"
+
+          if channel not in gw.CHANNELS:
+              stop_with_reason(f"不認得的頻道：{channel}")
+          if kind not in gw.KINDS:
+              stop_with_reason(f"不認得的種類：{kind}")
+
+          topics = (
+              [t.strip() for t in re.split(r"[；;\n]", topic_raw) if t.strip()]
+              if kind == "單集稿"
+              else [topic_raw]
+          )
+          if kind == "單集稿" and not topics:
+              stop_with_reason("單集稿要填題目（topic）。不知道寫什麼就先跑「選題」。")
+          if len(topics) > 10:
+              stop_with_reason("一次最多 10 集，請分批執行。")
+
+          EXTRA_RULES = (
+              "\n\n## 補充規則（Claude API 寫稿一律遵守）\n"
+              "- 繁體中文台灣用語。\n"
+              "- 人名、地名、作品名用官方原文，不加自創中文譯名。\n"
+              "- 數字要寫出處網址。\n"
+              "- 查不到就換題，不寫「待查」。\n"
+          )
+
+          CHECK_INSTRUCTION = (
+              "\n\n請在稿子最後多加一段 `## 自我查證表`，用 Markdown 表格列出可能存疑的內容，"
+              "欄位固定為：\n"
+              "| 則數 | 可疑說法 | 理由 | 建議 |\n"
+              "| --- | --- | --- | --- |\n"
+              "（若全部都有明確出處、無可疑說法，也請保留該表格並填「無」。）"
+          )
+
+          def call_claude(system, prompt, max_retries=2):
+              url = "https://api.anthropic.com/v1/messages"
+              payload = json.dumps(
+                  {
+                      "model": model,
+                      "max_tokens": 8000,
+                      "system": system,
+                      "messages": [{"role": "user", "content": prompt}],
+                  },
+                  ensure_ascii=False,
+              ).encode("utf-8")
+              headers = {
+                  "content-type": "application/json",
+                  "x-api-key": api_key,
+                  "anthropic-version": "2023-06-01",
+              }
+              last_err = ""
+              for attempt in range(max_retries + 1):
+                  req = urllib.request.Request(url, data=payload, headers=headers, method="POST")
+                  try:
+                      with urllib.request.urlopen(req, timeout=180) as resp:
+                          data = json.loads(resp.read().decode("utf-8"))
+                      blocks = data.get("content") or []
+                      text = "".join(
+                          b.get("text", "") for b in blocks if b.get("type") == "text"
+                      ).strip()
+                      if not text:
+                          return None, "Claude API 回傳空白內容。"
+                      return text, None
+                  except urllib.error.HTTPError as e:
+                      raw = e.read().decode("utf-8", "replace")
+                      msg = raw
+                      try:
+                          j = json.loads(raw)
+                          msg = (j.get("error") or {}).get("message") or raw
+                      except Exception:
+                          pass
+                      msg = re.sub(r"\s+", " ", msg).strip()[:200]
+                      if api_key in msg:
+                          msg = msg.replace(api_key, "***")
+                      last_err = f"Claude API 錯誤（HTTP {e.code}）：{msg}"
+                      if e.code in (429, 500, 502, 503, 529) and attempt < max_retries:
+                          time.sleep(5 * (attempt + 1))
+                          continue
+                      return None, last_err
+                  except urllib.error.URLError as e:
+                      reason = re.sub(r"\s+", " ", str(e.reason)).strip()[:200]
+                      last_err = f"Claude API 連線失敗：{reason}"
+                      if attempt < max_retries:
+                          time.sleep(5 * (attempt + 1))
+                          continue
+                      return None, last_err
+                  except Exception as e:
+                      reason = re.sub(r"\s+", " ", str(e)).strip()[:200]
+                      return None, f"Claude API 呼叫失敗：{reason}"
+              return None, last_err or "Claude API 重試後仍失敗。"
+
+          ch = dict(gw.CHANNELS[channel], key=channel)
+          outdir = ROOT / "drafts" / channel
+          made = []
+
+          for t in topics:
+              system, prompt = gw.build_prompt(ch, kind, t, count)
+              system = system + EXTRA_RULES
+              if check:
+                  prompt = prompt + CHECK_INSTRUCTION
+              text, err = call_claude(system, prompt, max_retries=2)
+              if err:
+                  stop_with_reason(err)
+              now = datetime.now(gw.TPE)
+              head = [
+                  f"<!-- Claude API 草稿：{ch['name']}／{kind}／{now:%Y-%m-%d %H:%M}（台北）／模型 {model} -->",
+                  "> 這是 Claude API 自動產生的**草稿**，還沒人工驗收。上線前請抽查出處。",
+              ]
+              body = "\n".join(head) + "\n\n" + text + "\n"
+              outdir.mkdir(parents=True, exist_ok=True)
+              name = f"{now:%Y%m%d_%H%M}_{kind}_{gw.slug(t or ch['key'])}_claude"
+              md = outdir / f"{name}.md"
+              md.write_text(body, encoding="utf-8")
+              made.append(md)
+              print("已寫：", md.relative_to(ROOT))
+              if kind == "單集稿":
+                  o = gw.oral_text(text)
+                  if o:
+                      txt = outdir / f"{name}_口白.txt"
+                      txt.write_text(o + "\n", encoding="utf-8")
+                      made.append(txt)
+                      n = len(re.sub(r"\s", "", o))
+                      print(f"口白 {n} 字（目標 {ch.get('min_chars', 140)}–{ch.get('max_chars', 180)}）")
+
+          LIST_FILE.write_text(
+              "\n".join(str(m.relative_to(ROOT)) for m in made) + "\n",
+              encoding="utf-8",
+          )
+          for m in made:
+              rel = m.relative_to(ROOT)
+              write_summary(f"### {rel}\n\n{m.read_text(encoding='utf-8')}\n\n")
+          PY
+
+      - name: 只把 drafts 存回 repo
+        run: |
+          set -euo pipefail
+          if [ ! -s /tmp/made.txt ]; then echo "沒有新草稿"; exit 0; fi
+          git config user.name "claude-writer"
+          git config user.email "claude-writer@users.noreply.github.com"
+          git sparse-checkout add /drafts/
+          git add -- drafts
+          bad=$(git -c core.quotepath=off diff --cached --name-only | grep -v '^drafts/' || true)
+          if [ -n "$bad" ]; then echo "拒絕提交 drafts 以外的檔案：$bad"; exit 1; fi
+          if git diff --cached --quiet; then echo "沒有新草稿"; exit 0; fi
+          git commit -q -m "Claude API 草稿：${{ inputs.channel }} ${{ inputs.kind }}"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 15; done
+          exit 1
+
+      - name: 順便配音（觸發 ElevenLabs TTS，模型 eleven_v4）
+        if: ${{ inputs.tts && inputs.kind == '單集稿' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s /tmp/made.txt ]; then echo "沒有新草稿，不配音"; exit 0; fi
+          f=$(grep '_口白.txt$' /tmp/made.txt | head -1 || true)
+          if [ -z "$f" ]; then echo "找不到口白檔，不配音"; exit 0; fi
+          python3 - "$f" > /tmp/body.json <<'PY'
+          import json, sys
+          t = open(sys.argv[1], encoding="utf-8").read().strip()
+          print(json.dumps({"ref": "main", "inputs": {"text": t, "voice_id": "", "model_id": "eleven_v4"}}, ensure_ascii=False))
+          PY
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/elevenlabs-tts.yml/dispatches" --input /tmp/body.json
+          echo "已觸發配音。到 Actions →「ElevenLabs TTS（手動）」最新一次執行，下載 artifact 裡的 speech.mp3。" >> "$GITHUB_STEP_SUMMARY"
