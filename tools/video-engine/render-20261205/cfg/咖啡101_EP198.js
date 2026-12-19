@@ -1,0 +1,35 @@
+/* 咖啡101 EP198｜粉水比與繞道加水（音檔 89.60 秒；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時） */
+var CFG={channel:'咖啡101',ep:'EP198',short:'粉水比',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP198_timing.json',
+sc:[
+ {k:0,c:C2('入門比例','1:15 到 1:16'),a:{fx:'bars',max:240,items:[{t:'咖啡粉',v:15,lab:'15 g',at_k:2},{t:'水',v:225,lab:'225 g',at:3.6}]},s:[['pop','k2'],['pour',3.7]]},
+ {k:3,c:C2('太濃','就多倒水？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:6,c:C2('不只是','把咖啡變淡'),a:{fx:'stamp',t:'不只變淡'},s:[['stamp','k8']]},
+ {k:9,c:C2('水不只是稀釋劑','更是溶劑'),a:{fx:'cards',items:[{t:'稀釋劑',at_k:10},{t:'溶劑',at_k:11}]},s:[['pop','k10'],['ding','k11']]},
+ {k:12,c:C2('1:15','拉到 1:18'),a:{fx:'pourover',pours:[0.4,1.6,2.8,4.0],t:'更多熱水沖刷'},s:[['pour',0.4],['pour',1.6],['pour',2.8]]},
+ {k:14,c:C2('酸甜先出來','苦澀在後段'),a:{fx:'bars',max:10,items:[{t:'前中段',v:8,lab:'酸質、甜味',at:0.4},{t:'後段',v:6,lab:'苦澀、雜味',at_k:16,col:'#7a4a2a'}]},s:[['ding',0.5],['buzz','k16']]},
+ {k:17,c:C2('研磨不變','多倒水'),a:{fx:'truefalse',a:'變淡',l1:'是',b:'變苦變澀',l2:'可能'},s:[['stamp','k19'],['stamp','k20']]},
+ {k:21,c:C2('想淡','又不想苦？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:22,c:C2('繞道加水','Bypass'),a:{fx:'stamp',t:'BYPASS'},s:[['stamp','k23']]},
+ {k:24,c:C2('先正常沖完','再加熱水'),a:{fx:'list',items:[{t:'1:14 或 1:15 沖完',at:0.4},{t:'拿起濾杯',at_k:25},{t:'熱水倒進下壺稀釋',at_k:26}]},s:[['pour',0.5],['pop','k25'],['pour','k26']]},
+ {k:27,c:C2('保留甜美','調整濃淡'),a:{fx:'cup',fill:'#6b4326',label:'剛剛好'},s:[['ding',0.4]]},
+ {k:29,c:C2('太濃','直接加水稀釋'),a:{fx:'cup',fill:'#6b4326',adds:[{t:'熱水',at:0.6,col:'#E8E0D0'}]},s:[['pour',0.6]]},
+ {k:32,c:C2('你習慣','幾比幾？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'When learning pour-over, the most common starter ratio is around 1:15 to 1:16;'],
+ [2,'for example, 1:15 means 15 grams of coffee to 225 grams of water.'],
+ [3,'But if it tastes too strong and you just pour more water in, will it really taste better?'],
+ [6,'Many people think pouring more water just makes the coffee weaker, but that\'s not the case at all!'],
+ [9,'In pour-over, water isn\'t just a diluent; it\'s also a "solvent."'],
+ [12,'When you raise the ratio from 1:15 to 1:18, each gram of coffee gets washed by more hot water.'],
+ [14,'The tasty acidity and sweetness usually come out in the early and middle stages;'],
+ [15,'the more water you pour and the longer you brew, the more bitter, harsh, woody compounds from the late stage get washed out.'],
+ [17,'So with the same grind size, if you just pour more water into the dripper to raise the ratio,'],
+ [19,'your coffee gets weaker, but may actually turn bitter and astringent from over-extraction!'],
+ [21,'So what if you want it lighter without it turning bitter?'],
+ [22,'Baristas often use a trick called "bypass": first brew normally at 1:14 or 1:15,'],
+ [25,'then after lifting off the dripper, pour clean hot water straight into the coffee in the server to dilute it.'],
+ [27,'That keeps the cleanest, sweetest flavors while easily adjusting the strength to your liking!'],
+ [29,'Next time your pour-over is too strong, don\'t keep pouring water into the dripper; try diluting it directly!'],
+ [32,'What coffee-to-water ratio do you usually use for pour-over?']
+]};

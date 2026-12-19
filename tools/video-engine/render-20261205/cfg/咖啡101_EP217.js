@@ -1,0 +1,37 @@
+/* 咖啡101 EP217｜修正咖啡 Caffè Corretto（音檔 76.96 秒；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時） */
+var CFG={channel:'咖啡101',ep:'EP217',short:'修正咖啡',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP217_timing.json',
+fix:{6:'這款義大利國民飲品叫做「Caffè Corretto」，'},
+sc:[
+ {k:0,c:C2('台灣','咖啡加酒在酒吧'),a:{fx:'cup',fill:'#4a2a18',label:'BAR'},s:[['glass',0.4]]},
+ {k:2,c:C2('義大利','大白天就喝'),a:{fx:'mappin',t:'義大利',sub:'咖啡館'},s:[['pop',0.5]]},
+ {k:6,c:C2('Caffè Corretto','修正咖啡'),a:{fx:'stamp',t:'修正咖啡'},s:[['stamp','k7']]},
+ {k:8,c:C2('咖啡','為什麼要修正？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:9,c:C2('加一小匙烈酒','更有層次'),a:{fx:'cup',fill:'#3a2214',label:'+ 烈酒'},s:[['pour','k11'],['ding','k12']]},
+ {k:13,c:C2('最正統','加什麼？'),a:{fx:'cards',items:[{t:'Grappa',at_k:14},{t:'Sambuca',at_k:15},{t:'白蘭地',at_k:16}]},s:[['pop','k14'],['pop','k15'],['pop','k16']]},
+ {k:17,c:C2('北部早上暖身','中南部飯後'),a:{fx:'cards',items:[{t:'北部 · 冬天一早暖身',at:0.4},{t:'中南部 · 飯後消化酒',at_k:19}]},s:[['pop',0.5],['pop','k19']]},
+ {k:20,c:C2('威尼托','Resentin'),a:{fx:'list',items:[{t:'先喝完濃縮',at_k:21},{t:'倒點 Grappa 涮杯底',at_k:22},{t:'咖啡香喝乾淨',at_k:23,mark:'✓'}]},s:[['pop','k21'],['pour','k22'],['ding','k23']]},
+ {k:24,c:C2('喜歡愛爾蘭咖啡','一定驚豔'),a:{fx:'trophy'},s:[['ding','k25']]},
+ {k:26,c:C2('未滿十八不喝','喝酒不開車'),a:{fx:'list',items:[{t:'未滿十八歲不能喝酒',at_k:27,mark:'✗'},{t:'喝了酒別開車',at_k:28,mark:'✗'}]},s:[['buzz','k27'],['buzz','k28']]},
+ {k:29,c:C2('咖啡加酒','最想搭哪種？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'In Taiwan, coffee with liquor is usually a cocktail you only get at a bar at night;'],
+ [2,'but in Italy, walk into a café in broad daylight,'],
+ [4,'and there\'s a classic way of pouring spirits straight into espresso, with a hilarious name!'],
+ [6,'This Italian national drink is called "Caffè Corretto",'],
+ [7,'which literally means "corrected coffee".'],
+ [8,'Why does coffee need "correcting"?'],
+ [9,'Because Italians feel that espresso alone is energizing enough,'],
+ [11,'but a small spoonful of spirits "corrects" it into something more layered!'],
+ [13,'The most traditional way is to pour a small shot of grappa, Italy\'s treasured pomace brandy, into hot espresso,'],
+ [15,'often swapped for sweet star-anise Sambuca, or brandy.'],
+ [17,'In Italy\'s colder north, many workers used to down a corrected coffee standing up on winter mornings to warm up,'],
+ [19,'while in the center and south it\'s popular after meals as a digestif;'],
+ [20,'around Veneto there\'s even a fancy ritual called "Resentin":'],
+ [21,'finish the espresso first, then pour a little grappa into the empty cup and swirl it around the bottom,'],
+ [23,'drinking up every last bit of coffee aroma!'],
+ [24,'If you love the boozy warmth of Irish coffee, this one will definitely wow you!'],
+ [26,'Of course, no drinking if you\'re under eighteen,'],
+ [28,'and never drive after drinking.'],
+ [29,'Do you like coffee with liquor? Which spirit would you most want to pair it with?']
+]};

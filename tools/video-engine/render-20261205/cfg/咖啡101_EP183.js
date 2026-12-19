@@ -1,0 +1,35 @@
+/* 咖啡101 EP183｜沙煮咖啡（音檔 78.72 秒；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時；沙溫無學術論文，畫面不寫「科學證實」） */
+var CFG={channel:'咖啡101',ep:'EP183',short:'沙煮咖啡',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP183_timing.json',
+sc:[
+ {k:0,c:C2('咖啡壺','埋進熱沙裡'),a:{fx:'cup',fill:'#5a3520',foam:'#c79a6a',label:'沙煮'},s:[['sizzle',0.3]]},
+ {k:1,c:C2('沒有明火','一直冒泡'),a:{fx:'bubble',t:'咕嘟咕嘟'},s:[['sizzle',0.3]]},
+ {k:3,c:C2('土耳其街頭','沙煮咖啡'),a:{fx:'mappin',t:'土耳其',sub:'KUMDA KAHVE'},s:[['pin2',0.4]]},
+ {k:5,c:C2('不只是噱頭','物理原理'),a:{fx:'truefalse',a:'噱頭',l1:'✗',b:'物理',l2:'✓'},s:[['stamp',0.5],['stamp',1.5]]},
+ {k:7,c:C2('導熱極佳','銅壺'),a:{fx:'cup',fill:'#5a3520',label:'銅壺'},s:[['ding',0.4]]},
+ {k:8,c:C2('明火太猛','劇烈沸騰'),a:{fx:'list',items:[{t:'破壞泡沫',at_k:9,mark:'✗'},{t:'焦苦味',at:2.8,mark:'✗'}]},s:[['sizzle',0.3],['buzz','k9']]},
+ {k:10,c:C2('約 200 度','的細沙'),a:{fx:'gauge',v:200,max:300,u:'°C',t:'沙溫（約）'},s:[['sizzle',0.3]]},
+ {k:11,c:C2('沙子像','立體加熱毯'),a:{fx:'cards',items:[{t:'壺底',at_k:12},{t:'壺身',at:1.8},{t:'溫和穩定',at_k:13}]},s:[['pop','k12'],['ding','k13']]},
+ {k:14,c:C2('埋得深淺','就是火力'),a:{fx:'bars',max:10,items:[{t:'埋深一點',v:9,lab:'升溫冒泡',at_k:17},{t:'拉淺一點',v:3,lab:'減緩',at_k:19}]},s:[['sizzle','k17'],['pop','k19']]},
+ {k:21,c:C2('倒完一杯','又冒一杯？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:22,c:C2('綿密泡沫','加上多杯份量'),a:{fx:'list',items:[{t:'綿密泡沫',at:0.4},{t:'壺裡本來就多杯份',at_k:23},{t:'反覆起泡 3–4 次',at_k:24}]},s:[['ding',0.5],['ding','k23'],['ding','k24']]},
+ {k:26,c:C2('旅遊時','想點一杯拍影片？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:28,c:C2('留言','告訴我！'),a:BYE,s:[['pop',0.4]]}
+],
+en:[
+ [0,'Have you ever seen a coffee pot buried right in scorching hot sand?'],
+ [1,'There\'s no open flame, yet the coffee keeps bubbling, as if by magic, never running out!'],
+ [3,'This eye-catching method from Turkish streets is called "sand coffee," Kumda Kahve.'],
+ [5,'Many people think the sand is just a gimmick, but there\'s clever physics behind it!'],
+ [7,'Traditional Turkish coffee is brewed in a copper pot, which conducts heat extremely well.'],
+ [8,'But on an open flame that\'s too strong or uneven, the coffee easily boils over, ruining the foam and turning burnt and bitter.'],
+ [10,'Bury the copper pot in fine sand heated to around 200 degrees,'],
+ [11,'and the sand works like a 3D heating blanket, wrapping the base and sides evenly, passing heat in gently and steadily.'],
+ [14,'Even better, by controlling how deep the pot sits in the sand, the barista can fine-tune the heat:'],
+ [17,'bury it deeper, and the coffee heats up and bubbles fast; pull it up, and the heat eases off immediately.'],
+ [21,'As for those viral videos where another cup bubbles up right after you pour one,'],
+ [22,'it\'s because fine coffee grounds and water create lots of dense foam at high heat,'],
+ [23,'and the copper pot already holds several cups. With the hot sand heating it steadily, foaming up three or four times,'],
+ [25,'it looks like a bottomless cup.'],
+ [26,'When you travel, would you order a cup of sand coffee to film it?'],
+ [28,'Tell me in the comments!']
+]};

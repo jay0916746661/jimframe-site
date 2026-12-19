@@ -1,0 +1,37 @@
+/* 咖啡101 EP208｜AA、SHB、G1 分級密碼（音檔 83.68 秒；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時） */
+var CFG={channel:'咖啡101',ep:'EP208',short:'分級密碼',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP208_timing.json',
+sc:[
+ {k:0,c:C2('咖啡豆包裝','像密碼一樣'),a:{fx:'cards',items:[{t:'肯亞 AA',at_k:2},{t:'瓜地馬拉 SHB',at:2.6},{t:'衣索比亞 G1',at:3.8}]},s:[['pop','k2'],['pop',2.7],['pop',3.9]]},
+ {k:3,c:C2('代號','代表越好喝？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:4,c:C2('全世界','沒有統一標準'),a:{fx:'stamp',t:'各國不同'},s:[['stamp','k5']]},
+ {k:6,c:C2('肯亞 AA','看豆子大小'),a:{fx:'beans'},s:[['pop',0.5]]},
+ {k:9,c:C2('18 號篩網','約 7.2 毫米'),a:{fx:'gauge',v:7.2,max:10,u:'mm',t:'篩網孔徑（約）'},s:[['tick',0.4],['ding','k12']]},
+ {k:14,c:C2('中美洲 SHB','極硬豆'),a:{fx:'cards',items:[{t:'Strictly Hard Bean',at_k:15},{t:'看種植海拔',at_k:16}]},s:[['pop','k15'],['pop','k16']]},
+ {k:17,c:C2('高海拔','長得慢、質地硬'),a:{fx:'list',items:[{t:'氣溫低',at:0.4,mark:'✓'},{t:'長得慢',at:1.2,mark:'✓'},{t:'質地堅硬緊實',at:2.0,mark:'✓'}]},s:[['pop',0.5],['pop',1.3],['pop',2.1]]},
+ {k:18,c:C2('瓜地馬拉','約 1,350 公尺'),a:{fx:'count',to:1350,u:'公尺以上 · 瓜地馬拉 SHB'},s:[['tick',0.3],['ding','k20']]},
+ {k:21,c:C2('衣索比亞 G1','看瑕疵豆多寡'),a:{fx:'list',items:[{t:'壞豆最少',at_k:25,mark:'✓'},{t:'蟲蛀豆最少',at:3.2,mark:'✓'}]},s:[['ding','k25'],['ding',3.3]]},
+ {k:26,c:C2('身材、身高','健康檢查報告'),a:{fx:'bars',max:3,items:[{t:'AA · 大小',v:3,lab:'身材',at:0.5},{t:'SHB · 海拔',v:3,lab:'身高',at:1.1},{t:'G1 · 瑕疵',v:3,lab:'健檢',at:1.7}]},s:[['pop',0.6],['pop',1.2],['pop',1.8]]},
+ {k:29,c:C2('你最常看','包裝哪一項？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'When you buy coffee beans, the bags are often covered in English codes that look like passwords:'],
+ [2,'"Kenya AA", "Guatemala SHB", "Ethiopia G1". Do these codes really mean "tastes better"?'],
+ [4,'Actually, there\'s no single global grading standard for coffee;'],
+ [5,'every producing country cares about completely different things!'],
+ [6,'First, Africa\'s "Kenya AA": the AA has nothing directly to do with taste,'],
+ [8,'it stands for "bean size"!'],
+ [9,'Kenya sorts green beans with screens of different hole sizes;'],
+ [10,'apart from rare peaberries,'],
+ [11,'standard large beans that stay on a size 18 screen, about 7.2 mm, are crowned AA grade,'],
+ [13,'usually plump with high flavor potential.'],
+ [14,'Next, "SHB", common in Central America, is short for Strictly Hard Bean,'],
+ [16,'and it\'s about "growing altitude"!'],
+ [17,'At high altitude it\'s cooler, so beans grow slowly and turn especially hard and dense;'],
+ [18,'as long as they grow above the required height, which in Guatemala is about 1,350 meters,'],
+ [20,'they earn the SHB label.'],
+ [21,'Finally, Ethiopia\'s "G1" stands for Grade 1 and is about "how many defects":'],
+ [24,'in a fixed-weight sample of green beans, the top grade with the fewest bad and insect-damaged beans is G1.'],
+ [26,'So next time you see these codes on a bag, don\'t be confused:'],
+ [28,'they\'re really the origin\'s ready-made "body type, height and health checkup report"!'],
+ [29,'When you buy coffee beans, which info on the bag do you check most?']
+]};
