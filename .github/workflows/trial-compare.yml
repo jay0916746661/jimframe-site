@@ -1,0 +1,83 @@
+name: 試驗片 72 小時自動對照
+
+# 每天台北時間 10:15 自動比對發出滿 72 小時的試驗片與正片（觀看數、分享數）。
+# 結果寫入 social/insights/trial_results.csv；若試驗片 >= 正片 1.5 倍，開 GitHub Issue 提醒 Jim 手動刪正片。
+# 只打 Graph API GET，不刪貼文、不改 ig_queue.csv。
+
+on:
+  schedule:
+    - cron: "15 2 * * *"   # UTC 02:15 = 台北 10:15
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "只印結果，不寫入 CSV、不開 Issue"
+        default: false
+        required: false
+        type: boolean
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: trial-compare
+  cancel-in-progress: false
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/meta-poster
+            social/insights
+          fetch-depth: 10
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -q requests
+
+      - name: 執行試驗片 72 小時對照
+        id: compare
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python -u tools/meta-poster/trial_compare.py --dry-run
+          else
+            python -u tools/meta-poster/trial_compare.py
+          fi
+
+      - name: 只把 social/insights/trial_results.csv 存回 repo
+        if: ${{ !cancelled() && steps.compare.outcome == 'success' && github.event.inputs.dry_run != 'true' }}
+        run: |
+          set -euo pipefail
+          if [ ! -f social/insights/trial_results.csv ]; then
+            echo "沒有 trial_results.csv"
+            exit 0
+          fi
+          git config user.name "trial-compare"
+          git config user.email "trial-compare@users.noreply.github.com"
+          git add -- social/insights/trial_results.csv
+          bad=$(git diff --cached --name-only | grep -v '^social/insights/trial_results\.csv$' || true)
+          if [ -n "${bad}" ]; then
+            echo "拒絕提交 trial_results.csv 以外的檔案"
+            printf '%s\n' "${bad}"
+            exit 1
+          fi
+          if git diff --cached --quiet; then
+            echo "沒有新的比對結果"
+            exit 0
+          fi
+          git commit -m "試驗片 72 小時比對 $(TZ=Asia/Taipei date +%F)"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME:?}" && git push origin "HEAD:${GITHUB_REF_NAME:?}" && exit 0
+            sleep 15
+          done
+          exit 1
