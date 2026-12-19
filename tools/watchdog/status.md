@@ -1,14 +1,13 @@
-# 系統健康日報 2026-12-19 01:40（台北）
+# 系統健康日報 2026-12-19 13:07（台北）
 
 這份每天自動更新（watchdog.yml）。🚨 有「新」問題時才會在 GitHub Issue〈🚨 系統需要處理〉通知你。
 
-## 現在的問題（134 件，其中 4 件是新的）
+## 現在的問題（136 件，其中 8 件是新的）
 
 - 🔴 庫存：讀完之後 只排到 2026-11-05（剩 -44 天），補 25 集可回到 14 天
 - 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -45 天），補 26 集可回到 14 天
-- ⚠️ 庫存：品牌的身世 只排到 2026-12-28（剩 9 天），補 5 集可回到 14 天 🆕
+- ⚠️ 庫存：品牌的身世 只排到 2026-12-28（剩 9 天），補 5 集可回到 14 天
 - 🔴 庫存：台灣山與海 只排到 2026-12-19（剩 0 天），補 28 集可回到 14 天
-- ❌ IG 逾時：coffee-tp4-c（coffeestory101，2026-12-12 12:00）— 超過 3 小時沒發（12-12 15:13 檢查），沒有自動補發
 - ❌ IG 失敗：coffee-tp4-r（coffeestory101，2026-12-14 12:00）— 12-14 12:31 第 1 次失敗：media: An unknown error has occurred. 1
 - ❌ IG 逾時：coffee-ep84-r（coffeestory101，2026-12-15 17:30）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 失敗：sd-genre06-r（socialdance101，2026-12-14 12:30）— 12-14 12:31 第 1 次失敗：media: An unknown error has occurred. 1
@@ -22,7 +21,6 @@
 - ❌ IG 逾時：guitar-ep47-c（theguitarstory101，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發
 - ❌ IG 逾時：guitar-ep46-c（theguitarstory101，2026-12-15 12:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：guitar-ep46-r（theguitarstory101，2026-12-15 20:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
-- ❌ IG 逾時：guitar-ep43-c（theguitarstory101，2026-12-12 12:00）— 超過 3 小時沒發（12-12 15:13 檢查），沒有自動補發
 - ❌ IG 失敗：guitar-ep45-c（theguitarstory101，2026-12-14 12:00）— 12-14 12:31 第 1 次失敗：media: An unknown error has occurred. 1
 - ❌ IG 逾時：guitar-ep45-r（theguitarstory101，2026-12-14 20:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：coffee-ep70-t（coffeestory101，2026-12-15 20:15）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
@@ -33,9 +31,9 @@
 - ❌ IG 逾時：jf-photo-ep51（jimframe，2026-12-15 12:30）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：jf-photo-ep52（jimframe，2026-12-15 17:30）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：jf-photo-ep53（jimframe，2026-12-15 20:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
-- ❌ IG 逾時：art-mh30-g（art101.tw，2026-12-12 12:00）— 超過 3 小時沒發（12-12 15:13 檢查），沒有自動補發
 - ❌ IG 逾時：art-guide-price-c（art101.tw，2026-12-15 12:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：art-guide-price-trial-r（art101.tw，2026-12-15 12:15）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
+- ❌ IG 失敗：art-guide-buy-c（art101.tw，2026-12-19 12:00）— 12-19 12:02 第 1 次失敗：media: Only photo or video can be accepted as media type. 9004 2207052 🆕
 - ❌ IG 逾時：bo-c17-c（brand.origins.tw，2026-12-14 21:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：ig-ck-b05-c（camerakong.tw，2026-12-14 22:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：ig-dessert-a10-c（dessert.origins，2026-12-15 00:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
@@ -57,7 +55,6 @@
 - ❌ IG 失敗：bo-c17-r（brand.origins.tw，2026-12-14 12:00）— 12-14 12:37 第 1 次失敗：media: An unknown error has occurred. 1
 - ❌ IG 逾時：bo-7eleven-r（brand.origins.tw，2026-12-15 12:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：bo-ikea-r（brand.origins.tw，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發
-- ❌ IG 逾時：wm-03-c（taipei.weekendmap，2026-12-12 12:00）— 超過 3 小時沒發（12-12 15:13 檢查），沒有自動補發
 - ❌ IG 失敗：wm-04-c（taipei.weekendmap，2026-12-14 12:00）— 12-14 12:43 第 1 次失敗：media: An unknown error has occurred. 1
 - ❌ IG 逾時：wm-04-r（taipei.weekendmap，2026-12-14 20:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
 - ❌ IG 逾時：wm-05-c（taipei.weekendmap，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發
@@ -75,13 +72,14 @@
 - ❌ Threads 失敗：drink-ep34-thc（drinkstory.tw，2026-12-15 17:15）— 12-16 01:02 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-ep35-thc（drinkstory.tw，2026-12-16 17:15）— 12-16 21:04 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-ep36-thc（drinkstory.tw，2026-12-17 17:15）— 12-17 17:18 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
-- ❌ Threads 失敗：drink-ep37-thc（drinkstory.tw，2026-12-18 17:15）— 12-18 17:16 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til 🆕
+- ❌ Threads 失敗：drink-ep37-thc（drinkstory.tw，2026-12-18 17:15）— 12-18 17:16 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：guitar-1214-ep45c（theguitarstory101，2026-12-14 12:30）— 12-14 13:41 第 1 次失敗：HTTP 500: An unknown error has occurred.
 - ❌ Threads 失敗：phi-th-spinoza-故事（tech101_ai，2026-12-14 08:30）— 12-14 13:36 第 1 次失敗：HTTP 500: An unknown error has occurred.
 - ❌ Threads 失敗：cf-th-ep12-a（coffeestory101，2026-12-14 09:30）— 12-14 13:37 第 1 次失敗：HTTP 500: An unknown error has occurred.
 - ❌ Threads 失敗：sd-th-d15-tl（socialdance101，2026-12-14 10:00）— 12-14 13:39 第 1 次失敗：HTTP 500: An unknown error has occurred.
 - ❌ Threads 失敗：drink-tn-1212-01（drinkstory.tw，2026-12-12 21:00）— 12-13 17:18 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-tn-1215-01（drinkstory.tw，2026-12-15 21:00）— 12-16 17:16 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
+- ⏸️ Threads 卡住：drink-tn-1218-01（drinkstory.tw）預定 2026-12-18 21:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
 - ⏸️ Threads 卡住：weekendmap-long-1203-1（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-2（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-3（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
@@ -100,6 +98,10 @@
 - ⏸️ Threads 卡住：drinkstory-long-1211-2（drinkstory.tw）預定 2026-12-11 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：drinkstory-long-1211-3（drinkstory.tw）預定 2026-12-11 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：drinkstory-long-1211-4（drinkstory.tw）預定 2026-12-11 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：drinkstory-long-1218-1（drinkstory.tw）預定 2026-12-18 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：drinkstory-long-1218-2（drinkstory.tw）預定 2026-12-18 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：drinkstory-long-1218-3（drinkstory.tw）預定 2026-12-18 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：drinkstory-long-1218-4（drinkstory.tw）預定 2026-12-18 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
 - ⏸️ Threads 卡住：perfume101-long-1206-1（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1206-2（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1206-3（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
@@ -118,26 +120,26 @@
 - ❌ YouTube 失敗：yt-art-mh-monet100-r（art，2026-12-15 18:00）— 找不到檔案 social/media/art101/mh/monet100.mp4
 - ❌ YouTube 失敗：yt-art-mh23-r（art，2026-12-16 18:00）— 找不到檔案 social/media/art101/mh/mh23_v2.mp4
 - ❌ YouTube 失敗：yt-art-guide-ticket-trial-r（art，2026-12-17 18:00）— 找不到檔案 social/media/art101/guide/ticket_reel.mp4
-- ❌ YouTube 失敗：yt-art-mh24-r（art，2026-12-18 18:00）— 找不到檔案 social/media/art101/mh/mh24_v2.mp4 🆕
+- ❌ YouTube 失敗：yt-art-mh24-r（art，2026-12-18 18:00）— 找不到檔案 social/media/art101/mh/mh24_v2.mp4
 - ❌ YouTube 失敗：yt-ig-ck-b01-r（camerakong，2026-12-14 21:00）— 找不到檔案 social/media/camerakong/b01_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-c03-r（camerakong，2026-12-15 21:00）— 找不到檔案 social/media/camerakong/c03_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-b02-r（camerakong，2026-12-16 21:00）— 找不到檔案 social/media/camerakong/b02_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a09-r（camerakong，2026-12-17 21:00）— 找不到檔案 social/media/camerakong/a09_reel.mp4
-- ❌ YouTube 失敗：yt-ig-ck-a10-r（camerakong，2026-12-18 21:00）— 找不到檔案 social/media/camerakong/a10_reel.mp4 🆕
+- ❌ YouTube 失敗：yt-ig-ck-a10-r（camerakong，2026-12-18 21:00）— 找不到檔案 social/media/camerakong/a10_reel.mp4
 - ❌ YouTube 失敗：yt-bo-a05-r（brand，2026-12-12 22:00）— 找不到檔案 social/media/brand.origins.tw/bo_a05.mp4
-- ❌ YouTube 失敗：yt-jazz-ep33-r（jazz，2026-12-12 12:00）— 找不到檔案 social/media/jazz101/jazz_ep33.mp4
 - ❌ YouTube 失敗：yt-jazz-ep37-r（jazz，2026-12-16 12:00）— 找不到檔案 social/media/jazz101/jazz_ep37.mp4
-- ❌ YouTube 失敗：yt-coffee-ep21-r（coffee，2026-12-12 13:00）— 找不到檔案 social/media/coffeestory101/ep21.mp4
 - ❌ YouTube 失敗：yt-coffee-ep22-r（coffee，2026-12-13 13:00）— 找不到檔案 social/media/coffeestory101/ep22.mp4
 - ❌ YouTube 失敗：yt-coffee-ep23-r（coffee，2026-12-14 13:00）— 找不到檔案 social/media/coffeestory101/ep23.mp4
 - ❌ YouTube 失敗：yt-coffee-docu127-r（coffee，2026-12-15 13:00）— 找不到檔案 social/media/coffeestory101/docu127.mp4
 - ❌ YouTube 失敗：yt-coffee-docu113-r（coffee，2026-12-16 13:00）— 找不到檔案 social/media/coffeestory101/docu113.mp4
 - ❌ YouTube 失敗：yt-coffee-docu126-r（coffee，2026-12-17 13:00）— 找不到檔案 social/media/coffeestory101/docu126.mp4
+- ❌ YouTube 失敗：yt-coffee-brew-game（coffee，2026-12-19 13:00）— 找不到檔案 social/media/coffeestory101/brew_game.mp4 🆕
 - 🎞️ Threads 影片變純文字：jazz101tw 3 天內 6 則（例如 jazz-ep605-th）→ 帳號端可能出問題，先排 1 則影片測試
 - 🔑 IG 帳號對不上：perfume101tw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 IG 帳號對不上：untold.rent：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 Threads 權杖：drinkstory.tw: 失敗 HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com 
 - 📅 Meta 長效權杖快到期（12/29 前要換）：2026-12-22（還有 3 天）— 照 Drive SOP 06 重新產生 META_USER_TOKEN，整份覆蓋 GitHub Secret；換完跑一次「IG／FB 發文」check
+- 🛑 Actions 失敗：IG 定時發文（2026-12-18 13:23 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/50304347166 🆕
 
 ## 各頻道庫存
 
