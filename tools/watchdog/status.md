@@ -1,13 +1,13 @@
-# 系統健康日報 2026-12-20 12:56（台北）
+# 系統健康日報 2026-12-21 01:15（台北）
 
 這份每天自動更新（watchdog.yml）。🚨 有「新」問題時才會在 GitHub Issue〈🚨 系統需要處理〉通知你。
 
-## 現在的問題（134 件，其中 0 件是新的）
+## 現在的問題（133 件，其中 3 件是新的）
 
-- 🔴 庫存：讀完之後 只排到 2026-11-05（剩 -45 天），補 26 集可回到 14 天
-- 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -46 天），補 26 集可回到 14 天
-- ⚠️ 庫存：品牌的身世 只排到 2026-12-28（剩 8 天），補 6 集可回到 14 天
-- 🔴 庫存：台灣山與海 只排到 2026-12-20（剩 0 天），補 28 集可回到 14 天
+- 🔴 庫存：讀完之後 只排到 2026-11-05（剩 -46 天），補 26 集可回到 14 天
+- 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -47 天），補 27 集可回到 14 天
+- ⚠️ 庫存：品牌的身世 只排到 2026-12-28（剩 7 天），補 7 集可回到 14 天
+- 🔴 庫存：台灣山與海 只排到 2026-12-21（剩 0 天），補 28 集可回到 14 天
 - ❌ IG 失敗：coffee-tp4-r（coffeestory101，2026-12-14 12:00）— 12-14 12:31 第 1 次失敗：media: An unknown error has occurred. 1
 - ❌ IG 逾時：coffee-ep84-r（coffeestory101，2026-12-15 17:30）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 失敗：sd-genre06-r（socialdance101，2026-12-14 12:30）— 12-14 12:31 第 1 次失敗：media: An unknown error has occurred. 1
@@ -65,13 +65,13 @@
 - ❌ IG 逾時：repost-d-art-mh17-r（art101.tw，2026-12-15 15:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：repost-d-coffee-ep47-r（coffeestory101，2026-12-15 13:00）— 超過 3 小時沒發（12-15 23:36 檢查），沒有自動補發
 - ❌ IG 逾時：jf-a-xmas3-t（jimframe，2026-12-14 21:00）— 超過 3 小時沒發（12-15 05:28 檢查），沒有自動補發
-- ❌ Threads 失敗：drink-ep32-thc（drinkstory.tw，2026-12-13 17:15）— 12-13 22:58 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-ep33-thc（drinkstory.tw，2026-12-14 17:15）— 12-14 17:19 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-ep34-thc（drinkstory.tw，2026-12-15 17:15）— 12-16 01:02 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-ep35-thc（drinkstory.tw，2026-12-16 17:15）— 12-16 21:04 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-ep36-thc（drinkstory.tw，2026-12-17 17:15）— 12-17 17:18 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-ep37-thc（drinkstory.tw，2026-12-18 17:15）— 12-18 17:16 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-ep38-thc（drinkstory.tw，2026-12-19 17:15）— 12-19 22:19 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
+- ❌ Threads 失敗：drink-ep39-thc（drinkstory.tw，2026-12-20 17:15）— 12-20 17:17 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til 🆕
 - ❌ Threads 失敗：guitar-1214-ep45c（theguitarstory101，2026-12-14 12:30）— 12-14 13:41 第 1 次失敗：HTTP 500: An unknown error has occurred.
 - ❌ Threads 失敗：phi-th-spinoza-故事（tech101_ai，2026-12-14 08:30）— 12-14 13:36 第 1 次失敗：HTTP 500: An unknown error has occurred.
 - ❌ Threads 失敗：cf-th-ep12-a（coffeestory101，2026-12-14 09:30）— 12-14 13:37 第 1 次失敗：HTTP 500: An unknown error has occurred.
@@ -110,8 +110,6 @@
 - ⏸️ Threads 卡住：perfume101-long-1213-3（perfume101tw）預定 2026-12-13 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1213-4（perfume101tw）預定 2026-12-13 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1213-5（perfume101tw）預定 2026-12-13 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
-- ❌ YouTube 失敗：yt-ig-ck-a08-r（camerakong，2026-12-13 21:00）— 找不到檔案 social/media/camerakong/a08_reel.mp4
-- ❌ YouTube 失敗：yt-jazz-ep53-r（jazz，2026-12-13 17:00）— 找不到檔案 social/media/jazz101/jazz_ep53.mp4
 - ❌ YouTube 失敗：yt-jazz-ep54-r（jazz，2026-12-16 17:00）— 找不到檔案 social/media/jazz101/jazz_ep54.mp4
 - ❌ YouTube 失敗：yt-jazz-canon-r（jazz，2026-12-17 17:00）— 找不到檔案 social/media/jazz101/jazz_canon.mp4
 - ❌ YouTube 失敗：yt-jazz-ep55-r（jazz，2026-12-19 17:00）— 找不到檔案 social/media/jazz101/jazz_ep55.mp4
@@ -121,14 +119,15 @@
 - ❌ YouTube 失敗：yt-art-guide-ticket-trial-r（art，2026-12-17 18:00）— 找不到檔案 social/media/art101/guide/ticket_reel.mp4
 - ❌ YouTube 失敗：yt-art-mh24-r（art，2026-12-18 18:00）— 找不到檔案 social/media/art101/mh/mh24_v2.mp4
 - ❌ YouTube 失敗：yt-art-mh25-r（art，2026-12-19 18:00）— 找不到檔案 social/media/art101/mh/mh25_v2.mp4
+- ❌ YouTube 失敗：yt-art-guide-abstract-trial-r（art，2026-12-20 18:00）— 找不到檔案 social/media/art101/guide/abstract_reel.mp4 🆕
 - ❌ YouTube 失敗：yt-ig-ck-b01-r（camerakong，2026-12-14 21:00）— 找不到檔案 social/media/camerakong/b01_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-c03-r（camerakong，2026-12-15 21:00）— 找不到檔案 social/media/camerakong/c03_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-b02-r（camerakong，2026-12-16 21:00）— 找不到檔案 social/media/camerakong/b02_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a09-r（camerakong，2026-12-17 21:00）— 找不到檔案 social/media/camerakong/a09_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a10-r（camerakong，2026-12-18 21:00）— 找不到檔案 social/media/camerakong/a10_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a11-r（camerakong，2026-12-19 21:00）— 找不到檔案 social/media/camerakong/a11_reel.mp4
+- ❌ YouTube 失敗：yt-ig-ck-a12-r（camerakong，2026-12-20 21:00）— 找不到檔案 social/media/camerakong/a12_reel.mp4 🆕
 - ❌ YouTube 失敗：yt-jazz-ep37-r（jazz，2026-12-16 12:00）— 找不到檔案 social/media/jazz101/jazz_ep37.mp4
-- ❌ YouTube 失敗：yt-coffee-ep22-r（coffee，2026-12-13 13:00）— 找不到檔案 social/media/coffeestory101/ep22.mp4
 - ❌ YouTube 失敗：yt-coffee-ep23-r（coffee，2026-12-14 13:00）— 找不到檔案 social/media/coffeestory101/ep23.mp4
 - ❌ YouTube 失敗：yt-coffee-docu127-r（coffee，2026-12-15 13:00）— 找不到檔案 social/media/coffeestory101/docu127.mp4
 - ❌ YouTube 失敗：yt-coffee-docu113-r（coffee，2026-12-16 13:00）— 找不到檔案 social/media/coffeestory101/docu113.mp4
@@ -143,21 +142,21 @@
 
 | | 頻道 | 排到 | 剩 | 補到 14 天要幾集 |
 |---|---|---|---|---|
-| 🔴 | 愛情說明書 | 2026-11-04 | -46 天 | 26 |
-| 🔴 | 讀完之後 | 2026-11-05 | -45 天 | 26 |
-| 🔴 | 台灣山與海 | 2026-12-20 | 0 天 | 28 |
-| ⚠️ | 品牌的身世 | 2026-12-28 | 8 天 | 6 |
-| ✅ | JimFrame 拍照這件事 | 2026-12-31 | 11 天 | 9 |
-| ✅ | 雙北週末地圖 | 2027-01-21 | 32 天 | — |
-| ✅ | 社交舞101 | 2027-01-23 | 34 天 | — |
-| ✅ | 觀光客沒說的事 | 2027-01-24 | 35 天 | — |
-| ✅ | 香水101 | 2027-01-25 | 36 天 | — |
-| ✅ | 咖啡101 | 2027-03-07 | 77 天 | — |
-| ✅ | 爵士101 | 2027-03-21 | 91 天 | — |
-| ✅ | 吉他故事101 | 2027-03-23 | 93 天 | — |
-| ✅ | 甜點的身世 | 2027-03-24 | 94 天 | — |
-| ✅ | 藝術101 | 2027-03-27 | 97 天 | — |
-| ✅ | 哲學101 | 2027-05-11 | 142 天 | — |
+| 🔴 | 愛情說明書 | 2026-11-04 | -47 天 | 27 |
+| 🔴 | 讀完之後 | 2026-11-05 | -46 天 | 26 |
+| 🔴 | 台灣山與海 | 2026-12-21 | 0 天 | 28 |
+| ⚠️ | 品牌的身世 | 2026-12-28 | 7 天 | 7 |
+| ✅ | JimFrame 拍照這件事 | 2026-12-31 | 10 天 | 12 |
+| ✅ | 雙北週末地圖 | 2027-01-21 | 31 天 | — |
+| ✅ | 社交舞101 | 2027-01-23 | 33 天 | — |
+| ✅ | 觀光客沒說的事 | 2027-01-24 | 34 天 | — |
+| ✅ | 香水101 | 2027-01-25 | 35 天 | — |
+| ✅ | 咖啡101 | 2027-03-07 | 76 天 | — |
+| ✅ | 爵士101 | 2027-03-21 | 90 天 | — |
+| ✅ | 吉他故事101 | 2027-03-23 | 92 天 | — |
+| ✅ | 甜點的身世 | 2027-03-24 | 93 天 | — |
+| ✅ | 藝術101 | 2027-03-27 | 96 天 | — |
+| ✅ | 哲學101 | 2027-05-11 | 141 天 | — |
 
 ## 怎麼處理
 
