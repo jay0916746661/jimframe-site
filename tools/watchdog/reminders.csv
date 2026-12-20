@@ -1,5 +1,4 @@
 date,item,warn_days,how
 2026-12-13,Claude 從 Max 降到 Pro,7,照 Drive「20 美金操作手冊」第七節把降級前準備做完
-2026-12-22,Meta 換發提醒日（非到期日；登記到期 12/29，以 Meta 偵錯工具為準）,7,照 Drive SOP 06 重新產生 META_USER_TOKEN，整份覆蓋 GitHub Secret；換完跑一次「IG／FB 發文」check
-2026-12-29,Meta 權杖登記到期日（以 Meta 偵錯工具為準）,3,還沒換的話今天一定要換，更新後同步修正兩筆提醒日期
+2027-03-20,Meta 資料存取期限（台北 10:29；權杖本身無固定到期日）,14,先以 Meta 偵錯工具核對資料存取期限。必要時重新授權並更新 META_USER_TOKEN，執行 IG／FB 發文 check 後更新這列日期
 2027-01-20,Threads 權杖約 60 天到期（日期為估計，換新後請改這列）,10,照 SOP 06 更新 THREADS_TOKENS 系列 Secret；換完跑 Threads 自動發文 check
