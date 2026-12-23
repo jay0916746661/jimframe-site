@@ -1,27 +1,22 @@
-# 系統健康日報 2026-12-23 03:15（台北）
+# 系統健康日報 2026-12-23 13:58（台北）
 
 這份每天自動更新（watchdog.yml）。🚨 有「新」問題時才會在 GitHub Issue〈🚨 系統需要處理〉通知你。
 
-## 現在的問題（92 件，其中 5 件是新的）
+## 現在的問題（85 件，其中 0 件是新的）
 
 - 🔴 庫存：讀完之後 只排到 2026-11-05（剩 -48 天），補 27 集可回到 14 天
 - 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -49 天），補 27 集可回到 14 天
 - 🔴 庫存：JimFrame 拍照這件事 只排到 2026-12-24（剩 1 天），補 39 集可回到 14 天
 - ⚠️ 庫存：品牌的身世 只排到 2026-12-28（剩 5 天），補 9 集可回到 14 天
 - 🔴 庫存：台灣山與海 只排到 2026-12-23（剩 0 天），補 28 集可回到 14 天
-- ❌ IG 逾時：coffee-tp5-r（coffeestory101，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發
 - ❌ IG 逾時：jazz-ep69-c（jazz101tw，2026-12-21 21:00）— 超過 3 小時沒發（12-22 01:03 檢查），沒有自動補發
 - ❌ IG 逾時：untold-1221-ep54-r（untold.trip0，2026-12-21 21:00）— 超過 3 小時沒發（12-22 01:03 檢查），沒有自動補發
-- ❌ IG 逾時：guitar-ep47-c（theguitarstory101，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發
 - ❌ IG 失敗：art-guide-buy-c（art101.tw，2026-12-19 12:00）— 12-19 12:02 第 1 次失敗：media: Only photo or video can be accepted as media type. 9004 2207052
 - ❌ IG 逾時：ig-dessert-c04-c（dessert.origins，2026-12-21 21:00）— 超過 3 小時沒發（12-22 01:03 檢查），沒有自動補發
 - ❌ IG 逾時：phi-a07-r（philosophy101.tw，2026-12-21 21:30）— 超過 3 小時沒發（12-22 01:03 檢查），沒有自動補發
 - ❌ IG 逾時：ig-fl-d08-c（flower.origins，2026-12-21 21:00）— 超過 3 小時沒發（12-22 01:03 檢查），沒有自動補發
 - ❌ IG 逾時：ig-ck-a12-c（camerakong.tw，2026-12-21 22:00）— 超過 3 小時沒發（12-22 01:03 檢查），沒有自動補發
 - ❌ IG 逾時：art-xm2-r（art101.tw，2026-12-21 21:30）— 超過 3 小時沒發（12-22 01:03 檢查），沒有自動補發
-- ❌ IG 逾時：perfume-d01-c（perfume101tw，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發
-- ❌ IG 逾時：bo-ikea-r（brand.origins.tw，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發
-- ❌ IG 逾時：wm-05-c（taipei.weekendmap，2026-12-16 12:00）— 超過 3 小時沒發（12-16 15:29 檢查），沒有自動補發
 - ❌ IG 逾時：coffee-agy-ep182-t（coffeestory101，2026-12-21 21:45）— 超過 3 小時沒發（12-22 01:03 檢查），沒有自動補發
 - ❌ Threads 失敗：drink-ep35-thc（drinkstory.tw，2026-12-16 17:15）— 12-16 21:04 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-ep36-thc（drinkstory.tw，2026-12-17 17:15）— 12-17 17:18 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
@@ -29,9 +24,9 @@
 - ❌ Threads 失敗：drink-ep38-thc（drinkstory.tw，2026-12-19 17:15）— 12-19 22:19 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-ep39-thc（drinkstory.tw，2026-12-20 17:15）— 12-20 17:17 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-ep40-thc（drinkstory.tw，2026-12-21 17:15）— 12-21 17:19 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
-- ❌ Threads 失敗：drink-ep20-thc（drinkstory.tw，2026-12-22 17:15）— 12-22 21:04 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til 🆕
+- ❌ Threads 失敗：drink-ep20-thc（drinkstory.tw，2026-12-22 17:15）— 12-22 21:04 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-tn-1218-01（drinkstory.tw，2026-12-18 21:00）— 12-19 17:19 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
-- ❌ Threads 失敗：drink-tn-1221-01（drinkstory.tw，2026-12-21 21:00）— 12-22 19:21 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til 🆕
+- ❌ Threads 失敗：drink-tn-1221-01（drinkstory.tw，2026-12-21 21:00）— 12-22 19:21 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ⏸️ Threads 卡住：weekendmap-long-1203-1（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-2（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-3（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
@@ -78,24 +73,22 @@
 - ❌ YouTube 失敗：yt-art-mh25-r（art，2026-12-19 18:00）— 找不到檔案 social/media/art101/mh/mh25_v2.mp4
 - ❌ YouTube 失敗：yt-art-guide-abstract-trial-r（art，2026-12-20 18:00）— 找不到檔案 social/media/art101/guide/abstract_reel.mp4
 - ❌ YouTube 失敗：yt-art-mh26-r（art，2026-12-21 18:00）— 找不到檔案 social/media/art101/mh/mh26_v2.mp4
-- ❌ YouTube 失敗：yt-art-mh27-r（art，2026-12-22 18:00）— 找不到檔案 social/media/art101/mh/mh27_v2.mp4 🆕
+- ❌ YouTube 失敗：yt-art-mh27-r（art，2026-12-22 18:00）— 找不到檔案 social/media/art101/mh/mh27_v2.mp4
 - ❌ YouTube 失敗：yt-ig-ck-b02-r（camerakong，2026-12-16 21:00）— 找不到檔案 social/media/camerakong/b02_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a09-r（camerakong，2026-12-17 21:00）— 找不到檔案 social/media/camerakong/a09_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a10-r（camerakong，2026-12-18 21:00）— 找不到檔案 social/media/camerakong/a10_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a11-r（camerakong，2026-12-19 21:00）— 找不到檔案 social/media/camerakong/a11_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a12-r（camerakong，2026-12-20 21:00）— 找不到檔案 social/media/camerakong/a12_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-b03-r（camerakong，2026-12-21 21:00）— 找不到檔案 social/media/camerakong/b03_reel.mp4
-- ❌ YouTube 失敗：yt-ig-ck-a13-r（camerakong，2026-12-22 21:00）— 找不到檔案 social/media/camerakong/a13_reel.mp4 🆕
-- ❌ YouTube 失敗：yt-jazz-ep37-r（jazz，2026-12-16 12:00）— 找不到檔案 social/media/jazz101/jazz_ep37.mp4
+- ❌ YouTube 失敗：yt-ig-ck-a13-r（camerakong，2026-12-22 21:00）— 找不到檔案 social/media/camerakong/a13_reel.mp4
 - ❌ YouTube 失敗：yt-jazz-ep42-r（jazz，2026-12-21 12:00）— 找不到檔案 social/media/jazz101/jazz_ep42.mp4
-- ❌ YouTube 失敗：yt-coffee-docu113-r（coffee，2026-12-16 13:00）— 找不到檔案 social/media/coffeestory101/docu113.mp4
 - ❌ YouTube 失敗：yt-coffee-docu126-r（coffee，2026-12-17 13:00）— 找不到檔案 social/media/coffeestory101/docu126.mp4
 - ❌ YouTube 失敗：yt-coffee-brew-game（coffee，2026-12-19 13:00）— 找不到檔案 social/media/coffeestory101/brew_game.mp4
 - 🎞️ Threads 影片變純文字：jazz101tw 3 天內 7 則（例如 jazz-ep607-th）→ 帳號端可能出問題，先排 1 則影片測試
 - 🔑 IG 帳號對不上：perfume101tw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 IG 帳號對不上：untold.rent：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 Threads 權杖：drinkstory.tw: 失敗 HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com 
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-22 14:36 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/51084140660 🆕
+- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-22 14:36 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/51084140660
 
 ## 各頻道庫存
 
