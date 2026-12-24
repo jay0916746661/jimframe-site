@@ -1,8 +1,8 @@
-# 系統健康日報 2026-12-24 02:57（台北）
+# 系統健康日報 2026-12-24 14:00（台北）
 
 這份每天自動更新（watchdog.yml）。🚨 有「新」問題時才會在 GitHub Issue〈🚨 系統需要處理〉通知你。
 
-## 現在的問題（83 件，其中 3 件是新的）
+## 現在的問題（82 件，其中 0 件是新的）
 
 - 🔴 庫存：讀完之後 只排到 2026-11-05（剩 -49 天），補 27 集可回到 14 天
 - 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -50 天），補 28 集可回到 14 天
@@ -65,25 +65,24 @@
 - ⏸️ Threads 卡住：perfume101-long-1220-5（perfume101tw）預定 2026-12-20 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ❌ YouTube 失敗：yt-jazz-canon-r（jazz，2026-12-17 17:00）— 找不到檔案 social/media/jazz101/jazz_canon.mp4
 - ❌ YouTube 失敗：yt-jazz-ep55-r（jazz，2026-12-19 17:00）— 找不到檔案 social/media/jazz101/jazz_ep55.mp4
-- ❌ YouTube 失敗：yt-jazz-ep57-r（jazz，2026-12-23 17:00）— 找不到檔案 social/media/jazz101/jazz_ep57.mp4 🆕
+- ❌ YouTube 失敗：yt-jazz-ep57-r（jazz，2026-12-23 17:00）— 找不到檔案 social/media/jazz101/jazz_ep57.mp4
 - ❌ YouTube 失敗：yt-art-guide-ticket-trial-r（art，2026-12-17 18:00）— 找不到檔案 social/media/art101/guide/ticket_reel.mp4
 - ❌ YouTube 失敗：yt-art-mh24-r（art，2026-12-18 18:00）— 找不到檔案 social/media/art101/mh/mh24_v2.mp4
 - ❌ YouTube 失敗：yt-art-mh25-r（art，2026-12-19 18:00）— 找不到檔案 social/media/art101/mh/mh25_v2.mp4
 - ❌ YouTube 失敗：yt-art-guide-abstract-trial-r（art，2026-12-20 18:00）— 找不到檔案 social/media/art101/guide/abstract_reel.mp4
 - ❌ YouTube 失敗：yt-art-mh26-r（art，2026-12-21 18:00）— 找不到檔案 social/media/art101/mh/mh26_v2.mp4
 - ❌ YouTube 失敗：yt-art-mh27-r（art，2026-12-22 18:00）— 找不到檔案 social/media/art101/mh/mh27_v2.mp4
-- ❌ YouTube 失敗：yt-art-mh28-r（art，2026-12-23 18:00）— 找不到檔案 social/media/art101/mh/mh28_v2.mp4 🆕
+- ❌ YouTube 失敗：yt-art-mh28-r（art，2026-12-23 18:00）— 找不到檔案 social/media/art101/mh/mh28_v2.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a09-r（camerakong，2026-12-17 21:00）— 找不到檔案 social/media/camerakong/a09_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a10-r（camerakong，2026-12-18 21:00）— 找不到檔案 social/media/camerakong/a10_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a11-r（camerakong，2026-12-19 21:00）— 找不到檔案 social/media/camerakong/a11_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a12-r（camerakong，2026-12-20 21:00）— 找不到檔案 social/media/camerakong/a12_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-b03-r（camerakong，2026-12-21 21:00）— 找不到檔案 social/media/camerakong/b03_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a13-r（camerakong，2026-12-22 21:00）— 找不到檔案 social/media/camerakong/a13_reel.mp4
-- ❌ YouTube 失敗：yt-ig-ck-a14-r（camerakong，2026-12-23 21:00）— 找不到檔案 social/media/camerakong/a14_reel.mp4 🆕
+- ❌ YouTube 失敗：yt-ig-ck-a14-r（camerakong，2026-12-23 21:00）— 找不到檔案 social/media/camerakong/a14_reel.mp4
 - ❌ YouTube 失敗：yt-jazz-ep42-r（jazz，2026-12-21 12:00）— 找不到檔案 social/media/jazz101/jazz_ep42.mp4
-- ❌ YouTube 失敗：yt-coffee-docu126-r（coffee，2026-12-17 13:00）— 找不到檔案 social/media/coffeestory101/docu126.mp4
 - ❌ YouTube 失敗：yt-coffee-brew-game（coffee，2026-12-19 13:00）— 找不到檔案 social/media/coffeestory101/brew_game.mp4
-- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 7 則（例如 jazz-ep607-th）→ 帳號端可能出問題，先排 1 則影片測試
+- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 8 則（例如 jazz-ep607-th）→ 帳號端可能出問題，先排 1 則影片測試
 - 🔑 IG 帳號對不上：perfume101tw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 IG 帳號對不上：untold.rent：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 Threads 權杖：drinkstory.tw: 失敗 HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com 
