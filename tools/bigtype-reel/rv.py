@@ -6,13 +6,13 @@ W,H,FPS=1080,1920,30;os.chdir('/tmp/vv');M=math;TC='Noto Sans CJK TC';TM='Noto S
 _p={}
 OLDH={}
 def HV(big):return 800 if '\n' in big else 840
-def im(k,w,h,fx=.5,fy=.5,z=1,tint=None,color=False,crop=None):
-    key=(k,w,h,fx,fy,z,tint,color,crop)
+def im(k,w,h,fx=.5,fy=.5,z=1,tint=None,color=False,crop=None,vf=0):
+    key=(k,w,h,fx,fy,z,tint,color,crop,vf)
     if key in _p:return _p[key]
     g=cv2.imread(f's/{k}.jpg',1)
     if crop:hh,ww=g.shape[:2];g=g[int(crop[1]*hh):int(crop[3]*hh),int(crop[0]*ww):int(crop[2]*ww)]
-    s=max(w/g.shape[1],h/g.shape[0])*z*1.12;g=cv2.resize(g,None,fx=s,fy=s,interpolation=cv2.INTER_AREA if s<1 else cv2.INTER_CUBIC)
-    ww,hh=int(w*1.12),int(h*1.12);x=int(cl(fx*g.shape[1]-ww/2,0,g.shape[1]-ww));y0=1010*1.12 if h in(800,840) else hh;y=int(cl(cl(fy*g.shape[0]-y0/2,0,max(0,g.shape[0]-y0))+.3*(y0-hh),0,g.shape[0]-hh));g=g[y:y+hh,x:x+ww]
+    s=(max(w/g.shape[1],800/g.shape[0])*z if vf else max(w/g.shape[1],h/g.shape[0])*z)*1.12;s=max(s,h*1.12/g.shape[0]);g=cv2.resize(g,None,fx=s,fy=s,interpolation=cv2.INTER_AREA if s<1 else cv2.INTER_CUBIC)
+    ww,hh=int(w*1.12),int(h*1.12);x=int(cl(fx*g.shape[1]-ww/2,0,g.shape[1]-ww));y0=1100*1.12 if vf else hh;y=int(cl(fy*g.shape[0]-y0/2,0,g.shape[0]-hh));g=g[y:y+hh,x:x+ww]
     if color:o=cv2.cvtColor(g,cv2.COLOR_BGR2BGRA)
     else:
         g=cv2.cvtColor(g,cv2.COLOR_BGR2GRAY);lo,hi=np.percentile(g,(1,99));g=np.clip((g.astype(np.float32)-lo)/(hi-lo)*255,0,255).astype(np.uint8)
@@ -30,18 +30,18 @@ def cred(g,s,y=None):
 def V(k,big,sub='',year='',tint=True,credit='',first=False,**q):
     """上圖下字"""
     def d(F,t,T,A):
-        bg(F,INK);h=HV(big);paste(F,im(k,W,h,tint=A if tint else None,**q),0,0,W,h,cl(t/T+.0),1);g=C(F)
-        g.rect(0,h,W*(1 if first else ea(t/.4)),14,A);t2=t+(1 if first else 0)
+        h=HV(big);paste(F,im(k,W,H,tint=A if tint else None,vf=1,**q),0,0,W,H,cl(t/T+.0),1);g=C(F);g.grad(0,H,0,H*.22,.92,0);g.grad(0,1120,0,480,.5,0);g.grad(0,0,0,300,.45,0);t2=t+(1 if first else 0)
+        g.rect(66,h-6,150*ea((t2-.05)/.4),12,A)
         L=big.split('\n');mx=(104 if year else 118) if len(L)>1 else 150;sz=min(mx,min(mx*950/max(1,g.tw(l,fam(l),mx)) for l in L));y=h+40
-        if year:g.rise(year,64,y+52,58,(t2-.05)/.5,c=A,fam=fam(year));y+=70
+        if year:g.rise(year,64,y+52,58,(t2-.05)/.5,c=CRM,fam=fam(year));y+=70
         by,sz=title(g,t2,big,64,y+sz*.9,950,mx)
         if sub:g.tx(sub,66,by+64,40,CRM,TM,a=ea((t2-.4)/.4),mw=940)
-        cred(g,credit,h-14)
+        cred(g,credit,1412)
     return d
 def B(k,big,sub='',year='',tint=True,credit='',first=False,ty=860,**q):
     """滿版圖"""
     def d(F,t,T,A,ty=ty):
-        paste(F,im(k,W,H,tint=A if tint else None,**q),0,0,W,H,cl(t/T),1);g=C(F);g.grad(0,H,0,H*.22,.97,0);g.grad(0,0,0,420,.55,0);t2=t+(1 if first else 0)
+        paste(F,im(k,W,H,tint=A if tint else None,**q),0,0,W,H,cl(t/T),1);g=C(F);g.grad(0,H,0,H*.22,.92,0);g.grad(0,1120,0,480,.5,0);g.grad(0,0,0,420,.55,0);t2=t+(1 if first else 0)
         L=big.split('\n');sz=min(200,min(200*950/max(1,g.tw(l,fam(l),200)) for l in L))
         ty=1035-(len(L)-1)*sz*1.16-430
         if year:g.rise(year,64,ty+430-sz*1.08,84,(t2-.05)/.5,c=CRM,fam=fam(year))
@@ -51,18 +51,22 @@ def B(k,big,sub='',year='',tint=True,credit='',first=False,ty=860,**q):
     return d
 def N(fn,base='ink'):
     def d(F,t,T,A):bg(F,{'ink':INK,'acc':A,'crm':CRM}[base]);g=C(F);q=g.c;q.save();q.translate(540,190);q.scale(.78,.78);q.translate(-540,-170);fn(g,t,T,A);q.restore()
-    return d
+    d.n=1;d.dk=base!='ink';return d
 CY=1230
 def render(name,A,shots,caps,src,out,tag,dur,stills=None):
     GR=np.random.default_rng(3).normal(0,3.6,(H,W)).clip(-9,9);gp=cv2.merge([np.maximum(GR,0).astype(np.uint8)]*4);gn=cv2.merge([np.maximum(-GR,0).astype(np.uint8)]*4)
     def fr(t):
         F=np.zeros((H,W,4),np.uint8);i=max(j for j,s in enumerate(shots) if s[0]<=t);a=shots[i][0];b=shots[i+1][0] if i+1<len(shots) else dur;shots[i][1](F,t-a,b-a,A);g=C(F)
-        w=g.tw(tag,AN,34);g.rect(48,110,w+48,60,INK,.72,30);g.tx(tag,72,153,34,CRM,AN)
+        
+        if not hasattr(shots[i][1],'n'):w=g.tw(tag,AN,30);g.rect(60,296,w+40,52,INK,.6,26);g.tx(tag,80,333,30,CRM,AN)
         for j,(x,zh,en) in enumerate(caps):
             e=caps[j+1][0] if j+1<len(caps) else dur
             if x<=t<e and zh:
-                z=52;wz=g.tw(zh,TM,z);z=min(z,z*900/wz);wz=min(wz,900);we=min(g.tw(en,'Inter',28),900);ww=max(wz,we);g.rect(540-ww/2-34,CY,ww+68,132,INK,.82,14);g.tx(zh,540,CY+62,z,(1,1,1),TM,al=.5);g.tx(en,540,CY+110,28,CRM,'Inter',a=.75,al=.5,mw=900)
-        g.rect(0,H-8,W*t/dur,8,A);return cv2.subtract(cv2.add(F,gp),gn)
+                z=58;wz=g.tw(zh,TM,z);z=min(z,z*900/wz);wz=min(wz,900);lu=F[CY:CY+130,120:960,:3].mean();dk=getattr(shots[i][1],'dk',lu>175);c1=INK if dk else (1,1,1);c2=INK if dk else CRM
+                if not dk:
+                    for ox,oy,al_ in((0,3,.55),(2,2,.35),(-2,2,.35),(0,6,.25)):g.tx(zh,540+ox,CY+62+oy,z,(0,0,0),TM,al=.5,a=al_);g.tx(en,540+ox*.7,CY+112+oy*.7,30,(0,0,0),'Inter',a=al_,al=.5,mw=900)
+                g.tx(zh,540,CY+62,z,c1,TM,al=.5);g.tx(en,540,CY+112,30,c2,'Inter',a=.92,al=.5,mw=900)
+        return cv2.subtract(cv2.add(F,gp),gn)
     if stills:
         cv2.imwrite(stills,np.hstack([cv2.resize(fr(s[0]+((shots[i+1][0] if i+1<len(shots) else dur)-s[0])*.75)[:,:,:3],(300,533),interpolation=3) for i,s in enumerate(shots)]));cv2.imwrite(stills+'0.png',fr(0));return
     p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-i',src,'-map','0:v','-map','1:a','-c:v','libx264','-preset','medium','-crf','24','-maxrate','6M','-bufsize','12M','-pix_fmt','yuv420p','-c:a','copy','-movflags','+faststart','-t',str(dur),out],stdin=subprocess.PIPE)

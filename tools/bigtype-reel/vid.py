@@ -20,8 +20,8 @@ def putv(F,V,t,w,h,tint,sp=None,T=1):
 def VV(k,t0,n,big,sub='',year='',tint=True,credit='',sp=None,first=False,**q):
     base=V('__',big,sub,year,tint,credit,first)
     def d(F,t,T,A):
-        import rv;h=rv.HV(big);Vd=frames(k,t0,n,W,h,**q);import rv
-        o=rv.paste;oi=rv.im;rv.im=lambda *a,**k2:None;rv.paste=lambda F,*a,**k2:putv(F,Vd,t,W,h,A if tint else None,sp,T)
+        Vd=frames(k,t0,n,W,H,**dict(q,z=max(1,q.get('z',1)*.62)));import rv
+        o=rv.paste;oi=rv.im;rv.im=lambda *a,**k2:None;rv.paste=lambda F,*a,**k2:putv(F,Vd,t,W,H,A if tint else None,sp,T)
         try:base(F,t,T,A)
         finally:rv.paste=o;rv.im=oi
     return d
@@ -34,7 +34,7 @@ def VB(k,t0,n,big,sub='',year='',tint=True,credit='',sp=None,first=False,ty=860,
     return d
 def split(k1,k2,w1,w2,q1={},q2={},t2=0,credit=''):
     def d(F,t,T,A):
-        h=958;paste(F,im(k1,W,h,color=True,**q1),0,0,W,h,cl(t/T));paste(F,im(k2,W,h,color=True,**q2),0,H-h,W,h,cl(t/T),-1);g=C(F);g.grad(0,700,0,960,0,.0)
+        h=958;paste(F,im(k1,W,h,color=True,**q1),0,0,W,h,cl(t/T));paste(F,im(k2,W,h,color=True,**q2),0,H-h,W,h,cl(t/T),-1);g=C(F);g.grad(0,1330,0,1130,.62,0)
         g.rect(0,955,W,10,A);p=ea((t-.1)/.35);q=ea((t-t2)/.35)
         for s,y,pp,c in((w1,850,p,A),(w2,1120,q,INK)):
             w=g.tw(s,BK,120);g.rect(0,y-125,(w+110)*pp,170,c,.92);g.tx(s,64,y,120,CRM,BK,a=pp)

@@ -56,15 +56,15 @@ JZ=[(0,B('coal','出生兩星期\n父親過世','賓州煤礦小鎮','',first=Tr
 JZC=[(0,'他出生兩個星期','Two weeks after he was born,'),(1.7,'當礦工的父親就過世了','his coal-miner father died.'),(4.05,'他是鋼琴手 Sonny Clark','This is pianist Sonny Clark,'),(6.5,'一九三一年生在賓州一個煤礦小鎮','born in 1931 in a Pennsylvania coal town.'),(9.68,'家裡有八個孩子，他是最小的','He was the youngest of eight children.'),(12.68,'二十歲那年，他去加州找親戚','At twenty he visited family in California'),(15.2,'決定留下來彈琴','and decided to stay and play.'),(17.1,'一九五七年，他替歌手 Dinah Washington 伴奏','In 1957 he accompanied Dinah Washington'),(20.36,'跟著搬到紐約','and moved to New York.'),(21.98,'一九五八年一月，他錄下專輯 Cool Struttin’','In January 1958 he recorded Cool Struttin’.'),(25.58,'封面是一雙穿高跟鞋的腿','The cover shows a pair of legs in heels'),(27.6,'走在紐約街頭','walking a New York street.'),(29.24,'據說這張唱片在日本特別受歡迎','Reportedly it was especially loved in Japan,'),(32.0,'比在美國還紅','more than in the US.'),(33.62,'他三十一歲就過世','He died at thirty-one,'),(35.42,'留下的錄音不多','leaving only a small body of recordings.'),(36.92,'下次聽 Cool Struttin’','Next time you hear it,'),(38.6,'注意鋼琴怎麼在兩支管樂之間接話','notice how the piano answers between the two horns.'),(41.9,'','')]
 # ── 富春山居圖（保留原色）
 def torn(F,t,T,A):
-    bg(F,INK);k=io((t-1.7)/.7);h=760;P=im('wuyong',W,h,color=True,fx=.55,fy=.5,z=1)
-    X=np.zeros((h,W,4),np.uint8);paste(X,P,0,0,W,h,cl(t/T));R=np.random.default_rng(8);n1=np.interp(np.arange(h),np.arange(0,h+60,60),R.normal(0,42,len(np.arange(0,h+60,60))));n2=np.interp(np.arange(h),np.arange(0,h+9,9),R.normal(0,7,len(np.arange(0,h+9,9))));cut=(430+n1+n2).astype(int);y=140;dx=int(46*k)
+    bg(F,INK);k=io((t-1.7)/.7);h=H;P=im('wuyong',W,h,color=True,fx=.55,fy=.5,z=1)
+    X=np.zeros((h,W,4),np.uint8);paste(X,P,0,0,W,h,cl(t/T));R=np.random.default_rng(8);n1=np.interp(np.arange(h),np.arange(0,h+60,60),R.normal(0,42,len(np.arange(0,h+60,60))));n2=np.interp(np.arange(h),np.arange(0,h+9,9),R.normal(0,7,len(np.arange(0,h+9,9))));cut=(500+n1+n2).astype(int);y=0;dx=int(46*k)
     mask=np.arange(W)[None]<cut[:,None];L=np.roll(X,-dx,1);R=np.roll(X,dx,1);ml=np.roll(mask,-dx,1);ml[:,-dx or W:]=False;mr=np.roll(~mask,dx,1);mr[:,:dx]=False
-    S=F[y:y+h];S[ml]=L[ml];S[mr]=R[mr];g=C(F);by,_=title(g,t+1,'名畫\n斷成兩截',64,1020,950,125);cred(g,'黃公望《富春山居圖．無用師卷》局部｜國立故宮博物院｜公有領域',886)
+    S=F[y:y+h];S[ml]=L[ml];S[mr]=R[mr];g=C(F);g.grad(0,H,0,H*.22,.92,0);g.grad(0,1120,0,480,.5,0);g.grad(0,0,0,300,.45,0);by,_=title(g,t+1,'名畫\n斷成兩截',64,930,950,150);cred(g,'黃公望《富春山居圖．無用師卷》局部｜國立故宮博物院｜公有領域',1412)
 def burn(k,big,sub,year='',s0=.0,s1=.5,zfx=.5):
     def d(F,t,T,A):
         paste(F,im(k,W,H,color=True,fx=zfx,fy=.5,z=1),0,0,W,H,cl(t/T));p=s0+(s1-s0)*ea(t/T);xs=np.arange(W);e=H*(1-p)+38*np.sin(xs*.012+t*.6)+22*np.sin(xs*.037-t)+10*np.sin(xs*.11)
         yy=np.arange(H)[:,None];D=(yy-e[None]).astype(np.float32);ch=np.clip((D+150)/150,0,1);F[:,:,:3]=(F[:,:,:3]*(1-.85*ch[...,None])).astype(np.uint8)
-        glow=np.exp(-(D/16)**2)+.35*np.exp(-(D/60)**2);fl=.8+.2*M.sin(t*9);G=(glow[...,None]*np.array([30,120,255])*fl);F[:,:,:3]=np.clip(F[:,:,:3]+G,0,255).astype(np.uint8);F[D>12]=[14,15,18,255];g=C(F);g.grad(0,H,0,H*.35,.8,0);g.grad(0,0,0,400,.5,0)
+        glow=np.exp(-(D/16)**2)+.35*np.exp(-(D/60)**2);fl=.8+.2*M.sin(t*9);G=(glow[...,None]*np.array([30,120,255])*fl);F[:,:,:3]=np.clip(F[:,:,:3]+G,0,255).astype(np.uint8);F[D>12]=[14,15,18,255];g=C(F);g.grad(0,H,0,H*.25,.85,0);g.grad(0,1120,0,480,.4,0);g.grad(0,0,0,400,.4,0)
         rng=np.random.default_rng(5)
         for i in range(26):
             a,b,v=rng.random(3);q=(t*(.25+.5*v)+b)%1;g.dot(a*W+30*M.sin(t*2+i),H*(1-p)-q*700,(1-q)*6+1,(1,.6,.2),(1-q)*.9)
@@ -77,9 +77,9 @@ def scale(g,t,T,A):
     g.tx('《剩山圖》',X,640,56,A,BK);g.tx('51.4 公分',X,850,60,CRM,BK,a=p);g.rect(X,670,51.4*S*p,110,A);g.tx('杭州・浙江省博物館',X+330,850,42,CRM,TM,a=.8*p)
     g.tx('《無用師卷》',X,1080,56,CRM,BK,a=q);g.rect(X,1110,636.9*S*q,110,CRM);g.tx('636.9 公分',X,1290,60,CRM,BK,a=q);g.tx('台北故宮',X+380,1290,42,CRM,TM,a=.8*q);g.tx('長度按比例畫',1016,1400,30,CRM,TC,al=1,a=.6)
 def join(F,t,T,A):
-    bg(F,INK);k=io((t-.5)/1.3);h=560;w1=420;w2=660;a=im('remain',w1,h,color=True,fx=.55,fy=.5,z=1);b=im('wuyong',w2,h,color=True,fx=.5,fy=.5,z=1);y=200;d=int(150*(1-k))
+    bg(F,INK);k=io((t-.5)/1.3);h=H;w1=420;w2=660;a=im('remain',w1,h,color=True,fx=.55,fy=.5,z=1);b=im('wuyong',w2,h,color=True,fx=.5,fy=.5,z=1);y=0;d=int(150*(1-k))
     A1=np.zeros((h,w1,4),np.uint8);paste(A1,a,0,0,w1,h,0);B1=np.zeros((h,w2,4),np.uint8);paste(B1,b,0,0,w2,h,0);F[y:y+h,0:w1-d]=A1[:,d:];F[y:y+h,w1+d:W]=B1[:,:W-w1-d]
-    g=C(F);g.rise('2011.6',64,955,180,t/.45,c=A,fam=AN);title(g,t,'兩段，並排了',64,1110,950,130);g.tx('台北故宮「山水合璧」特展',66,1185,44,CRM,TM,a=ea((t-.4)/.4));cred(g,'《剩山圖》＋《無用師卷》局部，合成示意｜公有領域',746)
+    g=C(F);g.grad(0,H,0,H*.22,.92,0);g.grad(0,1120,0,480,.5,0);g.grad(0,0,0,300,.45,0);g.rise('2011.6',64,955,180,t/.45,c=CRM,fam=AN);title(g,t,'兩段，並排了',64,1110,950,130);g.tx('台北故宮「山水合璧」特展',66,1185,44,CRM,TM,a=ea((t-.4)/.4));cred(g,'《剩山圖》＋《無用師卷》局部，合成示意｜公有領域',1412)
 def y361(g,t,T,A):
     n=int(361*ea(t/1.3));g.tx(str(n),540,1060,620,CRM,AN,al=.5);g.tx('年，才第一次重逢',540,1230,92,CRM,BK,al=.5,a=ea((t-.5)/.4));g.tx('1650 斷開 → 2011 合璧',540,1330,48,CRM,TM,al=.5,a=.8*ea((t-.8)/.4))
 def ask(g,t,T,A):
