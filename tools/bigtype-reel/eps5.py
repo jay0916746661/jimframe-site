@@ -62,7 +62,7 @@ def carve(g,t,T,A):
     g.tx('面板',540,800-60*p,50,CRM,BK,al=.5);g.tx('背板',540,1330,50,INK,BK,al=.5);g.tx('做法很像小提琴',540,1440,58,INK,BK,al=.5,a=ea((t-2.4)/.3))
 def nobrace(g,t,T,A):
     title(g,t,'裡面不放\n支撐木條',64,400,950,210);g.dot(540,1080,330,CRM);g.dot(540,1080,90,INK)
-    for i in range(4):y=860+i*145;d=700*io((t-.6-i*.2)/.6);g.rect(270+d,y,540,30,A,1,6)
+    for i in range(4):y=860+i*145;d=1100*io((t-.6-i*.2)/.6);g.rect(270+d,y,540,30,A,1,6)
 def strs3(g,t,T,A):
     title(g,t,'改良\n尼龍弦',64,400,950,240,INK);eps4.strs(g,800,110,[16,13,11,9,8,7],[INK]*3+[CRM]*3,16,t);g.tx('和琴弦師 Albert Augustine 一起',540,1460,52,INK,BK,al=.5,a=ea((t-1.2)/.3),mw=940)
 def hist(g,t,T,A):
