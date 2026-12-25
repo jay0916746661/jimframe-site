@@ -1,4 +1,5 @@
 'use strict';
+const ses=t=>{try{if(navigator.audioSession)navigator.audioSession.type=t}catch(e){}}; // iPhone 開靜音也聽得到
 const $=i=>document.getElementById(i),SR=44100,P=[0,1,2,3].map(()=>({buf:null,fr:[],role:null,hit:-9}));
 const RO={kick:'當大鼓',snare:'當小鼓',hat:'當沙沙聲',mel:'唱旋律'};
 const ST=[{k:'lofi',n:'慢搖',bpm:80,sw:.16},{k:'funk',n:'放克',bpm:104,sw:.06},{k:'house',n:'電音',bpm:122,sw:0},{k:'bach',n:'Bachata',bpm:126,sw:0}];
@@ -9,20 +10,20 @@ $('pads').append(...P.map((p,i)=>{const b=document.createElement('button');b.cla
 $('styles').append(...ST.map(s=>{const b=document.createElement('button');b.textContent=s.n;b.onclick=()=>{if(vrec)return;style=s;styleUI();if(full())make(playing)};s.el=b;return b}));
 const styleUI=()=>ST.forEach(s=>s.el.setAttribute('aria-pressed',s===style)),full=()=>P.every(p=>p.buf);styleUI();
 const fit=()=>{const g=$('grid');$('pads').style.setProperty('--s',Math.max(120,g.clientHeight-8)+'px')};new ResizeObserver(fit).observe($('grid'));
-const ctx=()=>{ac??=new (window.AudioContext||webkitAudioContext)();if(ac.state!=='running')ac.resume();return ac};
+const ctx=()=>{ac??=new (window.AudioContext||webkitAudioContext)();if(recI<0)ses('playback');if(ac.state!=='running')ac.resume();return ac};
 // ── 錄一個聲音：等到有聲音才開始，錄 0.9 秒，同時抓 10 格畫面
 async function mic(){if(stream?.active)return stream;if(!navigator.mediaDevices?.getUserMedia)throw 0;const a={echoCancellation:false,noiseSuppression:false,autoGainControl:false};
  try{stream=await navigator.mediaDevices.getUserMedia({audio:a,video:{facingMode:facing,width:{ideal:640},height:{ideal:640}}})}catch(e){stream=await navigator.mediaDevices.getUserMedia({audio:a})}
  const v=$('v');v.srcObject=new MediaStream(stream.getVideoTracks());if(stream.getVideoTracks().length)v.play().catch(()=>{});return stream}
 function endCap(){if(!cap)return;cap.n.disconnect();cap.s.disconnect();clearTimeout(cap.to);cap=null}
 function free(){stream?.getTracks().forEach(t=>t.stop());stream=null;$('v').srcObject=null}
-async function record(i){if(vrec)return;if(recI===i){cancel();return}if(recI>=0)cancel();const c=ctx();halt();recI=i;ui();say('等你按允許…');try{await mic()}catch(e){recI=-1;ui();say('這裡用不了麥克風。用手機的 Chrome 或 Safari 打開，或先按「先用示範音」。');return}
+async function record(i){if(vrec)return;if(recI===i){cancel();return}if(recI>=0)cancel();const c=ctx();halt();recI=i;ui();say('等你按允許…');ses('play-and-record');try{await mic()}catch(e){recI=-1;ui();say('這裡用不了麥克風。用手機的 Chrome 或 Safari 打開，或先按「先用示範音」。');return}
  if(recI!==i)return;const s=c.createMediaStreamSource(stream),n=c.createScriptProcessor(1024,1,1),pre=[],got=[];let floor=.004,go=0,blocks=0;P[i].fr=[];say('鏡頭對著它，敲一下、撥一下或叫一聲');
  n.onaudioprocess=e=>{const d=new Float32Array(e.inputBuffer.getChannelData(0));let pk=0;for(const q of d)pk=Math.max(pk,Math.abs(q));blocks++;if(!go){floor=floor*.92+pk*.08;pre.push(d);if(pre.length>4)pre.shift();if(blocks>10&&pk>Math.max(.03,floor*3.2)){go=1;got.push(...pre);say('錄到了…')}}else{got.push(d);if(P[i].fr.length<10&&got.length*1024/c.sampleRate>P[i].fr.length*.09)snap(i);if(got.length*1024/c.sampleRate>1){endCap();done(i,got,c.sampleRate)}}};
  s.connect(n);n.connect(c.destination);cap={s,n,to:setTimeout(()=>{if(!go){cancel();say('沒聽到聲音。靠近一點，再按一次 '+(i+1))}},9000)}}
 function snap(i){const v=$('v');if(!v.videoWidth)return;const c=document.createElement('canvas');c.width=c.height=400;const k=Math.min(v.videoWidth,v.videoHeight);c.getContext('2d').drawImage(v,(v.videoWidth-k)/2,(v.videoHeight-k)/2,k,k,0,0,400,400);P[i].fr.push(c)}
 function cancel(){endCap();recI=-1;ui();const n=P.findIndex(p=>!p.buf);say(n<0?'按「放出來」':'按 '+(n+1)+'，敲一下身邊的東西')}
-function done(i,g,sr){const a=new Float32Array(g.length*1024);g.forEach((b,k)=>a.set(b,k*1024));setBuf(i,a,sr);recI=-1;ui();const n=P.findIndex(p=>!p.buf);if(n<0){free();say('四個都有了，幫你排成一段');make(true)}else{live(i);say('好聽。再按 '+(n+1)+'，換一個不一樣的聲音')}}
+function done(i,g,sr){const a=new Float32Array(g.length*1024);g.forEach((b,k)=>a.set(b,k*1024));setBuf(i,a,sr);recI=-1;ui();const n=P.findIndex(p=>!p.buf);if(n<0){free();ses('playback');say('四個都有了，幫你排成一段');make(true)}else{live(i);say('好聽。再按 '+(n+1)+'，換一個不一樣的聲音')}}
 function setBuf(i,a,sr){let pk=0;for(const q of a)pk=Math.max(pk,Math.abs(q));pk=pk||1;let st=a.findIndex(q=>Math.abs(q)>pk*.12);st=Math.max(0,st-Math.round(sr*.004));const n=Math.min(a.length-st,Math.round(sr*.9)),b=new AudioBuffer({length:Math.max(1,n),numberOfChannels:1,sampleRate:sr}),d=b.getChannelData(0);for(let k=0;k<n;k++)d[k]=a[st+k]/pk*.92*Math.min(1,(k+1)/60)*Math.min(1,(n-k)/(sr*.08));P[i].buf=b;P[i].an=analyse(d,sr);wave(i)}
 // 亮度、音高、長度：決定誰當大鼓、小鼓、沙沙聲、旋律
 function analyse(d,sr){let z=0,e=0,l=0,hi=0;const m=Math.min(d.length,sr*.35|0);for(let i=1;i<m;i++){const q=d[i]-d[i-1];hi+=q*q;e+=d[i]*d[i]}const bright=Math.sqrt(hi/(e+1e-9));let ee=0,ll=0;for(let i=0;i<d.length;i++)ee+=d[i]*d[i];let c=0;for(let i=0;i<d.length;i++){c+=d[i]*d[i];if(c>ee*.9){ll=i/sr;break}}
@@ -85,3 +86,5 @@ function wav(){const n=song.length,b=new ArrayBuffer(44+n*4),v=new DataView(b),w
 document.addEventListener('visibilitychange',()=>{if(document.hidden){if(recI>=0)cancel();free();if(!vrec)halt()}});
 (function loop(){requestAnimationFrame(loop);const t=pos();P.forEach((p,i)=>{if(recI===i){paint(i,0);return}if(!p.buf)return;const a=age(p,t),h=a>=0&&a<.1;if(h!==p.h){p.h=h;p.el.classList.toggle('hit',h)}if(p.fr.length&&a<1.1)paint(i,a/.09|0)});if(vrec)scene(vrec.x,t)})();
 ui();
+// 從 IG、FB、Threads、LINE 點進來時，內建瀏覽器常常開不了鏡頭和麥克風，先提醒換瀏覽器
+if(/Instagram|FBAN|FBAV|Barcelona|Threads|Line\/|Dcard/i.test(navigator.userAgent)){const d=document.createElement('p');d.id='iab';d.textContent='錄不到聲音的話，點右上角選單，改用 Chrome 或 Safari 開';d.style.cssText='position:fixed;z-index:9;left:0;right:0;top:0;margin:0;padding:calc(env(safe-area-inset-top) + 10px) 54px 10px 14px;background:#fff;color:#111;font-size:15px;font-weight:600;box-shadow:0 2px 10px #0005';const b=document.createElement('button');b.textContent='關';b.style.cssText='position:absolute;right:4px;bottom:0;min-height:44px;color:#111;padding:0 12px';b.onclick=()=>d.remove();d.append(b);document.body.append(d)}

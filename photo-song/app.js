@@ -1,7 +1,8 @@
 'use strict';
+const ses=t=>{try{if(navigator.audioSession)navigator.audioSession.type=t}catch(e){}}; // iPhone 開靜音也聽得到
 const $=i=>document.getElementById(i),SR=44100,W=900,H=1200,C=32,cv=$('cv'),X=cv.getContext('2d'),pic=document.createElement('canvas');pic.width=W;pic.height=H;const PX=pic.getContext('2d',{willReadFrequently:true});
 let ac=null,song=null,src=null,t0=0,playing=false,N=[],info=null,tok=0,rec=null,dl=null,px=null,sp=[];(async()=>{try{dl=await window.claude?.use?.('downloads')}catch(e){}})();
-const say=t=>$('msg').textContent=t,ctx=()=>{ac??=new (window.AudioContext||webkitAudioContext)();if(ac.state!=='running')ac.resume();return ac},hz=m=>440*2**((m-69)/12);
+const say=t=>$('msg').textContent=t,ctx=()=>{ac??=new (window.AudioContext||webkitAudioContext)();ses('playback');if(ac.state!=='running')ac.resume();return ac},hz=m=>440*2**((m-69)/12);
 function fit(){const a=$('win').clientWidth,b=$('win').clientHeight,k=Math.min(a/W,b/H);cv.style.width=W*k+'px';cv.style.height=H*k+'px'}new ResizeObserver(fit).observe($('win'));
 const hsl=(r,g,b)=>{const M=Math.max(r,g,b),m=Math.min(r,g,b),d=M-m;let h=0;if(d)h=M===r?((g-b)/d+6)%6:M===g?(b-r)/d+2:(r-g)/d+4;return[h*60,M?d/M:0,M/255]};
 // ── 看照片：每一直排找最突出的地方，位置決定音高，顏色決定音色
@@ -50,3 +51,5 @@ let pend=null;$('save').onclick=async()=>{if(pend){const f=pend;pend=null;$('sav
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&!rec)halt()});
 (function loop(){requestAnimationFrame(loop);if(!info)return;if(playing||sp.length||dn)draw(pos());if(rec)scene(rec.x)})();
 {const b=$('ph').querySelector('button');b.im.decode().then(()=>{press(b);load(b.im,false)})}
+// 從 IG、FB、Threads、LINE 點進來時，內建瀏覽器常常開不了鏡頭和麥克風，先提醒換瀏覽器
+if(/Instagram|FBAN|FBAV|Barcelona|Threads|Line\/|Dcard/i.test(navigator.userAgent)){const d=document.createElement('p');d.id='iab';d.textContent='存不了影片的話，點右上角選單，改用 Chrome 或 Safari 開';d.style.cssText='position:fixed;z-index:9;left:0;right:0;top:0;margin:0;padding:calc(env(safe-area-inset-top) + 10px) 54px 10px 14px;background:#fff;color:#111;font-size:15px;font-weight:600;box-shadow:0 2px 10px #0005';const b=document.createElement('button');b.textContent='關';b.style.cssText='position:absolute;right:4px;bottom:0;min-height:44px;color:#111;padding:0 12px';b.onclick=()=>d.remove();d.append(b);document.body.append(d)}
