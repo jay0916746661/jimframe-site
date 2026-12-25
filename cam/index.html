@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <title>街拍機 28</title>
-<meta name="claude:search" content="A browser street-photography camera in Traditional Chinese with 56 labelled film looks modelled on Ricoh GR Image Control, Leica Looks and Fujifilm Film Simulation. The person opens the phone camera, sees the named look live in the viewfinder, browses every look in one table, tunes and saves their own film, frames at 28, 35 or 50 mm, shoots photos, records video or imports a photo. Dark camera app layout.">
+<meta name="claude:search" content="A browser street-photography camera in Traditional Chinese with 56 labelled film looks modelled on Ricoh GR Image Control, Leica Looks and Fujifilm Film Simulation. The person opens the phone camera, sees the named look live in the viewfinder, browses every look in one table, tunes and saves their own film, frames at 28, 35 or 50 mm, makes a labelled 3 by 3 grid of nine looks from one shot, shoots photos, records video or imports a photo. Dark camera app layout.">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
@@ -54,6 +54,7 @@ input[type=range]{width:100%;accent-color:var(--ring);height:32px;margin:0}
 #roll{width:54px;height:54px;padding:0;overflow:hidden;font-size:13px;color:var(--dim)}#roll img,#roll video{width:100%;height:100%;object-fit:cover}
 #shutter{width:74px;height:74px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 4px var(--bg),0 0 0 7px var(--ring);padding:0}
 #shutter:active{transform:scale(.94)}#shutter.v{background:var(--rec)}#shutter.on::after{content:"";width:26px;height:26px;background:#fff;border-radius:5px}
+#left{display:flex;gap:8px;align-items:center}#nine9{padding:0 8px;font-size:15px;white-space:nowrap}
 .btn{justify-self:end;font-size:15px;position:relative}.btn input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer;font-size:16px}
 #view{position:fixed;inset:0;background:var(--bg);display:grid;grid-template-rows:minmax(0,1fr) auto auto;z-index:5;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
 #big{display:grid;place-items:center;padding:12px;overflow:hidden}#big>*{max-width:100%;max-height:100%;min-height:0}
@@ -61,7 +62,7 @@ input[type=range]{width:100%;accent-color:var(--ring);height:32px;margin:0}
 #acts{display:flex;gap:8px;padding:10px 12px;flex-wrap:wrap;align-items:center}#acts #save{background:var(--ink);color:#151617;font-weight:700}#acts span{font-size:14px;color:var(--dim);flex:1 1 100%}
 @media(min-width:900px) and (min-height:521px){#app{grid-template:auto minmax(0,1fr)/minmax(0,1fr) 400px}header{grid-column:1/-1}#panel{align-content:center;gap:24px}#looks{flex-wrap:wrap}#looks button{flex-basis:30%}#looks{max-height:46vh;overflow:auto}#looks canvas{height:78px}#adjust{grid-template-columns:1fr}}
 @media(max-height:680px){#looks canvas{height:40px}#tag span{display:none}#shutter{width:60px;height:60px}}
-@media(max-width:385px) and (orientation:portrait){h1{font-size:15px}header{padding-left:8px;gap:0}header button{padding:0 6px;font-size:14px}}
+@media(max-width:385px) and (orientation:portrait){h1{font-size:15px}header{padding-left:8px;gap:0}header button{padding:0 6px;font-size:14px}#left{gap:5px}#roll{width:44px;height:44px}#nine9{padding:0 6px;font-size:14px}}
 /* 手機橫放：左邊整塊是畫面，中間選底片，快門在右手拇指的位置 */
 @media(orientation:landscape) and (max-height:520px){
 #app{grid-template:auto auto minmax(0,1fr) auto/minmax(0,1fr) minmax(0,clamp(250px,40vw,340px)) 88px}
@@ -71,7 +72,8 @@ header{grid-area:1/2/2/3;padding:2px 4px;gap:0;justify-content:space-between}hea
 #looks{grid-area:3/2/4/3;align-self:center;padding:4px 10px}#looks canvas{height:clamp(36px,16vh,72px)}
 #adjust{grid-area:2/2/4/3;overflow-y:auto;align-content:start;padding:0 10px}#adjust label{grid-template-columns:4.2em 1fr;font-size:13px}
 #mid{grid-area:4/2/5/3;padding:0 8px 4px;gap:2px}#mid button{min-height:40px;min-width:40px;padding:0 8px;font-size:14px}
-#shoot{grid-area:1/3/-1/4;grid-template:1fr auto 1fr/1fr;justify-items:center;padding:8px 6px}#shoot .btn{justify-self:center;align-self:end;font-size:14px;padding:0 10px}#roll{width:48px;height:48px}#shutter{width:62px;height:62px}
+#shoot{grid-area:1/3/-1/4;grid-template:1fr auto 1fr/1fr;justify-items:center;padding:8px 6px}#shoot .btn{justify-self:center;align-self:end;font-size:14px;padding:0 10px}#left{flex-direction:column;gap:4px;align-self:start}#nine9{font-size:14px;min-height:34px}#roll{width:36px;height:36px;min-height:36px;font-size:12px}#shutter{width:62px;height:62px}
+#nine{grid-template:minmax(0,1fr)/minmax(0,1fr) 300px}#npan{align-content:center}
 #tag{padding:3px 9px}#tag b{font-size:14px}#tag span{display:none}#open{min-height:44px;font-size:16px}#start{bottom:8px;gap:6px}#msg{font-size:13px;padding:3px 10px}
 #view{grid-template:minmax(0,1fr) auto/minmax(0,1fr) 260px}#big{grid-area:1/1/-1/2}#film{grid-area:1/2;flex-wrap:wrap;align-content:start;overflow:auto;padding-top:12px}#acts{grid-area:2/2}}
 </style>
@@ -79,7 +81,7 @@ header{grid-area:1/2/2/3;padding:2px 4px;gap:0;justify-content:space-between}hea
 <div id="adjust" hidden>
 <label>濃淡<input id="str" type="range" min="0" max="1.3" step=".01"></label><label>亮度<input id="ev" type="range" min="-2" max="2" step=".01"></label><label>對比<input id="con" type="range" min="0.5" max="1.6" step=".01"></label><label>飽和<input id="sat" type="range" min="0" max="2" step=".01"></label><label>冷暖<input id="warm" type="range" min="-1" max="1" step=".01"></label><label>洋紅／綠<input id="tint" type="range" min="-1" max="1" step=".01"></label><label>褪色<input id="fade" type="range" min="0" max="0.15" step=".01"></label><label>顆粒<input id="grain" type="range" min="0" max="2" step=".01"></label><label>暗角<input id="vig" type="range" min="0" max="2" step=".01"></label><button id="zero">歸零</button><button id="drop" hidden>刪掉這卷</button><div id="name"><input id="fname" maxlength="16" placeholder="幫這卷底片取名" aria-label="底片名稱"><button id="keep">存成我的底片</button></div></div>
 <div id="mid"><button data-f="28">28</button><button data-f="35">35</button><button data-f="50">50</button><button id="mode">錄影</button><button id="tune" aria-pressed="false">設計底片</button></div>
-<div id="shoot"><button id="roll" aria-label="看拍好的">底片</button><button id="shutter" aria-label="快門"></button><label class="btn"><span>選照片</span><input id="file" type="file" accept="image/*" aria-label="選照片套用"></label></div></section>
+<div id="shoot"><div id="left"><button id="roll" aria-label="看拍好的">底片</button><button id="nine9">九宮格</button></div><button id="shutter" aria-label="快門"></button><label class="btn"><span>選照片</span><input id="file" type="file" accept="image/*" aria-label="選照片套用"></label></div></section>
 </div>
 <div id="view" hidden><div id="big"></div><div id="film"></div><div id="acts"><button id="save">存下來</button><button id="share" hidden>分享</button><button id="del">刪掉</button><button id="back">回去拍</button><span id="note">還沒存的照片，關掉頁面就會不見。</span></div></div>
 <style>
@@ -90,6 +92,14 @@ header{grid-area:1/2/2/3;padding:2px 4px;gap:0;justify-content:space-between}hea
 #table b{display:block;font-size:15px;line-height:1.25;margin-top:8px;overflow-wrap:anywhere}#table small{display:block;font-size:13px;color:var(--dim);margin-top:2px}
 </style>
 <div id="table" hidden><div class="top"><h2>色調表</h2><button id="shut">關閉</button></div><p>縮圖用的是你現在的畫面。名稱照各品牌官方頁；顏色是照官方描述調的近似值，不是原廠色彩檔，本頁與這些品牌無關。</p><div id="sets"></div></div>
+<style>
+#nine{position:fixed;inset:0;z-index:4;background:var(--bg);display:grid;grid-template-rows:minmax(0,1fr) auto;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+#nbox{display:grid;place-items:center;padding:12px;overflow:hidden}#nc{max-width:100%;max-height:100%;min-height:0;cursor:pointer;touch-action:manipulation}
+#npan{display:grid;gap:8px;padding:4px 12px 14px}#npan p{margin:0;font-size:14px;color:var(--dim);text-align:center}
+.row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.row button{flex:1 0 auto;padding:0 10px;font-size:15px}.row [aria-pressed=true]{background:var(--ink);color:#151617;font-weight:700}
+#none{background:var(--ink);color:#151617;font-weight:700}
+</style>
+<div id="nine" hidden><div id="nbox"><canvas id="nc" aria-label="九宮格，點一格換底片"></canvas></div><div id="npan"><p>點一格就換一卷底片</p><div class="row" id="nsets"></div><div class="row"><button id="nrand">隨機一組</button><button id="nrat">4:5</button><button id="nname" aria-pressed="true">色調名稱</button></div><div class="row"><button id="none">做成一張</button><button id="neach">分成九張</button><button id="nback">回去拍</button></div></div></div>
 <script src="samples.js"></script><script src="films.js"></script>
 <script>
 {
@@ -106,7 +116,7 @@ delete S.look;if(!find(S.film)){S.film='gr:7';S.set='gr'}let film=find(S.film);S
 const keep=()=>{try{localStorage.setItem('cam28',JSON.stringify(S))}catch(e){}};
 const cv=$('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:false});
 const video=document.createElement('video');video.playsInline=true;video.muted=true;video.setAttribute('playsinline','');
-let src=null,kind='demo',stream=null,facing='environment',raw=false,vmode=false,rec=null,demo=0;
+let hold=null,src=null,kind='demo',stream=null,facing='environment',raw=false,vmode=false,rec=null,demo=0;
 const say=t=>{$('msg').textContent=t;$('msg').hidden=!t};
 const FS=`precision highp float;varying vec2 u;uniform sampler2D t;uniform vec2 px,out_;uniform vec4 crop;uniform float k,p,s,l,wh,w,t0,b,gs,c0,g,v,q,str,ev,seed,mono,flip;uniform vec3 sh,md,hi,m;
 float h(vec2 x){vec3 a=fract(vec3(x.xyx)*.1031);a+=dot(a,a.yzx+33.33);return fract((a.x+a.y)*a.z);}
@@ -135,7 +145,7 @@ if(gl){const mk=(ty,s)=>{const o=gl.createShader(ty);gl.shaderSource(o,s);gl.com
 const size=()=>src===video?[video.videoWidth,video.videoHeight]:src?[src.width,src.height]:[3,4];
 // 手機主鏡頭多半約 24mm，用裁切換算成 28／35／50 的視角；匯入的照片 28 = 不裁
 function crop(a){const [W,H]=size(),z=kind==='photo'?28/S.f:24/S.f;let w=W,h=H;if(W/H>a)w=H*a;else h=W/a;w*=z;h*=z;
- let ox=0,oy=0;if(kind==='demo'&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const t=performance.now()/1000;ox=Math.sin(t*.35)*(W-w)*.3;oy=Math.sin(t*.27+1)*(H-h)*.2}
+ let ox=0,oy=0;if(kind==='demo'&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const t=(hold??performance.now())/1000;ox=Math.sin(t*.35)*(W-w)*.3;oy=Math.sin(t*.27+1)*(H-h)*.2}
  return [(W-w)/2+ox,(H-h)/2+oy,w,h]}
 const aspect=()=>{const [W,H]=size(),r=RATIOS[S.r][1];return W>H?r:1/r};
 const eff=F=>{const p={...D,...F.p};return {...p,k:p.k*S.con,s:p.s*S.sat,w:p.w+S.warm,t:p.t+S.tint,l:p.l+S.fade,g:p.g*S.grain,v:p.v*S.vig,e:p.e+S.ev}};
@@ -149,7 +159,7 @@ function fit(){const a=aspect(),W=$('finder').clientWidth,H=$('finder').clientHe
  if(rec)return;const k=Math.min(devicePixelRatio||1,1920/Math.max(w,h),1080/Math.min(w,h));fw=Math.round(w*k/2)*2;fh=Math.round(h*k/2)*2;if(cv.width!==fw||cv.height!==fh){cv.width=fw;cv.height=fh}dirty=true}
 new ResizeObserver(fit).observe($('finder'));
 let TH=[];
-function tick(now){requestAnimationFrame(tick);if(!gl||!src||(!$('view').hidden||!$('table').hidden)&&!rec)return;const live=src===video;if(live&&video.readyState<2)return;if(now-last<(live?0:kind==='demo'?30:90))return;last=now;
+function tick(now){requestAnimationFrame(tick);if(!gl||!src||(!$('view').hidden||!$('table').hidden||!$('nine').hidden)&&!rec)return;const live=src===video;if(live&&video.readyState<2)return;if(now-last<(live?0:kind==='demo'?30:90))return;last=now;
  if(live||dirty)up();dirty=false;const fl=live&&facing==='user';
  if(!rec&&TH.length&&fw>130&&fh>130){let t=null;const bx=$('looks').getBoundingClientRect();for(let j=0;j<TH.length&&!t;j++){const q=TH[ti++%TH.length],x=q.b.getBoundingClientRect();if(x.right>bx.left&&x.left<bx.right&&x.bottom>bx.top&&x.top<bx.bottom)t=q}if(t){draw(120,120,t.f,{flip:fl});t.k.drawImage(cv,0,fh-120,120,120,0,0,120,120)}}
  draw(fw,fh,film,{raw,flip:fl})}
@@ -175,7 +185,7 @@ async function snap(){if(!gl||!src)return;const a=aspect(),c=crop(a),lim=Math.mi
  cv.width=w;cv.height=h;up();draw(w,h,film);const o=document.createElement('canvas');o.width=w;o.height=h;o.getContext('2d').drawImage(cv,0,0);cv.width=fw;cv.height=fh;draw(fw,fh,film,{flip:src===video&&facing==='user'});
  $('blink').animate?.([{opacity:1},{opacity:0}],{duration:180});navigator.vibrate?.(15);
  const b=await new Promise(r=>o.toBlob(r,'image/jpeg',.93));add(b,'jpg')}
-function add(b,ext){const d=new Date(),z=n=>String(n).padStart(2,'0');shots.unshift({b,ext,u:URL.createObjectURL(b),n:`${(film.brand+'_'+film.n).replace(/[^\w\u4e00-\u9fff]+/g,'-').replace(/-+$/,'')}_${d.getFullYear()}${z(d.getMonth()+1)}${z(d.getDate())}_${z(d.getHours())}${z(d.getMinutes())}${z(d.getSeconds())}.${ext}`});cur=0;roll()}
+function add(b,ext,label){const d=new Date(),z=n=>String(n).padStart(2,'0');shots.unshift({b,ext,u:URL.createObjectURL(b),n:`${(label||film.brand+'_'+film.n).replace(/[^\w\u4e00-\u9fff]+/g,'-').replace(/-+$/,'')}_${d.getFullYear()}${z(d.getMonth()+1)}${z(d.getDate())}_${z(d.getHours())}${z(d.getMinutes())}${z(d.getSeconds())}.${ext}`});cur=0;roll()}
 const el=(s,big)=>{const e=document.createElement(s.ext==='jpg'?'img':'video');e.src=s.u;if(s.ext!=='jpg'){e.muted=!big;e.playsInline=true;e.controls=!!big;e.loop=true}else e.alt='拍好的照片';return e};
 const roll=()=>{$('roll').replaceChildren(shots.length?el(shots[0]):'底片')};
 function startRec(){if(!cv.captureStream||!window.MediaRecorder){$('start').hidden=false;$('open').hidden=kind!=='demo';say('這個瀏覽器不能錄影，拍照可以用。');return}
@@ -195,6 +205,26 @@ $('roll').onclick=()=>{if(!rec)show()};$('back').onclick=()=>{$('view').hidden=t
 $('del').onclick=()=>{const [s]=shots.splice(cur,1);URL.revokeObjectURL(s.u);roll();show()};
 $('share').onclick=()=>navigator.share({files:[fileOf(shots[cur])]}).catch(()=>{});
 $('save').onclick=async()=>{const s=shots[cur];try{if(dl){await dl.save({filename:s.n,data:s.b});$('note').textContent='已送出存檔。'}else if(window.claude)$('note').textContent=s.ext==='jpg'?'這裡不能直接存檔，請長按照片，選「儲存圖片」。':'這裡不能存影片，請用手機瀏覽器打開這一頁。';else{const a=document.createElement('a');a.href=s.u;a.download=s.n;a.click();$('note').textContent='已存到下載。'}}catch(e){$('note').textContent=s.ext==='jpg'?'沒有存成。可以長按照片，選「儲存圖片」。':'沒有存成，再按一次試試。'}};
+// 九宮格：凍住當下畫面，一次套九卷
+const PICK={mix:['gr:7','gr:6','gr:5','leica:13','leica:10','leica:11','fuji:3','fuji:1','fuji:9'],gr:[7,6,0,8,9,10,11,2,5].map(i=>'gr:'+i),leica:[1,2,13,12,10,11,18,16,4].map(i=>'leica:'+i),fuji:[0,1,2,3,8,9,10,11,12].map(i=>'fuji:'+i)};
+const NR=[['4:5',1080,1350],['1:1',1080,1080],['9:16',1080,1920]];let N={set:'mix',r:0,name:true,ids:[]},old=null,busy=false;
+const pool=()=>N.set==='mix'?SETS.flatMap(b=>b.films):N.set==='my'?[...mine,...SETS.flatMap(b=>b.films)]:SETS.find(b=>b.id===N.set).films;
+const NB={'RICOH GR':'GR',LEICA:'Leica',FUJIFILM:'Fujifilm'};
+function cells(k){const [,W,H]=NR[N.r],g=12,p=24,lb=N.name?34:0,w=(W-p*2-g*2)/3,h=(H-p*2-g*2-lb*3)/3;return N.ids.map((id,i)=>({f:find(id),x:(p+i%3*(w+g))*k,y:(p+(i/3|0)*(h+lb+g))*k,w:w*k,h:h*k,lb:lb*k}))}
+function ndraw(cx,k){const [,W,H]=NR[N.r],C=cells(k);cx.canvas.width=W*k;cx.canvas.height=H*k;cx.fillStyle='#151617';cx.fillRect(0,0,W*k,H*k);const w=Math.round(C[0].w),h=Math.round(C[0].h);cv.width=w;cv.height=h;up();
+ cx.textBaseline='middle';for(const c of C){draw(w,h,c.f);cx.drawImage(cv,Math.round(c.x),Math.round(c.y));if(c.lb){const t=(NB[c.f.brand]?NB[c.f.brand]+' ':'')+c.f.n;let z=23*k;do{cx.font=`600 ${z}px "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif`;z-=k}while(cx.measureText(t).width>c.w&&z>12*k);cx.fillStyle='#f3f2ee';cx.fillText(t,c.x,c.y+c.h+c.lb*.55)}}}
+const nprev=()=>ndraw($('nc').getContext('2d'),1);
+function nui(){$('nsets').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===N.set));$('nrat').textContent=NR[N.r][0];$('nname').setAttribute('aria-pressed',N.name)}
+function nset(s){N.set=s;N.ids=s==='my'?[...mine.map(f=>f.id),...PICK.mix].slice(0,9):[...PICK[s]];nprev();nui()}
+function nopen(){if(!gl||!src||rec||src===video&&video.readyState<2)return;hold=performance.now();const [w,h]=size(),c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(src,0,0,w,h);old=src;src=c;$('nine').hidden=false;
+ $('nsets').replaceChildren(...[['mix','混搭'],['gr','GR'],['leica','Leica'],['fuji','Fujifilm'],...(mine.length?[['my','我的']]:[])].map(([i,n])=>{const b=document.createElement('button');b.textContent=n;b.dataset.s=i;b.onclick=()=>nset(i);return b}));nset(N.set==='my'&&!mine.length?'mix':N.set)}
+function nclose(){if(old)src=old;old=null;hold=null;$('nine').hidden=true;cv.width=fw;cv.height=fh;dirty=true}
+$('nine9').onclick=nopen;$('nback').onclick=nclose;$('nrat').onclick=()=>{N.r=(N.r+1)%3;nprev();nui()};$('nname').onclick=()=>{N.name=!N.name;nprev();nui()};
+$('nrand').onclick=()=>{const p=[...pool()];for(let i=p.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[p[i],p[j]]=[p[j],p[i]]}N.ids=p.slice(0,9).map(f=>f.id);nprev()};
+$('nc').onclick=e=>{const b=$('nc').getBoundingClientRect(),k=NR[N.r][1]/b.width,x=(e.clientX-b.left)*k,y=(e.clientY-b.top)*k,i=cells(1).findIndex(c=>x>=c.x&&x<=c.x+c.w&&y>=c.y&&y<=c.y+c.h+c.lb);if(i<0)return;const p=pool(),n=p.length;let j=p.findIndex(f=>f.id===N.ids[i]);for(let q=0;q<n;q++){j=(j+1)%n;if(!N.ids.includes(p[j].id)){N.ids[i]=p[j].id;break}}nprev()};
+const blob=c=>new Promise(r=>c.toBlob(r,'image/jpeg',.93));
+$('none').onclick=async()=>{if(busy)return;busy=true;try{const o=document.createElement('canvas');ndraw(o.getContext('2d'),2);const b=await blob(o);nclose();add(b,'jpg','nine-looks');show()}finally{busy=false}};
+$('neach').onclick=async()=>{if(busy)return;busy=true;try{const fs=N.ids.map(find),a=aspect(),c=crop(a),k=Math.max(1,1600/Math.max(c[2],c[3])),w=Math.round(c[2]*k),h=Math.round(c[3]*k),out=[];for(const f of fs){cv.width=w;cv.height=h;up();draw(w,h,f);const o=document.createElement('canvas');o.width=w;o.height=h;o.getContext('2d').drawImage(cv,0,0);out.push([await blob(o),f.brand+'_'+f.n])}nclose();for(const [b,l] of out.reverse())add(b,'jpg',l);show()}finally{busy=false}};
 // 介面
 function pick(f){film=f;S.film=f.id;if(kind==='demo'&&wantDemo()!==demo)loadDemo(wantDemo());ui()}
 function strip(){const B=sets().find(b=>b.id===S.set)||sets()[0];TH=[];$('looks').replaceChildren(...B.films.map(f=>{const b=document.createElement('button'),c=document.createElement('canvas'),t=document.createElement('span');c.width=c.height=120;t.textContent=f.n;b.dataset.id=f.id;b.append(c,t);b.onclick=()=>pick(f);TH.push({f,b,k:c.getContext('2d')});return b}));
@@ -218,7 +248,7 @@ for(const k in Z)$(k).oninput=e=>{S[k]=+e.target.value;keep()};
 function ui(){keep();$('looks').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===film.id));F.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.f===S.f));$('ratio').textContent=RATIOS[S.r][0];$('grid').setAttribute('aria-pressed',S.grid);$('lines').hidden=!S.grid;$('tune').setAttribute('aria-pressed',!$('adjust').hidden);$('mode').setAttribute('aria-pressed',vmode);$('shutter').classList.toggle('v',vmode);$('shutter').setAttribute('aria-label',vmode?'開始或停止錄影':'快門');for(const k in Z)$(k).value=S[k];$('drop').hidden=!film.id.startsWith('my:');$('brands').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===S.set));$('tag').firstChild.textContent=film.brand+'　'+film.n+(film.code?'（'+film.code+'）':'');$('tag').lastChild.textContent=film.d}
 cv.onpointerdown=()=>{raw=true};for(const e of ['pointerup','pointercancel','pointerleave'])cv.addEventListener(e,()=>{raw=false});cv.oncontextmenu=e=>e.preventDefault();
 const FE=document.documentElement;if(FE.requestFullscreen&&document.fullscreenEnabled){$('full').hidden=false;$('full').onclick=()=>(document.fullscreenElement?document.exitFullscreen():FE.requestFullscreen({navigationUI:'hide'})).catch(()=>{});document.addEventListener('fullscreenchange',()=>{$('full').textContent=document.fullscreenElement?'退出':'全螢幕'})}
-addEventListener('keydown',e=>{if(e.code==='Space'&&$('view').hidden&&!/BUTTON|INPUT/.test(e.target.tagName)){e.preventDefault();fire()}});
+addEventListener('keydown',e=>{if(e.code==='Space'&&$('view').hidden&&$('nine').hidden&&$('table').hidden&&!/BUTTON|INPUT/.test(e.target.tagName)){e.preventDefault();fire()}});
 strip();ui();center();if(imgs.length)loadDemo(wantDemo());
 }
 </script></body></html>
