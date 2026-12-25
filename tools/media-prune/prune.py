@@ -4,7 +4,7 @@ python tools/media-prune/prune.py            只列出會刪哪些（不動檔�
 python tools/media-prune/prune.py --apply    真的刪
 
 一個檔案要同時符合才會刪：
-1. 至少被一列佇列引用（IG、Threads、FB 三個佇列都看）；
+1. 至少被一列佇列引用（IG、Threads、FB、YouTube 四個佇列都看）；
 2. 引用它的每一列狀態都是「已發」（有任何一列是待發、失敗、逾時、取消、範例就留著）；
 3. 最後一次發出的預定時間已經過了 GRACE_DAYS 天（留時間給補發）。
 沒被任何佇列引用的檔案不刪，只列出來。不碰 photos/、videos/，不需要任何 token。
@@ -24,18 +24,20 @@ PREFIX = re.compile(
     r"^https://(jay0916746661\.github\.io/jimframe-site"
     r"|raw\.githubusercontent\.com/jay0916746661/jimframe-site/(refs/heads/)?main)/"
 )
-# (佇列檔, 放素材的欄位, 分隔符號)
+# (佇列檔, 放素材的欄位, 分隔符號, 狀態欄, 時間欄)
+# YouTube 常比 IG 晚幾天上，漏看它會把還沒上傳的影片刪掉（2026-12-25 補上）
 QUEUES = [
-    ("tools/meta-poster/ig_queue.csv", "media", None),
-    ("tools/meta-poster/fb_queue.csv", "media", None),
-    ("tools/threads-poster/queue.csv", "image_url", "|"),
+    ("tools/meta-poster/ig_queue.csv", "media", None, "status", "publish_at"),
+    ("tools/meta-poster/fb_queue.csv", "media", None, "status", "publish_at"),
+    ("tools/threads-poster/queue.csv", "image_url", "|", "status", "publish_at"),
+    ("tools/yt-poster/yt_queue.csv", "檔案", "|", "狀態", "時間"),
 ]
 
 
 def refs():
     """回傳 {相對路徑: [(狀態, 預定時間), ...]}"""
     out = {}
-    for path, col, sep in QUEUES:
+    for path, col, sep, st, at in QUEUES:
         f = ROOT / path
         if not f.exists():
             continue
@@ -44,7 +46,7 @@ def refs():
                 for p in (r.get(col) or "").split(sep):
                     p = PREFIX.sub("", p.strip()).split("?")[0]
                     if p.startswith("social/media/"):
-                        out.setdefault(p, []).append(((r.get("status") or "").strip(), (r.get("publish_at") or "").strip()))
+                        out.setdefault(p, []).append(((r.get(st) or "").strip(), (r.get(at) or "").strip()))
     return out
 
 
