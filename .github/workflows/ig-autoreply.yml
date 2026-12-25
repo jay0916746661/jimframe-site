@@ -52,6 +52,7 @@ jobs:
         continue-on-error: true
         env:
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          IG_LOGIN_TOKENS: "${{ secrets.IG_LOGIN_TOKENS }},${{ secrets.IG_LOGIN_TOKENS_2 }}"
           IG_ACCOUNT: ${{ github.event.inputs.account || '' }}
           IG_KEYWORD: ${{ github.event.inputs.keyword || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}

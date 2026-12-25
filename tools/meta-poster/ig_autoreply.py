@@ -8,7 +8,7 @@
 import csv, json, os, sys, requests
 from datetime import datetime, timezone, timedelta
 sys.path.insert(0, os.path.dirname(__file__))
-from meta import get, pages, API
+from meta import get, pages, API, IG_API, HOST, ig_login_accounts
 
 HERE = os.path.dirname(__file__)
 DRY = os.environ.get("DRY_RUN", "1") != "0"
@@ -68,6 +68,19 @@ perms = {p["permission"] for p in get("me/permissions").get("data", []) if p.get
 print("已授權：", ", ".join(sorted(perms)))
 print("私訊權限：", "有" if "instagram_manage_messages" in perms else "沒有（只會公開回網址）")
 PAGES = {(p.get("instagram_business_account") or {}).get("username"): p for p in pages()}
+# 沒綁粉專的帳號（jimframe…）：用「Instagram 登入」權杖，走 graph.instagram.com
+LOGIN = ig_login_accounts() if os.environ.get("IG_LOGIN_TOKENS", "").strip(", \n") else {}
+
+
+def login_can_dm(tok):
+    """讀得到對話清單＝權杖有私訊權限。只看成功或失敗，不印任何對話內容。"""
+    try:
+        get("me/conversations", tok, platform="instagram", limit=1)
+        return True, ""
+    except RuntimeError as e:
+        return False, str(e)[:160]
+
+
 since = datetime.now(timezone.utc) - timedelta(days=7)
 
 
@@ -83,10 +96,18 @@ rows, budget = [], MAX
 for cf in CONF:
     acct, kw, link = cf["account"], cf["keyword"], cf["link"].strip()
     page = PAGES.get(acct)
-    if not page:
+    if page:
+        igid, tok, base = page["instagram_business_account"]["id"], page["access_token"], API
+        dm_url, can_dm = f"{API}/{page['id']}/messages", "instagram_manage_messages" in perms
+    elif acct in LOGIN:
+        igid, tok = LOGIN[acct]
+        base = HOST.get(tok, IG_API)
+        dm_url = f"{base}/{igid}/messages"
+        can_dm, why = login_can_dm(tok)
+        print(f"[{acct}] Instagram 登入權杖，私訊權限：{'有' if can_dm else '沒有｜' + why}")
+    else:
         print(f"[{acct}] 找不到（粉專沒綁這個 IG 或權杖沒勾它），跳過")
         continue
-    igid, tok, page_id = page["instagram_business_account"]["id"], page["access_token"], page["id"]
     dm_text, ok_txt, fb_txt = fill(cf["dm_text"], link), fill(cf["public_ok"], link), fill(cf["public_fallback"], link)
     if not link and "{caption_digest}" not in cf["dm_text"]:
         print(f"[{acct}] 沒有網址也沒有 {{caption_digest}}，跳過")
@@ -116,18 +137,18 @@ for cf in CONF:
         if DRY:
             row["dm"], row["public"] = "（會試私訊：" + dm_now[:60].replace("\n", " ") + "…）", f"（成功回：{ok_txt}；失敗回：{fb_txt}）"
         else:
-            if "instagram_manage_messages" not in perms:
+            if not can_dm:
                 row["dm"], public = "略過（權杖沒有私訊權限）", fb_txt
             else:
                 try:
-                    post(f"{API}/{page_id}/messages", {"recipient": json.dumps({"comment_id": c["id"]}),
+                    post(dm_url, {"recipient": json.dumps({"comment_id": c["id"]}),
                                                        "message": json.dumps({"text": dm_now}, ensure_ascii=False),
                                                        "access_token": tok}, tok)
                     row["dm"], public = "成功", ok_txt
                 except RuntimeError as e:
                     row["dm"], row["note"], public = "失敗", str(e)[:200], fb_txt
             try:
-                post(f"{API}/{c['id']}/replies", {"message": public, "access_token": tok}, tok)
+                post(f"{base}/{c['id']}/replies", {"message": public, "access_token": tok}, tok)
                 row["public"] = public
             except RuntimeError as e:
                 row["public"] = "失敗"
