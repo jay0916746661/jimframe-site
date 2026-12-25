@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>九大香調對照表｜香水101</title>
+  <meta name="description" content="香水101 整理的九大香調對照表，收藏起來，下次逛香水櫃對照看。">
+  <style>
+    :root {
+      --bg: #f2f2f7;
+      --surface: #ffffff;
+      --label: #1d1d1f;
+      --label-2: rgba(60, 60, 67, 0.68);
+      --separator: rgba(60, 60, 67, 0.16);
+      --fill: rgba(118, 118, 128, 0.12);
+      --tint: #007aff;
+      --tint-soft: rgba(0, 122, 255, 0.12);
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 6px 20px rgba(0, 0, 0, 0.04);
+      --font-text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+      --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+      --radius-l: 18px;
+      --radius-m: 12px;
+      --gutter: 18px;
+      --content: 760px;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --surface: #1c1c1e;
+        --label: #f5f5f7;
+        --label-2: rgba(235, 235, 245, 0.68);
+        --separator: rgba(84, 84, 88, 0.6);
+        --fill: rgba(118, 118, 128, 0.24);
+        --tint: #0a84ff;
+        --tint-soft: rgba(10, 132, 255, 0.2);
+        --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+        color-scheme: dark;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--label);
+      font-family: var(--font-text);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: var(--tint); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    :focus-visible { outline: 3px solid var(--tint); outline-offset: 2px; border-radius: 6px; }
+
+    .wrap {
+      width: min(100% - 2 * var(--gutter), var(--content));
+      margin: 0 auto;
+      padding: 36px 0 56px;
+    }
+    header { margin-bottom: 24px; }
+    .eyebrow {
+      margin: 0 0 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--label-2);
+      letter-spacing: 0.02em;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font: 700 clamp(28px, 6vw, 40px)/1.15 var(--font-display);
+      letter-spacing: -0.025em;
+    }
+    .lead {
+      margin: 0;
+      color: var(--label-2);
+      font-size: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    @media (min-width: 600px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .card {
+      background: var(--surface);
+      border: 0.5px solid var(--separator);
+      border-radius: var(--radius-l);
+      padding: 18px 18px 16px;
+      box-shadow: var(--shadow);
+      min-width: 0;
+    }
+    .card-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+    .card-name {
+      margin: 0;
+      font: 700 20px/1.25 var(--font-display);
+      letter-spacing: -0.015em;
+      overflow-wrap: anywhere;
+    }
+    .card-year {
+      flex: none;
+      font-size: 13px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--tint);
+      background: var(--tint-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .card-summary {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--label);
+    }
+    .card-note {
+      margin: 0;
+      font-size: 14px;
+      color: var(--label-2);
+      overflow-wrap: anywhere;
+    }
+
+    .cta-box {
+      margin-top: 28px;
+      padding: 20px;
+      background: var(--surface);
+      border: 0.5px solid var(--separator);
+      border-radius: var(--radius-l);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .cta-text {
+      margin: 0;
+      font-size: 15px;
+      color: var(--label-2);
+    }
+    .follow-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      align-self: flex-start;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--tint);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .follow-btn:hover { text-decoration: none; opacity: 0.92; }
+    #subscribe { min-height: 0; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="eyebrow">香水101｜一張看完</p>
+      <h1>九大香調對照表</h1>
+      <p class="lead">這是香水101 整理的九大香調對照表，收藏起來，下次逛香水櫃對照看。</p>
+    </header>
+
+    <ol class="grid" aria-label="九大香調">
+      <li class="card">
+        <div class="card-head">
+          <h2 class="card-name">Cologne</h2>
+          <span class="card-year">1709</span>
+        </div>
+        <p class="card-summary">清爽柑橘，最早的古龍水</p>
+        <p class="card-note">在德國科隆賣出名的柑橘花香水，古龍水的名字就是從這座城來的。</p>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <h2 class="card-name">Fougère</h2>
+          <span class="card-year">1882</span>
+        </div>
+        <p class="card-summary">蕨類調，男香的老祖宗</p>
+        <p class="card-note">名字來自 Houbigant 的 Fougère Royale。</p>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <h2 class="card-name">Chypre</h2>
+          <span class="card-year">1917</span>
+        </div>
+        <p class="card-summary">柑橘配橡木苔，優雅帶點苦</p>
+        <p class="card-note">來自 Coty 的 Chypre。</p>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <h2 class="card-name">Aldehydic</h2>
+          <span class="card-year">1921</span>
+        </div>
+        <p class="card-summary">醛香，閃亮的肥皂感</p>
+        <p class="card-note">代表作是 Chanel N°5。</p>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <h2 class="card-name">Leather</h2>
+          <span class="card-year">1924</span>
+        </div>
+        <p class="card-summary">皮革調，像新皮包</p>
+        <p class="card-note">代表作是 Chanel Cuir de Russie。</p>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <h2 class="card-name">Amber</h2>
+          <span class="card-year">1925</span>
+        </div>
+        <p class="card-summary">琥珀調，溫暖香甜</p>
+        <p class="card-note">代表作是 Guerlain Shalimar。</p>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <h2 class="card-name">Aquatic</h2>
+          <span class="card-year">1988</span>
+        </div>
+        <p class="card-summary">水生調，海風和乾淨的衣服</p>
+        <p class="card-note">代表作是 Davidoff Cool Water。</p>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <h2 class="card-name">Gourmand</h2>
+          <span class="card-year">1992</span>
+        </div>
+        <p class="card-summary">美食調，聞起來像甜點</p>
+        <p class="card-note">代表作是 Mugler Angel。</p>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <h2 class="card-name">Woody</h2>
+          <span class="card-year">2006</span>
+        </div>
+        <p class="card-summary">木質調，乾淨安靜的木頭</p>
+        <p class="card-note">代表作是 Hermès Terre d'Hermès。</p>
+      </li>
+    </ol>
+
+    <footer class="cta-box">
+      <p class="cta-text">想看更多香水背後的故事與香調介紹，歡迎追蹤 Instagram。</p>
+      <a class="follow-btn" href="https://www.instagram.com/perfume101tw/" target="_blank" rel="noopener noreferrer">追蹤 @perfume101tw</a>
+      <div id="subscribe"></div>
+    </footer>
+  </main>
+</body>
+</html>
