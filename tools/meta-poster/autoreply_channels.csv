@@ -29,3 +29,7 @@
 "0","brand.origins.tw","品牌","","先填網站或整理頁網址再把 enabled 改成 1","",""
 "0","flower.origins","花語","","先填網站或整理頁網址再把 enabled 改成 1","",""
 "0","taiwan.mountainsea","路線","","先填網站或整理頁網址再把 enabled 改成 1","",""
+"1","jimframe","街拍機","https://jay0916746661.github.io/jimframe-site/cam/","嗨！謝謝你留言「街拍機」📷
+街拍機 28 在這裡，手機打開就能拍，56 種底片可以選 👉 {link}
+如果鏡頭打不開，點右上角選單，改用 Chrome 或 Safari 開就可以。
+拍到喜歡的，歡迎傳給我看 🙂","已經私訊給你囉 📩 沒看到的話，點一下「訊息請求」","網址在這裡：{link_short}，用手機的 Chrome 或 Safari 打開 📷"
