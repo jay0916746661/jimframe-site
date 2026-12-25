@@ -1,0 +1,91 @@
+{
+  "id": "coffee101_trial_tech",
+  "brand": "咖啡101",
+  "tag": "Espresso｜1911",
+  "accent": ["#e9b384", "#b5562c"],
+  "tts": {"engine": "elevenlabs"},
+  "look": {"key": 55, "bpm": 92, "mode": "major"},
+  "images": {
+    "caffe": {
+      "src": "01_gran_caffe_schenardi_viterbo.jpg",
+      "credit": "照片：Daderot／Wikimedia Commons（CC0 1.0）"
+    },
+    "bezzera": {
+      "src": "02_bezzera_1906_milan_expo.jpg",
+      "credit": "照片：Bezzera Spa／Wikimedia Commons（Public Domain）"
+    },
+    "extraction": {
+      "src": "03_espresso_machine_extraction.jpg",
+      "credit": "照片：Chevanon Photography／Wikimedia Commons（CC0 1.0）"
+    },
+    "crema": {
+      "src": "04_espresso_crema_cup.jpg",
+      "credit": "照片：Jubair1985／Wikimedia Commons（CC0 1.0）"
+    }
+  },
+  "lines": [
+    {
+      "zh": "同一杯濃縮，坐下來喝，價格直接翻倍。",
+      "say": "同一杯濃縮，坐下來喝，價格直接翻倍。",
+      "en": "Same espresso. Sit down, and the price doubles.",
+      "hl": ["坐下來喝", "翻倍"],
+      "v": ["cmp", "站著喝 €1", "坐著喝 €2", "義大利咖啡館常見的兩種價目"]
+    },
+    {
+      "zh": "義大利咖啡館先結帳，再靠著吧台喝。",
+      "say": "義大利咖啡館先結帳，再靠著吧台喝。",
+      "en": "In an Italian café, you pay first and drink at the counter.",
+      "hl": ["先結帳", "吧台"],
+      "v": ["photo", "caffe", "義大利歷史咖啡館 Gran Caffè Schenardi", "wide"]
+    },
+    {
+      "zh": "這不是誰比較急，而是從 1911 年的限價令開始。",
+      "say": "這不是誰比較急，而是從一九一一年的限價令開始。",
+      "en": "It wasn't about rushing. It started with a 1911 price cap.",
+      "hl": ["1911 年", "限價令"],
+      "v": ["year", "1911", "義大利當局對民生必需品實施最高限價"]
+    },
+    {
+      "zh": "咖啡被列為必需品，店家把座位服務分開收費。",
+      "say": "咖啡被列為必需品，店家把座位服務分開收費。",
+      "en": "Coffee was capped as a necessity, so bars charged extra for seats.",
+      "hl": ["必需品", "座位服務"],
+      "v": ["photo", "bezzera", "1906 年米蘭萬國博覽會的 Bezzera 義式咖啡機", "wide"]
+    },
+    {
+      "zh": "站著叫 al banco，坐著叫 al tavolo，價目至今分開標。",
+      "say": "站著叫阿爾班科，坐著叫阿爾塔沃洛，價目至今分開標。",
+      "en": "Al banco at the bar, al tavolo at a table. Still priced apart today.",
+      "hl": ["al banco", "al tavolo"],
+      "v": ["word", "al banco / al tavolo", "吧台價與座位價至今分開標示"]
+    },
+    {
+      "zh": "專業點在於，9 大氣壓萃出的 30 毫升濃縮，香氣幾分鐘就衰退。",
+      "say": "專業點在於，九大氣壓萃出的三十毫升濃縮，香氣幾分鐘就衰退。",
+      "en": "At 9 bars, a 30 ml shot's crema and aromas fade within minutes.",
+      "hl": ["9 大氣壓", "幾分鐘"],
+      "v": ["photo", "extraction", "25–30 秒高壓萃取，單份不超過 30 ml", "wide"]
+    },
+    {
+      "zh": "吧台平均出杯 30 秒，兩三口就喝完。",
+      "say": "吧台平均出杯三十秒，兩三口就喝完。",
+      "en": "Average bar service takes 30 seconds, finished in three sips.",
+      "hl": ["30 秒", "兩三口"],
+      "v": ["num", 30, "", "秒", "義大利吧台平均出杯時間（約 30 秒）"]
+    },
+    {
+      "zh": "趁表層 crema 還厚實、溫度剛好，吧台就是最佳賞味點。",
+      "say": "趁表層克雷瑪還厚實，溫度剛好，吧台就是最佳賞味點。",
+      "en": "While the crema is thick and hot, the counter is the sweet spot.",
+      "hl": ["crema", "最佳賞味點"],
+      "v": ["photo", "crema", "剛萃取完成的義式濃縮與表層 crema", "wide"]
+    },
+    {
+      "zh": "如果價格翻倍，你會站著喝，還是買一個座位？",
+      "say": "如果價格翻倍，你會站著喝，還是買一個座位？",
+      "en": "If the price doubles, would you stand or pay for a seat?",
+      "hl": ["站著喝", "座位"],
+      "v": ["chips", ["站著喝 al banco", "坐著喝 al tavolo"], "留言告訴我你的選擇"]
+    }
+  ]
+}
