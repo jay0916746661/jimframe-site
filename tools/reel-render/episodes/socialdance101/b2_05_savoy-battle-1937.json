@@ -1,0 +1,215 @@
+{
+  "id": "sd101_b2_05_savoy-battle-1937",
+  "tag": "1937 Savoy Ballroom｜樂團大戰",
+  "channel": "Social Dance 101",
+  "audio": "social/media/socialdance101/b2_05_savoy-battle-1937.mp4",
+  "T": {
+    "starts": [0.0, 2.8, 6.3, 8.3, 10.7, 12.7, 14.9, 17.3, 19.9, 21.9],
+    "duration": 25.5
+  },
+  "palette": {
+    "OR": "#ff7a1a",
+    "NV": "#14213d",
+    "TL": "#0f8b8d",
+    "CO": "#e8472f",
+    "IK": "#16161a",
+    "PU": "#5b2a86",
+    "PA": "#fbf6ee",
+    "WH": "#ffffff",
+    "GD": "#ffc85a"
+  },
+  "photos": {
+    "bg": {
+      "file": "bg.jpg",
+      "author": "James J. Kriegsmann",
+      "title": "Benny Goodman",
+      "year": "1942",
+      "license": "公有領域",
+      "source": "Wikimedia Commons: File:Benny Goodman 1942.jpg"
+    },
+    "sv": {
+      "file": "sv.jpg",
+      "author": "佚名",
+      "title": "Savoy Ballroom 舞池 (刊於 Life)",
+      "year": "1936",
+      "license": "公有領域",
+      "source": "Wikimedia Commons: File:Dancing at the Savoy Ballroom 1936.jpg"
+    }
+  },
+  "lines": [
+    {
+      "zh": "搖擺之王，在 Savoy 輸了。",
+      "en": "The King of Swing lost at the Savoy.",
+      "hl": ["輸了"]
+    },
+    {
+      "zh": "1937年5月11日，紐約 Harlem。",
+      "en": "May 11, 1937, Harlem, New York.",
+      "hl": ["1937年5月11日"]
+    },
+    {
+      "zh": "Benny Goodman 樂團來挑戰。",
+      "en": "Benny Goodman's band came to challenge.",
+      "hl": ["Benny Goodman"]
+    },
+    {
+      "zh": "對手是 Savoy 的當家樂團。",
+      "en": "The opponent: the Savoy's house band.",
+      "hl": ["當家樂團"]
+    },
+    {
+      "zh": "領隊是鼓手 Chick Webb。",
+      "en": "Led by drummer Chick Webb.",
+      "hl": ["Chick Webb"]
+    },
+    {
+      "zh": "將近5000人擠進舞廳。",
+      "en": "Nearly 5,000 people packed inside.",
+      "hl": ["5000人"]
+    },
+    {
+      "zh": "門外還有好幾千人進不去。",
+      "en": "Thousands more were stuck outside.",
+      "hl": ["好幾千人"]
+    },
+    {
+      "zh": "沒有評審，只看觀眾的掌聲。",
+      "en": "No judges, just the crowd's applause.",
+      "hl": ["掌聲"]
+    },
+    {
+      "zh": "最後，Chick Webb 贏了。",
+      "en": "In the end, Chick Webb won.",
+      "hl": ["贏了"]
+    },
+    {
+      "zh": "你覺得主場優勢有多大？",
+      "en": "How big do you think home advantage was?",
+      "hl": ["主場優勢"]
+    }
+  ],
+  "scenes": [
+    {
+      "type": "stamp_title",
+      "params": {
+        "bg": "OR",
+        "light": true,
+        "circle": "NV",
+        "mode": "slam",
+        "title": "輸了",
+        "title_size": 270,
+        "sub": "The King of Swing",
+        "sub_color": "NV"
+      }
+    },
+    {
+      "type": "number_roll",
+      "params": {
+        "bg": "NV",
+        "light": false,
+        "circle": "TL",
+        "year_from": 1900,
+        "year_to": 1937,
+        "month": "5月",
+        "day_from": 1,
+        "day_to": 11,
+        "sub": "Harlem, New York"
+      }
+    },
+    {
+      "type": "photo_card",
+      "params": {
+        "bg": "TL",
+        "light": false,
+        "circle": "NV",
+        "photo": "bg",
+        "enter": "left",
+        "angle": -5,
+        "card_height": 620,
+        "title": "BENNY GOODMAN",
+        "title_size": 66,
+        "sub": "King of Swing"
+      }
+    },
+    {
+      "type": "vs_cards",
+      "params": {
+        "bg": "CO",
+        "light": false,
+        "circle": "IK",
+        "left": ["BENNY", "GOODMAN"],
+        "right_top": "SAVOY",
+        "right_mid": "當家樂團",
+        "right_sub": "house band"
+      }
+    },
+    {
+      "type": "drum_beat",
+      "params": {
+        "bg": "IK",
+        "light": false,
+        "circle": [46, 46, 56],
+        "title": "CHICK WEBB",
+        "sub": "鼓手"
+      }
+    },
+    {
+      "type": "photo_card",
+      "params": {
+        "bg": "OR",
+        "light": true,
+        "circle": "NV",
+        "photo": "sv",
+        "enter": "top",
+        "angle": 3,
+        "card_height": 500,
+        "count_prefix": "將近",
+        "count_to": 5000
+      }
+    },
+    {
+      "type": "crowd_dots",
+      "params": {
+        "bg": "PU",
+        "light": false,
+        "circle": [70, 32, 108],
+        "box_label": "SAVOY",
+        "title": "門外",
+        "sub": "+ 好幾千人"
+      }
+    },
+    {
+      "type": "strike_pulse",
+      "params": {
+        "bg": "NV",
+        "light": false,
+        "strike_text": "評審",
+        "pulse_text": "掌聲"
+      }
+    },
+    {
+      "type": "stamp_title",
+      "params": {
+        "bg": "OR",
+        "light": true,
+        "circle": "NV",
+        "mode": "stamp",
+        "title": "CHICK WEBB",
+        "stamp": "勝",
+        "stamp_color": "CO",
+        "confetti": true
+      }
+    },
+    {
+      "type": "question_cta",
+      "params": {
+        "bg": "TL",
+        "light": false,
+        "circle": "NV",
+        "symbol": "？",
+        "options": ["主場優勢很大", "其實沒差"],
+        "handle": "@socialdance101"
+      }
+    }
+  ]
+}

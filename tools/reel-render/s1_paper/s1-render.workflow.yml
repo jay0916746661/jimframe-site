@@ -1,0 +1,83 @@
+name: S1 紙卡動畫渲染（手動）
+
+# 讀 tools/reel-render/episodes/<頻道>/<集>.json，
+# 以 2 核心平行渲染兩段 raw 影像，再串 ffmpeg 合成配音與 sfx.py 音效，
+# 成品傳到 Release「reel-renders」（不進 repo），同時留 artifact。
+# 不發文、不改佇列。
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "episode JSON 路徑"
+        required: true
+        default: "tools/reel-render/episodes/socialdance101/b2_05_savoy-battle-1937.json"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/reel-render
+            social/media/socialdance101
+          persist-credentials: false
+
+      - name: 安裝 ffmpeg 與字型
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-cjk-extra fonts-liberation
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安裝 Python 套件
+        run: pip install -q pillow numpy
+
+      - name: 2 核心平行渲染與混音
+        run: |
+          set -euo pipefail
+          EP="${{ inputs.episode }}"
+          python3 -m json.tool "$EP" > /dev/null
+          NAME=$(basename "$EP" .json)
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+
+          TOTAL=$(python3 -c "import json; ep=json.load(open('$EP')); print(int(round(float(ep['T']['duration'])*30)))")
+          MID=$((TOTAL / 2))
+          echo "Rendering $NAME: total=$TOTAL frames, split at $MID"
+
+          mkdir -p out /tmp/s1_work
+          python3 -u tools/reel-render/s1_paper/render.py "$EP" --start 0 --end "$MID" --raw-out /tmp/s1_work/part1.raw &
+          P1=$!
+          python3 -u tools/reel-render/s1_paper/render.py "$EP" --start "$MID" --end "$TOTAL" --raw-out /tmp/s1_work/part2.raw &
+          P2=$!
+          wait "$P1"
+          wait "$P2"
+
+          python3 -u tools/reel-render/s1_paper/render.py "$EP" \
+            --mux /tmp/s1_work/part1.raw /tmp/s1_work/part2.raw \
+            --out "out/${NAME}_s1.mp4"
+          ls -lh "out/${NAME}_s1.mp4"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: s1-${{ env.NAME }}
+          path: out/*.mp4
+
+      - name: 上傳至 Release reel-renders
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release view reel-renders >/dev/null 2>&1 || \
+            gh release create reel-renders --title "Reel 渲染成品（發完即刪）" --notes "s1-render.yml 自動產生" --prerelease
+          ASSET="${NAME}_s1.mp4"
+          gh release upload reel-renders "out/${ASSET}" --clobber
+          URL="https://github.com/${GH_REPO}/releases/download/reel-renders/${ASSET}"
+          echo "Release URL: ${URL}" | tee -a "$GITHUB_STEP_SUMMARY"
