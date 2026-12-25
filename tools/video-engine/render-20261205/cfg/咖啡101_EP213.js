@@ -1,0 +1,37 @@
+/* 咖啡101 EP213｜熱的冰的差在哪（音檔 79.04 秒；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時） */
+var CFG={channel:'咖啡101',ep:'EP213',short:'熱咖啡冰咖啡',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP213_timing.json',
+sc:[
+ {k:0,c:C2('同一支豆子','熱的又香又苦'),a:{fx:'cup',fill:'#3a2214',label:'HOT'},s:[['pour',0.4]]},
+ {k:3,c:C2('加冰之後','酸味跑出來'),a:{fx:'cup',fill:'#5a3a22',label:'ICED'},s:[['glass',0.4]]},
+ {k:5,c:C2('不是錯覺','舌頭在偏心'),a:{fx:'stamp',t:'舌頭偏心'},s:[['stamp','k6']]},
+ {k:7,c:C2('味蕾','看溫度臉色'),a:{fx:'bars',max:80,items:[{t:'剛沖好',v:70,lab:'超過 70 度',at_k:8},{t:'熱痛門檻',v:67,lab:'約 67 度',at_k:9}]},s:[['sizzle','k8'],['ding','k9']]},
+ {k:10,c:C2('太燙','分不出細緻味道'),a:{fx:'cards',items:[{t:'烘焙香氣',at_k:11},{t:'厚重苦韻',at:3.2}]},s:[['pop','k11'],['pop',3.3]]},
+ {k:12,c:C2('降溫之後','兩件事發生'),a:{fx:'onetwo'},s:[['pop',0.4]]},
+ {k:14,c:C2('第一','香氣變弱'),a:{fx:'list',items:[{t:'芳香物質不易揮發',at_k:16},{t:'注意力轉到「味道」',at_k:18,mark:'✓'}]},s:[['pop','k16'],['ding','k18']]},
+ {k:19,c:C2('第二','味覺通道看溫度'),a:{fx:'bars',max:40,items:[{t:'TRPM5 敏感區',v:35,lab:'15–35 度',at_k:21}]},s:[['pop','k20'],['ding','k21']]},
+ {k:22,c:C2('約 31 到 44 度','酸甜更清晰'),a:{fx:'cards',items:[{t:'果酸',at_k:24},{t:'甜感',at:2.4}]},s:[['ding','k24'],['ding',2.5]]},
+ {k:25,c:C2('淺焙加冰','像果汁一樣'),a:{fx:'cup',fill:'#8a4a28',label:'淺焙 ICED'},s:[['glass',0.4]]},
+ {k:27,c:C2('深焙喝熱的','焦糖巧克力'),a:{fx:'cup',fill:'#2a160c',label:'深焙 HOT'},s:[['pour',0.4]]},
+ {k:29,c:C2('先熱的','再放涼喝喝看'),a:{fx:'truefalse',a:'熱的',l1:'先喝',b:'放涼',l2:'再喝'},s:[['stamp',0.5],['stamp','k30']]},
+ {k:31,c:C2('熱咖啡派','還是冰咖啡派？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'Have you noticed that the same coffee bean tastes aromatic and bitter when hot,'],
+ [3,'but once you add ice, the acidity and freshness suddenly jump out?'],
+ [5,'It\'s not your imagination: your tongue is playing favorites!'],
+ [7,'Our taste buds are extremely sensitive to "temperature".'],
+ [8,'Right after brewing, above 70 degrees, coffee is past the mouth\'s heat-pain threshold of about 67 degrees,'],
+ [10,'and the scalding sensation interferes with telling subtle flavors apart;'],
+ [11,'what stands out most then is usually the strongly evaporating roasted aroma and heavy bitterness.'],
+ [12,'Once it cools, two things happen at the same time.'],
+ [14,'First, the lower the temperature, the less aroma compounds evaporate;'],
+ [17,'the aroma weakens, and most of your attention shifts to the "taste" on your tongue.'],
+ [19,'Second, the TRPM5 channel in taste buds, which carries sweet, bitter and umami signals, is temperature-sensitive,'],
+ [21,'changing its activity between 15 and 35 degrees.'],
+ [22,'Research found that when coffee cools to the warm range of about 31 to 44 degrees,'],
+ [24,'fruity acidity and sweetness come through more clearly than when hot;'],
+ [25,'add ice to cool it fast and dilute it slightly, and a light roast\'s bright acidity becomes as refreshing as juice!'],
+ [27,'But dark roasts, served hot, often show off their caramel and chocolate richness better.'],
+ [29,'Next time, take a sip while it\'s hot, then let it cool a bit and try again.'],
+ [31,'Are you usually "team hot coffee" or "team iced coffee"?']
+]};
