@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<title>街拍機 28</title>
+<meta name="claude:search" content="A browser street-photography camera in Traditional Chinese with 56 labelled film looks modelled on Ricoh GR Image Control, Leica Looks and Fujifilm Film Simulation. The person opens the phone camera, sees the named look live in the viewfinder, browses every look in one table, tunes and saves their own film, frames at 28, 35 or 50 mm, shoots photos, records video or imports a photo. Dark camera app layout.">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+:root{color-scheme:dark;--bg:#151617;--panel:#212325;--ink:#f3f2ee;--dim:#a9abac;--ring:#58b6e8;--rec:#e5392f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+button,.btn{font:inherit;color:inherit;background:var(--panel);border:0;border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;touch-action:manipulation}
+button:focus-visible,.btn:focus-within,input:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#app{height:100vh;height:100dvh;display:grid;grid-template:auto minmax(0,1fr) auto/minmax(0,1fr);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+</style></head><body><div id="app">
+<style>
+header{display:flex;align-items:center;gap:2px;padding:6px 6px 6px 12px}
+h1{font-size:17px;font-weight:700;margin:0 auto 0 0;white-space:nowrap}
+header button{background:none;padding:0 8px;font-size:15px;white-space:nowrap}
+header button[aria-pressed=true]{color:var(--ring)}
+</style>
+<header><h1>街拍機 28</h1><button id="all">色調表</button><button id="ratio">3:2</button><button id="grid" aria-pressed="false">格線</button><button id="flip" hidden>翻轉</button></header>
+<style>
+#finder{position:relative;display:grid;place-items:center;overflow:hidden}
+#frame{position:relative;touch-action:none}
+#gl{display:block;width:100%;height:100%}
+#lines{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent calc(33.33% - .5px),#fff9 0 calc(33.33% + .5px),transparent 0 calc(66.66% - .5px),#fff9 0 calc(66.66% + .5px),transparent 0),linear-gradient(transparent calc(33.33% - .5px),#fff9 0 calc(33.33% + .5px),transparent 0 calc(66.66% - .5px),#fff9 0 calc(66.66% + .5px),transparent 0)}
+#blink{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+#start{position:absolute;left:12px;right:12px;bottom:14px;display:grid;gap:8px;justify-items:center;text-align:center}
+#open{background:var(--ink);color:#151617;font-weight:700;font-size:18px;padding:0 28px;min-height:54px;border-radius:27px}
+#msg{background:#151617d9;border-radius:8px;padding:6px 12px;font-size:14px;max-width:34em}
+#tag{position:absolute;left:8px;top:8px;max-width:calc(100% - 16px);background:#151617d9;border-radius:8px;padding:5px 11px 6px;pointer-events:none}#tag b{display:block;font-size:17px;line-height:1.25}#tag span{display:block;font-size:13px;color:#d6d7d6}
+#time{position:absolute;bottom:10px;left:10px;background:var(--rec);color:#fff;border-radius:6px;padding:2px 10px;font-size:15px;font-variant-numeric:tabular-nums}
+</style>
+<main id="finder"><div id="frame"><canvas id="gl" aria-label="即時預覽，按住可看原本畫面"></canvas><div id="lines" hidden></div><div id="blink"></div><div id="tag"><b></b><span></span></div><span id="time" hidden>0:00</span>
+<div id="start"><button id="open">開鏡頭</button><span id="msg">示範街景。按住畫面看原本顏色</span></div></div></main>
+<style>
+#panel{padding:8px 0 18px;display:grid;gap:8px}
+#brands{display:flex;gap:4px;padding:0 12px;overflow-x:auto;scrollbar-width:none}#brands button{flex:1 0 auto;min-height:44px;padding:0 10px;font-size:15px;background:none;color:var(--dim)}#brands [aria-pressed=true]{background:var(--panel);color:var(--ink);font-weight:700}
+#looks{display:flex;gap:8px;overflow-x:auto;padding:3px 12px;scrollbar-width:none}
+#looks button{flex:0 0 84px;flex-direction:column;justify-content:flex-start;gap:4px;padding:0;background:none;font-size:13px;line-height:1.2;color:var(--dim)}#looks button span{height:2.4em;overflow:hidden;overflow-wrap:anywhere}#looks p{margin:0;padding:12px 4px;font-size:15px;color:var(--dim)}
+#looks canvas{width:100%;height:56px;object-fit:cover;border-radius:8px;display:block;background:#000}
+#looks [aria-pressed=true]{color:var(--ink)}#looks [aria-pressed=true] canvas{outline:2px solid var(--ring);outline-offset:1px}
+#adjust{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;padding:0 16px}#name{display:flex;gap:8px;grid-column:1/-1;padding-top:4px}#name input{flex:1;font:inherit;background:var(--panel);color:var(--ink);border:1px solid #4a4d50;border-radius:10px;min-height:44px;padding:0 12px}
+#adjust label{display:grid;grid-template-columns:4.4em 1fr;align-items:center;font-size:14px;min-height:38px}
+input[type=range]{width:100%;accent-color:var(--ring);height:32px;margin:0}
+#mid{display:flex;justify-content:center;gap:6px;padding:0 12px}
+#mid button{min-width:48px;font-size:15px;background:none;color:var(--dim);padding:0 10px}
+#mid [aria-pressed=true]{background:var(--panel);color:var(--ink)}
+#mode{margin-left:auto}
+#shoot{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 16px}
+#roll{width:54px;height:54px;padding:0;overflow:hidden;font-size:13px;color:var(--dim)}#roll img,#roll video{width:100%;height:100%;object-fit:cover}
+#shutter{width:74px;height:74px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 4px var(--bg),0 0 0 7px var(--ring);padding:0}
+#shutter:active{transform:scale(.94)}#shutter.v{background:var(--rec)}#shutter.on::after{content:"";width:26px;height:26px;background:#fff;border-radius:5px}
+.btn{justify-self:end;font-size:15px;position:relative}.btn input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer;font-size:16px}
+#view{position:fixed;inset:0;background:var(--bg);display:grid;grid-template-rows:minmax(0,1fr) auto auto;z-index:5;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+#big{display:grid;place-items:center;padding:12px;overflow:hidden}#big>*{max-width:100%;max-height:100%;min-height:0}
+#film{display:flex;gap:6px;overflow-x:auto;padding:4px 12px}#film button{flex:none;width:56px;height:56px;padding:0;overflow:hidden}#film [aria-pressed=true]{outline:2px solid var(--ring)}#film img,#film video{width:100%;height:100%;object-fit:cover}
+#acts{display:flex;gap:8px;padding:10px 12px;flex-wrap:wrap;align-items:center}#acts #save{background:var(--ink);color:#151617;font-weight:700}#acts span{font-size:14px;color:var(--dim);flex:1 1 100%}
+@media(min-width:900px){#app{grid-template:auto minmax(0,1fr)/minmax(0,1fr) 400px}header{grid-column:1/-1}#panel{align-content:center;gap:24px}#looks{flex-wrap:wrap}#looks button{flex-basis:30%}#looks{max-height:46vh;overflow:auto}#looks canvas{height:78px}#adjust{grid-template-columns:1fr}}
+@media(max-height:680px){#looks canvas{height:40px}#tag span{display:none}#shutter{width:60px;height:60px}}
+</style>
+<section id="panel"><div id="brands" role="group" aria-label="品牌"></div><div id="looks"></div>
+<div id="adjust" hidden>
+<label>濃淡<input id="str" type="range" min="0" max="1.3" step=".01"></label><label>亮度<input id="ev" type="range" min="-2" max="2" step=".01"></label><label>對比<input id="con" type="range" min="0.5" max="1.6" step=".01"></label><label>飽和<input id="sat" type="range" min="0" max="2" step=".01"></label><label>冷暖<input id="warm" type="range" min="-1" max="1" step=".01"></label><label>洋紅／綠<input id="tint" type="range" min="-1" max="1" step=".01"></label><label>褪色<input id="fade" type="range" min="0" max="0.15" step=".01"></label><label>顆粒<input id="grain" type="range" min="0" max="2" step=".01"></label><label>暗角<input id="vig" type="range" min="0" max="2" step=".01"></label><button id="zero">歸零</button><button id="drop" hidden>刪掉這卷</button><div id="name"><input id="fname" maxlength="16" placeholder="幫這卷底片取名" aria-label="底片名稱"><button id="keep">存成我的底片</button></div></div>
+<div id="mid"><button data-f="28">28</button><button data-f="35">35</button><button data-f="50">50</button><button id="mode">錄影</button><button id="tune" aria-pressed="false">設計底片</button></div>
+<div id="shoot"><button id="roll" aria-label="看拍好的">底片</button><button id="shutter" aria-label="快門"></button><label class="btn"><span>選照片</span><input id="file" type="file" accept="image/*" aria-label="選照片套用"></label></div></section>
+</div>
+<div id="view" hidden><div id="big"></div><div id="film"></div><div id="acts"><button id="save">存下來</button><button id="share" hidden>分享</button><button id="del">刪掉</button><button id="back">回去拍</button><span id="note">還沒存的照片，關掉頁面就會不見。</span></div></div>
+<style>
+#table{position:fixed;inset:0;z-index:4;background:var(--bg);overflow-y:auto;padding:calc(env(safe-area-inset-top) + 8px) 14px calc(env(safe-area-inset-bottom) + 28px)}
+#table .top{position:sticky;top:-8px;background:var(--bg);display:flex;align-items:center;justify-content:space-between;padding:8px 0;z-index:1}#table h2{font-size:20px;margin:0}#table h3{font-size:24px;line-height:1.1;margin:26px 0 4px}#table p{margin:0 0 12px;font-size:14px;color:var(--dim);max-width:44em}#table a{color:var(--ring)}
+#table .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:16px 12px;align-items:start}
+#table .g button{display:block;text-align:left;padding:0;background:none;border-radius:8px;min-height:0}#table canvas{display:block;width:100%;aspect-ratio:4/3;border-radius:8px;background:#000}#table [aria-pressed=true] canvas{outline:2px solid var(--ring);outline-offset:2px}
+#table b{display:block;font-size:15px;line-height:1.25;margin-top:8px;overflow-wrap:anywhere}#table small{display:block;font-size:13px;color:var(--dim);margin-top:2px}
+</style>
+<div id="table" hidden><div class="top"><h2>色調表</h2><button id="shut">關閉</button></div><p>縮圖用的是你現在的畫面。名稱照各品牌官方頁；顏色是照官方描述調的近似值，不是原廠色彩檔，本頁與這些品牌無關。</p><div id="sets"></div></div>
+<script src="samples.js"></script><script src="films.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const D={k:3.8,p:.47,s:1,l:0,wh:1,sh:[0,0,0],md:[0,0,0],hi:[0,0,0],w:0,t:0,b:0,gs:0,c:0,g:.12,v:.15,q:.3,e:0};
+const SETS=window.FILMS,Z={str:1,ev:0,con:1,sat:1,warm:0,tint:0,fade:0,grain:1,vig:1};
+let mine=[];try{mine=JSON.parse(localStorage.getItem('cam28-films')||'[]').filter(f=>f&&f.id&&f.p)}catch(e){}
+const sets=()=>[...SETS,{id:'my',brand:'我的底片',short:'我的',films:mine}];
+const find=id=>sets().flatMap(b=>b.films).find(f=>f.id===id);
+const RATIOS=[['3:2',1.5],['4:3',4/3],['1:1',1],['9:16',16/9]];
+let S={film:'gr:7',set:'gr',f:28,r:0,grid:false,...Z};
+try{Object.assign(S,JSON.parse(localStorage.getItem('cam28')||'{}'))}catch(e){}
+delete S.look;if(!find(S.film)){S.film='gr:7';S.set='gr'}let film=find(S.film);S.r=RATIOS[S.r]?S.r:0;
+const keep=()=>{try{localStorage.setItem('cam28',JSON.stringify(S))}catch(e){}};
+const cv=$('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:false});
+const video=document.createElement('video');video.playsInline=true;video.muted=true;video.setAttribute('playsinline','');
+let src=null,kind='demo',stream=null,facing='environment',raw=false,vmode=false,rec=null,demo=0;
+const say=t=>{$('msg').textContent=t;$('msg').hidden=!t};
+const FS=`precision highp float;varying vec2 u;uniform sampler2D t;uniform vec2 px,out_;uniform vec4 crop;uniform float k,p,s,l,wh,w,t0,b,gs,c0,g,v,q,str,ev,seed,mono,flip;uniform vec3 sh,md,hi,m;
+float h(vec2 x){vec3 a=fract(vec3(x.xyx)*.1031);a+=dot(a,a.yzx+33.33);return fract((a.x+a.y)*a.z);}
+float n(vec2 x){vec2 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float sg(float x){return 1./(1.+exp(-k*(x-p)));}
+float cu(float x){float a=sg(0.),z=sg(1.);return (sg(x)-a)/(z-a);}
+void main(){vec2 uu=u;if(flip>.5)uu.x=1.-uu.x;vec2 c=crop.xy+uu*crop.zw;vec3 o=texture2D(t,c).rgb;
+vec3 bl=(texture2D(t,c+vec2(px.x,0)).rgb+texture2D(t,c-vec2(px.x,0)).rgb+texture2D(t,c+vec2(0,px.y)).rgb+texture2D(t,c-vec2(0,px.y)).rgb)*.25;
+vec3 x=o+(o-bl)*q;if(abs(c0)>.01){vec3 wd=vec3(0.);float mm=max(out_.x,out_.y);vec2 rr=crop.zw*mm/out_*.022;float a0=h(u*out_)*6.28;for(int i=0;i<12;i++){float a=a0+float(i)*2.4;wd+=texture2D(t,c+vec2(cos(a),sin(a))*rr*sqrt((float(i)+.5)/12.)).rgb;}wd/=12.;float dl=dot(o-wd,vec3(.299,.587,.114));x+=c0>0.?vec3(dl*c0+(.5-dot(wd,vec3(.333)))*c0*.28):(wd-o)*-c0;}x=pow(max(x,0.),vec3(2.2))*exp2(ev);x*=vec3(1.+w*.22,1.,1.-w*.28)*vec3(1.+t0*.05,1.-t0*.13,1.+t0*.05);x=x*(1.+x*.12)/(1.+x*.12*step(1.,x));x=pow(x,vec3(1./2.2));
+float bm=clamp((x.b-max(x.r,x.g*.92))*2.2,0.,1.);x*=1.-bm*b*vec3(.75,.5,.28);float gm=clamp((x.g-max(x.r,x.b))*3.,0.,1.)*gs;x.b+=max(gm,0.)*.16;x.r+=gm<0.?-gm*.1:-gm*.1;
+float y=dot(x,vec3(.299,.587,.114));
+if(mono>.5)x=vec3(dot(x,m));else x=mix(vec3(y),x,s);
+x=clamp(x,0.,1.);x=vec3(cu(x.r),cu(x.g),cu(x.b));
+y=dot(x,vec3(.299,.587,.114));x+=sh*(1.-y)*(1.-y)*2.+hi*y*y*1.4+md*y*(1.-y)*4.;x=l+clamp(x,0.,1.)*(wh-l);
+x=mix(o,x,str);
+vec2 d=(u-.5)*vec2(1.,1.);float r=dot(d,d)*2.;x*=1.-v*.55*r*r*min(str,1.);
+float mx=max(out_.x,out_.y);vec2 gp=u*out_/mx*1150.;float gr=n(gp+seed*91.7)*.6+n(gp*1.9+seed*37.)*.4-.5;y=dot(x,vec3(.333));
+x+=gr*g*.2*(.35+1.3*y*(1.-y)*2.)*min(str,1.);gl_FragColor=vec4(clamp(x,0.,1.),1.);}`;
+let U={};
+if(gl){const mk=(ty,s)=>{const o=gl.createShader(ty);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o};
+ const P=gl.createProgram();gl.attachShader(P,mk(gl.VERTEX_SHADER,'attribute vec2 a;varying vec2 u;void main(){u=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0,1);}'));gl.attachShader(P,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(P);gl.useProgram(P);
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const a=gl.getAttribLocation(P,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+ for(let i=0;i<gl.getProgramParameter(P,gl.ACTIVE_UNIFORMS);i++){const n=gl.getActiveUniform(P,i).name;U[n]=gl.getUniformLocation(P,n)}
+ gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());for(const [x,y] of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,x,y);
+}else say('這個瀏覽器不支援即時調色（WebGL），請換 Chrome 或 Safari。');
+const size=()=>src===video?[video.videoWidth,video.videoHeight]:src?[src.width,src.height]:[3,4];
+// 手機主鏡頭多半約 24mm，用裁切換算成 28／35／50 的視角；匯入的照片 28 = 不裁
+function crop(a){const [W,H]=size(),z=kind==='photo'?28/S.f:24/S.f;let w=W,h=H;if(W/H>a)w=H*a;else h=W/a;w*=z;h*=z;
+ let ox=0,oy=0;if(kind==='demo'&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const t=performance.now()/1000;ox=Math.sin(t*.35)*(W-w)*.3;oy=Math.sin(t*.27+1)*(H-h)*.2}
+ return [(W-w)/2+ox,(H-h)/2+oy,w,h]}
+const aspect=()=>{const [W,H]=size(),r=RATIOS[S.r][1];return W>H?r:1/r};
+const eff=F=>{const p={...D,...F.p};return {...p,k:p.k*S.con,s:p.s*S.sat,w:p.w+S.warm,t:p.t+S.tint,l:p.l+S.fade,g:p.g*S.grain,v:p.v*S.vig,e:p.e+S.ev}};
+function draw(w,h,F,o={}){const L=eff(F),[W,H]=size(),c=crop(w/h);gl.viewport(0,o.y||0,w,h);
+ const f=(n,x)=>gl.uniform1f(U[n],x);for(const n of ['k','p','s','l','wh','w','b','gs','q'])f(n,L[n]);f('t0',L.t);f('c0',L.c);
+ f('g',L.g);f('v',L.v);f('str',o.raw?0:S.str);f('ev',o.raw?0:L.e);f('seed',o.seed??Math.random());f('mono',L.m?1:0);f('flip',o.flip?1:0);
+ gl.uniform3fv(U.sh,L.sh);gl.uniform3fv(U.md,L.md);gl.uniform3fv(U.hi,L.hi);gl.uniform3fv(U.m,L.m||[0,0,0]);const e=Math.max(1,c[3]/h);gl.uniform2f(U.px,e/W,e/H);gl.uniform2f(U.out_,w,h);gl.uniform4f(U.crop,c[0]/W,c[1]/H,c[2]/W,c[3]/H);gl.drawArrays(gl.TRIANGLES,0,3)}
+const up=()=>{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,src)};
+let dirty=true,last=0,ti=0,fw=0,fh=0;
+function fit(){const a=aspect(),W=$('finder').clientWidth,H=$('finder').clientHeight;let w=Math.min(W,H*a),h=w/a;$('frame').style.width=w+'px';$('frame').style.height=h+'px';
+ if(rec)return;const k=Math.min(devicePixelRatio||1,1920/Math.max(w,h),1080/Math.min(w,h));fw=Math.round(w*k/2)*2;fh=Math.round(h*k/2)*2;if(cv.width!==fw||cv.height!==fh){cv.width=fw;cv.height=fh}dirty=true}
+new ResizeObserver(fit).observe($('finder'));
+let TH=[];
+function tick(now){requestAnimationFrame(tick);if(!gl||!src||(!$('view').hidden||!$('table').hidden)&&!rec)return;const live=src===video;if(live&&video.readyState<2)return;if(now-last<(live?0:kind==='demo'?30:90))return;last=now;
+ if(live||dirty)up();dirty=false;const fl=live&&facing==='user';
+ if(!rec&&TH.length&&fw>130&&fh>130){let t=null;const bx=$('looks').getBoundingClientRect();for(let j=0;j<TH.length&&!t;j++){const q=TH[ti++%TH.length],x=q.b.getBoundingClientRect();if(x.right>bx.left&&x.left<bx.right&&x.bottom>bx.top&&x.top<bx.bottom)t=q}if(t){draw(120,120,t.f,{flip:fl});t.k.drawImage(cv,0,fh-120,120,120,0,0,120,120)}}
+ draw(fw,fh,film,{raw,flip:fl})}
+requestAnimationFrame(tick);
+function setSrc(s,k){src=s;kind=k;dirty=true;fit();$('start').hidden=k!=='demo';$('open').hidden=false}
+const imgs=window.SAMPLES||[];
+function loadDemo(i){demo=i;const im=new Image();im.onload=()=>{if(kind==='demo'){const c=document.createElement('canvas');c.width=im.width;c.height=im.height;c.getContext('2d').drawImage(im,0,0);setSrc(c,'demo')}};im.src=imgs[i]}
+const wantDemo=()=>film.p.m?1:0;
+// 鏡頭
+function stop(){stream?.getTracks().forEach(t=>t.stop());stream=null}
+async function openCam(){if(!navigator.mediaDevices?.getUserMedia)return noCam();say('等你按允許…');$('start').hidden=false;
+ try{stop();stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:facing},width:{ideal:1920},height:{ideal:1440},frameRate:{ideal:30}}});
+  video.srcObject=stream;await video.play();for(let i=0;i<60&&!video.videoWidth;i++)await new Promise(r=>setTimeout(r,50));const f=stream.getVideoTracks()[0].getSettings().facingMode;if(f)facing=f;else if(!/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent))facing='user';
+  setSrc(video,'cam');$('flip').hidden=false;$('flip').textContent='翻轉'}catch(e){stop();if(src===video){kind='demo';loadDemo(wantDemo())}noCam(e)}}
+function noCam(e){$('start').hidden=false;say(e?.name==='NotFoundError'?'這台裝置找不到鏡頭。可以用右下角「選照片」試風格。':e?.name==='NotReadableError'?'鏡頭正被別的程式用著，關掉它再按一次。':'這裡開不了鏡頭。請用手機的 Chrome 或 Safari 打開這一頁；在 Claude app 裡，先按右下角「選照片」現拍一張來套。')}
+video.addEventListener('resize',fit);
+$('open').onclick=openCam;$('flip').onclick=()=>{if(rec)return;if(kind==='cam')facing=facing==='user'?'environment':'user';openCam()};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&kind==='cam')video.play().catch(()=>{})});
+$('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f||rec)return;try{const u=URL.createObjectURL(f),im=new Image();im.src=u;await im.decode();const k=Math.min(1,3000/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=im.naturalWidth*k;c.height=im.naturalHeight*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);stop();$('flip').hidden=false;$('flip').textContent='回鏡頭';setSrc(c,'photo');$('open').hidden=true;$('start').hidden=false;say('按快門就會存進底片。');setTimeout(()=>{if(kind==='photo')$('start').hidden=true},2500)}catch(x){$('start').hidden=false;say('這張照片打不開，換一張 JPG 或 PNG 試試。')}};
+// 拍照、錄影
+const shots=[];let cur=0;
+async function snap(){if(!gl||!src)return;const a=aspect(),c=crop(a),lim=Math.min(4096,gl.getParameter(gl.MAX_TEXTURE_SIZE)),up2=Math.max(1,1600/Math.max(c[2],c[3])),k=Math.min(up2,lim/Math.max(c[2],c[3])),w=Math.round(c[2]*k),h=Math.round(c[3]*k);
+ cv.width=w;cv.height=h;up();draw(w,h,film);const o=document.createElement('canvas');o.width=w;o.height=h;o.getContext('2d').drawImage(cv,0,0);cv.width=fw;cv.height=fh;draw(fw,fh,film,{flip:src===video&&facing==='user'});
+ $('blink').animate?.([{opacity:1},{opacity:0}],{duration:180});navigator.vibrate?.(15);
+ const b=await new Promise(r=>o.toBlob(r,'image/jpeg',.93));add(b,'jpg')}
+function add(b,ext){const d=new Date(),z=n=>String(n).padStart(2,'0');shots.unshift({b,ext,u:URL.createObjectURL(b),n:`${(film.brand+'_'+film.n).replace(/[^\w\u4e00-\u9fff]+/g,'-').replace(/-+$/,'')}_${d.getFullYear()}${z(d.getMonth()+1)}${z(d.getDate())}_${z(d.getHours())}${z(d.getMinutes())}${z(d.getSeconds())}.${ext}`});cur=0;roll()}
+const el=(s,big)=>{const e=document.createElement(s.ext==='jpg'?'img':'video');e.src=s.u;if(s.ext!=='jpg'){e.muted=!big;e.playsInline=true;e.controls=!!big;e.loop=true}else e.alt='拍好的照片';return e};
+const roll=()=>{$('roll').replaceChildren(shots.length?el(shots[0]):'底片')};
+function startRec(){if(!cv.captureStream||!window.MediaRecorder){$('start').hidden=false;$('open').hidden=kind!=='demo';say('這個瀏覽器不能錄影，拍照可以用。');return}
+ const ty=['video/mp4;codecs=avc1.640028','video/mp4','video/webm;codecs=vp9','video/webm'].find(t=>MediaRecorder.isTypeSupported(t));const st=cv.captureStream(30),ch=[],t0=Date.now();
+ try{rec=new MediaRecorder(st,{mimeType:ty,videoBitsPerSecond:12e6})}catch(e){rec=null;return}
+ rec.ondataavailable=e=>e.data.size&&ch.push(e.data);const iv=setInterval(()=>{const s=(Date.now()-t0)/1000|0;$('time').textContent=(s/60|0)+':'+String(s%60).padStart(2,'0')},250);
+ rec.onstop=()=>{clearInterval(iv);$('time').hidden=true;$('shutter').classList.remove('on');const m=(ty||'').split(';')[0];rec=null;fit();if(ch.length)add(new Blob(ch,{type:m}),m.includes('mp4')?'mp4':'webm')};
+ rec.start(500);$('time').textContent='0:00';$('time').hidden=false;$('shutter').classList.add('on')}
+const fire=()=>vmode?(rec?rec.stop():startRec()):snap();
+$('shutter').onclick=fire;$('mode').onclick=()=>{if(rec)return;vmode=!vmode;ui()};
+// 底片
+let dl=null,saveSeq=0;(async()=>{try{dl=await window.claude?.use?.('downloads')}catch(e){}})();
+const fileOf=s=>new File([s.b],s.n,{type:s.b.type});
+function show(){if(!shots.length){$('view').hidden=true;roll();return}$('view').hidden=false;cur=Math.min(cur,shots.length-1);$('big').replaceChildren(el(shots[cur],true));$('film').replaceChildren(...shots.map((s,i)=>{const b=document.createElement('button');b.setAttribute('aria-pressed',i===cur);b.setAttribute('aria-label','第 '+(i+1)+' 張');b.append(el(s));b.onclick=()=>{cur=i;show()};return b}));
+ let ok=false;try{ok=!window.claude&&!!navigator.canShare?.({files:[fileOf(shots[cur])]})}catch(e){}$('share').hidden=!ok;$('note').textContent='還沒存的照片，關掉頁面就會不見。'}
+$('roll').onclick=()=>{if(!rec)show()};$('back').onclick=()=>{$('view').hidden=true;dirty=true};
+$('del').onclick=()=>{const [s]=shots.splice(cur,1);URL.revokeObjectURL(s.u);roll();show()};
+$('share').onclick=()=>navigator.share({files:[fileOf(shots[cur])]}).catch(()=>{});
+$('save').onclick=async()=>{const s=shots[cur];try{if(dl){await dl.save({filename:s.n,data:s.b});$('note').textContent='已送出存檔。'}else if(window.claude)$('note').textContent=s.ext==='jpg'?'這裡不能直接存檔，請長按照片，選「儲存圖片」。':'這裡不能存影片，請用手機瀏覽器打開這一頁。';else{const a=document.createElement('a');a.href=s.u;a.download=s.n;a.click();$('note').textContent='已存到下載。'}}catch(e){$('note').textContent=s.ext==='jpg'?'沒有存成。可以長按照片，選「儲存圖片」。':'沒有存成，再按一次試試。'}};
+// 介面
+function pick(f){film=f;S.film=f.id;if(kind==='demo'&&wantDemo()!==demo)loadDemo(wantDemo());ui()}
+function strip(){const B=sets().find(b=>b.id===S.set)||sets()[0];TH=[];$('looks').replaceChildren(...B.films.map(f=>{const b=document.createElement('button'),c=document.createElement('canvas'),t=document.createElement('span');c.width=c.height=120;t.textContent=f.n;b.dataset.id=f.id;b.append(c,t);b.onclick=()=>pick(f);TH.push({f,b,k:c.getContext('2d')});return b}));
+ if(!B.films.length){const p=document.createElement('p');p.textContent='還沒有自己的底片。選一卷喜歡的，按「設計底片」調好後存起來。';$('looks').append(p)}}
+sets().forEach(B=>{const b=document.createElement('button');b.textContent=B.short;b.dataset.set=B.id;b.onclick=()=>{S.set=B.id;strip();$('looks').scrollLeft=0;ui()};$('brands').append(b)});
+const center=()=>$('looks').querySelector('[aria-pressed=true]')?.scrollIntoView({block:'nearest',inline:'center'});
+function table(){$('table').hidden=false;$('table').scrollTop=0;const fl=src===video&&facing==='user';cv.width=320;cv.height=240;if(src)up();
+ $('sets').replaceChildren(...sets().filter(B=>B.films.length).map(B=>{const s=document.createElement('section'),h=document.createElement('h3'),p=document.createElement('p'),g=document.createElement('div');g.className='g';h.textContent=B.brand;
+  if(B.src){const a=document.createElement('a');a.href=B.url;a.target='_blank';a.rel='noopener';a.textContent='官方頁';p.append(B.src+'。',a)}else p.textContent='存在這支手機的瀏覽器裡。';
+  B.films.forEach(f=>{const b=document.createElement('button'),c=document.createElement('canvas'),n=document.createElement('b'),d=document.createElement('small');c.width=320;c.height=240;if(src){draw(320,240,f,{flip:fl,seed:.4});c.getContext('2d').drawImage(cv,0,0)}n.textContent=f.n+(f.code?'  '+f.code:'');d.textContent=f.d;b.setAttribute('aria-pressed',f.id===film.id);b.append(c,n,d);b.onclick=()=>{S.set=B.id;strip();pick(f);shut();center()};g.append(b)});
+  s.append(h,p,g);return s}));cv.width=fw;cv.height=fh;dirty=true}
+const shut=()=>{$('table').hidden=true;dirty=true};$('shut').onclick=shut;$('all').onclick=()=>{if(!rec)table()};
+$('zero').onclick=()=>{Object.assign(S,Z);ui()};
+$('keep').onclick=()=>{const L=eff(film),n=$('fname').value.trim()||film.n+' 改',f={id:'my:'+Date.now(),n,code:'',d:'改自 '+film.brand+' '+film.n,brand:'我的底片',p:L};if(!L.m)delete f.p.m;mine.unshift(f);saveMine();const st=S.str;Object.assign(S,Z,{str:st});S.set='my';$('fname').value='';$('adjust').hidden=true;$('looks').hidden=$('brands').hidden=false;strip();pick(f)};
+const saveMine=()=>{try{localStorage.setItem('cam28-films',JSON.stringify(mine))}catch(e){}};
+$('drop').onclick=()=>{mine=mine.filter(f=>f.id!==film.id);saveMine();strip();if(mine.length)pick(mine[0]);else{S.set='gr';strip();pick(find('gr:7'))}};
+const F=[...document.querySelectorAll('[data-f]')];F.forEach(b=>b.onclick=()=>{S.f=+b.dataset.f;ui()});
+$('ratio').onclick=()=>{if(rec)return;S.r=(S.r+1)%RATIOS.length;ui();fit()};$('grid').onclick=()=>{S.grid=!S.grid;ui()};
+$('tune').onclick=()=>{const o=$('adjust').hidden;$('adjust').hidden=!o;$('looks').hidden=$('brands').hidden=o;ui()};
+for(const k in Z)$(k).oninput=e=>{S[k]=+e.target.value;keep()};
+function ui(){keep();$('looks').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===film.id));F.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.f===S.f));$('ratio').textContent=RATIOS[S.r][0];$('grid').setAttribute('aria-pressed',S.grid);$('lines').hidden=!S.grid;$('tune').setAttribute('aria-pressed',!$('adjust').hidden);$('mode').setAttribute('aria-pressed',vmode);$('shutter').classList.toggle('v',vmode);$('shutter').setAttribute('aria-label',vmode?'開始或停止錄影':'快門');for(const k in Z)$(k).value=S[k];$('drop').hidden=!film.id.startsWith('my:');$('brands').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===S.set));$('tag').firstChild.textContent=film.brand+'　'+film.n+(film.code?'（'+film.code+'）':'');$('tag').lastChild.textContent=film.d}
+cv.onpointerdown=()=>{raw=true};for(const e of ['pointerup','pointercancel','pointerleave'])cv.addEventListener(e,()=>{raw=false});cv.oncontextmenu=e=>e.preventDefault();
+addEventListener('keydown',e=>{if(e.code==='Space'&&$('view').hidden&&!/BUTTON|INPUT/.test(e.target.tagName)){e.preventDefault();fire()}});
+strip();ui();center();if(imgs.length)loadDemo(wantDemo());
+}
+</script></body></html>
