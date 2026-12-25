@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer">
-<title>Jim Lin Photography</title>
+<title>JimFrame｜Jim Lin 台北舞蹈與活動攝影</title>
 <meta name="description" content="台北舞蹈與活動攝影 Jim Lin 的活動相簿。瀏覽、調色、下載你的照片，分享時請標記 @jimframe。">
 <meta property="og:title" content="Jim Lin Photography"><meta property="og:description" content="台北舞蹈・活動攝影相簿 · @jimframe">
 <meta name="theme-color" content="#0a0c0b">
@@ -1207,6 +1207,171 @@ html.xmas #finder [data-face-search] { box-shadow: 0 10px 28px rgba(226, 59, 78,
 .tsc-fold-pics[hidden] { display: none; }
 .tsc-follow { margin: 14px 0 0; font-size: 13px; line-height: 1.7; color: var(--label-2); }
 </style>
+<style id="photo-first">
+/* JimFrame · 首頁作品、找照片、相簿 */
+:root[data-theme] { --content:1240px; --gutter:clamp(18px,5vw,72px); --font-serif:"Noto Serif TC","Noto Serif CJK TC","Songti TC","PMingLiU",serif; }
+:root[data-theme="light"] {
+  color-scheme:light; --bg:#f7f7f6; --surface:#fff; --label:#171719; --label-2:#50525a;
+  --segment:#e8e8e9; --separator:#d4d4d7; --fill:#ededee; --tint:#ad440c; --on-tint:white;
+  --bar:rgba(255,255,255,.94); --eyebrow:#954015; --tint-deep:#f9e8d6; --tint-pale:#893915;
+}
+.app > .navbar { gap:clamp(12px,2vw,32px); color:var(--label); }
+.app > .navbar:not(.is-solid) { --label:#fff; --label-2:#eee; color:#fff; }
+.navbar .nav-links { gap:clamp(14px,1.7vw,26px); white-space:nowrap; }
+.navbar .nav-links a { min-height:44px; display:flex;align-items:center; }
+.navbar .lang-switch { color:#fff; margin-right:0; flex-shrink:0; }
+.navbar .lang-switch button { color:#fff; }
+.navbar .lang-switch button.is-selected { color:#111; background:#fff; }
+.navbar .brand { font-size:16px; letter-spacing:.01em; text-transform:none; gap:10px; }
+.navbar .brand-mark { font:italic 700 19px Georgia,serif; letter-spacing:-.1em; padding-right:3px; }
+.navbar .nav-pill { white-space:nowrap; }
+.app > #crush { order:1; position:relative; isolation:isolate; width:100%; overflow:hidden; color:#fff; background:#090a0f; }
+.jf-stage { position:relative; display:flex; align-items:flex-end; min-height:clamp(520px,71svh,820px); width:min(100% - 2 * var(--gutter),var(--content)); margin:auto; padding:108px 0 58px; gap:20px; justify-content:space-between; }
+.jf-scene { position:absolute; inset:0; z-index:-2; }
+.jf-scene img { width:100%;height:100%;object-fit:cover;object-position:var(--crop,50% 48%); }
+.jf-scene::after { content:""; position:absolute;inset:0; background:linear-gradient(90deg,rgba(7,8,12,.84),transparent 59%),linear-gradient(0deg,rgba(5,5,10,.94),transparent 48%,transparent 72%,rgba(4,4,9,.62)); }
+.jf-kicker {display:flex; align-items:center; gap:14px; font:600 13px/1.55 var(--font-latin); letter-spacing:.17em; color:#efeae1; margin:0;}
+.jf-kicker::before {content:"";width:38px;height:2px;background:var(--eyebrow,var(--tint));}
+.jf-title {margin:16px 0 28px;font:900 clamp(44px,5.6vw,86px)/1.15 var(--font-serif);letter-spacing:.02em;text-wrap:balance;}
+.jf-actions {display:flex;gap:10px;flex-wrap:wrap;}
+.jf-actions a {display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:16px;font-weight:650;padding:0 22px;min-height:50px;border-radius:99px;background:#f9f7f2;color:#161618;}
+.jf-actions a + a {background:#12131875;border:1px solid #ffffff80;color:#fff;}
+.jf-actions a:hover { background:var(--eyebrow,var(--tint));color:#101010; }
+.jf-actions svg {width:20px;height:20px;}
+.jf-switcher {display:grid;justify-items:end;gap:12px;min-width:0;}
+.jf-open {max-width:100%;display:flex;align-items:center;gap:9px;border:none;color:#fff;background:none;padding:5px 0;cursor:pointer;font-size:14px;text-align:right;line-height:1.35;}
+.jf-open:hover {text-decoration:underline;}
+.jf-open svg {width:16px;height:16px;}
+.jf-film {display:flex;gap:9px;}
+.jf-film button {border:1px solid #ffffff54;background:#111;border-radius:9px;overflow:hidden;cursor:pointer; padding:0;opacity:.76;width:80px;height:55px;}
+.jf-film img {width:100%;height:100%;object-fit:cover;}
+.jf-film button[aria-pressed=true],.jf-film button:hover {opacity:1;border-color:#fff;outline:2px solid #fff;outline-offset:2px;}
+.jf-film button:focus-visible {outline:3px solid var(--eyebrow,var(--tint));outline-offset:3px;}
+.app > #latest {order:2; padding-top:40px;}
+.app > #finder {order:3; width:min(100% - 2 * var(--gutter),var(--content));margin:0 auto;padding-block:24px 10px;}
+.app > #archive {order:4;}
+.app > #recap {order:5;}
+.app > #work {order:6;}
+.app > #videos {order:7;}
+.app > .studio-feature {order:8;}
+.app > #support {order:9;}
+.app > #seasonal {order:6; margin-top:28px;}
+.app > #advent {order:6;}
+.app > #tsc {order:2;}
+.jf-season {display:inline-flex;gap:8px;align-items:center;color:#f4d999;font-weight:500;font-size:14px;margin-top:20px;line-height:1.5;}
+.jf-season:hover {text-decoration:underline;}
+.app > #seasonal[hidden] { display:none; }
+#seasonal :is(.hero-b-title,.hero-b-chips a) {color:white;}
+#seasonal .xmas-wrap {padding-bottom:46px;}
+.app > .section .section-head .title2 { font-size:clamp(26px,2.6vw,36px); }
+.app > .section .section-head .title2::before { margin-bottom:6px; }
+#latest .latest-row { grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; }
+#latest .latest-card {grid-column:auto; display:flex;flex-direction:column;min-width:0;gap:12px;}
+#latest .latest-card img,#latest .latest-card:first-child img {aspect-ratio:1.4;height:auto;object-fit:cover;border-radius:14px;}
+#latest .latest-card:first-child::before,#latest .latest-card:first-child::after {content:none;}
+#latest .latest-card .latest-meta {position:static;padding:0;gap:5px;max-width:100%;}
+#latest .latest-card .latest-meta b {font:650 clamp(16px,1.3vw,19px)/1.35 var(--font-display);color:var(--label); overflow-wrap:anywhere;}
+#latest .latest-card .latest-meta small {font-size:14px;color:var(--label-2);font-variant-numeric:tabular-nums;}
+#latest .text-link {display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600;color:var(--label);}
+#latest .text-link svg {width:18px;height:18px;}
+#finder .finder-card {background:var(--surface);box-shadow:none;border:1px solid var(--separator);padding:clamp(18px,3vw,36px);gap:18px;}
+#finder .title2 {font:900 26px/1.4 var(--font-serif);}
+#finder .finder-head .footnote {font-size:14px;line-height:1.72;margin-top:8px;}
+#finder .finder-scope .segmented {background:var(--fill);}
+#finder .finder-scope .segmented button {white-space:normal;min-width:0;height:auto;min-height:44px;padding:7px;font-size:14px;}
+#finder .finder-scope .segmented button.is-selected {background:var(--segment);}
+#finder .finder-add:first-child {background:var(--fill);border:1px dashed var(--label-2);}
+#finder .finder-add:only-child {grid-column:1/-1;aspect-ratio:auto;min-height:96px;display:flex;align-items:center;justify-content:center;gap:12px;font-size:16px;}
+#finder .finder-people {max-width:none;}
+#finder :is(.finder-add,.finder-more):focus-within {outline:3px solid var(--tint);outline-offset:2px;}
+#finder input[type=file] {width:100%;height:100%;}
+#finder .finder-more,#finder .finder-remove {width:34px;height:34px;}
+#finder [data-face-search] {min-height:48px;box-shadow:none;border-radius:14px;}
+#finder .finder-status:empty {display:none;}
+#finder .finder-status {flex-basis:100%;overflow-wrap:anywhere;}
+#archive .search-field {width:min(100%,420px);border:1px solid var(--separator);background:var(--surface);}
+#archive .search-field:focus-within {outline:2px solid var(--tint);}
+#archive .section-head {margin-bottom:16px;}
+#archive .album {min-width:0;align-content:start;}
+#archive .album-cover {aspect-ratio:4/3;border-radius:14px;}
+#archive .album-meta {gap:4px;overflow-wrap:anywhere;}
+#archive .album-cover img {transition:transform .3s;}
+#archive .album:hover img {transform:scale(1.035);}
+#venues {background:none;gap:8px;border-radius:0;padding:4px;}
+#venues button {height:42px;border:1px solid var(--separator);color:var(--label);padding:0 18px;}
+#venues .is-selected {background:var(--label);color:var(--bg);}
+.viewer-toolbar {gap:4px;justify-content:space-evenly;}
+.viewer-toolbar .tool[data-download] {display:flex;align-items:center;justify-content:center;gap:6px;width:auto;min-width:44px;padding:0 14px;color:#151516;background:#fff;font-size:14px;font-weight:650;}
+.credit-sheet {max-height:92svh;overflow:auto;overscroll-behavior:contain;}
+.credit-sheet [data-credit-go] {color:var(--on-tint,#17140f);}
+.credit-sheet .credit-support {font-size:14px;}
+@media(min-width:900px) {
+  #finder .finder-card {grid-template-columns:1fr 1fr;gap:14px 42px;align-items:center;}
+  #finder .finder-card > * {grid-column:1/-1;min-width:0;}
+  #finder .finder-head,#finder .finder-scope {grid-column:1;}
+  #finder .finder-people {grid-area:1/2;}
+  #finder .finder-actions {grid-area:2/2;align-self:end;}
+}
+@media(max-width:1160px) {
+  .navbar .nav-pill {display:none;}
+  .navbar .nav-links {gap:15px;}
+}
+@media(max-width:970px) {
+  .navbar .nav-links {display:none;}
+  .navbar .nav-pill {display:block;}
+  #latest .latest-row {grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px;}
+  .jf-stage {flex-direction:column;justify-content:flex-end;align-items:stretch;padding-bottom:30px;gap:22px;}
+  .jf-switcher {display:flex;align-items:center;justify-content:space-between;}
+  .jf-open {text-align:left;}
+}
+@media(max-width:720px) {
+  .app {padding-bottom:calc(76px + env(safe-area-inset-bottom,0px));}
+  .app > .navbar {height:62px;margin-bottom:-62px;gap:8px;}
+  .navbar .brand {font-size:15px;gap:7px;}
+  .navbar .nav-pill {display:none;}
+  .navbar .brand-mark {width:31px;height:31px;font-size:16px;}
+  .navbar .lang-switch button {min-width:34px;padding-inline:6px;}
+  .tabbar {background:var(--bar);}
+  .tabbar a {min-height:44px;font-size:12px;align-content:center;}
+  .tabbar a[aria-current] {color:var(--eyebrow,var(--tint));}
+  .jf-stage {min-height:clamp(500px,70svh,650px);padding:228px 0 18px;gap:24px;}
+  .jf-scene::after {background:linear-gradient(0deg,#06070afc,rgba(6,7,10,.77) 30%,rgba(6,7,10,.06) 62%,transparent 76%,#07080bbf);}
+  .jf-scene img {object-position:var(--mobile-crop,50% 50%);height:80%;}
+  .jf-kicker {font-size:12px;letter-spacing:.12em;gap:10px;}
+  .jf-kicker::before {width:26px;}
+  .jf-title {font-size:clamp(32px,9.7vw,54px);margin:12px 0 22px;}
+  .jf-actions a {padding:0 12px;min-height:46px;font-size:15px;gap:7px;}
+  .jf-season {margin-top:14px;}
+  .jf-switcher {border-top:1px solid #ffffff38;padding:14px 0 4px;gap:8px;}
+  .jf-film button {width:48px;height:44px;border-radius:6px;}
+  .jf-film {gap:7px;}
+  .jf-open {font-size:13px;gap:4px;}
+  .jf-open svg {display:none;}
+  .app > #latest {padding-top:24px;}
+  #latest .latest-card img,#latest .latest-card:first-child img {aspect-ratio:1.22;}
+  #latest .latest-card .latest-meta small {font-size:13px;}
+  #latest .section-head {margin-bottom:18px;}
+  #archive .search-field {width:100%;}
+  .viewer-toolbar {padding-inline:6px;gap:2px;}
+  .viewer-toolbar:has(:nth-child(6)) .tool[data-download] {padding:0 8px;}
+  .viewer-toolbar:has(:nth-child(6)) [data-download] span {display:none;}
+  .viewer-toolbar .tool {min-width:35px;}
+}
+@media(max-width:360px) {
+  .navbar .brand-mark {display:none;}
+  .jf-film button {width:41px;}
+  .jf-actions a {font-size:14px;padding-inline:10px;}
+  #latest .latest-card .latest-meta small {font-size:12px;}
+}
+@media(prefers-reduced-motion:reduce) {
+  .jf-scene img,#archive .album-cover img,#latest img {transition:none;}
+}
+#latest .latest-card:first-child {grid-column:auto;}
+#latest .latest-card:first-child .latest-meta {position:static;padding:0;}
+#latest .latest-card:first-child .latest-meta b {font:650 clamp(16px,1.3vw,19px)/1.35 var(--font-display);color:var(--label);}
+#latest .latest-card:first-child .latest-meta small {color:var(--label-2);}
+@media(max-width:720px) { .jf-scene img {height:86%;mask-image:linear-gradient(#000 78%,transparent);} }
+</style>
 </head><body>
 
 <main class="app" id="app">
@@ -1259,10 +1424,10 @@ html.xmas #finder [data-face-search] { box-shadow: 0 10px 28px rgba(226, 59, 78,
  </section>
  <section class="section" id="archive">
   <div class="section-head">
-   <div><h2 class="title2">活動相簿</h2><p class="footnote" id="album-count"></p></div>
-   <label class="search-field"><span data-icon="search"></span><input id="album-date-search" aria-label="搜尋相簿日期" inputmode="numeric" placeholder="搜尋日期，例如 08.31"></label>
+   <div><h2 class="title2">活動相簿</h2><p class="footnote" id="album-count" aria-live="polite"></p></div>
+   <label class="search-field"><span data-icon="search"></span><input id="album-date-search" type="search" aria-label="搜尋活動、場地或日期" placeholder="搜尋活動、場地或日期"></label>
   </div>
-  <div class="segmented-wrap"><div class="segmented" role="tablist" aria-label="依場地篩選" id="venues"></div></div>
+  <div class="segmented-wrap"><div class="segmented" role="group" aria-label="依場地篩選" id="venues"></div></div>
   <div class="empty" id="empty" hidden><p>沒有符合的相簿。</p><button type="button" class="button button-tinted" id="reset">顯示全部相簿</button></div>
   <div class="album-grid" id="albums"></div>
   <div class="album-more-wrap" id="album-more-wrap"><button type="button" class="button button-large" id="album-more" data-i18n="載入更多相簿">載入更多相簿</button></div>
@@ -1415,29 +1580,66 @@ const toast=(msg)=>{const t=document.getElementById("toast");t.textContent=msg;t
 const demoOnly=what=>toast(`試玩版不提供${what}；正式網站上可以使用。`);
 
 // Hero carousel + popular
-const pool=albums.slice(0,10).flatMap(a=>a.photos.slice(0,6));const heroIds=[];while(heroIds.length<10&&pool.length){heroIds.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0]);}
-document.getElementById("carousel").innerHTML=heroIds.map((id,i)=>`<button type="button" role="listitem" class="carousel-card" data-open="${id}" aria-label="開啟精選照片 ${i+1}"><img src="${photoSrc(id,i<2?1400:900)}" alt="" ${i>2?"loading=\"lazy\"":""}></button>`).join("");
+// 每週精選由下方的最近活動區一次產生。
 const popular=[[albums[0],0],[albums[1],0],[albums[2],0],[albums[3],0]];
-const renderPopular=()=>{document.getElementById("popular").innerHTML=popular.map(([a,i],r)=>{const id=a.photos[i];return `<article class="popular-card"><button type="button" class="popular-image" data-open="${id}" aria-label="開啟熱門第 ${r+1} 名照片"><img src="${photoSrc(id,900)}" alt="" loading="lazy"></button><div class="popular-meta"><div><b>${dateLabel(a.date)} · ${esc(a.venue)}</b><small>${a.photos.length} 張照片</small></div><div class="icon-row"><button type="button" class="icon-button ${liked.has(id)?"is-liked":""}" data-like="${id}" aria-label="喜歡">${icon(liked.has(id)?"heartFill":"heart")}</button><button type="button" class="icon-button" data-download="${id}" aria-label="下載原始照片">${icon("download")}</button><button type="button" class="icon-button" data-share="${id}" aria-label="分享">${icon("share")}</button></div></div></article>`;}).join("");};
+const renderPopular=()=>{document.getElementById("popular").innerHTML=popular.filter(([a,i])=>a?.photos[i]).map(([a,i],r)=>{const id=a.photos[i];return `<article class="popular-card"><button type="button" class="popular-image" data-open="${id}" aria-label="開啟熱門第 ${r+1} 名照片"><img src="${photoSrc(id,900)}" alt="" loading="lazy"></button><div class="popular-meta"><div><b>${dateLabel(a.date)} · ${esc(a.venue)}</b><small>${a.photos.length} 張照片</small></div><div class="icon-row"><button type="button" class="icon-button ${liked.has(id)?"is-liked":""}" data-like="${id}" aria-label="喜歡">${icon(liked.has(id)?"heartFill":"heart")}</button><button type="button" class="icon-button" data-download="${id}" aria-label="下載原始照片">${icon("download")}</button><button type="button" class="icon-button" data-share="${id}" aria-label="分享">${icon("share")}</button></div></div></article>`;}).join("");};
 renderPopular();
 
 
 // Albums grid with filter + date search
-const venues=["全部","Bachata Crush","Flow","Barcade","La Salsa","Odoro","Zouk"];let filter=store.get("demo_filter","全部");let query="";let albumLimit=12;
+const albumSearch=document.getElementById("album-date-search");
+document.addEventListener("error",event=>{
+ const el=event.target;
+ if(!(el instanceof HTMLImageElement)||!el.matches("#albums img,#latest img,.jf-scene img,.jf-film img"))return;
+ const button=el.closest("[data-album]"),a=button&&albums.find(x=>x.key===button.dataset.album);
+ if(a?.photos.length&&!el.dataset.retry){
+   el.dataset.retry="1";el.src=photoSrc(a.photos[0],el.closest("#latest")?600:1200);return;
+ }
+ el.style.visibility="hidden";
+},true);
+const albumL=(...strings)=>window.jfL?window.jfL(...strings):strings[0];
+let filter=store.get("demo_filter","全部"),query="",albumLimit=12;
+const albumGroup=a=>a.venue.startsWith("Asia City Cup")?"Asia City Cup":a.venue;
+const normalized=s=>s.normalize("NFKC").toLowerCase().trim();
+function archiveQuery(s){
+ const terms=normalized(s).replace(/(?:2026[年./-])?(\d{1,2})[月./-](\d{1,2})日?/g,(_,m,d)=>" "+m.padStart(2,"0")+d.padStart(2,"0")+" ")
+   .replace(/\b2026(?=\d{4}\b)/g,"").replace(/(\d{1,2})月/g,(_,m)=>" "+m.padStart(2,"0")+" ").split(/\s+/).filter(Boolean);
+ return a=>{
+   const days=[a.date,dateLabel(a.date).replace(".","")];
+   const words=normalized(a.venue+themeOf(a)+" "+(albumGroup(a)==="Asia City Cup"?"acc 城市盃":a.venue==="Bachata Sensual Weekender"?"bsw":"")).replace(/\s/g,"");
+   return terms.every(t=>/^\d+$/.test(t)?t==="2026"||days.some(d=>t.length<=2?d.startsWith(t.padStart(2,"0")):d.endsWith(t)):words.includes(t));
+ };
+}
 const renderAlbums=()=>{
- const q=query.replace(/[^\d]/g,"");
- const vis=albums.filter(a=>(ADMIN||a.photos.length)&&(filter==="全部"||a.venue===filter)&&(!q||a.date.includes(q)));
- const shown=filter==="全部"&&!q?vis.slice(0,albumLimit):vis;
- document.getElementById("venues").innerHTML=venues.map(v=>`<button type="button" role="tab" aria-selected="${filter===v}" class="${filter===v?"is-selected":""}" data-venue="${v}">${v}</button>`).join("");
- document.getElementById("album-count").textContent=`2026 · ${vis.length} 本相簿${shown.length<vis.length?` · 目前顯示 ${shown.length} 本`:""}`;
+ const visible=albums.filter(a=>ADMIN||a.photos.length);
+ const venues=["全部",...new Set(visible.map(albumGroup))];
+ if(!venues.includes(filter))filter="全部";
+ const test=archiveQuery(query);
+ const vis=visible.filter(a=>(filter==="全部"||albumGroup(a)===filter)&&test(a));
+ const shown=vis.slice(0,albumLimit);
+ const bar=document.getElementById("venues"),active=bar.contains(document.activeElement);
+ bar.innerHTML=venues.map(v=>`<button type="button" aria-pressed="${filter===v}" class="${filter===v?"is-selected":""}" data-venue="${esc(v)}">${esc(v==="全部"?albumL("全部","All","전체","すべて"):v)}</button>`).join("");
+ if(active)bar.querySelector(".is-selected")?.focus({preventScroll:true});
+ if(filter==="全部")bar.parentElement.scrollLeft=0;
+ const hint=albumL("搜尋活動、場地或日期，例如 12/6","Event, venue or date, e.g. 12/6","행사, 장소 또는 날짜 검색 (12/6)","イベント・会場・日付で検索（12/6）");
+ albumSearch.placeholder=hint;albumSearch.setAttribute("aria-label",hint);
+ document.getElementById("album-count").textContent=albumL(`共 ${vis.length} 本相簿`,`${vis.length} albums`,`앨범 ${vis.length}개`,`アルバム ${vis.length}件`)+(shown.length<vis.length?`  ·  ${shown.length} / ${vis.length}`:"");
  document.getElementById("empty").hidden=vis.length>0;
- document.getElementById("albums").innerHTML=shown.map(a=>`<button type="button" class="album" data-album="${a.key}"><div class="album-cover">${ALBUM_COVERS[a.date]?`<img class="cover-art" src="${ALBUM_COVERS[a.date]}" alt="${esc(a.venue)} ${dateLabel(a.date)} 封面" loading="lazy">`:[0,1,2,3,4,5,6,7].map(j=>`<img class="slide" style="animation-delay:${j*5}s" src="${a.img(j,600)}" alt="" loading="lazy">`).join("")}</div><div class="album-meta"><b>${esc(a.venue)}</b><span>2026.${dateLabel(a.date)}${themeOf(a)}</span></div></button>`).join("");
- const more=document.getElementById("album-more-wrap");if(more)more.hidden=shown.length>=vis.length||filter!=="全部"||!!q;
+ document.querySelector("#empty p").textContent=albumL("沒有符合的相簿，試試其他日期或場地。","No matches. Try a different date or venue.","다른 날짜나 장소를 검색해 주세요.","該当なし。日付や会場を変更してください。");
+ document.getElementById("reset").textContent=albumL("清除篩選","Clear filters","필터 초기화","絞り込みを解除");
+ document.getElementById("albums").innerHTML=shown.map(a=>{
+   const cover=ALBUM_COVERS[a.date],key=cover?.match(/\/(A\d+)\.jpg/);
+   const useCover=cover&&(!key||a.photos.includes("L"+a.date+"-"+key[1]));
+   const src=useCover?cover:a.photos.length?a.img(0,600):"";
+   return `<button type="button" class="album" data-album="${esc(a.key)}"><div class="album-cover">${src?`<img class="cover-art" src="${esc(src)}" alt="" loading="lazy" decoding="async">`:""}</div><div class="album-meta"><b>${esc(a.venue)}</b><span>2026.${dateLabel(a.date)}${esc(themeOf(a))}</span></div></button>`;
+ }).join("");
+ document.getElementById("album-more-wrap").hidden=shown.length>=vis.length;
 };
 renderAlbums();
-document.getElementById("album-date-search").addEventListener("input",e=>{query=e.target.value;albumLimit=12;renderAlbums();});
-document.getElementById("reset").addEventListener("click",()=>{filter="全部";query="";albumLimit=12;document.getElementById("album-date-search").value="";renderAlbums();});
+albumSearch.addEventListener("input",()=>{query=albumSearch.value;albumLimit=12;renderAlbums();});
+document.getElementById("reset").addEventListener("click",()=>{filter="全部";store.set("demo_filter",filter);query="";albumLimit=12;albumSearch.value="";renderAlbums();albumSearch.focus();});
 document.getElementById("album-more").addEventListener("click",()=>{albumLimit+=12;renderAlbums();});
+
 
 // ---------- Colour pipeline (identical to the site) ----------
 const grades=[{id:"original",label:"原色",p:{c:1,s:1,se:0,h:0,b:1,g:0}},{id:"portra",label:"人像暖調",p:{c:.86,s:.78,se:.26,h:-10,b:1.06,g:0}},{id:"classic-chrome",label:"紀實低彩",p:{c:1.25,s:.5,se:.06,h:12,b:.96,g:0}},{id:"teal-orange",label:"電影青橙",p:{c:1.28,s:1.38,se:.08,h:-18,b:.97,g:0}},{id:"bw-silver",label:"黑白銀鹽",p:{c:1.48,s:0,se:.04,h:0,b:1.01,g:1}},{id:"gta",label:"🎮 GTA 封面",p:{c:1.35,s:1.7,se:.1,h:-8,b:1.02,g:0}}];
@@ -1503,7 +1705,7 @@ function renderSheet0(){
    :`<div class="adjust-list">${adjLabels.map(([k,l])=>`<label class="slider"><span>${l}</span><input id="adjust-${k}" data-adj="${k}" type="range" min="-100" max="100" step="1" value="${st.adj[k]}"><output>${st.adj[k]>0?"+":""}${st.adj[k]}</output></label>`).join("")}<button type="button" class="text-button" data-reset-adj ${Object.values(st.adj).some(v=>v)?"":"disabled"}>全部重設</button></div>`}
    <div class="presets"><div class="presets-head"><b>我的調色</b><span class="sim-note">存在這台裝置</span></div><div class="preset-row">${presets.map(p=>`<span class="preset"><button type="button" data-preset="${p.id}">${esc(p.name)}</button><button type="button" aria-label="刪除 ${esc(p.name)}" data-del-preset="${p.id}">${icon("close")}</button></span>`).join("")}<span class="preset-new"><input id="preset-name" maxlength="36" placeholder="命名目前設定"><button type="button" data-save-preset ${hasEdits(st.grade,st.adj)?"":"disabled"}>儲存</button></span></div></div>
    <div class="editor-actions"><button type="button" class="button button-dark" data-compare>按住比較原圖</button><button type="button" class="button button-filled" data-export>儲存調色版</button></div>
-  </div>`:`<footer class="viewer-toolbar"><a class="tool" href="${isLocal(st.photo)?localPath(st.photo):`https://drive.google.com/file/d/${st.photo}/view`}" target="_blank" rel="noreferrer" aria-label="開啟原圖">${icon("share")}</a><button type="button" class="tool ${lk?"is-liked":""}" data-like="${st.photo}" aria-label="喜歡">${icon(lk?"heartFill":"heart")}</button><button type="button" class="tool pick-btn ${st.selected.has(st.photo)?"is-picked":""}" data-pick="${st.photo}" aria-label="勾選">${icon("check")}</button><button type="button" class="tool" data-edit aria-label="調色">${icon("sliders")}</button><button type="button" class="tool" data-download="${st.photo}" aria-label="下載原始照片">${icon("download")}</button></footer>`;
+  </div>`:`<footer class="viewer-toolbar"><a class="tool" href="${isLocal(st.photo)?localPath(st.photo):`https://drive.google.com/file/d/${st.photo}/view`}" target="_blank" rel="noreferrer" aria-label="開啟原圖">${icon("share")}</a><button type="button" class="tool ${lk?"is-liked":""}" data-like="${st.photo}" aria-label="喜歡">${icon(lk?"heartFill":"heart")}</button><button type="button" class="tool pick-btn ${st.selected.has(st.photo)?"is-picked":""}" data-pick="${st.photo}" aria-label="勾選">${icon("check")}</button><button type="button" class="tool" data-edit aria-label="調色">${icon("sliders")}</button><button type="button" class="tool" data-download="${st.photo}" aria-label="${albumL("下載原始照片","Download original","원본 다운로드","オリジナルを保存")}">${icon("download")}<span>${albumL("下載","Save","저장","保存")}</span></button></footer>`;
   root.innerHTML=`<div class="sheet-backdrop" data-backdrop><div class="sheet is-viewer" role="dialog" aria-modal="true" aria-label="${esc(a.venue)} 照片"><div class="viewer ${st.editing?"is-editing":""}">
    <header class="viewer-bar"><button type="button" class="bar-button" data-leave>${icon("back")}相簿</button><div class="bar-title"><b>${esc(a.venue)}</b><span>2026.${dateLabel(a.date)} · ${i+1} / ${VL.length}</span></div><button type="button" class="bar-button ${st.editing?"is-strong":""}" data-edit>${st.editing?"完成":"編輯"}</button></header>
    <div class="viewer-stage"><button type="button" class="stage-arrow prev" data-step="-1" aria-label="上一張">${icon("back")}</button><img src="${photoSrc(st.photo)}" alt="${esc(a.venue)} 照片"><button type="button" class="stage-arrow next" data-step="1" aria-label="下一張">${icon("chevron")}</button>${st.showOriginal?`<span class="stage-label">原圖</span>`:""}</div>
@@ -1565,18 +1767,27 @@ function withCredit(action,official,photoId){
  const root=document.getElementById("credit-root");
  root.innerHTML=`<div class="credit-backdrop" data-credit-close><div class="credit-sheet" role="dialog" aria-modal="true" aria-labelledby="credit-title">
   <span class="credit-grabber" aria-hidden="true"></span>
-  <h2 id="credit-title">被標記的照片，攝影師一定會看到 👀</h2>
-  <a class="credit-support" href="${LINE_SUPPORT}" target="_blank" rel="noreferrer">☕ 贊助下一場拍攝</a>
-  <p class="credit-sub">贊助完全自願，不影響下載。謝謝你讓舞池被好好記錄 💛</p>
-  <p><b>常出現在限動的你，下次也更容易出現在鏡頭裡。</b>發限動、貼文或拼圖時，記得標記${crush?"攝影師和官方帳號":"攝影師"}：</p>
+  <h2 id="credit-title">${albumL("分享時請標記攝影師","Please credit the photographer","공유 시 사진가를 태그해 주세요","シェアする時は撮影者をタグ付けしてください")}</h2>
+  <p>${albumL("發限動或貼文時，請加上以下帳號。","Include these tags in your Story or post.","스토리나 게시물에 아래 계정을 태그해 주세요.","ストーリーや投稿には以下のアカウントを入れてください。")}</p>
   <div class="credit-tags">${tags.map(t=>`<span>${t}</span>`).join("")}</div>
-  <button type="button" class="button button-gray" data-credit-copy>${icon("tag")}一鍵複製標記</button>
-  <button type="button" class="button button-filled button-large" data-credit-go>好，我會標記 💛 下載</button>
-  ${photoId?`<button type="button" class="credit-hw" data-credit-hw>🎃 萬聖節變身：特效＋相框</button>`:""}
+  <button type="button" class="button button-gray" data-credit-copy>${icon("tag")}${albumL("複製標記","Copy tags","태그 복사","タグをコピー")}</button>
+  <button type="button" class="button button-filled button-large" data-credit-go>${albumL("我會標記，繼續下載","I’ll credit them and download","태그에 동의하고 다운로드","タグ付けに同意して保存")}</button>
+  <a class="credit-support" href="${LINE_SUPPORT}" target="_blank" rel="noreferrer">${albumL("自願贊助拍攝","Support JimFrame (optional)","선택 후원","任意で応援する")}</a>
+  ${photoId&&hwOn()?`<button type="button" class="credit-hw" data-credit-hw>🎃 萬聖節變身：特效＋相框</button>`:""}
   <button type="button" class="text-button credit-cancel" data-credit-close>取消</button>
  </div></div>`;
- const close=()=>{root.innerHTML="";};
+ const opener=document.activeElement;
+ const close=()=>{root.innerHTML="";if(opener?.isConnected)opener.focus({preventScroll:true});};
  const go=root.querySelector("[data-credit-go]");
+ root.querySelector("[data-credit-close].credit-cancel").textContent=albumL("取消","Cancel","취소","キャンセル");
+ go.focus({preventScroll:true});
+ root.querySelector(".credit-sheet").addEventListener("keydown",e=>{
+   if(e.key==="Escape"){e.stopPropagation();close();return;}
+   if(e.key!=="Tab")return;
+   const items=e.currentTarget.querySelectorAll("a,button"),last=items[items.length-1];
+   if(e.shiftKey&&e.target===items[0]){e.preventDefault();last.focus();}
+   if(!e.shiftKey&&e.target===last){e.preventDefault();items[0].focus();}
+ });
  go.addEventListener("click",()=>{close();action();toast(`下載中 · 分享時記得標記 ${tags.join(" ")} 📸`);});
  root.querySelectorAll("[data-credit-close]").forEach(el=>el.addEventListener("click",e=>{if(e.target===el)close();}));
  root.querySelector("[data-credit-hw]")?.addEventListener("click",()=>hwFramePicker(photoId,tags));
@@ -1849,7 +2060,7 @@ document.addEventListener("keydown",e=>{
 const applyHidden=()=>{let ch=false;albums.forEach(a=>{const k=a.all.filter(id=>!JF_HIDDEN.has(id));if(k.length!==a.photos.length||k.some((id,i)=>id!==a.photos[i])){a.photos.length=0;a.photos.push(...k);a._cover=null;ch=true;}});return ch;};
 const rerenderAll=()=>{
  document.querySelectorAll(".carousel-card").forEach(b=>{if(JF_HIDDEN.has(b.dataset.open))b.remove();});
- try{renderAlbums();}catch{}try{renderPopular();}catch{}try{window.renderLatest&&window.renderLatest();}catch{}
+ try{renderAlbums();}catch{}try{renderPopular();}catch{}try{window.renderLatest?.();window.jfRenderFeature?.();}catch{}
  if(st.album){if(st.photo&&JF_HIDDEN.has(st.photo))st.photo=null;renderSheet();}
  if(ADMIN)admBadge();
 };
@@ -2000,7 +2211,7 @@ const applyLang=()=>{try{renderLatest();}catch{}
  document.documentElement.lang=LANG==="zh"?"zh-Hant":LANG;
  document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;el.textContent=T(k);});
  document.querySelectorAll(".lang-switch button").forEach(b=>b.classList.toggle("is-selected",b.dataset.lang===LANG));
- renderPromo();renderFinder();renderVideoGrid();
+ renderFeature();renderPromo();renderAlbums();renderFinder();renderVideoGrid();
 };
 // 標記既有固定文字
 const mark=(sel,txt)=>document.querySelectorAll(sel).forEach(el=>{if(el.textContent.trim()===txt){el.dataset.i18n=txt;}});
@@ -2015,7 +2226,6 @@ pill&&pill.parentNode.insertBefore(ls,pill);
 ls.addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(!b)return;LANG=b.dataset.lang;try{localStorage.setItem("jf_lang",LANG);}catch{}applyLang();});
 
 /* ---------- Bachata Crush 主推 ---------- */
-const HERO_PHOTO="./photos/1031/A0009034.jpg"; // 首屏照片：換這一行即可
 // TSC 限定版：到 2026-11-30 為止自動啟用；?season=off 關閉、?season=tsc 強制開啟
 const TSC_ON=(()=>{let q="";try{q=new URLSearchParams(location.search).get("season")||"";}catch{}if(q==="tsc")return true;if(q)return false;return Date.now()<Date.UTC(2026,11,1)-8*36e5;})();
 const TSC_HERO_PHOTO="./photos/1120/A0001173.jpg"; // TSC 11/20 現場照
@@ -2024,14 +2234,50 @@ const TSC_MOSAIC=["A0000245","A0001173","A0000602","A0002265","A0003297","A00032
 const XMAS_ON=(()=>{let q="";try{q=new URLSearchParams(location.search).get("season")||"";}catch{}if(q==="christmas"||q==="xmas")return true;if(q)return false;return Date.now()<Date.UTC(2026,11,31,16);})();
 document.documentElement.classList.toggle("tsc",TSC_ON&&!XMAS_ON);
 document.documentElement.classList.toggle("xmas",XMAS_ON);
-const promo=document.createElement("section");promo.className="hero-b";promo.id="crush";
+const promo=document.createElement("section");promo.className="hero-b";promo.id="seasonal";promo.hidden=!TSC_ON&&!XMAS_ON;
 document.querySelector(".hero").before(promo);
+/* 主視覺只用已公開的相簿照片。換圖、變更語系及隱藏照片時一併更新。 */
+const feature=document.createElement("section");
+feature.id="crush";feature.setAttribute("aria-label","Jim Lin Photography");
+promo.before(feature);
+const picks=["L1206-A0003617","L1204-A0002476","L1205-A0003187"];
+let featured=picks[0];
+function renderFeature(){
+ const ids=picks.filter(id=>albumOf(id));
+ if(!ids.length){const id=albums.find(a=>a.photos.length)?.photos[0];if(id)ids.push(id);}
+ if(!ids.includes(featured))featured=ids[0];
+ const a=featured&&albumOf(featured);
+ const caption=a?`${esc(a.venue)} · ${dateLabel(a.date)}`:"";
+ feature.innerHTML=`<div class="jf-scene">${a?`<img src="${photoSrc(featured,1800)}" alt="${caption}" fetchpriority="high" style="--crop:50% 44%;--mobile-crop:${featured===picks[1]?"59%":"52%"} 40%">`:""}</div>
+   <div class="jf-stage">
+    <div><p class="jf-kicker">JIM LIN PHOTOGRAPHY</p>
+     <h1 class="jf-title">${L("舞池裡的你","On the dance floor","댄스 플로어의 당신","ダンスフロアのあなた")}</h1>
+     <div class="jf-actions"><a href="#finder">${icon("faceSearch")}${L("找我的照片","Find my photos","내 사진 찾기","自分の写真を探す")}</a><a href="#archive">${icon("albums")}${L("瀏覽相簿","Albums","앨범 보기","アルバム")}</a></div>
+     ${XMAS_ON?`<a class="jf-season" href="#seasonal">✧　${L("聖誕相片樹與倒數月曆","Photo tree & Advent calendar","사진 트리와 어드벤트 캘린더","写真ツリーとアドベントカレンダー")}</a>`:""}
+    </div>
+    ${a?`<div class="jf-switcher"><button class="jf-open" type="button" data-album="${esc(a.key)}" aria-live="polite">${caption}${icon("albums")}</button>
+     <div class="jf-film">${ids.map(id=>`<button type="button" data-feature="${id}" aria-pressed="${featured===id}" aria-label="${L("顯示","Show","보기","表示")} ${esc(albumOf(id).venue)} ${dateLabel(albumOf(id).date)}"><img src="${photoSrc(id,380)}" alt=""></button>`).join("")}</div></div>`:""}
+   </div>`;
+}
+feature.addEventListener("click",e=>{
+ const button=e.target.closest("[data-feature]");if(!button)return;
+ featured=button.dataset.feature;renderFeature();
+ feature.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
+});
+window.jfRenderFeature=renderFeature;
+const jfTabs=Array.from(document.querySelectorAll(".tabbar a"));
+const showSection=()=>{
+ const active=jfTabs.filter(link=>document.querySelector(link.hash)?.getBoundingClientRect().top<=innerHeight*.4).pop()||jfTabs[0];
+ for(const link of jfTabs)if(link===active)link.setAttribute("aria-current","location");else link.removeAttribute("aria-current");
+};
+let framePending=false;
+addEventListener("scroll",()=>{if(!framePending){framePending=true;requestAnimationFrame(()=>{showSection();framePending=false;});}},{passive:true});
+requestAnimationFrame(showSection);
+
 function renderPromo(){
- promo.innerHTML=`${TSC_ON?`<div class="hero-mosaic" aria-hidden="true">${TSC_MOSAIC.map((k,i)=>`<img src="./photos/1120/t/${k}.jpg" alt=""${i<6?' fetchpriority="high"':' loading="lazy"'}>`).join("")}</div>`:`<img class="hero-b-bg" src="${HERO_PHOTO}" alt="" fetchpriority="high">`}<div class="hero-b-body">
-  <p class="hero-b-eyebrow">${TSC_ON?"TAIWAN SALSA CARNIVAL 2026":"TAIPEI · DANCE PHOTOGRAPHY"}</p>
-  <h1 class="hero-b-title">${TSC_ON?L("TSC 三個晚上，<br>你的舞台都在。","Three nights of TSC.<br>Your moments, all here.","TSC의 세 밤,<br>당신의 무대를 담습니다.","TSC の3夜、<br>あなたのステージをここに。"):L("舞池裡的你，<br>都在這裡。","Find yourself<br>on the dance floor.","댄스 플로어 위의 당신,<br>모두 여기에.","ダンスフロアのあなたが、<br>ここに。")}</h1>
-  <p class="hero-b-sub">${TSC_ON?L("11.20 – 11.22 · 台北流行音樂中心文化館。Salsa Room、Bachata Room 和舞台表演的照片影片，拍完就在這裡上線。","Nov 20–22 · Taipei Music Center Cultural Cube. Photos and clips from the Salsa Room, the Bachata Room and the shows go live here after each night.","11.20–11.22 · 타이베이 뮤직센터 컬처 큐브. 살사 룸, 바차타 룸, 공연의 사진과 영상이 매일 밤 이후 이곳에 올라옵니다.","11.20–11.22 · 台北流行音楽センター文化館。Salsa Room、Bachata Room、ショーの写真と動画を、各夜の後にここで公開します。"):T("台北舞蹈與活動攝影。把現場的速度、連結與情緒留下，讓每位舞者都能找到、收藏並分享屬於自己的畫面。")}</p>
-  ${TSC_ON?`<div class="hero-b-chips">${L(["週五 11.20","週六 11.21","週日 11.22"],["Fri 11.20","Sat 11.21","Sun 11.22"],["금 11.20","토 11.21","일 11.22"],["金 11.20","土 11.21","日 11.22"]).map(x=>`<span>${x}</span>`).join("")}</div>`:""}</div>`;
+ promo.innerHTML=`<div class="hero-mosaic" aria-hidden="true">${TSC_MOSAIC.map((k,i)=>`<img src="./photos/1120/t/${k}.jpg" alt="" loading="lazy">`).join("")}</div>
+ <div class="hero-b-body"><h2 class="hero-b-title">Taiwan Salsa Carnival 2026</h2>
+ <p class="hero-b-sub">11.20 – 11.22　/　Taipei Music Center</p></div>`;
 }
 const _promoBase=renderPromo;
 const XMAS_TREE=["1120/t/A0001179","1122/t/A0008806","1120/t/A0002464","1122/t/A0007446","1120/t/A0001089","1122/t/A0008437","1120/t/A0009980","1120/t/A0000568","1122/t/A0007226","1120/t/A0009132","1122/t/A0007375","1120/t/A0003483","1122/t/A0008740","1120/t/A0009103","1120/t/A0001190"]; // 聖誕樹上的照片吊飾（由上到下）
@@ -2059,15 +2305,15 @@ function renderAdvent(){
  xmasAdv.querySelectorAll("button.xmas-day").forEach(b=>b.addEventListener("click",()=>{b.classList.remove("is-shake");void b.offsetWidth;b.classList.add("is-shake");const k=+b.dataset.day;const now=xmasNow();const n=Math.round((Date.UTC(2026,11,k)-Date.UTC(now.y,now.m-1,now.d))/864e5);msg.innerHTML=L(`🎁 12/${k} 才能打開，再等 ${n} 天`,`🎁 Opens on Dec ${k} — ${n} more day${n>1?"s":""}`,`🎁 12/${k}에 열려요 · ${n}일 남음`,`🎁 12/${k} に開きます · あと ${n} 日`);}));
 }
 renderPromo=function(){
- if(!XMAS_ON)return _promoBase();
- let k=0;const rows=[1,2,3,4,5].map(r=>`<div class="xmas-row">${Array.from({length:r},()=>{const src=XMAS_TREE[k++];return `<span class="xmas-orn${k%2?"":" is-red"}" style="--d:${(k*0.37%2.4).toFixed(2)}s"><img src="./photos/${src}.jpg" alt="" ${k<4?'fetchpriority="high"':'loading="lazy"'}></span>`;}).join("")}</div><div class="xmas-garland" style="--n:${r+0.6}">${"<i></i>".repeat(r*2+2)}</div>`).join("");
+ if(!XMAS_ON){if(TSC_ON)_promoBase();return;}
+ let k=0;const rows=[1,2,3,4,5].map(r=>`<div class="xmas-row">${Array.from({length:r},()=>{const src=XMAS_TREE[k++];return `<span class="xmas-orn${k%2?"":" is-red"}" style="--d:${(k*0.37%2.4).toFixed(2)}s"><img src="./photos/${src}.jpg" alt="" loading="lazy"></span>`;}).join("")}</div><div class="xmas-garland" style="--n:${r+0.6}">${"<i></i>".repeat(r*2+2)}</div>`).join("");
  const chips=[["./tsc/","TSC 2026"],["./citycup/","Asia City Cup"],["./yangliu/",L("洋流嘉年華","Yangliu Carnival","양류 카니발","洋流カーニバル")],["./recap/#halloween",L("萬聖節","Halloween","할로윈","ハロウィン")]];
  promo.innerHTML=`<div class="xmas-bokeh" aria-hidden="true">${"<i></i>".repeat(14)}</div><div class="xmas-snow" aria-hidden="true"></div>
  <div class="xmas-wrap">
   <div class="xmas-text">
    <p class="hero-b-eyebrow">MERRY CHRISTMAS · JIMFRAME 2026</p>
    <p class="xmas-count">${xmasCountdown()}</p>
-   <h1 class="hero-b-title"><span class="xmas-gold">${L("聖誕快樂，","Merry Christmas.","메리 크리스마스,","メリークリスマス。")}</span><br>${L("舞池裡的你<br>都掛在樹上了。","Your dance floor moments<br>are on the tree.","댄스 플로어 위의 당신,<br>트리에 걸어 두었어요.","ダンスフロアのあなたを<br>ツリーに飾りました。")}</h1>
+   <h2 class="hero-b-title"><span class="xmas-gold">${L("聖誕快樂，","Merry Christmas.","메리 크리스마스,","メリークリスマス。")}</span><br>${L("舞池裡的你<br>都掛在樹上了。","Your dance floor moments<br>are on the tree.","댄스 플로어 위의 당신,<br>트리에 걸어 두었어요.","ダンスフロアのあなたを<br>ツリーに飾りました。")}</h2>
    <p class="hero-b-sub">${L("今年每一場舞會、比賽與表演，都替你收好了。找到自己的照片，下載、分享，當作送給自己的聖誕禮物。","Every party, competition and show this year, kept for you. Find your photos, download and share — a little Christmas gift to yourself.","올해의 모든 파티, 대회, 공연을 담아 두었습니다. 내 사진을 찾아 저장하고 공유하세요 — 나에게 주는 크리스마스 선물.","今年のパーティー、大会、ショーをすべてここに。自分の写真を見つけて、保存してシェア。自分へのクリスマスプレゼントに。")}</p>
    <div class="xmas-cta"><a class="xmas-btn" href="#finder">🎁 ${L("找到我的照片","Find my photos","내 사진 찾기","自分の写真を探す")}</a><a class="xmas-btn is-ghost" href="#advent">📅 ${L("倒數月曆","Advent calendar","어드벤트 캘린더","アドベント")}</a></div>
    <div class="hero-b-chips xmas-chips">${chips.map(([h,t])=>`<a href="${h}">${t}</a>`).join("")}</div>
@@ -2104,11 +2350,11 @@ const _renderPromo=renderPromo;renderPromo=function(){_renderPromo();renderTsc()
  const toDay=d=>{const m=+d.slice(0,2),dd=+d.slice(2);return Date.UTC(2026,m-1,dd)/864e5;};
  const latest=Math.max(...albums.map(a=>toDay(a.date)));
  const recent=albums.filter(a=>latest-toDay(a.date)<=7);
- const src=recent.length?recent:albums.slice(0,3);
+ const src=recent.some(a=>a.photos.length)?recent.filter(a=>a.photos.length):albums.filter(a=>a.photos.length).slice(0,3);
  const pick=[];src.forEach(a=>{const n=a===crushAlbum?7:3;const ps=a.photos.slice();for(let i=0;i<n&&ps.length;i++)pick.push(ps.splice(Math.floor(Math.random()*ps.length),1)[0]);});
  for(let i=pick.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pick[i],pick[j]]=[pick[j],pick[i]];}
  const ids=pick.slice(0,10);
- document.getElementById("carousel").innerHTML=ids.map((id,i)=>`<button type="button" role="listitem" class="carousel-card" data-open="${id}" aria-label="開啟精選照片 ${i+1}"><img src="${photoSrc(id,i<2?1400:900)}" alt="" ${i>2?'loading="lazy"':""}></button>`).join("");
+ document.getElementById("carousel").innerHTML=ids.map((id,i)=>`<button type="button" role="listitem" class="carousel-card" data-open="${id}" aria-label="開啟精選照片 ${i+1}"><img src="${photoSrc(id,600)}" alt="" loading="lazy" decoding="async"></button>`).join("");
  popular.splice(0,popular.length,...src.flatMap(a=>[[a,1],[a,7]]).slice(0,4));while(popular.length<4&&albums[popular.length])popular.push([albums[popular.length],0]);
  renderPopular();
 })();
@@ -2120,9 +2366,9 @@ const latest=document.createElement("section");latest.className="section latest-
 promo.after(latest);
 function renderLatest(){
  const ls=albums.filter(a=>a.photos.length).sort((x,y)=>y.date.localeCompare(x.date)).slice(0,4);
- if(!ls.length){latest.hidden=true;return;}
- latest.innerHTML=`<div class="section-head"><div><h2 class="title2">${L("最新相簿","Latest albums","최신 앨범","最新アルバム")}</h2><p class="footnote">${L("點封面看照片，可下載、調色、做限動","Tap a cover to see the photos — download, edit or make a Story","표지를 눌러 사진 보기","表紙をタップして写真を見る")}</p></div><a class="text-link" href="#archive">${L("全部相簿","All albums","전체 앨범","すべてのアルバム")} →</a></div>
- <div class="latest-row">${ls.map(a=>`<button type="button" class="latest-card" data-album="${a.key}"><img src="${ALBUM_COVERS[a.date]||photoSrc(a.photos[0],1200)}" alt="${esc(a.venue)} ${dateLabel(a.date)}" loading="eager"><span class="latest-meta"><b>${esc(a.venue)} · ${dateLabel(a.date)}${ALBUM_THEME[a.date]?" · "+esc(ALBUM_THEME[a.date]):""}</b><small>${a.photos.length} ${L("張照片","photos","장","枚")}</small></span></button>`).join("")}</div>`;
+ latest.hidden=!ls.length;if(latest.hidden){latest.innerHTML="";return;}
+ latest.innerHTML=`<div class="section-head"><div><h2 class="title2">${L("最新相簿","Latest albums","최신 앨범","最新アルバム")}</h2></div><a class="text-link" href="#archive">${L("全部相簿","All albums","전체 앨범","すべてのアルバム")} ${icon("albums")}</a></div>
+ <div class="latest-row">${ls.map(a=>`<button type="button" class="latest-card" data-album="${esc(a.key)}"><img src="${photoSrc(a.photos[0],1200)}" alt="" loading="lazy" decoding="async"><span class="latest-meta"><small>${dateLabel(a.date)}　/　${a.photos.length} ${L("張照片","photos","장","枚")}</small><b>${esc(a.venue)}${esc(themeOf(a))}</b></span></button>`).join("")}</div>`;
 }
 window.renderLatest=renderLatest;renderLatest();
 latest.after(finder);
@@ -2148,8 +2394,8 @@ function renderFinder(){
  const list=r?(FS.tab==="all"?r.all:FS.tab==="together"?r.together:r.per[+FS.tab.slice(1)]||[]):[];
  const badge=m=>m.exact?L("同一張","Same photo","같은 사진","同じ写真"):m.score>=JimFace.MATCH_STRONG?L("很像","Strong","매우 비슷","よく似ている"):L("可能","Likely","가능","たぶん");
  finder.innerHTML=`<div class="finder-card">
-  <div class="finder-head"><span class="finder-icon">${icon("search")}</span><div><h2 class="title2">${T("找自己和朋友")}</h2><p class="footnote">${L("每個框代表一個人（最多 3 人）。同一個人可以再加 1–2 張不同角度的照片，會更準。自拍原圖只在你的裝置處理，不會上傳；搜尋全部相簿時，只會即時送出臉部特徵碼進行比對，查詢本身不會保存。","Each tile is one person (up to 3). Add 1–2 more angles for better accuracy. Your original selfie stays on your device. When searching all albums, only face descriptors are sent for immediate matching and the query is not stored.","한 칸이 한 사람이에요(최대 3명). 같은 사람의 다른 각도 사진을 1–2장 더 넣으면 더 정확해요. 셀카 원본은 기기에서만 처리되며, 전체 앨범 검색 시 얼굴 특징값만 즉시 비교를 위해 전송되고 검색 내용은 저장되지 않아요.","1つの枠が1人です（最大3人）。同じ人の別角度の写真を1〜2枚追加すると精度が上がります。セルフィーの原画は端末内だけで処理され、全アルバム検索時は顔の特徴量だけが照合のために送信され、検索内容は保存されません。")}</p></div></div>
-  <div class="finder-scope"><div class="finder-scope-head"><b>${L("搜尋範圍","Search range","검색 범위","検索範囲")}</b><small>${FS.scope==="all"?L("使用共用索引","Shared index","공유 색인","共有インデックス"):L("速度較快","Faster","더 빠름","高速")}</small></div><div class="segmented" role="group" aria-label="${L("搜尋範圍","Search range","검색 범위","検索範囲")}"><button type="button" class="${FS.scope==="all"?"is-selected":""}" data-face-scope="all" aria-pressed="${FS.scope==="all"}">${L("全部可辨識相簿","All indexed albums","전체 검색 가능 앨범","検索可能な全アルバム")}</button><button type="button" class="${FS.scope==="recent"?"is-selected":""}" data-face-scope="recent" aria-pressed="${FS.scope==="recent"}">${L("近期 Bachata Crush","Recent Bachata Crush","최근 Bachata Crush","最近の Bachata Crush")}</button></div></div>
+  <div class="finder-head"><span class="finder-icon">${icon("search")}</span><div><h2 class="title2">${T("找自己和朋友")}</h2><p class="footnote">${L("先選一張清楚的正臉照。可再加兩張不同角度的照片，每格一人，最多三人。自拍原圖留在裝置上。搜尋全部相簿時會送出臉部特徵碼即時比對，不保存這次查詢。","Each tile is one person (up to 3). Add 1–2 more angles for better accuracy. Your original selfie stays on your device. When searching all albums, only face descriptors are sent for immediate matching and the query is not stored.","한 칸이 한 사람이에요(최대 3명). 같은 사람의 다른 각도 사진을 1–2장 더 넣으면 더 정확해요. 셀카 원본은 기기에서만 처리되며, 전체 앨범 검색 시 얼굴 특징값만 즉시 비교를 위해 전송되고 검색 내용은 저장되지 않아요.","1つの枠が1人です（最大3人）。同じ人の別角度の写真を1〜2枚追加すると精度が上がります。セルフィーの原画は端末内だけで処理され、全アルバム検索時は顔の特徴量だけが照合のために送信され、検索内容は保存されません。")}</p></div></div>
+  <div class="finder-scope"><div class="finder-scope-head"><b>${L("搜尋範圍","Search range","검색 범위","検索範囲")}</b><small>${FS.scope==="all"?L("使用共用索引","Shared index","공유 색인","共有インデックス"):L("10/15–17、11/13–15","Oct 15–17, Nov 13–15","10/15–17, 11/13–15","10/15–17、11/13–15")}</small></div><div class="segmented" role="group" aria-label="${L("搜尋範圍","Search range","검색 범위","検索範囲")}"><button type="button" class="${FS.scope==="all"?"is-selected":""}" data-face-scope="all" aria-pressed="${FS.scope==="all"}">${L("全部可辨識相簿","All indexed albums","전체 검색 가능 앨범","検索可能な全アルバム")}</button><button type="button" class="${FS.scope==="recent"?"is-selected":""}" data-face-scope="recent" aria-pressed="${FS.scope==="recent"}">${L("本機索引","On this device","기기 내 검색","端末内検索")}</button></div></div>
   <div class="finder-people">${[0,1,2].map(i=>{const p=people[i];if(p)return `<figure class="finder-person"><img src="${p.urls[0]}" alt=""><figcaption>${personLabel(i)}${p.urls.length>1?` · ${p.urls.length}${L("張"," photos","장","枚")}`:""}${personState(p)}</figcaption><button type="button" class="finder-remove" data-remove-person="${i}" aria-label="${L("移除","Remove","삭제","削除")}">✕</button>${p.urls.length<3?`<label class="finder-more" aria-label="${L("同一人再加一張","Add another photo of this person","같은 사람 사진 추가","この人の写真をもう1枚追加")}"><input type="file" accept="image/*" multiple data-more-person="${i}">＋</label>`:""}</figure>`;return i===people.length?`<label class="finder-add"><input type="file" accept="image/*" multiple data-add-person>${icon("plus")}<span>${i===0?T("上傳自拍"):`${T("朋友")} ${i}`}</span></label>`:"";}).join("")}</div>
   <div class="finder-actions"><button type="button" class="button button-filled" data-face-search ${!people.length||FS.busy?"disabled":""}>${FS.busy?L("比對中…","Searching…","찾는 중…","検索中…"):T("開始找")}</button><p class="footnote finder-status" aria-live="polite">${FS.status}</p>${r&&!FS.busy&&FS.scope==="recent"&&!FS.extended?`<button type="button" class="button" data-face-extend>${L("延伸搜尋其他相簿","Search other albums","다른 앨범 검색","ほかのアルバムも検索")}</button>`:""}</div>
   ${FS.busy?`<div class="finder-progress"><span style="width:${FS.progress}%"></span></div>`:""}
@@ -2230,7 +2476,9 @@ function buildFaceResults(){
  all.sort(sorter);together.sort(sorter);per.forEach(l=>l.sort(sorter));
  const keep=FS.results&&FS.tab!=="all";FS.results={all,per,together};if(!keep)FS.tab=together.length?"together":"all";
  const bad=FS.people.map((p,i)=>!p.vecs.length?personLabel(i):"").filter(Boolean);
- const r=FS.extended;const scope=!r?(FS.scope==="all"?L("已搜尋近期 Bachata Crush，正在接續搜尋其他可辨識相簿。","Recent Bachata Crush searched; continuing across other indexed albums.","최근 Bachata Crush 검색 후 다른 앨범을 계속 검색하고 있어요.","最近の Bachata Crush を検索し、ほかの検索可能なアルバムも続けて検索しています。"):L("目前搜尋的是近期 Bachata Crush（10.15–10.17）。想找其他活動，按下方「延伸搜尋其他相簿」。","Searched recent Bachata Crush (10.15–10.17). Tap “Search other albums” for more events.","최근 Bachata Crush(10.15–10.17)를 검색했어요.","最近の Bachata Crush（10.15–10.17）を検索しました。ほかのイベントは下の「ほかのアルバムも検索」から。")):r.ok?L(`已搜尋 10.15–10.17 與其他相簿（共用索引 ${r.indexed} 張）。`,`Searched 10.15–10.17 and other albums (${r.indexed} indexed photos).`,`10.15–10.17와 다른 앨범을 검색했어요(공유 색인 ${r.indexed}장).`,`10.15–10.17 とほかのアルバムを検索しました（共有インデックス ${r.indexed} 枚）。`):L(`只搜尋了 10.15–10.17：${r.reason}`,`Only 10.15–10.17 were searched: ${r.reason}`,`10.15–10.17 앨범만 검색했어요: ${r.reason}`,`10.15–10.17 のみ検索しました：${r.reason}`);
+ const r=FS.extended;
+ const scope=!r?(FS.scope==="all"?L("正在搜尋其他可辨識相簿。","Searching other indexed albums.","다른 앨범 검색 중입니다.","ほかのアルバムを検索中です。"):L("已搜尋本機索引。想找更多活動，請選「延伸搜尋其他相簿」。","On-device search complete. Choose “Search other albums” to check more events.","기기 내 검색 완료. 다른 앨범도 검색할 수 있어요.","端末内検索が完了しました。ほかのアルバムも検索できます。")):
+ r.ok?L(`已搜尋本機與共用索引（共用索引 ${r.indexed} 張）。`,`Searched on-device and shared indexes (${r.indexed} photos in the shared index).`,`기기 및 공유 색인 검색 완료(공유 ${r.indexed}장).`,`端末内・共有インデックスの検索が完了しました（共有 ${r.indexed} 枚）。`):L("目前只有本機索引的結果。","On-device results only. ","기기 내 결과만 표시합니다. ","端末内の結果のみです。")+r.reason;
  FS.status=L(`找到 ${all.length} 張照片`+(together.length?`，其中 ${together.length} 張你們同框`:"")+"。點照片可以放大、下載或做成限動。"+(bad.length?`（${bad.join("、")} 的照片找不到清楚的臉）`:""),`Found ${all.length} photos`+(together.length?`, ${together.length} with you together`:"")+".",`${all.length}장을 찾았어요`+(together.length?` (함께 ${together.length}장)`:"")+".",`${all.length} 枚の写真が見つかりました`+(together.length?`（うち ${together.length} 枚は一緒に写っています）`:"")+"。写真をタップすると拡大・ダウンロード・ストーリー作成ができます。")+" "+scope;
 }
 async function extendFaceSearch(){
