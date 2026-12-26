@@ -62,7 +62,7 @@ def render(name,A,shots,caps,src,out,tag,dur,stills=None):
         for j,(x,zh,en) in enumerate(caps):
             e=caps[j+1][0] if j+1<len(caps) else dur
             if x<=t<e and zh:
-                z=58;wz=g.tw(zh,TM,z);z=min(z,z*900/wz);wz=min(wz,900);lu=F[CY:CY+130,120:960,:3].mean();dk=getattr(shots[i][1],'dk',lu>175);c1=INK if dk else (1,1,1);c2=INK if dk else CRM
+                z=58;wz=g.tw(zh,TM,z);z=min(z,z*830/wz);wz=min(wz,830);lu=F[CY:CY+130,120:960,:3].mean();dk=getattr(shots[i][1],'dk',lu>175);c1=INK if dk else (1,1,1);c2=INK if dk else CRM
                 if not dk:
                     for ox,oy,al_ in((0,3,.55),(2,2,.35),(-2,2,.35),(0,6,.25)):g.tx(zh,540+ox,CY+62+oy,z,(0,0,0),TM,al=.5,a=al_);g.tx(en,540+ox*.7,CY+112+oy*.7,30,(0,0,0),'Inter',a=al_,al=.5,mw=900)
                 g.tx(zh,540,CY+62,z,c1,TM,al=.5);g.tx(en,540,CY+112,30,c2,'Inter',a=.92,al=.5,mw=900)
