@@ -37,22 +37,26 @@ def search(q, limit):
     if q.startswith("File:"):
         p = {"titles": q}
     else:
-        p = {"generator": "search", "gsrnamespace": 6, "gsrsearch": q + " filetype:bitmap", "gsrlimit": limit}
+        p = {"generator": "search", "gsrnamespace": 6, "gsrsearch": q, "gsrlimit": limit}
     p.update({"action": "query", "format": "json", "prop": "imageinfo",
               "iiprop": "url|extmetadata|size|mime", **size})
     raw = get(API + "?" + urllib.parse.urlencode(p))
     if not raw:
         return []
-    pages = json.loads(raw).get("query", {}).get("pages", {})
+    j = json.loads(raw)
+    pages = j.get("query", {}).get("pages", {})
+    if not pages:
+        print("   空", q, str(raw[:300]), flush=True)
     pages = sorted(pages.values(), key=lambda x: x.get("index", 0))
     out = []
     for pg in pages:
         ii = (pg.get("imageinfo") or [{}])[0]
         md = ii.get("extmetadata", {})
         lic = strip(md.get("LicenseShortName", {}).get("value", ""))
+        print("   ", pg["title"], "|", lic, ii.get("width"), flush=True)
         if not OK.match(lic) or "nc" in lic.lower().split("-"):
             continue
-        if ii.get("width", 0) < 500:
+        if ii.get("width", 0) < 400:
             continue
         out.append({"title": pg["title"], "thumb": ii.get("thumburl") or ii.get("url"),
                     "page": ii.get("descriptionurl"), "w": ii.get("width"), "h": ii.get("height"),
@@ -76,14 +80,14 @@ def main():
             for c in search(one, 12):
                 if c["title"] not in [g["title"] for g in got]:
                     got.append(c)
-            time.sleep(1)
+            time.sleep(6)
         got = got[: a.per * len(qs)]
         print(key, "→", len(got), flush=True)
         d = out / key; d.mkdir(exist_ok=True)
         keep = []
         for i, c in enumerate(got):
             b = get(c["thumb"])
-            time.sleep(1.2)
+            time.sleep(3)
             if not b:
                 continue
             (d / f"{i}.jpg").write_bytes(b); c["file"] = f"{key}/{i}.jpg"; keep.append(c)

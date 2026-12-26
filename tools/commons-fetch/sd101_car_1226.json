@@ -1,1 +1,45 @@
-{"gause":"Wilhelm Gause Hofball Wien","card1":"dance card 1912 order of dances","card2":"Ball dance card 19th century","card3":"Tanzkarte Ballspende","renoir":"Renoir Dance at Bougival","city":"Renoir Dance in the City","prom":"college dance 1920s ballroom","frankie":"Frankie Manning","savoy":"Savoy Ballroom Harlem","lindy":"Lindy hop dancers Savoy","aerial":"Lindy hop aerial","jitter":"jitterbug dancing 1940s","jitter2":"jitterbug 1942 Washington","jive":"Jive dance competition","cab":"Cab Calloway 1933","gi":"American soldiers dancing London 1940s","darcy":"Hugh Thomson Pride and Prejudice ball","brock":"C. E. Brock Pride and Prejudice dance","regency":"Regency ball country dance 1816","social":"swing dance social dancing","salsa":"salsa social dancing couple"}
+{
+ "gause": [
+  "Wilhelm Gause ball",
+  "Ball der Stadt Wien Gause"
+ ],
+ "card": [
+  "File:DanceCardInsideView1884.jpg",
+  "File:Dance card.jpg",
+  "File:St. John's Wood Dance Card 1886.jpg",
+  "File:DanceCardCoverUSPresidentialCandidatesGroverClevelandEtc1884.jpg",
+  "dance card"
+ ],
+ "frankie": [
+  "Frankie Manning"
+ ],
+ "lindy": [
+  "Lindy Hop",
+  "Savoy Ballroom"
+ ],
+ "jitter": [
+  "jitterbug",
+  "jitterbugging"
+ ],
+ "gi": [
+  "Americans in Britain dance 1943 GI",
+  "London dance hall 1945 Ministry of Information"
+ ],
+ "jive": [
+  "jive dance",
+  "Jive Tanz"
+ ],
+ "darcy": [
+  "Pride and Prejudice Hugh Thomson",
+  "Pride and Prejudice Brock"
+ ],
+ "regency": [
+  "Rolinda Sharples Cloak Room Clifton Assembly Rooms",
+  "Almack's Cruikshank",
+  "Regency dance quadrille"
+ ],
+ "social": [
+  "swing dancing",
+  "social dancing couples"
+ ]
+}
