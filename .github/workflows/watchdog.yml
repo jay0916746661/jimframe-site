@@ -103,3 +103,16 @@ jobs:
           git commit -q -m "系統健康日報 $(TZ=Asia/Taipei date +%F)"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 15; done
           exit 1
+      - name: Healthchecks 成功心跳
+        if: success()
+        env:
+          HC_PING_URL: ${{ secrets.HC_PING_WATCHDOG }}
+        run: |
+          if [ -n "$HC_PING_URL" ]; then curl -fsS -m 10 --retry 3 -o /dev/null "$HC_PING_URL" || true; fi
+
+      - name: Healthchecks 失敗告警
+        if: failure() || cancelled()
+        env:
+          HC_PING_URL: ${{ secrets.HC_PING_WATCHDOG }}
+        run: |
+          if [ -n "$HC_PING_URL" ]; then curl -fsS -m 10 --retry 3 -o /dev/null "$HC_PING_URL/fail" || true; fi
