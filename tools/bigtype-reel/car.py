@@ -6,6 +6,7 @@ def body(g,lines,x,y,sz=44,c=CRM,lh=1.5,mw=950):
     for i,l in enumerate(lines):g.tx(l,x,y+i*sz*lh,sz,c,TM,mw=mw)
 def foot(g,tag,i,n,c=CRM):
     w=g.tw(tag,AN,32);g.rect(48,48,w+48,58,INK,.72,30);g.tx(tag,72,89,32,CRM,AN)
+    if c==CRM:g.rect(1002-n*34,54,n*34+30,42,INK,.55,21)
     for k in range(n):g.rect(1016-(n-k)*34,70,24,10,c,1 if k==i else .35,5)
 def cover(k,big,sub,credit,**q):
     def d(F,A):
@@ -15,8 +16,8 @@ def cover(k,big,sub,credit,**q):
 def pic(k,year,big,lines,credit,tint=False,h=640,**q):
     def d(F,A):
         bg(F,INK);paste(F,im(k,W,h,tint=A if tint else None,**q),0,0,W,h,0);g=C(F);g.rect(0,h,W,14,A);y=h+110
-        if year:g.tx(year,64,y,88,A,AN);y+=165
-        else:y+=40
+        if year:g.tx(year,64,y,88 if lat(year) else 72,A,fam(year));y+=165
+        else:y+=85
         y,sz=title(g,9,big,64,y,950,150);body(g,lines,66,y+88);cred(g,credit,h-14)
     return d
 def num(n,s,lines):

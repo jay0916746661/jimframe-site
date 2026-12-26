@@ -36,6 +36,9 @@
 ## 影片動態質感（2026-11-30 起）
 - Jim 拍板：新做的 Reel 一律用 `tools/motion-fx/`（SunUI 風網頁動態，逐格錄影疊回原片）在 3–6 個關鍵時刻加動態；已排好的庫存照常發、不重做。做法與六種動態見 `tools/motion-fx/README.md`。
 
+## 統一版型（2026-12-26 起）
+- Jim 拍板：所有頻道的 Reel 和輪播一律用 `tools/bigtype-reel/` 的大字版型，每個頻道換主色和標籤。取代各頻道舊版型。規則見該資料夾 README。
+
 ## 降級後（2026-12-13 起 Claude Pro）
 - 先讀 `docs/自動駕駛手冊.md`：13 個 workflow 都不需要 Claude；寫稿用 `gemini-write.yml`；健康日報 `watchdog.yml` 有新問題才在 Issue 通知 Jim。
 - Claude 只做判斷與驗收（每週三收 Gemini／Antigravity 回件、週五看週報結論）。
