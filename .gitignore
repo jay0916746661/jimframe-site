@@ -1,1 +1,15 @@
 _site/
+# 系統雜檔與套件
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.pyc
+# 金鑰與環境設定
+.env
+.env.*
+*.pem
+# 剪輯與 3D 原始檔（放雲端硬碟）
+*.psd
+*.blend1
+*.fcpbundle/
