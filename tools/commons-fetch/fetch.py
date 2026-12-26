@@ -37,10 +37,14 @@ def search(q, limit):
     if q.startswith("File:"):
         p = {"titles": q}
     else:
-        p = {"generator": "search", "gsrnamespace": 6, "gsrsearch": q, "gsrlimit": limit}
+        p = {"generator": "search", "gsrnamespace": 6, "gsrsearch": q + " filetype:bitmap", "gsrlimit": limit}
     p.update({"action": "query", "format": "json", "prop": "imageinfo",
               "iiprop": "url|extmetadata|size|mime", **size})
-    raw = get(API + "?" + urllib.parse.urlencode(p))
+    for k in range(8):
+        raw = get(API + "?" + urllib.parse.urlencode(p))
+        if not raw or b"too-busy" not in raw[:300]:
+            break
+        time.sleep(8 + 4 * k)
     if not raw:
         return []
     j = json.loads(raw)
