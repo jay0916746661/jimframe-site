@@ -1,5 +1,4 @@
 {
- "bad:IG:art-guide-buy-c:失敗": "2026-12-19",
  "bad:IG:art-xm2-r:逾時": "2026-12-22",
  "bad:IG:coffee-agy-ep182-t:逾時": "2026-12-22",
  "bad:IG:ig-ck-a12-c:逾時": "2026-12-22",
@@ -21,7 +20,6 @@
  "bad:YT:yt-art-mh26-r": "2026-12-22",
  "bad:YT:yt-art-mh27-r": "2026-12-23",
  "bad:YT:yt-art-mh28-r": "2026-12-24",
- "bad:YT:yt-coffee-brew-game": "2026-12-19",
  "bad:YT:yt-ig-ck-a11-r": "2026-12-20",
  "bad:YT:yt-ig-ck-a12-r": "2026-12-21",
  "bad:YT:yt-ig-ck-a13-r": "2026-12-23",
@@ -155,6 +153,9 @@
  "stuck:Threads:drinkstory-long-1218-2": "2026-12-19",
  "stuck:Threads:drinkstory-long-1218-3": "2026-12-19",
  "stuck:Threads:drinkstory-long-1218-4": "2026-12-19",
+ "stuck:Threads:drinkstory-long-1225-2": "2026-12-26",
+ "stuck:Threads:drinkstory-long-1225-3": "2026-12-26",
+ "stuck:Threads:drinkstory-long-1225-4": "2026-12-26",
  "stuck:Threads:perfume101-long-1206-1": "2026-12-07",
  "stuck:Threads:perfume101-long-1206-2": "2026-12-07",
  "stuck:Threads:perfume101-long-1206-3": "2026-12-07",
