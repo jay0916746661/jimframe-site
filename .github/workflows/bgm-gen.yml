@@ -1,0 +1,55 @@
+name: bgm-gen
+# 免費配樂生成：ACE-Step 1.5（MIT）在 CPU 上跑。只產生檔案給人聽，不發文、不改佇列。
+on:
+  workflow_dispatch:
+    inputs:
+      presets:
+        description: 'JSON 清單，風格名稱見 tools/bgm/presets.json'
+        default: '["p90_swing","slow_blues"]'
+        required: true
+      seconds:
+        description: 每首幾秒
+        default: '60'
+        required: true
+      seeds:
+        description: 種子（逗號分隔，一個種子一首）
+        default: '11,22'
+        required: true
+permissions:
+  contents: read
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        preset: ${{ fromJSON(inputs.presets) }}
+    env:
+      PRESET: ${{ matrix.preset }}
+      SECONDS_: ${{ inputs.seconds }}
+      SEEDS: ${{ inputs.seeds }}
+      ACE_ROOT: ${{ github.workspace }}/ace
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools/bgm
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: |
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
+          git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5 ace
+          pip install -q torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          grep -vE '^--|^torch(vision|audio)?[=>]|^mlx|^triton|^flash|^tensorboard|sys_platform == .win32' ace/requirements.txt > req.txt
+          pip install -q -r req.txt torchcodec
+          free -g; df -h .
+      - name: Generate
+        run: python tools/bgm/gen.py --preset "$PRESET" --seconds "$SECONDS_" --seeds "$SEEDS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bgm-${{ matrix.preset }}
+          path: out/
+          retention-days: 14
