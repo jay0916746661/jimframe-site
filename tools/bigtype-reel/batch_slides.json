@@ -1,0 +1,4189 @@
+{
+"coffee-zk-z16": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "冰手沖\n為何不淡？",
+"l1": "把冰塊一起算進水量",
+"l2": "",
+"k": "b000",
+"credit": "示意：Roland Tanglao｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "冰融就是水",
+"l1": "融冰會稀釋咖啡",
+"l2": "",
+"k": "b001",
+"credit": "示意：Sage Ross｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "水量怎麼分",
+"l1": "20克粉，總水量300克",
+"l2": "熱水180克，冰120克",
+"rows": [
+[
+"咖啡粉",
+"20 克"
+],
+[
+"熱水",
+"180 克，用來沖"
+],
+[
+"冰塊",
+"120 克，先放下壺"
+],
+[
+"總水量",
+"300 克，冰也算水"
+]
+],
+"swap": 1,
+"k": "b002",
+"credit": "示意：HungryHuy｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "先冰後沖",
+"l1": "下壺先放冰",
+"l2": "研磨稍細，沖完搖一搖",
+"rows": [
+[
+"1 放冰",
+"下壺先放好冰塊"
+],
+[
+"2 研磨",
+"比平常稍微細一點"
+],
+[
+"3 沖煮",
+"熱水直接沖在冰上"
+],
+[
+"4 搖勻",
+"沖完搖一搖下壺"
+]
+],
+"swap": 1,
+"k": "b000",
+"credit": "示意：Roland Tanglao｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你喜歡冰手沖嗎？",
+"l1": "收藏起來，下次試試",
+"l2": "",
+"k": "b002",
+"credit": "示意：HungryHuy｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"coffee-tp15-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "美而廉\n攝影人的餐廳",
+"l1": "博愛路的西餐與咖啡",
+"l2": "",
+"k": "b003",
+"credit": "示意：Danny.umd｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1953–1965",
+"大字": "美而廉年表",
+"l1": "1953年攝影學會在此復會",
+"l2": "1965年現代攝影展",
+"rows": [
+[
+"1953",
+"攝影學會在此復會"
+],
+[
+"1956",
+"遇上一場大火"
+],
+[
+"1957",
+"隔年重建，四樓成藝廊"
+],
+[
+"1965",
+"舉辦現代攝影展"
+]
+],
+"swap": 1,
+"k": "b004",
+"credit": "示意：Daderot｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "西餐廳與藝廊",
+"l1": "陳雁賓把樓上借給攝影同好",
+"l2": "郎靜山、鄧南光等曾展出",
+"k": "b004",
+"credit": "示意：Daderot｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1956–1957",
+"大字": "這裡發生的事",
+"l1": "1956年大火，隔年重建",
+"l2": "四樓成藝廊，後來餐廳歇業",
+"rows": [
+[
+"學會",
+"攝影同好在這裡聚會"
+],
+[
+"火災",
+"1956 年大火，隔年重建"
+],
+[
+"藝廊",
+"四樓拿來辦展覽"
+],
+[
+"歇業",
+"餐廳後來關門"
+]
+],
+"swap": 1,
+"k": "b005",
+"credit": "示意：Vee Satayamas｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "咖啡配甜點",
+"l1": "相近風味呼應",
+"l2": "苦味與甜味互補",
+"k": "b005",
+"credit": "示意：Vee Satayamas｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "想看哪種展？",
+"l1": "博愛路114號，已歇業",
+"l2": "",
+"k": "b006",
+"credit": "示意：Jon-Isac Lindberg｜CC0｜Wikimedia Commons"
+}
+],
+"art-guide-baroque-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "文藝復興\n遇上巴洛克",
+"l1": "從構圖和光線看差別",
+"l2": "",
+"k": "b007",
+"credit": "Raphael｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "構圖看方向",
+"l1": "三角形偏穩定",
+"l2": "對角線偏動態",
+"rows": [
+[
+"三角形",
+"文藝復興，看起來穩定"
+],
+[
+"對角線",
+"巴洛克，看起來在動"
+]
+],
+"swap": 1,
+"k": "b008",
+"credit": "Caravaggio｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "光怎麼落",
+"l1": "巴洛克常用強烈明暗",
+"l2": "",
+"k": "b008",
+"credit": "Caravaggio｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "情緒的差別",
+"l1": "一側安靜沉思",
+"l2": "一側激動誇張",
+"rows": [
+[
+"安靜",
+"文藝復興，多半沉思"
+],
+[
+"激動",
+"巴洛克，動作誇張"
+]
+],
+"swap": 1,
+"k": "b004",
+"credit": "示意：Daderot｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "三個觀察點",
+"l1": "構圖、光線、情緒",
+"l2": "",
+"rows": [
+[
+"構圖",
+"三角形，還是對角線"
+],
+[
+"光線",
+"柔和，還是強烈明暗"
+],
+[
+"情緒",
+"安靜，還是激動"
+]
+],
+"swap": 1,
+"k": "b007",
+"credit": "Raphael｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你喜歡哪一派？",
+"l1": "下次看展試著比較",
+"l2": "",
+"k": "b004",
+"credit": "示意：Daderot｜CC0｜Wikimedia Commons"
+}
+],
+"coffee-zk-z17": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "磨豆機\n差在哪？",
+"l1": "看咖啡粉是否均勻",
+"l2": "",
+"k": "b009",
+"credit": "示意：Shixart1985｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "刀片與磨盤",
+"l1": "刀片打碎，磨盤磨開",
+"l2": "",
+"rows": [
+[
+"刀片式",
+"像打果汁，把豆子打碎"
+],
+[
+"磨盤式",
+"兩片磨盤，把豆子磨開"
+]
+],
+"swap": 1,
+"k": "b010",
+"credit": "示意：Wikimalte｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "粗細不一",
+"l1": "細粉易過萃",
+"l2": "粗粉易萃取不足",
+"rows": [
+[
+"細粉",
+"容易過度萃取"
+],
+[
+"粗粉",
+"容易萃取不足"
+],
+[
+"都有",
+"一杯裡同時出現兩種味道"
+]
+],
+"swap": 1,
+"k": "b011",
+"credit": "示意：MarkSweep｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "先升級磨豆機",
+"l1": "磨盤式可調粗細",
+"l2": "",
+"k": "b010",
+"credit": "示意：Wikimalte｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你的粉均勻嗎？",
+"l1": "買器材前先看磨豆機",
+"l2": "",
+"k": "b011",
+"credit": "示意：MarkSweep｜公有領域｜Wikimedia Commons"
+}
+],
+"coffee-tp16-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "美軍營區\n留下的咖啡",
+"l1": "台北中山北路的故事",
+"l2": "",
+"k": "b012",
+"credit": "玄史生｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1951–1979",
+"大字": "營區到美術館",
+"l1": "1951年顧問團來台",
+"l2": "1979年美軍撤離",
+"rows": [
+[
+"1951",
+"美軍顧問團來台"
+],
+[
+"1965",
+"美軍來台灣度假"
+],
+[
+"1972",
+"美式西餐開到中山北路"
+],
+[
+"1979",
+"美軍撤離"
+]
+],
+"swap": 1,
+"k": "b006",
+"credit": "示意：Jon-Isac Lindberg｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "中山北路的酒吧",
+"l1": "曾有宿舍、電影院、保齡球館",
+"l2": "西式酒吧沿路開",
+"rows": [
+[
+"營區",
+"宿舍、電影院、保齡球館"
+],
+[
+"酒吧",
+"西式酒吧沿路一間間開"
+],
+[
+"現在",
+"美術館一帶"
+]
+],
+"swap": 1,
+"k": "b005",
+"credit": "示意：Vee Satayamas｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1972",
+"大字": "美式西餐來了",
+"l1": "林允修曾在軍官俱樂部當酒保",
+"l2": "1972年開亞里士",
+"rows": [
+[
+"以前",
+"他是軍官俱樂部的酒保"
+],
+[
+"1972",
+"林允修開了亞里士"
+]
+],
+"swap": 1,
+"k": "b012",
+"credit": "玄史生｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "美式與滴濾",
+"l1": "美式是濃縮加熱水",
+"l2": "滴濾是另一種沖法",
+"k": "b006",
+"credit": "示意：Jon-Isac Lindberg｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你吃過哪家？",
+"l1": "台北老西餐廳",
+"l2": "",
+"k": "b005",
+"credit": "示意：Vee Satayamas｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"art-guide-sculpture-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "雕塑怎麼做？",
+"l1": "先看作品的材質",
+"l2": "",
+"k": "b013",
+"credit": "Auguste Rodin / Alexis Rudier｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "大理石",
+"l1": "從石塊逐步雕去多餘部分",
+"l2": "《大衛》以大理石雕成",
+"rows": [
+[
+"石塊",
+"先選一塊完整的大理石"
+],
+[
+"雕去",
+"從外面慢慢削掉多餘部分"
+],
+[
+"成形",
+"《大衛》就是這樣雕的"
+]
+],
+"swap": 1,
+"k": "b014",
+"credit": "Jmhullot｜CC BY 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "青銅翻鑄",
+"l1": "先做模型，再翻鑄成形",
+"l2": "《沉思者》不只一座",
+"k": "b013",
+"credit": "Auguste Rodin / Alexis Rudier｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "木頭與陶土",
+"l1": "木材可能裂，陶土需燒製",
+"l2": "兵馬俑是陶",
+"k": "b014",
+"credit": "Jmhullot｜CC BY 3.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "材質怎麼分",
+"l1": "石雕減材、青銅翻鑄、陶土燒製",
+"l2": "",
+"rows": [
+[
+"石雕",
+"一直減，把多的雕掉"
+],
+[
+"青銅",
+"做模型，再翻鑄"
+],
+[
+"陶土",
+"捏好形狀，送進窯燒"
+],
+[
+"木頭",
+"順著木紋雕，怕裂"
+]
+],
+"swap": 1,
+"k": "b014",
+"credit": "Jmhullot｜CC BY 3.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "你愛哪種雕塑？",
+"l1": "看展時找找材質線索",
+"l2": "",
+"swap": 1,
+"k": "b013",
+"credit": "Auguste Rodin / Alexis Rudier｜CC0｜Wikimedia Commons"
+}
+],
+"coffee-zk-z18": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "濾紙\n先沖濕嗎？",
+"l1": "先沖有兩個理由",
+"l2": "",
+"k": "b015",
+"credit": "示意：Suginami｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "去紙味與預熱",
+"l1": "熱水先沖濾紙",
+"l2": "順便預熱濾杯和下壺",
+"rows": [
+[
+"去紙味",
+"熱水沖過濾紙"
+],
+[
+"預熱",
+"濾杯和下壺一起變熱"
+]
+],
+"swap": 1,
+"k": "b016",
+"credit": "示意：Suginami｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "怎麼沖濕",
+"l1": "濾紙放入濾杯，熱水淋濕",
+"l2": "倒掉下壺水，再放粉",
+"rows": [
+[
+"1 放紙",
+"濾紙放進濾杯"
+],
+[
+"2 淋濕",
+"熱水整張淋過"
+],
+[
+"3 倒水",
+"下壺的水倒掉"
+],
+[
+"4 放粉",
+"再放咖啡粉開始沖"
+]
+],
+"swap": 1,
+"k": "b002",
+"credit": "示意：HungryHuy｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "白色或黃色？",
+"l1": "無漂白濾紙紙味較明顯",
+"l2": "",
+"k": "b016",
+"credit": "示意：Suginami｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你會先沖紙嗎？",
+"l1": "下次沖煮前試試",
+"l2": "",
+"k": "b002",
+"credit": "示意：HungryHuy｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"coffee-tp17-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "世界冠軍\n怎麼沖一杯？",
+"l1": "2017年王策奪沖煮冠軍",
+"l2": "",
+"k": "b002",
+"credit": "示意：HungryHuy｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "2015–2017",
+"大字": "冠軍之路",
+"l1": "2015年專攻咖啡",
+"l2": "2016年第三，2017年冠軍",
+"rows": [
+[
+"2015",
+"開始專攻咖啡"
+],
+[
+"2016",
+"比賽第三名"
+],
+[
+"2017",
+"世界沖煮冠軍"
+]
+],
+"swap": 1,
+"k": "b017",
+"credit": "示意：Scot Nelson｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "冠軍的細節",
+"l1": "巴拿馬日曬藝伎",
+"l2": "選用未預熱厚陶瓷濾杯",
+"k": "b017",
+"credit": "示意：Scot Nelson｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "四個配方數字",
+"l1": "15克粉、250克水",
+"l2": "92度、約2分鐘",
+"rows": [
+[
+"咖啡粉",
+"15 克"
+],
+[
+"水",
+"250 克"
+],
+[
+"水溫",
+"92 度"
+],
+[
+"時間",
+"約 2 分鐘"
+]
+],
+"swap": 1,
+"k": "b015",
+"credit": "示意：Suginami｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "在家怎麼沖",
+"l1": "先悶蒸30秒",
+"l2": "再從中心把水注完",
+"rows": [
+[
+"1 悶蒸",
+"先加一點水，等 30 秒"
+],
+[
+"2 注水",
+"再從中心把水注完"
+]
+],
+"swap": 1,
+"k": "b002",
+"credit": "示意：HungryHuy｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你的手沖比例？",
+"l1": "下次試著記錄粉水比",
+"l2": "",
+"k": "b015",
+"credit": "示意：Suginami｜CC0｜Wikimedia Commons"
+}
+],
+"coffee-zk-z19": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "咖啡菜單\n三個詞",
+"l1": "配方、單品、SOE",
+"l2": "",
+"k": "b011",
+"credit": "示意：MarkSweep｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "三個常見詞",
+"l1": "配方：不同產地混合",
+"l2": "單品：單一產地；SOE：單品濃縮",
+"rows": [
+[
+"配方",
+"不同產地的豆子混合"
+],
+[
+"單品",
+"只用單一產地"
+],
+[
+"SOE",
+"用單品豆做的濃縮"
+]
+],
+"swap": 1,
+"k": "b005",
+"credit": "示意：Vee Satayamas｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "想喝哪一種？",
+"l1": "想加奶可選配方豆拿鐵",
+"l2": "想試產地個性可選單品手沖",
+"rows": [
+[
+"想加奶",
+"可以選配方豆拿鐵"
+],
+[
+"想嚐產地",
+"可以選單品手沖"
+],
+[
+"想喝濃",
+"可以試試 SOE"
+]
+],
+"swap": 1,
+"k": "b002",
+"credit": "示意：HungryHuy｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "點餐一句話",
+"l1": "我喜歡不酸或比較酸的",
+"l2": "推薦哪一支？",
+"k": "b005",
+"credit": "示意：Vee Satayamas｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你通常怎麼點？",
+"l1": "收藏起來，下次試試",
+"l2": "",
+"k": "b002",
+"credit": "示意：HungryHuy｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"art-guide-timeline-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "現代藝術\n百年怎麼看？",
+"l1": "從印象派走到紐約",
+"l2": "",
+"k": "b018",
+"credit": "GFreihalter｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "印象派",
+"l1": "1874年第一次展覽",
+"l2": "之後有後印象派和野獸派",
+"k": "b019",
+"credit": "Claude Monet｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1907",
+"大字": "立體派",
+"l1": "1907年畢卡索開啟立體派",
+"l2": "其後達達與超現實主義",
+"rows": [
+[
+"1907",
+"畢卡索開啟立體派"
+],
+[
+"接著",
+"達達、超現實主義"
+]
+],
+"swap": 1,
+"k": "b004",
+"credit": "示意：Daderot｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "紐約藝術",
+"l1": "波洛克的滴畫",
+"l2": "沃荷的湯罐頭",
+"rows": [
+[
+"波洛克",
+"把顏料滴在畫布上"
+],
+[
+"沃荷",
+"把湯罐頭變成作品"
+]
+],
+"swap": 1,
+"k": "b018",
+"credit": "GFreihalter｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "三段時間線",
+"l1": "印象派、立體派、紐約現代藝術",
+"l2": "",
+"rows": [
+[
+"印象派",
+"1874 年第一次展覽"
+],
+[
+"立體派",
+"1907 年開始"
+],
+[
+"紐約",
+"滴畫，還有湯罐頭"
+]
+],
+"swap": 1,
+"k": "b019",
+"credit": "Claude Monet｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你最愛哪一派？",
+"l1": "下次看展找出自己的喜好",
+"l2": "",
+"k": "b004",
+"credit": "示意：Daderot｜CC0｜Wikimedia Commons"
+}
+],
+"coffee-zk-z20": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "咖啡味道\n三個詞",
+"l1": "酸質、醇厚度、餘韻",
+"l2": "",
+"k": "b020",
+"credit": "示意：Visitor7｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "三個基本詞",
+"l1": "酸質像水果，醇厚是重量",
+"l2": "餘韻是吞下後味道留多久",
+"rows": [
+[
+"酸質",
+"像水果的酸"
+],
+[
+"醇厚",
+"在嘴裡的重量"
+],
+[
+"餘韻",
+"吞下後味道留多久"
+]
+],
+"swap": 1,
+"k": "b006",
+"credit": "示意：Jon-Isac Lindberg｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "再加一個形容",
+"l1": "莓果、柑橘、焦糖",
+"l2": "堅果、茉莉",
+"rows": [
+[
+"水果",
+"莓果、柑橘"
+],
+[
+"甜的",
+"焦糖"
+],
+[
+"其他",
+"堅果、茉莉"
+]
+],
+"swap": 1,
+"k": "b020",
+"credit": "示意：Visitor7｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "造個句",
+"l1": "酸質明亮、醇厚中等",
+"l2": "尾韻有一點焦糖",
+"rows": [
+[
+"酸質",
+"明亮"
+],
+[
+"醇厚",
+"中等"
+],
+[
+"餘韻",
+"尾巴有一點焦糖"
+]
+],
+"swap": 1,
+"k": "b006",
+"credit": "示意：Jon-Isac Lindberg｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你喝到什麼？",
+"l1": "用三個詞說說看",
+"l2": "",
+"k": "b006",
+"credit": "示意：Jon-Isac Lindberg｜CC0｜Wikimedia Commons"
+}
+],
+"coffee-tp18-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "富錦街\n為何咖啡多？",
+"l1": "從美援社區說起",
+"l2": "",
+"k": "b021",
+"credit": "玄史生｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1967–2024",
+"大字": "街區年表",
+"l1": "1967年開始規劃",
+"l2": "2007年建築師接手老咖啡館",
+"rows": [
+[
+"1967",
+"社區開始規劃"
+],
+[
+"2007",
+"建築師接手老咖啡館"
+]
+],
+"swap": 1,
+"k": "b022",
+"credit": "玄史生｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "為何聚在這裡",
+"l1": "機場附近低密度，多綠地",
+"l2": "設計與影視業者聚集",
+"k": "b022",
+"credit": "玄史生｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "小白與拿鐵",
+"l1": "小白奶泡較薄",
+"l2": "起源澳洲或紐西蘭仍有爭議",
+"rows": [
+[
+"小白",
+"奶泡比較薄"
+],
+[
+"拿鐵",
+"奶泡比較厚"
+],
+[
+"起源",
+"澳洲或紐西蘭，有爭議"
+]
+],
+"swap": 1,
+"k": "b023",
+"credit": "示意：B adger1｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "怎麼點小白",
+"l1": "濃縮加牛奶、薄細奶泡",
+"l2": "",
+"k": "b023",
+"credit": "示意：B adger1｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你常去哪家？",
+"l1": "富錦街・民生社區",
+"l2": "",
+"k": "b021",
+"credit": "玄史生｜公有領域｜Wikimedia Commons"
+}
+],
+"art-guide-museums-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "台北美術館\n怎麼選？",
+"l1": "古代、現代、台灣美術史",
+"l2": "",
+"k": "b024",
+"credit": "Jason Zhang｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "想看古代",
+"l1": "故宮或臺博館",
+"l2": "",
+"k": "b025",
+"credit": "陳慶良｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "想看現代",
+"l1": "北美館",
+"l2": "",
+"k": "b012",
+"credit": "玄史生｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "台灣美術史",
+"l1": "北師美術館、師大美術館",
+"l2": "",
+"rows": [
+[
+"北師",
+"北師美術館"
+],
+[
+"師大",
+"師大美術館"
+]
+],
+"swap": 1,
+"k": "b004",
+"credit": "示意：Daderot｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "按興趣挑館",
+"l1": "古代、現代、台灣美術史",
+"l2": "",
+"rows": [
+[
+"古代",
+"故宮、臺博館"
+],
+[
+"現代",
+"北美館"
+],
+[
+"台灣",
+"北師、師大美術館"
+]
+],
+"swap": 1,
+"k": "b024",
+"credit": "Jason Zhang｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你最常去哪間？",
+"l1": "台北看展指南",
+"l2": "",
+"k": "b004",
+"credit": "示意：Daderot｜CC0｜Wikimedia Commons"
+}
+],
+"coffee-tp19-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "咖啡店裡\n有烘豆機",
+"l1": "cama的現烘故事",
+"l2": "",
+"k": "b026",
+"credit": "示意：RudolfSimon｜CC BY 3.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "2006–2023",
+"大字": "品牌年表",
+"l1": "曾在金山南路開店",
+"l2": "2006年主打外帶外送",
+"rows": [
+[
+"早期",
+"曾在金山南路開店"
+],
+[
+"2006",
+"主打外帶外送"
+]
+],
+"swap": 1,
+"k": "b009",
+"credit": "示意：Shixart1985｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "門口的烘豆機",
+"l1": "手挑生豆、現場烘焙",
+"l2": "",
+"k": "b009",
+"credit": "示意：Shixart1985｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "手挑豆的原因",
+"l1": "挑掉會影響風味的瑕疵豆",
+"l2": "",
+"rows": [
+[
+"正常豆",
+"留下來烘"
+],
+[
+"瑕疵豆",
+"會影響風味，挑掉"
+]
+],
+"swap": 1,
+"k": "b006",
+"credit": "示意：Jon-Isac Lindberg｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "創業不只一次",
+"l1": "廣告業轉向咖啡",
+"l2": "曾做果醋和餐廳，夫妻共同創業",
+"rows": [
+[
+"廣告業",
+"原本的工作"
+],
+[
+"果醋",
+"創業試過"
+],
+[
+"餐廳",
+"也開過"
+],
+[
+"咖啡",
+"夫妻共同創業"
+]
+],
+"swap": 1,
+"k": "b026",
+"credit": "示意：RudolfSimon｜CC BY 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你最常點哪杯？",
+"l1": "下次注意門市的烘豆機",
+"l2": "",
+"k": "b006",
+"credit": "示意：Jon-Isac Lindberg｜CC0｜Wikimedia Commons"
+}
+],
+"coffee-tp20-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "失業後的\n一台咖啡機",
+"l1": "湛盧咖啡的創業故事",
+"l2": "",
+"k": "b027",
+"credit": "示意：Chevanon Photography｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "2002–2009",
+"大字": "從失業到開店",
+"l1": "2002年失業買下咖啡機",
+"l2": "2003年開湛盧",
+"rows": [
+[
+"2002",
+"失業，買下咖啡機"
+],
+[
+"2003",
+"開了湛盧"
+]
+],
+"swap": 1,
+"k": "b002",
+"credit": "示意：HungryHuy｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "轉機的數字",
+"l1": "十一位熟客協助裝修",
+"l2": "第一支配方豆反覆調整",
+"rows": [
+[
+"11 位",
+"熟客來幫忙裝修"
+],
+[
+"配方豆",
+"第一支反覆調整"
+]
+],
+"swap": 1,
+"k": "b011",
+"credit": "示意：MarkSweep｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "配方豆與單品豆",
+"l1": "配方求層次和平衡",
+"l2": "單品呈現產地個性",
+"rows": [
+[
+"配方豆",
+"求層次和平衡"
+],
+[
+"單品豆",
+"喝得到產地個性"
+]
+],
+"swap": 1,
+"k": "b027",
+"credit": "示意：Chevanon Photography｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "桌邊手沖",
+"l1": "先問店員今天推薦哪支豆",
+"l2": "",
+"k": "b002",
+"credit": "示意：HungryHuy｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你是哪一派？",
+"l1": "配方還是單品",
+"l2": "",
+"k": "b011",
+"credit": "示意：MarkSweep｜公有領域｜Wikimedia Commons"
+}
+],
+"art-guide-map-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "台北看展\n捷運地圖",
+"l1": "依區域選擇美術館",
+"l2": "",
+"k": "b012",
+"credit": "玄史生｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "紅線看展",
+"l1": "圓山站看北美館",
+"l2": "士林站轉紅30到故宮",
+"rows": [
+[
+"圓山站",
+"北美館"
+],
+[
+"士林站",
+"轉紅 30，到故宮"
+]
+],
+"swap": 1,
+"k": "b025",
+"credit": "陳慶良｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "市中心看展",
+"l1": "台大醫院站到臺博館",
+"l2": "",
+"k": "b025",
+"credit": "陳慶良｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "大安區看展",
+"l1": "科技大樓站到北師美術館",
+"l2": "古亭站到師大美術館",
+"rows": [
+[
+"科技大樓",
+"北師美術館"
+],
+[
+"古亭",
+"師大美術館"
+]
+],
+"swap": 1,
+"k": "b024",
+"credit": "Jason Zhang｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "三條看展路線",
+"l1": "紅線、市中心、大安區",
+"l2": "",
+"rows": [
+[
+"紅線",
+"北美館、故宮"
+],
+[
+"市中心",
+"臺博館"
+],
+[
+"大安區",
+"北師、師大美術館"
+]
+],
+"swap": 1,
+"k": "b012",
+"credit": "玄史生｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "你先去哪間？",
+"l1": "收藏台北看展地圖",
+"l2": "",
+"k": "b024",
+"credit": "Jason Zhang｜CC0｜Wikimedia Commons"
+}
+],
+"guitar-ep69-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "金色吉他\n為何誕生",
+"l1": "Les Paul 的故事",
+"l2": "",
+"k": "b222",
+"credit": "示意：John Seb Barber from Leeds, UK｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1952",
+"大字": "實心琴登場",
+"l1": "Gibson 推出 Les Paul",
+"l2": "與 Telecaster 競爭",
+"k": "b223",
+"credit": "示意：John Seb Barber from Leeds, UK｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1958",
+"大字": "從金到漸層",
+"l1": "金色凸顯品質",
+"l2": "後來換成紅色漸層",
+"swap": 1,
+"k": "b223",
+"credit": "示意：John Seb Barber from Leeds, UK｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你會選金色？",
+"l1": "收藏起來",
+"l2": "你會為吉他選什麼顏色？",
+"k": "b222",
+"credit": "示意：John Seb Barber from Leeds, UK｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep70-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "多一根弦\n有何不同",
+"l1": "俄羅斯七弦吉他",
+"l2": "",
+"k": "b224",
+"credit": "示意：Kiefer.Wolfowitz｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1798",
+"大字": "七弦與開放G",
+"l1": "七根空弦形成一個和弦",
+"l2": "Sychra 原本彈豎琴",
+"swap": 1,
+"k": "b225",
+"credit": "Amm789｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1980",
+"大字": "歌手的七弦",
+"l1": "Vladimir Vysotsky",
+"l2": "一直彈七弦吉他",
+"k": "b225",
+"credit": "Amm789｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你看過幾根？",
+"l1": "收藏起來",
+"l2": "你看過最多幾根弦的吉他？",
+"k": "b224",
+"credit": "示意：Kiefer.Wolfowitz｜CC BY-SA 3.0｜Wikimedia Commons"
+}
+],
+"guitar-ep71-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "吉他多一排弦\n像豎琴一樣",
+"l1": "Harp Guitar",
+"l2": "",
+"k": "b226",
+"credit": "示意：Creator:Luigi Mozzani｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1898",
+"大字": "額外低音弦",
+"l1": "沒有琴格，只能空彈",
+"l2": "Knutsen 取得專利",
+"swap": 1,
+"k": "b227",
+"credit": "示意：doryfour｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1984",
+"大字": "豎琴吉他回歸",
+"l1": "Dyer 經銷，Larson兄弟製琴",
+"l2": "Michael Hedges 再讓它發聲",
+"k": "b227",
+"credit": "示意：doryfour｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你想加弦嗎？",
+"l1": "收藏起來",
+"l2": "你會想把額外的弦加在哪裡？",
+"k": "b226",
+"credit": "示意：Creator:Luigi Mozzani｜CC0｜Wikimedia Commons"
+}
+],
+"guitar-ep72-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "消失五十年\n終於找到",
+"l1": "小提琴形 Höfner 貝斯",
+"l2": "",
+"k": "b228",
+"credit": "Peter Shanks from Hobart, Australia｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1961",
+"大字": "Paul McCartney",
+"l1": "在漢堡買下小提琴形貝斯",
+"l2": "大約30英鎊",
+"k": "b229",
+"credit": "Oli Gill｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1972／2018",
+"大字": "失竊到找回",
+"l1": "倫敦廂型車失竊",
+"l2": "Lost Bass Project 展開尋找",
+"swap": 1,
+"k": "b229",
+"credit": "Oli Gill｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "它終於回家",
+"l1": "原本的琴盒也還在",
+"l2": "你有找回過以為永遠丟掉的東西？",
+"k": "b228",
+"credit": "Peter Shanks from Hobart, Australia｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep90-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "一人指揮\n機器樂團",
+"l1": "Pat Metheny",
+"l2": "",
+"k": "b028",
+"credit": "Steve Rainwater / steevithak｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2010",
+"大字": "Orchestrion",
+"l1": "童年見過自動鋼琴",
+"l2": "舞台擺滿真正樂器",
+"k": "b029",
+"credit": "Dennis AB｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "吉他控制全場",
+"l1": "用電磁及氣動裝置敲打",
+"l2": "吉他控制機械樂器",
+"swap": 1,
+"k": "b028",
+"credit": "Steve Rainwater / steevithak｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "機器也能合奏",
+"l1": "他帶著這套樂團巡迴",
+"l2": "你會想看機器樂團嗎？",
+"k": "b029",
+"credit": "Dennis AB｜CC BY-SA 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep73-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "本來只想展示\n卻真的量產",
+"l1": "Gretsch White Falcon",
+"l2": "",
+"k": "b230",
+"credit": "fvancini｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1954",
+"大字": "展場的白金琴",
+"l1": "Jimmie Webster 帶到 NAMM",
+"l2": "白色琴身、金色五金",
+"k": "b231",
+"credit": "示意：Eric Kilby from USA｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1955",
+"大字": "展示變商品",
+"l1": "經銷商反應熱烈",
+"l2": "White Falcon 正式開賣",
+"swap": 1,
+"k": "b231",
+"credit": "示意：Eric Kilby from USA｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你會買嗎？",
+"l1": "白色配金的大吉他",
+"l2": "你會買好看但很難彈的琴嗎？",
+"k": "b230",
+"credit": "fvancini｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep91-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "一張安靜唱片\n一晚八座獎",
+"l1": "Norah Jones",
+"l2": "",
+"k": "b030",
+"credit": "Jeroen Breeschoten｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2002",
+"大字": "首張專輯",
+"l1": "Come Away with Me",
+"l2": "爵士、鄉村與流行",
+"k": "b031",
+"credit": "kallerna｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "2003",
+"大字": "從安靜到熱賣",
+"l1": "賣出幾千萬張",
+"l2": "年度專輯、最佳新人",
+"swap": 1,
+"k": "b031",
+"credit": "kallerna｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "雨夜的唱片",
+"l1": "Come Away with Me",
+"l2": "你第一次聽 Norah 是哪首？",
+"k": "b030",
+"credit": "Jeroen Breeschoten｜公有領域｜Wikimedia Commons"
+}
+],
+"guitar-ep74-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "為爵士而生\n卻被搖滾搶走",
+"l1": "Fender Jazzmaster",
+"l2": "",
+"k": "b032",
+"credit": "ligia diniz｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1958",
+"大字": "給爵士樂手",
+"l1": "Jazzmaster 正式推出",
+"l2": "當時最貴的 Fender 電吉他",
+"k": "b033",
+"credit": "David Hilowitz｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "衝浪與龐克",
+"l1": "爵士樂手未成主力",
+"l2": "衝浪與龐克樂手採用",
+"swap": 1,
+"k": "b033",
+"credit": "David Hilowitz｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "誰決定命運？",
+"l1": "廠商還是樂手？",
+"l2": "一把琴的命運誰決定？",
+"k": "b032",
+"credit": "ligia diniz｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep93-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "四十多年後\n爵士再奪大獎",
+"l1": "Herbie Hancock",
+"l2": "",
+"k": "b034",
+"credit": "Shawn Miller / Library of Congress｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1965／2008",
+"大字": "兩張年度專輯",
+"l1": "River:",
+"l2": "The Joni Letters",
+"k": "b034",
+"credit": "Shawn Miller / Library of Congress｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2008",
+"大字": "向Joni致敬",
+"l1": "Joni Mitchell 作品",
+"l2": "Norah Jones 等參與",
+"k": "b035",
+"credit": "Shawn Miller / Library of Congress｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你最愛哪首？",
+"l1": "下次也找 Herbie 的版本",
+"l2": "你最喜歡哪首 Joni Mitchell？",
+"k": "b035",
+"credit": "Shawn Miller / Library of Congress｜CC0｜Wikimedia Commons"
+}
+],
+"guitar-ep75-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "一首搖滾\n飛向星際",
+"l1": "Chuck Berry",
+"l2": "",
+"k": "b036",
+"credit": "docmonstereyes｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1977",
+"大字": "航海家號",
+"l1": "兩艘太空船各帶金唱片",
+"l2": "準備給可能遇到的外星人",
+"k": "b037",
+"credit": "NASA｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "2012",
+"大字": "歌飛出去了",
+"l1": "Johnny B. Goode 入選",
+"l2": "航海家一號進入星際空間",
+"swap": 1,
+"k": "b037",
+"credit": "NASA｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你會選哪首？",
+"l1": "收藏起來",
+"l2": "只能放一首歌給外星人呢？",
+"k": "b036",
+"credit": "docmonstereyes｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep95-c": [
+{
+"版型": "封面",
+"年份": "2011",
+"大字": "爵士貝斯手\n贏過小賈斯汀",
+"l1": "Esperanza Spalding",
+"l2": "",
+"k": "b038",
+"credit": "\"Cowboy\" Ben Alman｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "2011",
+"大字": "最佳新人",
+"l1": "入圍者也有 Drake",
+"l2": "Mumford and Sons",
+"swap": 1,
+"k": "b039",
+"credit": "JBreeschoten｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "從小提琴到貝斯",
+"l1": "五歲在樂團拉小提琴",
+"l2": "二十歲任教 Berklee",
+"k": "b039",
+"credit": "JBreeschoten｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "爵士有人聽",
+"l1": "記住這個晚上",
+"l2": "你覺得那年最佳新人該給誰？",
+"k": "b038",
+"credit": "\"Cowboy\" Ben Alman｜CC BY-SA 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep76-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "到後台見偶像\n竟帶回訂單",
+"l1": "Paul Reed Smith",
+"l2": "",
+"k": "b040",
+"credit": "chascar｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1980",
+"大字": "在後台遇見他",
+"l1": "Carlos Santana 試了原型琴",
+"l2": "當場訂了一把",
+"k": "b041",
+"credit": "Heinrich Klaffs｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1985",
+"大字": "從工作室開始",
+"l1": "大學製琴抵學分",
+"l2": "從一張訂單到 PRS 公司",
+"swap": 1,
+"k": "b040",
+"credit": "chascar｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你也瘋狂過？",
+"l1": "故事從後台開始",
+"l2": "你曾為了見偶像做過什麼？",
+"k": "b041",
+"credit": "Heinrich Klaffs｜CC BY-SA 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep98-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "那面鈸\n真的砸人嗎？",
+"l1": "Charlie Parker",
+"l2": "Jo Jones",
+"k": "b042",
+"credit": "William P. Gottlieb｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1937",
+"大字": "即興聚會受挫",
+"l1": "Kansas City 的即興聚會",
+"l2": "十六歲的 Parker",
+"k": "b043",
+"credit": "William P. Gottlieb / LOC｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "鈸落在地上",
+"l1": "電影說砸向頭",
+"l2": "故事版本是丟在地上",
+"swap": 1,
+"k": "b042",
+"credit": "William P. Gottlieb｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "受挫後苦練",
+"l1": "那年夏天苦練",
+"l2": "你覺得嚴格要求有幫助嗎？",
+"k": "b043",
+"credit": "William P. Gottlieb / LOC｜公有領域｜Wikimedia Commons"
+}
+],
+"guitar-ep77-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "指尖失去後\n他還是彈琴",
+"l1": "他還是彈吉他",
+"l2": "Tony Iommi",
+"k": "b044",
+"credit": "Carl Lender｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "17歲",
+"大字": "工廠的意外",
+"l1": "右手兩指指尖受傷",
+"l2": "右手是他的按弦手",
+"k": "b045",
+"credit": "Maross｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "兩根指的啟發",
+"l1": "Django Reinhardt 的故事",
+"l2": "讓他重新找方法",
+"k": "b046",
+"credit": "示意：wetwebwork｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "自己做指套",
+"l1": "熔塑膠瓶，再包皮革",
+"l2": "你曾把壞事變成特色嗎？",
+"k": "b044",
+"credit": "Carl Lender｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep99-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "爵士需要救嗎\n電影的爭論",
+"l1": "《樂來越愛你》的爭論",
+"l2": "",
+"k": "b047",
+"credit": "Lionsgate Entertainment｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "守舊還是革命",
+"l1": "男主角想開傳統爵士俱樂部",
+"l2": "朋友質疑他的做法",
+"k": "b048",
+"credit": "Gordon Correll｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "導演是鼓手",
+"l1": "Chazelle 高中時打爵士鼓",
+"l2": "也拍過《進擊的鼓手》",
+"k": "b049",
+"credit": "NASA/Aubrey Gemignani｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "六座奧斯卡",
+"l1": "電影獲六座奧斯卡",
+"l2": "爵士需要被拯救嗎？",
+"k": "b047",
+"credit": "Lionsgate Entertainment｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"guitar-ep78-c": [
+{
+"版型": "封面",
+"年份": "1948",
+"大字": "手臂為琴而彎\n車禍後的選擇",
+"l1": "Les Paul 車禍後仍想彈琴",
+"l2": "",
+"k": "b050",
+"credit": "IISG／Ben van Meerendonk｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1948",
+"大字": "六十六號公路",
+"l1": "Mary Ford 開車遇到路面結冰",
+"l2": "他右臂與手肘重傷",
+"k": "b051",
+"credit": "示意：TheWhitePelican｜CC BY 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "保住撥弦手",
+"l1": "他請醫生固定手臂",
+"l2": "角度要能抱吉他撥弦",
+"k": "b052",
+"credit": "示意：freestocks.org｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "最重要的能力",
+"l1": "他花了將近一年半復原",
+"l2": "只能留一種能力，你選什麼？",
+"k": "b050",
+"credit": "IISG／Ben van Meerendonk｜CC BY-SA 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep100-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "臥室作品爆紅\n大師找上門",
+"l1": "Jacob Collier",
+"l2": "讓 Quincy Jones 找上門",
+"k": "b053",
+"credit": "Mpeha｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2013",
+"大字": "一人唱多聲部",
+"l1": "自己唱、自己彈",
+"l2": "再將分割畫面拼成影片",
+"k": "b054",
+"credit": "Harald Krichel｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "大師看見他",
+"l1": "Quincy Jones 找上他",
+"l2": "幫忙打理事業",
+"k": "b055",
+"credit": "Jon.tilkin｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "房間也能創作",
+"l1": "後來他拿下多座葛萊美",
+"l2": "你在房間做過什麼作品？",
+"k": "b053",
+"credit": "Mpeha｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"guitar-ep79-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "她改寫調弦法\n缺點成風格",
+"l1": "Joni Mitchell 找到自己的彈法",
+"l2": "",
+"k": "b056",
+"credit": "Matt Gibbons｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "9歲",
+"大字": "左手比較沒力",
+"l1": "小兒麻痺讓她的左手較沒力",
+"l2": "長大後自學吉他",
+"k": "b057",
+"credit": "Capannelle｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "讓空弦成和弦",
+"l1": "轉動弦鈕，把弦改成別的音",
+"l2": "她寫新歌常換新調弦",
+"k": "b058",
+"credit": "示意：Niranjan Arminius｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "缺點變成風格",
+"l1": "她後來用數位系統切換調音",
+"l2": "你曾把缺點變成風格嗎？",
+"k": "b056",
+"credit": "Matt Gibbons｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep103-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "從深夜節目\n到年度專輯",
+"l1": "Jon Batiste",
+"l2": "深夜節目樂隊隊長",
+"k": "b059",
+"credit": "Neil Grabowsky／Montclair Film｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "把音樂帶上街",
+"l1": "他在茱莉亞念爵士鋼琴",
+"l2": "常帶樂團走上街頭",
+"k": "b060",
+"credit": "Rhododendrites｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "電影拿下金獎",
+"l1": "他替《靈魂急轉彎》寫爵士音樂",
+"l2": "配樂拿下奧斯卡",
+"k": "b061",
+"credit": "Jonathan Schilling｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "2022",
+"大字": "年度專輯得主",
+"l1": "We Are 拿下葛萊美年度專輯",
+"l2": "你喜歡電影哪一段？",
+"k": "b059",
+"credit": "Neil Grabowsky／Montclair Film｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep80-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "吉他也能刷碟\n只靠切換開關",
+"l1": "Tom Morello",
+"l2": "用拾音器開關做出刷碟感",
+"k": "b062",
+"credit": "Dario De Marco｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "開關多了用途",
+"l1": "大學時彈 Explorer 型琴",
+"l2": "替切換開關找新用途",
+"k": "b063",
+"credit": "Eden, Janine and Jim｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "聲音一斷一續",
+"l1": "一個拾音器音量轉到零",
+"l2": "來回切換，加刷弦和哇哇",
+"k": "b064",
+"credit": "Eden, Janine and Jim｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "1992",
+"大字": "吉他變新聲音",
+"l1": "首張專輯讓這招成為招牌",
+"l2": "你聽過哪種奇怪的琴聲？",
+"k": "b062",
+"credit": "Dario De Marco｜公有領域｜Wikimedia Commons"
+}
+],
+"jazz-ep104-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "一曲三十二分\n幾乎一張黑膠",
+"l1": "Pharoah Sanders",
+"l2": "一首長約三十二分鐘的曲子",
+"k": "b065",
+"credit": "Einar Einarsson Kvaran｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1969",
+"大字": "延續爵士探索",
+"l1": "他曾在 Coltrane 晚年樂團",
+"l2": "1969年錄下這首曲",
+"k": "b066",
+"credit": "Wojciech Soporek｜CC BY 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "從祈禱到風暴",
+"l1": "Leon Thomas 唱山歌般假音",
+"l2": "前段祈禱，中間像暴風雨",
+"k": "b067",
+"credit": "Matt Brown｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "再跨界合作",
+"l1": "八十歲又與電子音樂人合作",
+"l2": "你聽過最長的一首歌？",
+"k": "b065",
+"credit": "Einar Einarsson Kvaran｜CC BY-SA 3.0｜Wikimedia Commons"
+}
+],
+"guitar-ep81-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "紅琴不是木頭\n塑膠造就音色",
+"l1": "Jack White 的 Airline",
+"l2": "玻璃纖維塑膠琴身",
+"k": "b068",
+"credit": "Eden, Janine and Jim｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1960年代",
+"大字": "兩片塑膠拼成",
+"l1": "Res-O-Glas 半空心琴身",
+"l2": "Valco 工廠大量生產",
+"k": "b068",
+"credit": "Eden, Janine and Jim｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "變成舞台招牌",
+"l1": "Jack White 把它帶上舞台",
+"l2": "收藏價格後來一路飆漲",
+"k": "b069",
+"credit": "Fabio Venni；anetode修改｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "木頭才好聽嗎",
+"l1": "有個性不必換一把新琴",
+"l2": "你覺得木頭是必要的嗎？",
+"k": "b070",
+"credit": "示意：freschwill｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep106-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "最後一張作品\n爵士遇上民謠",
+"l1": "Mingus 與 Joni Mitchell",
+"l2": "爵士與民謠的告別",
+"k": "b071",
+"credit": "Tom Marcello｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "不能再彈貝斯",
+"l1": "Mingus 得了漸凍症",
+"l2": "請 Joni 為他的旋律填詞",
+"swap": 1,
+"k": "b056",
+"credit": "Matt Gibbons｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1979",
+"大字": "唱片尚未完成",
+"l1": "一月在墨西哥過世",
+"l2": "他只有五十六歲",
+"k": "b071",
+"credit": "Tom Marcello｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "1979",
+"大字": "跨界留下作品",
+"l1": "夏天發行《Mingus》",
+"l2": "你最喜歡哪個跨界合作？",
+"k": "b056",
+"credit": "Matt Gibbons｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep82-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "回音也是樂手\n像兩人同時彈",
+"l1": "The Edge 的閃亮吉他聲",
+"l2": "一半來自回音效果",
+"k": "b073",
+"credit": "Remy｜CC BY 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1976",
+"大字": "一把探索者",
+"l1": "都柏林組團時只用一把吉他",
+"l2": "Gibson Explorer",
+"k": "b074",
+"credit": "示意：de:User:Guitarpimp｜CC BY 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "回音補上音符",
+"l1": "剛彈的音會晚一點回來",
+"l2": "像有第二位吉他手",
+"k": "b075",
+"credit": "示意：Bontempi1953｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "1987",
+"大字": "回音打出律動",
+"l1": "1987年的前奏靠回音打出律動",
+"l2": "你最喜歡哪首 U2 的歌？",
+"k": "b073",
+"credit": "Remy｜CC BY 4.0｜Wikimedia Commons"
+}
+],
+"jazz-ep107-c": [
+{
+"版型": "封面",
+"年份": "1980",
+"大字": "爵士流行公式\n日本也在用",
+"l1": "Just the Two of Us",
+"l2": "一首後來影響日本流行歌的曲子",
+"k": "b076",
+"credit": "Kingkongphoto & www.celebrity-photos.com｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "薩克斯與歌聲",
+"l1": "Grover 主奏薩克斯風",
+"l2": "Bill Withers 主唱",
+"k": "b077",
+"credit": "Columbia Records｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "又甜又憂傷",
+"l1": "和弦一直往下走",
+"l2": "日本稱為丸之內進行",
+"k": "b076",
+"credit": "Kingkongphoto & www.celebrity-photos.com｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "日文歌也很爵士",
+"l1": "很多流行歌和動畫歌用了它",
+"l2": "最近在哪首歌聽到類似和聲？",
+"k": "b078",
+"credit": "onetwothreefourfive｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep83-c": [
+{
+"版型": "封面",
+"年份": "1959",
+"大字": "從美國寄來琴\n英國的傳說",
+"l1": "Hank Marvin 的 Strat 故事",
+"l2": "",
+"k": "b079",
+"credit": "Jpmawet｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1959",
+"大字": "主唱送他好琴",
+"l1": "Cliff Richard 決定買新琴送他",
+"l2": "舊琴的琴頸彎了",
+"k": "b080",
+"credit": "Harry Pot／Anefo｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "紅色金色五金",
+"l1": "那把 Strat 從美國寄到英國",
+"l2": "顏色叫 Fiesta Red",
+"k": "b079",
+"credit": "Jpmawet｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "1960",
+"大字": "排行冠軍五週",
+"l1": "影子樂團用它錄〈Apache〉",
+"l2": "你的第一把電吉他是什麼顏色？",
+"k": "b081",
+"credit": "示意：User:Lightburst｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"jazz-ep108-c": [
+{
+"版型": "封面",
+"年份": "1997",
+"大字": "一音四十五分\n不停的呼吸",
+"l1": "Kenny G 的世界紀錄",
+"l2": "",
+"k": "b082",
+"credit": "msittig；Beaumain黑白加工｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "循環呼吸",
+"l1": "用鼻子吸氣、同時臉頰推出氣",
+"l2": "音符沒有中斷",
+"k": "b083",
+"credit": "msittig｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "爵士界有爭議",
+"l1": "Pat Metheny 曾公開批評他",
+"l2": "因為他疊進 Armstrong 的錄音",
+"k": "b084",
+"credit": "Robbie Drexhage｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "商場打烊之歌",
+"l1": "他的〈回家〉常在商場打烊播放",
+"l2": "你能憋氣多久？",
+"k": "b082",
+"credit": "msittig；Beaumain黑白加工｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep84-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "電吉他成主角\n只活二十五歲",
+"l1": "Charlie Christian",
+"l2": "只活了25歲",
+"k": "b085",
+"credit": "Charles B. Nadell／DownBeat｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1916",
+"大字": "從街頭到電琴",
+"l1": "在奧克拉荷馬市長大",
+"l2": "1936年已開始彈電吉他",
+"k": "b085",
+"credit": "Charles B. Nadell／DownBeat｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1939",
+"大字": "走上搖擺舞台",
+"l1": "製作人推薦給 Benny Goodman",
+"l2": "單音獨奏像薩克斯風",
+"k": "b086",
+"credit": "Metronome；攝影可能Burt Goldblatt｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "1942",
+"大字": "二十五歲告別",
+"l1": "ES-150 拾音器後來用他命名",
+"l2": "你愛刷和弦還是獨奏？",
+"k": "b087",
+"credit": "示意：Thomas Despoix｜CC BY-SA 2.5｜Wikimedia Commons"
+}
+],
+"jazz-ep109-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "柏克萊的第一\n位日本學生",
+"l1": "秋吉敏子",
+"l2": "第一位日本學生",
+"swap": 1,
+"k": "b089",
+"credit": "朝日新聞社｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1952",
+"大字": "大師推薦錄音",
+"l1": "Oscar Peterson 在東京聽到她",
+"l2": "推薦給唱片製作人",
+"k": "b089",
+"credit": "朝日新聞社｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "日本聲音入爵士",
+"l1": "拿獎學金到波士頓念書",
+"l2": "把日本鼓和能劇吟唱寫進大樂團",
+"k": "b090",
+"credit": "Brian McMillen｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "亞洲爵士之聲",
+"l1": "成為率先獲最佳編曲獎的女性",
+"l2": "你知道哪些亞洲爵士樂手？",
+"swap": 1,
+"k": "b090",
+"credit": "Brian McMillen｜CC0｜Wikimedia Commons"
+}
+],
+"guitar-ep85-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "左撇子倒著彈\n弦序也不改",
+"l1": "Albert King",
+"l2": "右手琴倒過來，弦不改",
+"swap": 1,
+"k": "b092",
+"credit": "Grant Gouldon｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1923",
+"大字": "第一把自己做",
+"l1": "雪茄盒、樹枝、掃把鐵絲",
+"l2": "成為他的第一把吉他",
+"k": "b092",
+"credit": "Grant Gouldon｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "倒著拿的琴",
+"l1": "最粗的弦跑到最下面",
+"l2": "他替吉他取名 Lucy",
+"k": "b093",
+"credit": "Jeff Titon／Eatonland｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "往下拉的推弦",
+"l1": "這種彈法影響許多吉他手",
+"l2": "你認識的左撇子怎麼彈？",
+"swap": 1,
+"k": "b093",
+"credit": "Jeff Titon／Eatonland｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"jazz-ep111-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "鋼琴前的巨人\n身高不到一米",
+"l1": "Michel Petrucciani",
+"l2": "身高不到一米",
+"k": "b094",
+"credit": "示意：Puikstekend｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "腳也要踩得到",
+"l1": "父親製作一個裝置",
+"l2": "讓他能踩到鋼琴踏板",
+"k": "b095",
+"credit": "Tjako van Schie｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "巨大的琴聲",
+"l1": "他一彈，聲音就大而有力",
+"l2": "手指快得驚人",
+"k": "b094",
+"credit": "示意：Puikstekend｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "什麼才是巨人",
+"l1": "三十六歲過世，葬在巴黎",
+"l2": "你覺得什麼樣的人算巨人？",
+"k": "b096",
+"credit": "Olivier Bruchez｜CC BY-SA 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep86-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "十二歲寫民謠\n用倒拿的吉他",
+"l1": "Elizabeth Cotten",
+"l2": "用倒拿的吉他寫歌",
+"k": "b097",
+"credit": "George Martin｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "家附近的火車",
+"l1": "她十二歲去幫傭",
+"l2": "同時期寫下〈Freight Train〉",
+"k": "b098",
+"credit": "示意：Hunter Desportes｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "重新拿起吉他",
+"l1": "在 Seeger 音樂世家當管家",
+"l2": "才又開始彈琴",
+"k": "b097",
+"credit": "George Martin｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "1958",
+"大字": "遲來的首張唱片",
+"l1": "六十多歲才發行首張專輯",
+"l2": "你十二歲時在做什麼？",
+"k": "b098",
+"credit": "示意：Hunter Desportes｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep87-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "吉他飛上太空\n為心理健康",
+"l1": "國際太空站的吉他",
+"l2": "被當作心理支援用品",
+"k": "b102",
+"credit": "NASA｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1994",
+"大字": "先到太空梭",
+"l1": "Backpacker 先上過哥倫比亞號",
+"l2": "那次不是國際太空站",
+"k": "b102",
+"credit": "NASA｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2001",
+"大字": "送上太空站",
+"l1": "心理支援團隊重視音樂",
+"l2": "吉他塗漆也要檢查",
+"k": "b103",
+"credit": "NASA/Chris Hadfield｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "2013",
+"大字": "太空音樂影片",
+"l1": "Chris Hadfield 在太空站演奏",
+"l2": "只能帶一樣樂器，你選什麼？",
+"k": "b104",
+"credit": "NASA｜公有領域｜Wikimedia Commons"
+}
+],
+"jazz-ep114-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "她先是鋼琴手\n才開口唱歌",
+"l1": "Diana Krall",
+"l2": "一開始只想當鋼琴手",
+"k": "b105",
+"credit": "David Becker｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "餐廳裡的琴聲",
+"l1": "家裡收藏很多老唱片",
+"l2": "十幾歲已在餐廳彈琴打工",
+"k": "b106",
+"credit": "Kingkongphoto & www.celebrity-photos.com｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "邊彈邊唱",
+"l1": "Ray Brown 鼓勵她到洛杉磯",
+"l2": "有人建議她邊彈琴邊唱歌",
+"k": "b107",
+"credit": "Bojin｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "2003",
+"大字": "歌聲裡的鋼琴",
+"l1": "她嫁給 Elvis Costello",
+"l2": "你最喜歡她的哪一首？",
+"k": "b105",
+"credit": "David Becker｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"guitar-ep88-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "電吉他像大象\n喇叭就是耳朵",
+"l1": "ZO-3",
+"l2": "喇叭是耳朵",
+"k": "b108",
+"credit": "示意：Leon Brooks｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1989",
+"大字": "琴身像大象",
+"l1": "琴頸像鼻、喇叭像耳",
+"l2": "電源燈是眼睛",
+"swap": 1,
+"k": "b109",
+"credit": "示意：Rmacker｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "一顆九伏電池",
+"l1": "不用接外部音箱",
+"l2": "就能直接彈出聲音",
+"k": "b109",
+"credit": "示意：Rmacker｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "2024",
+"大字": "大象的未來",
+"l1": "品牌宣布申請破產",
+"l2": "你有買了很少彈的吉他嗎？",
+"k": "b110",
+"credit": "示意：fourinthemorning｜CC BY-SA 3.0｜Wikimedia Commons"
+}
+],
+"jazz-ep115-c": [
+{
+"版型": "封面",
+"年份": "1989",
+"大字": "愛情片的歌聲\n二十二歲獲獎",
+"l1": "Harry Connick Jr.",
+"l2": "二十二歲拿下葛萊美",
+"swap": 1,
+"k": "b112",
+"credit": "Stephanie Schoyer｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "紐奧良的琴聲",
+"l1": "小時候就在酒吧彈琴",
+"l2": "跟當地鋼琴老手學",
+"k": "b112",
+"credit": "Stephanie Schoyer｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "老歌遇上電影",
+"l1": "導演想要老派美國歌曲",
+"l2": "It Had to Be You",
+"k": "b113",
+"credit": "Wendy Piersall｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "搖擺爵士入口",
+"l1": "配樂帶來他的第一座葛萊美",
+"l2": "你愛哪部電影的爵士配樂？",
+"swap": 1,
+"k": "b113",
+"credit": "Wendy Piersall｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep89-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "藥瓶變成滑音\n感冒空瓶",
+"l1": "Duane Allman",
+"l2": "用感冒藥空瓶彈出滑音",
+"k": "b114",
+"credit": "Ed Berman｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1968",
+"大字": "養傷收到禮物",
+"l1": "弟弟送來專輯和一瓶感冒藥",
+"l2": "他把藥丸倒掉，套上玻璃空瓶",
+"k": "b115",
+"credit": "示意：king nate／johnny from space 1｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "跟著藍調練琴",
+"l1": "他在家練習滑音",
+"l2": "1971年藥瓶在演出時被偷",
+"swap": 1,
+"k": "b114",
+"credit": "Ed Berman｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "2013",
+"大字": "藥瓶又回來了",
+"l1": "歌迷把藥瓶還給 Devon Allman",
+"l2": "你用過什麼日常用品奏樂？",
+"k": "b115",
+"credit": "示意：king nate／johnny from space 1｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep116-c": [
+{
+"版型": "封面",
+"年份": "2001",
+"大字": "十九小時爵士\n一部紀錄片",
+"l1": "Ken Burns 的紀錄片《Jazz》",
+"l2": "",
+"swap": 1,
+"k": "b118",
+"credit": "dbking｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "一共十集",
+"l1": "從紐奧良一路講到現代",
+"l2": "用了許多老照片與錄音",
+"k": "b118",
+"credit": "dbking｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "前九集談早期",
+"l1": "前九集主講1960年以前",
+"l2": "最後一集講後期的爵士",
+"k": "b119",
+"credit": "David Hume Kennerly｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "別只聽老爵士",
+"l1": "看完再去聽1960年以後的爵士",
+"l2": "你看過最長的紀錄片？",
+"swap": 1,
+"k": "b119",
+"credit": "David Hume Kennerly｜公有領域｜Wikimedia Commons"
+}
+],
+"guitar-ep90-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "舊黑換過心臟\n拆來拾音器",
+"l1": "Neil Young 的 Old Black",
+"l2": "",
+"k": "b120",
+"credit": "Adrian M. Buss｜CC BY 2.5｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1953",
+"大字": "原本是金色琴",
+"l1": "以前就被漆成了黑色",
+"l2": "用一把 Gretsch 換得此琴",
+"k": "b121",
+"credit": "Andrea Barsanti｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "換了拾音器",
+"l1": "換入 Firebird 拾音器",
+"l2": "容易嘯叫卻成招牌音色",
+"k": "b120",
+"credit": "Adrian M. Buss｜CC BY 2.5｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "粗糙又厚重",
+"l1": "這把琴的聲音與換心有關",
+"l2": "你最想換哪個吉他零件？",
+"k": "b122",
+"credit": "3rdparty!｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep117-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "一人同時多音\n唱成和弦",
+"l1": "Lalah Hathaway",
+"l2": "唱出像和弦的聲音",
+"k": "b123",
+"credit": "Team Hathaway｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2013",
+"大字": "觀眾坐在台上",
+"l1": "錄製 Something 一曲",
+"l2": "觀眾戴著耳機一起聽",
+"k": "b124",
+"credit": "Hreinn Gudlaugsson｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "樂手都回頭看",
+"l1": "結尾突然唱出疊在一起的聲音",
+"l2": "樂手和觀眾都很驚訝",
+"k": "b125",
+"credit": "Vannessajg｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "歌聲不只一音",
+"l1": "隔年這首歌獲葛萊美獎",
+"l2": "你能同時唱兩個音嗎？",
+"k": "b123",
+"credit": "Team Hathaway｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"jazz-ep118-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "龐克變爵士貝斯\n六弦跨界",
+"l1": "Thundercat",
+"l2": "從龐克金屬樂團走出",
+"k": "b129",
+"credit": "FifthLegend｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "六弦的低音琴",
+"l1": "年輕時加入龐克金屬樂團",
+"l2": "六弦貝斯能彈得像吉他一樣高",
+"k": "b130",
+"credit": "MMiller324｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "嘻哈遇見爵士",
+"l1": "和 Kamasi、Glasper 一起合作",
+"l2": "參與 Kendrick Lamar 的唱片",
+"k": "b131",
+"credit": "Drew Yorke／The Come Up Show｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "跨界拿下葛萊美",
+"l1": "他參與的 These Walls 獲獎",
+"l2": "你聽過最意外的跨界？",
+"k": "b129",
+"credit": "FifthLegend｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep92-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "到處都做吉他\n墨西哥小鎮",
+"l1": "墨西哥小鎮 Paracho",
+"l2": "",
+"k": "b132",
+"credit": "The Interior｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "山區的木工鎮",
+"l1": "位在墨西哥西部高原山區",
+"l2": "這一帶松樹林很多",
+"k": "b133",
+"credit": "Andmedpin｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "村莊學一手藝",
+"l1": "傳統說法是主教分配各村工藝",
+"l2": "Paracho 分到做弦樂器",
+"k": "b134",
+"credit": "Isaacvp｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "2020",
+"大字": "吉他節與小鎮",
+"l1": "每年八月辦吉他節",
+"l2": "看看你的吉他是哪裡製作的？",
+"k": "b132",
+"credit": "The Interior｜CC BY-SA 3.0｜Wikimedia Commons"
+}
+],
+"jazz-ep119-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "作品被老師否定\n後來登上舞台",
+"l1": "BADBADNOTGOOD",
+"l2": "三個爵士系學生的故事",
+"k": "b135",
+"credit": "Weekly Dig｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2011",
+"大字": "爵士遇上嘻哈",
+"l1": "用爵士三重奏演奏 Tyler 的歌",
+"l2": "拍成影片上網",
+"k": "b135",
+"credit": "Weekly Dig｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "本人找他們合作",
+"l1": "Tyler 找他們即興合作",
+"l2": "與饒舌歌手合作出專輯",
+"k": "b136",
+"credit": "Martin Schumann / Wikipedia｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "否定也能是起點",
+"l1": "後來登上大型音樂節",
+"l2": "你的作品也被否定過嗎？",
+"k": "b137",
+"credit": "ManoSolo13241324｜CC0｜Wikimedia Commons"
+}
+],
+"guitar-ep93-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "漸層藏住瑕疵\n夕陽的色彩",
+"l1": "吉他上像夕陽的一圈漆",
+"l2": "",
+"k": "b138",
+"credit": "Jennifer Juniper J'anet & Specail K｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1910年前",
+"大字": "亮中心暗邊緣",
+"l1": "Gibson 早期曼陀林與吉他",
+"l2": "就已使用漸層漆法",
+"k": "b139",
+"credit": "示意：Stratocaster27｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "深邊遮住缺角",
+"l1": "George Gruhn 說漆深可遮瑕",
+"l2": "原木色只能挑更漂亮的木頭",
+"k": "b138",
+"credit": "Jennifer Juniper J'anet & Specail K｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "1958",
+"大字": "櫻桃漸層登場",
+"l1": "工廠將兩把金色琴身改成漸層",
+"l2": "你喜歡漸層、原木還是純色？",
+"k": "b140",
+"credit": "User:Lightburst｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"jazz-ep120-c": [
+{
+"版型": "封面",
+"年份": "2023",
+"大字": "爵士奪水星獎\n倫敦新聲音",
+"l1": "Ezra Collective",
+"l2": "首支拿下水星獎的爵士樂團",
+"k": "b141",
+"credit": "Ian West｜CC BY 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "免費教學成起點",
+"l1": "他們青少年時在爵士計畫認識",
+"l2": "混合爵士、非洲及加勒比音樂",
+"k": "b142",
+"credit": "Frolzart｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "感謝青年俱樂部",
+"l1": "鼓手 Femi Koleoso 領獎時致謝",
+"l2": "讓年輕人有地方玩音樂",
+"k": "b143",
+"credit": "Frolzart｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "爵士可以跳舞",
+"l1": "現場觀眾往往站著跳舞",
+"l2": "你覺得爵士該坐著聽還是跳舞？",
+"k": "b141",
+"credit": "Ian West｜CC BY 4.0｜Wikimedia Commons"
+}
+],
+"guitar-ep94-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "琴頸裡的鐵條\n為何藏在裡面",
+"l1": "鋼弦吉他裡的秘密",
+"l2": "",
+"k": "b144",
+"credit": "示意：Gothick｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "鋼弦拉力",
+"l1": "拉力會讓木琴頸彎曲",
+"l2": "羊腸弦拉力較小",
+"k": "b145",
+"credit": "示意：Detlev Dördelmann ( Wickler )｜CC BY-SA 2.0 de｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "1921–1923",
+"大字": "可調鐵條",
+"l1": "McHugh 申請琴頸專利",
+"l2": "旋緊鐵條可校正琴頸",
+"swap": 1,
+"k": "b144",
+"credit": "示意：Gothick｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "自己調過嗎",
+"l1": "琴頭小蓋子下是調整口",
+"l2": "你自己調過鐵條嗎？",
+"k": "b145",
+"credit": "示意：Detlev Dördelmann ( Wickler )｜CC BY-SA 2.0 de｜Wikimedia Commons"
+}
+],
+"jazz-ep121-c": [
+{
+"版型": "封面",
+"年份": "2023",
+"大字": "爵士最佳新人\n相隔十二年",
+"l1": "Samara Joy 拿下大獎",
+"l2": "",
+"k": "b146",
+"credit": "Schorle｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1999",
+"大字": "教會唱到爵士",
+"l1": "她在布朗克斯長大",
+"l2": "上大學才開始唱爵士",
+"k": "b146",
+"credit": "Schorle｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2019",
+"大字": "以經典為名",
+"l1": "她贏得命名歌唱比賽",
+"l2": "以 Sarah Vaughan 命名",
+"k": "b147",
+"credit": "William P. Gottlieb / Adam Cuerden｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "2023",
+"大字": "再一位爵士人",
+"l1": "Spalding 是上一位",
+"l2": "你覺得爵士歌手會更紅嗎？",
+"k": "b148",
+"credit": "Original by Enrico Maioli andDerivative Wo｜CC BY-SA 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep95-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "消除嗡嗡聲\n雙線圈的由來",
+"l1": "雙線圈留下琴弦聲",
+"l2": "",
+"k": "b149",
+"credit": "示意：Tuspm｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1954",
+"大字": "討厭的雜音",
+"l1": "單線圈容易收到電線雜音",
+"l2": "Seth Lover 研究消除它",
+"k": "b149",
+"credit": "示意：Tuspm｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "相反就抵消",
+"l1": "兩組繞線及磁極相反",
+"l2": "雜音抵消，弦聲留下",
+"swap": 1,
+"k": "b150",
+"credit": "示意：Raphael Kirchner｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "1955–1959",
+"大字": "清脆或厚實",
+"l1": "PAF 源於專利申請中",
+"l2": "你偏愛哪種拾音器？",
+"k": "b150",
+"credit": "示意：Raphael Kirchner｜CC BY-SA 3.0｜Wikimedia Commons"
+}
+],
+"jazz-ep122-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "年輕人的爵士\n老派的新聲",
+"l1": "Laufey 讓年輕人認識爵士",
+"l2": "",
+"k": "b151",
+"credit": "Tomzorz｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "琴聲長成歌",
+"l1": "從小學大提琴和鋼琴",
+"l2": "後來到柏克萊讀書",
+"k": "b151",
+"credit": "Tomzorz｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2023",
+"大字": "老派新聲音",
+"l1": "她用短片聊老歌",
+"l2": "Bewitched 受到年輕人關注",
+"k": "b152",
+"credit": "Tomzorz｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "怎麼開始聽",
+"l1": "Bewitched 拿下葛萊美",
+"l2": "你怎麼開始聽爵士？",
+"k": "b152",
+"credit": "Tomzorz｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"guitar-ep96-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "不存在的琴\n空氣吉他賽",
+"l1": "空氣吉他也有世界大賽",
+"l2": "",
+"k": "b153",
+"credit": "示意：Agwc｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1996",
+"大字": "芬蘭的奧盧",
+"l1": "芬蘭奧盧的音樂節",
+"l2": "原為音樂錄影帶節餘興",
+"k": "b154",
+"credit": "示意：Estormiz｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "一分鐘上台",
+"l1": "評分從 4.0 到 6.0",
+"l2": "看你夠不夠有 airness",
+"k": "b153",
+"credit": "示意：Agwc｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "2025",
+"大字": "哪首最適合",
+"l1": "芬蘭選手重新奪冠",
+"l2": "你會選哪首歌上台？",
+"k": "b155",
+"credit": "示意：Agwc｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"jazz-ep123-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "讀書的爵士\n柔和的和弦",
+"l1": "Lofi Girl 的聲音有爵士元素",
+"l2": "",
+"k": "b156",
+"credit": "示意：Mads Bødker from Copenhagen, Denmark｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "日本的源頭",
+"l1": "Nujabes 把爵士唱片取樣",
+"l2": "配上慢慢的嘻哈鼓",
+"k": "b157",
+"credit": "示意：Martin Krolikowski｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "另一個源頭",
+"l1": "J Dilla 的鼓點不太規整",
+"l2": "柔和聲音常用七、九和弦",
+"k": "b158",
+"credit": "示意：Shixart1985｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你在聽什麼",
+"l1": "黑膠沙沙聲也是熟悉的特徵",
+"l2": "讀書時你都聽什麼？",
+"k": "b156",
+"credit": "示意：Mads Bødker from Copenhagen, Denmark｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep97-c": [
+{
+"版型": "封面",
+"年份": "2005",
+"大字": "客廳的塑膠琴\n遊戲紅遍客廳",
+"l1": "Guitar Hero 紅遍客廳",
+"l2": "",
+"k": "b159",
+"credit": "Y2kcrazyjoker4 at en.wikipedia.org; cutout｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "日本的點子",
+"l1": "點子來自 Guitar Freaks",
+"l2": "手把發行商本來做控制器",
+"k": "b160",
+"credit": "示意：wetwebwork｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "沒有琴弦",
+"l1": "手把仿 Gibson SG 外型",
+"l2": "5 顆彩鍵與一根撥弦桿",
+"k": "b159",
+"credit": "Y2kcrazyjoker4 at en.wikipedia.org; cutout｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "2005",
+"大字": "你家還有嗎",
+"l1": "第一代連手把一起賣",
+"l2": "你家還有遊戲吉他嗎？",
+"k": "b160",
+"credit": "示意：wetwebwork｜CC BY-SA 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep85-c": [
+{
+"版型": "封面",
+"年份": "1969",
+"大字": "安靜的聲音\n留白的錄音",
+"l1": "ECM 的錄音留著長長空間",
+"l2": "",
+"k": "b161",
+"credit": "示意：DavidABalch｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1969",
+"大字": "每個音留空",
+"l1": "創辦人原是低音提琴手",
+"l2": "在慕尼黑成立唱片公司",
+"k": "b161",
+"credit": "示意：DavidABalch｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1975",
+"大字": "科隆音樂會",
+"l1": "Keith Jarrett 的獨奏唱片",
+"l2": "成為最暢銷的之一",
+"k": "b162",
+"credit": "Olivier Bruchez｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "何時要安靜",
+"l1": "Jan Garbarek 也由 ECM 發聲",
+"l2": "你何時想聽安靜音樂？",
+"k": "b163",
+"credit": "Jarmo Hietaranta / Lehtikuva｜公有領域｜Wikimedia Commons"
+}
+],
+"jazz-ep92-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "搖滾變爵士\n一代人的歌",
+"l1": "Brad Mehldau 彈搖滾",
+"l2": "",
+"k": "b167",
+"credit": "Harald Krichel｜CC BY 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1998",
+"大字": "挑自己的歌",
+"l1": "他以同世代的歌曲做翻奏",
+"l2": "Exit Music 是其中一首",
+"k": "b168",
+"credit": "Harald Krichel｜CC BY 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "雙手在對話",
+"l1": "他再彈 Paranoid Android",
+"l2": "左右手像兩人同時說話",
+"k": "b167",
+"credit": "Harald Krichel｜CC BY 3.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "換什麼歌呢",
+"l1": "流行歌也成為爵士標準曲",
+"l2": "你想聽哪首搖滾爵士版？",
+"k": "b169",
+"credit": "bagoum｜CC BY-SA 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep100-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "台灣的月琴\n圓圓的琴身",
+"l1": "琴身圓圓，常見兩根弦",
+"l2": "",
+"k": "b170",
+"credit": "示意：鄧南光｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "恆春老民謠",
+"l1": "月琴伴著恆春民謠",
+"l2": "歌聲一代一代傳下來",
+"k": "b171",
+"credit": "CEphoto, Uwe Aranas｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1967",
+"大字": "陳達的琴",
+"l1": "陳達自學彈唱月琴",
+"l2": "民歌採集者找到他",
+"k": "b172",
+"credit": "示意：Jo Dusepo｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "1978",
+"大字": "老歌唱哪首",
+"l1": "月琴聲走進《薪傳》劇場",
+"l2": "你家過年唱什麼老歌？",
+"k": "b173",
+"credit": "示意：Wwweeewww8｜CC BY 4.0｜Wikimedia Commons"
+}
+],
+"jazz-ep101-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "停下來的雙手\n即興的鋼琴手",
+"l1": "Keith Jarrett 的即興人生",
+"l2": "",
+"k": "b162",
+"credit": "Olivier Bruchez｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2017",
+"大字": "坐下才開始",
+"l1": "獨奏會不預排曲目",
+"l2": "卡內基的演出成了最後一場",
+"k": "b162",
+"credit": "Olivier Bruchez｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2018–2020",
+"大字": "中風後的琴",
+"l1": "兩次中風讓左半身癱瘓",
+"l2": "他說左手已不能彈琴",
+"k": "b174",
+"credit": "Pierre Marshall｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "第一次聽他",
+"l1": "ECM 陸續發行現場錄音",
+"l2": "你何時第一次聽科隆音樂會？",
+"k": "b174",
+"credit": "Pierre Marshall｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"guitar-ep99-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "硬幣當撥片\n一枚六便士",
+"l1": "Brian May 用英國六便士",
+"l2": "",
+"k": "b175",
+"credit": "Bill Ingalls｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "不用塑膠片",
+"l1": "塑膠太軟，硬撥片又太死",
+"l2": "六便士成了他偏好的選擇",
+"k": "b176",
+"credit": "Meznaric｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1947",
+"大字": "鋸齒的聲音",
+"l1": "斜刷琴弦多出沙沙顆粒聲",
+"l2": "他喜歡 1947 年的硬幣",
+"k": "b177",
+"credit": "示意：George V Sixpence and Threepence.jpg: RHL ｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "2020",
+"大字": "奇怪的撥片",
+"l1": "皇家鑄幣局發皇后紀念幣",
+"l2": "你會拿什麼當撥片？",
+"k": "b175",
+"credit": "Bill Ingalls｜公有領域｜Wikimedia Commons"
+}
+],
+"jazz-ep102-c": [
+{
+"版型": "封面",
+"年份": "2022",
+"大字": "放下薩克斯風\n換一種聲音",
+"l1": "Shabaka Hutchings 換聲音",
+"l2": "",
+"k": "b178",
+"credit": "Tore Sætre｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "倫敦新爵士",
+"l1": "他帶動新一代爵士熱潮",
+"l2": "在巴貝多長大後回倫敦",
+"k": "b179",
+"credit": "Tore Sætre｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2024",
+"大字": "更安靜的聲音",
+"l1": "改吹各種長笛與尺八",
+"l2": "首張長笛主導個人唱片",
+"k": "b180",
+"credit": "Dirk Neven｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "換你的跑道",
+"l1": "他終於聽見別的聲音",
+"l2": "你會放下最擅長的事嗎？",
+"k": "b179",
+"credit": "Tore Sætre｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"guitar-ep101-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "用弓拉吉他\n不是他首創",
+"l1": "Jimmy Page 並不是第一個",
+"l2": "",
+"k": "b181",
+"credit": "APA-Agency for the Performing Arts-managem｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1960年代",
+"大字": "點子從哪來",
+"l1": "他說靈感來自 David McCallum",
+"l2": "Eddie Phillips 更早就試過",
+"k": "b182",
+"credit": "示意：Pjt56｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1967",
+"大字": "錄下弓弦獨奏",
+"l1": "Page 在 Yardbirds 錄下",
+"l2": "後來成了現場招牌",
+"k": "b183",
+"credit": "Eden, Janine and Jim from New York City｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "最奇怪的彈法",
+"l1": "弓拉吉他比 Led Zeppelin 更早",
+"l2": "你看過哪種奇特彈法？",
+"k": "b181",
+"credit": "APA-Agency for the Performing Arts-managem｜公有領域｜Wikimedia Commons"
+}
+],
+"jazz-ep105-c": [
+{
+"版型": "封面",
+"年份": "1971",
+"大字": "超大聲爵士\n七九十一拍",
+"l1": "Mahavishnu Orchestra",
+"l2": "",
+"k": "b184",
+"credit": "Chris Hakkens｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "從合作到團長",
+"l1": "曾與 Miles Davis 合作",
+"l2": "後來組成自己的樂團",
+"swap": 1,
+"k": "b186",
+"credit": "OhWeh｜CC BY-SA 2.5｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "快而重的鼓",
+"l1": "Billy Cobham 的鼓很快又重",
+"l2": "樂團有七、九、十一拍",
+"k": "b186",
+"credit": "OhWeh｜CC BY-SA 2.5｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "爵士可以多吵",
+"l1": "影響許多搖滾和金屬樂手",
+"l2": "你覺得爵士可以多吵？",
+"swap": 1,
+"k": "b184",
+"credit": "Chris Hakkens｜CC BY-SA 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep102-c": [
+{
+"版型": "封面",
+"年份": "1990",
+"大字": "多一根低音弦\n七根弦上場",
+"l1": "Steve Vai 的七弦吉他故事",
+"l2": "",
+"k": "b187",
+"credit": "Toglenn｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "爵士曾先使用",
+"l1": "七弦原多為爵士樂手訂做",
+"l2": "Vai 與 Ibanez 合作改琴",
+"k": "b188",
+"credit": "示意：Rachmaninoff｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1990",
+"大字": "實心七弦量產",
+"l1": "Universe 多了低音 B 弦",
+"l2": "1990 年正式上市",
+"k": "b189",
+"credit": "示意：Rachmaninoff｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "1996",
+"大字": "六根還七根",
+"l1": "Korn 等樂團後來也愛用",
+"l2": "你會想彈七弦吉他嗎？",
+"k": "b187",
+"credit": "Toglenn｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"jazz-ep110-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "爵士進了嘻哈\n留白成了取樣",
+"l1": "Ahmad Jamal 的鋼琴常被取樣",
+"l2": "",
+"k": "b190",
+"credit": "The original uploader was Vsb at English W｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1958",
+"大字": "幾個音就停",
+"l1": "芝加哥飯店的現場錄音",
+"l2": "唱片在榜上待逾百週",
+"k": "b191",
+"credit": "Eagledj｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "留白被取樣",
+"l1": "Miles Davis 喜歡他的彈法",
+"l2": "後來嘻哈也愛上留白",
+"k": "b192",
+"credit": "Zararsiz｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你有聽過嗎",
+"l1": "Nas 等歌手用了他的鋼琴聲",
+"l2": "哪首嘻哈取樣了爵士？",
+"k": "b190",
+"credit": "The original uploader was Vsb at English W｜CC BY-SA 3.0｜Wikimedia Commons"
+}
+],
+"guitar-ep103-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "唱歌換自由？\n兩次傳說",
+"l1": "Lead Belly 的出獄傳說",
+"l2": "",
+"swap": 1,
+"k": "b194",
+"credit": "Restoration by Trialsanderrors: Huddie and｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1925",
+"大字": "給州長的歌",
+"l1": "他為德州州長寫歌",
+"l2": "州長卸任前為他減刑",
+"swap": 1,
+"k": "b195",
+"credit": "Unknown photographer｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1933–1934",
+"大字": "另一座監獄",
+"l1": "John Lomax 到 Angola 錄音",
+"l2": "官方理由是表現良好",
+"k": "b194",
+"credit": "Restoration by Trialsanderrors: Huddie and｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "歌能改變命運",
+"l1": "兩次傳說不能都當成真相",
+"l2": "你相信歌能改變命運嗎？",
+"k": "b195",
+"credit": "Unknown photographer｜公有領域｜Wikimedia Commons"
+}
+],
+"guitar-ep104-c": [
+{
+"版型": "封面",
+"年份": "2007",
+"大字": "琴會自己調音\n弦鈕自己轉",
+"l1": "Robot Guitar 的弦鈕會自己轉",
+"l2": "",
+"k": "b196",
+"credit": "Original uploader and author was Lionel R.｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "馬達藏弦鈕",
+"l1": "感應器把音高傳給小馬達",
+"l2": "拉起旋鈕就能換調弦",
+"k": "b197",
+"credit": "Gibson Robot Guitar.jpg: Original uploader｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "為何需要它",
+"l1": "舞台燈光和天氣會讓琴走音",
+"l2": "自動調音能快速改調",
+"k": "b198",
+"credit": "示意：Gibson Les Paul (Deutsches Museum).jpg: Ma｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "2015",
+"大字": "手調或自動",
+"l1": "幾乎全系列裝上後引起批評",
+"l2": "你偏好自己調音嗎？",
+"k": "b198",
+"credit": "示意：Gibson Les Paul (Deutsches Museum).jpg: Ma｜CC BY-SA 3.0｜Wikimedia Commons"
+}
+],
+"jazz-ep97-c": [
+{
+"版型": "封面",
+"年份": "2015",
+"大字": "一張唱片\n長到三小時",
+"l1": "Kamasi 的 The Epic",
+"l2": "",
+"k": "b199",
+"credit": "Fred von Lohmann｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "一張長唱片",
+"l1": "三張唱片，很多曲超過十分鐘",
+"l2": "有弦樂團與合唱團",
+"k": "b200",
+"credit": "Peter Matthews｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "從嘻哈到爵士",
+"l1": "曾參與 Kendrick 的唱片",
+"l2": "年輕人也開始聽這張專輯",
+"k": "b199",
+"credit": "Fred von Lohmann｜CC0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "能一次聽完嗎",
+"l1": "將近三小時的爵士唱片",
+"l2": "你能一口氣聽完嗎？",
+"k": "b200",
+"credit": "Peter Matthews｜CC BY 2.0｜Wikimedia Commons"
+}
+],
+"guitar-ep105-c": [
+{
+"版型": "封面",
+"年份": "1987",
+"大字": "招牌琴是仿製\n仿的是老琴",
+"l1": "Slash 最有名的 Les Paul",
+"l2": "",
+"swap": 1,
+"k": "b202",
+"credit": "示意：Gristleking｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "錄音聲音不對",
+"l1": "經紀人帶來另一把 Les Paul",
+"l2": "由製琴師 Kris Derrig 手工仿製",
+"k": "b202",
+"credit": "示意：Gristleking｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "1987",
+"大字": "一插就完美",
+"l1": "整張首張專輯幾乎用它錄製",
+"l2": "製琴師未及見它走紅",
+"k": "b203",
+"credit": "Kreepin Deth｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "仿琴比正牌好",
+"l1": "你覺得仿琴能比正牌好聽？",
+"l2": "",
+"k": "b204",
+"credit": "示意：User:Lightburst｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"jazz-ep96-c": [
+{
+"版型": "封面",
+"年份": "2013",
+"大字": "爵士唱片\n拿下 R&B 獎",
+"l1": "Black Radio 獲 R&B 獎",
+"l2": "",
+"k": "b205",
+"credit": "Andreas Lawen, Fotandi｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "教會裡學琴",
+"l1": "他在休士頓的教會彈琴",
+"l2": "後到紐約學爵士",
+"k": "b205",
+"credit": "Andreas Lawen, Fotandi｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "2013",
+"大字": "跨界的唱片",
+"l1": "爵士、嘻哈與靈魂樂融合",
+"l2": "樂團得最佳 R&B 專輯",
+"k": "b206",
+"credit": "Andreas Lawen, Fotandi｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "風格的界線",
+"l1": "後來也參與嘻哈唱片",
+"l2": "你覺得爵士與 R&B 界線在哪？",
+"k": "b206",
+"credit": "Andreas Lawen, Fotandi｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"guitar-ep106-c": [
+{
+"版型": "封面",
+"年份": "1985",
+"大字": "發亮的金屬琴\n共鳴吉他",
+"l1": "Brothers in Arms 的封面樂器",
+"l2": "",
+"k": "b207",
+"credit": "示意：Mätes｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "黃銅琴身",
+"l1": "中間的金屬共鳴盤讓聲音更響",
+"l2": "為無擴音的年代放大琴聲",
+"k": "b208",
+"credit": "示意：doryfour｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "夕陽的試拍",
+"l1": "攝影師在 Montserrat 拍宣傳照",
+"l2": "助手把琴舉向夕陽",
+"k": "b209",
+"credit": "Zoran Veselinovic｜CC BY-SA 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "第一次聽哪首",
+"l1": "Mark Knopfler 用它彈過前奏",
+"l2": "你第一次聽他們是哪首？",
+"k": "b210",
+"credit": "Klaus Hiltscher｜CC BY-SA 2.0｜Wikimedia Commons"
+}
+],
+"jazz-ep94-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "十七歲那年\n偶像邀她上台",
+"l1": "Hiromi 被自己的偶像拉上舞台",
+"l2": "",
+"k": "b211",
+"credit": "Robert Drózd｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "偶遇偶像",
+"l1": "他聽完幾分鐘的演奏",
+"l2": "邀她隔天同台",
+"k": "b212",
+"credit": "Polydor Records｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "老師聽見她",
+"l1": "Ahmad Jamal 聽到她的演奏",
+"l2": "幫她製作第一張唱片",
+"k": "b190",
+"credit": "The original uploader was Vsb at English W｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你敢上台嗎",
+"l1": "後來她和 Chick Corea 出唱片",
+"l2": "偶像邀你上台，你敢嗎？",
+"k": "b211",
+"credit": "Robert Drózd｜CC BY-SA 3.0｜Wikimedia Commons"
+}
+],
+"guitar-ep107-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "專彈暢銷曲\n白色的吉他",
+"l1": "Nile Rodgers 的白色琴",
+"l2": "",
+"k": "b213",
+"credit": "Skyscraper2010｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "換來一把琴",
+"l1": "在 Miami Beach 換了琴",
+"l2": "團員建議他換成 Strat",
+"k": "b214",
+"credit": "示意：Henry Söderlund｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "陪著他錄歌",
+"l1": "從 Chic 到 Daft Punk",
+"l2": "白琴留下許多暢銷曲",
+"k": "b215",
+"credit": "Raph_PH｜CC BY 2.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你最愛哪首",
+"l1": "Nile Rodgers 彈過許多名曲",
+"l2": "你最喜歡哪一首？",
+"k": "b213",
+"credit": "Skyscraper2010｜CC BY-SA 4.0｜Wikimedia Commons"
+}
+],
+"jazz-ep601-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "七和弦\n五種表情",
+"l1": "同一根音，換一兩個音就變了",
+"l2": "",
+"k": "b216",
+"credit": "示意：Arto Alanenpää｜CC BY-SA 4.0｜Wikimedia Commons"
+},
+{
+"版型": "圖解",
+"年份": "",
+"大字": "明亮或憂鬱",
+"l1": "大七溫暖，小七柔和",
+"l2": "屬七帶著想前進的感覺",
+"swap": 1,
+"k": "b217",
+"credit": "示意：Manuel Strehl｜CC BY-SA 2.5｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "兩種緊張感",
+"l1": "半減七暗沉，減七有懸疑感",
+"l2": "不同疊法有不同表情",
+"k": "b217",
+"credit": "示意：Manuel Strehl｜CC BY-SA 2.5｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你最喜歡哪種",
+"l1": "爵士在五種表情間換來換去",
+"l2": "你最喜歡哪種聲音？",
+"k": "b218",
+"credit": "示意：KarlKunde｜CC BY-SA 3.0｜Wikimedia Commons"
+}
+],
+"jazz-ep603-c": [
+{
+"版型": "封面",
+"年份": "",
+"大字": "樂團各司其職\n六種工作",
+"l1": "爵士小樂團的六種工作",
+"l2": "",
+"k": "b219",
+"credit": "示意：Staff Sgt. Torin Olsen｜公有領域｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "節奏組",
+"l1": "鼓掌握時間，低音連結和弦與拍",
+"l2": "鋼琴以 comping 回應獨奏",
+"k": "b220",
+"credit": "示意：Infrogmation of New Orleans｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "照片",
+"年份": "",
+"大字": "旋律組",
+"l1": "小號主旋律，薩克斯疊聲部",
+"l2": "吉他和弦也能站出來獨奏",
+"k": "b221",
+"credit": "示意：Andreannedumas｜CC BY-SA 3.0｜Wikimedia Commons"
+},
+{
+"版型": "結尾",
+"年份": "",
+"大字": "你盯著誰聽",
+"l1": "現場試著只盯一人聽整首",
+"l2": "你最常盯著哪個樂手？",
+"k": "b219",
+"credit": "示意：Staff Sgt. Torin Olsen｜公有領域｜Wikimedia Commons"
+}
+]
+}
