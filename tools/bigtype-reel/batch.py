@@ -48,6 +48,8 @@ PAL=['#D9772B','#3A7FC4','#C8323A','#3E93B8','#E2A33B','#C2527A','#4F9E8F','#D94
 TAG=dict(jazz=('JAZZ 101',PAL),guitar=('THE GUITAR STORY 101',GPAL),coffee=('COFFEE STORY 101',['#DB8A55']),art=('ART 101',['#D9472B','#3A7FC4','#4F9E8F']))
 def make(i,X):
     global CH
+    ks=[s['k'] for s in X if not s.get('rows')]
+    if len(ks)!=len(set(ks)):print('重複照片',i)  # Jim 12/27：同一個畫面只用一次
     ch=CH=i.split('-')[0];tag,P=TAG[ch];A=hx(P[sum(map(ord,i))%len(P)]);S=[]
     for n,s in enumerate(X):
         l=[t for t in(s['l1'],s['l2']) if t]

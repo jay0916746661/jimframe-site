@@ -24,7 +24,7 @@ for i,x in S.items():
     q=Q.get(i)
     if not q or q['status']!='待發' or q['publish_at']<'2027-01-01':continue
     ks=[u.get(tit(d)) if tit(d) else None for d in x];ks=[k if k in M else None for k in ks];have=[k for k in ks if k]
-    if not have or i in('guitar-ep91-c','guitar-ep98-c','jazz-ep112-c'):rej[i]='照片不夠';continue
+    if not have or i in('guitar-ep98-c',):rej[i]='照片不夠';continue
     L=[]
     for n,d in enumerate(x):
         d={**d,**FIX.get((i,n+1),{})};k=ks[n]
@@ -36,4 +36,25 @@ for i,x in S.items():
         else:dd=d
         s['k']=k;s['credit']=cr(k,dd);L.append(s)
     out[i]=L
-json.dump(out,open('slides.json','w'),ensure_ascii=False,indent=0);print(len(out),'缺圖',miss,'\n小圖',small,'\n',rej)
+# 不重複：第二次出現的換成 pick.py 選的新照片
+from pick import PICK
+pm=json.load(open('pickmap.json'));P3={}
+for f in glob.glob('art3/**/meta.json',recursive=True):
+    for k,v in json.load(open(f)).items():
+        if v:P3[k]=(v[0],os.path.join(os.path.dirname(f),v[0]['file']))
+C1=json.load(open('cand.json'));nm=json.load(open('needmap.json'))
+for key,t in PICK.items():
+    i,n=key.split('/')
+    if i not in out:continue
+    if t[0]=='@':a,j=t[1:].rsplit(':',1);v=C1[nm[a]][int(j)];f=v['path'];kk='q'+nm[a][1:]+j
+    else:
+        kk=pm[key]
+        if kk not in P3:print('缺',key,t);continue
+        v,f=P3[kk]
+    g=cv2.imread(f)
+    if g is None:print('讀不到',key);continue
+    cv2.imwrite(f'/tmp/vv/s/{kk}.jpg',g,[1,95]);x=out[i][int(n)-1];subj=x['大字']+x['l1']
+    a=re.sub(r'\s+',' ',v['artist'])[:42].strip() or '作者不詳';people='''+repr("Metheny Norah Hancock Herbie Chuck Esperanza santana Iommi 'Les Paul, Fat' Collier Joni Batiste Morello Pharoah Edge Akiyoshi Oscar Albert Krall Connick Lalah Samara Laufey Mehldau Brian Cobham Slash Hiromi Rodgers Elvis BadBad Ezra Kamasi Kendrick Gordon RG Zeppelin Parker McLaughlin Derek")+'''.split()
+    real=any(p in v['title'] for p in people) or key in('coffee-tp18-c/6','jazz-ep112-c/2','guitar-ep91-c/2','jazz-ep116-c/2','jazz-ep101-c/2','jazz-ep101-c/4','art-guide-museums-c/6','guitar-ep92-c/4','guitar-ep75-c/3','guitar-ep87-c/2','jazz-ep106-c/3','guitar-ep70-c/3','guitar-ep96-c/3','guitar-ep81-c/2')
+    x['k']=kk;x['credit']=('' if real else '示意：')+f"{a}｜{v['license'].replace('Public domain','公有領域')}｜Wikimedia Commons";x.pop('swap',None)
+out['guitar-ep97-c'][2].update(k='b046',credit=[y['credit'] for y in out['guitar-ep77-c'] if y['k']=='b046'][0]);json.dump(out,open('slides.json','w'),ensure_ascii=False,indent=0);print(len(out),'缺圖',miss,'\n小圖',small,'\n',rej)
