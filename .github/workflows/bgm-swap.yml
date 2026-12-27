@@ -1,0 +1,57 @@
+name: bgm-swap
+# 換配樂：旁白抽出來、配上免費生成的新音樂。只輸出音檔到 Artifacts，不改佇列、不發文。
+on:
+  workflow_dispatch:
+    inputs:
+      groups:
+        description: 'JSON 清單，每項是逗號分隔的 id（要先寫進 tools/bgm/swap_jobs.json）'
+        required: true
+permissions:
+  contents: read
+jobs:
+  swap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        ids: ${{ fromJSON(inputs.groups) }}
+    env:
+      IDS: ${{ matrix.ids }}
+      ACE_ROOT: ${{ github.workspace }}/ace
+      UVR: ${{ github.workspace }}/uvr.onnx
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools/bgm
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: |
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+          git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5 ace
+          pip install -q torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          grep -vE '^--|^torch(vision|audio)?[=>]|^mlx|^triton|^flash|^tensorboard|sys_platform == .win32' ace/requirements.txt > req.txt
+          pip install -q -r req.txt torchcodec sherpa-onnx pyloudnorm librosa
+          curl -sSL --retry 5 -o uvr.onnx https://github.com/k2-fsa/sherpa-onnx/releases/download/source-separation-models/UVR-MDX-NET-Inst_HQ_3.onnx
+          echo "c207b845d51dc1303c543503f6f5a8b596da5d7de97bead77b3e16ec38e8d5b3  uvr.onnx" | sha256sum -c
+      - name: Fetch media
+        run: |
+          mkdir -p src
+          python - <<'P'
+          import json, os, urllib.request
+          J = json.load(open('tools/bgm/swap_jobs.json'))
+          for i in os.environ['IDS'].split(','):
+              m = J[i]['media']; urllib.request.urlretrieve(f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/main/{m}", 'src/' + os.path.basename(m)); print(i, m)
+          P
+      - name: Swap
+        run: python tools/bgm/swap.py "$IDS"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: swap-${{ strategy.job-index }}
+          path: out/
+          retention-days: 14

@@ -1,0 +1,378 @@
+{
+ "coffee-tp11-r": {
+  "media": "social/media/coffeestory101/tp11.mp4",
+  "caption": "instrumental, no vocals, cozy cafe mood, organic instruments, live played feel, late 1990s smooth city pop instrumental, electric piano, clean guitar, soft bass, light drums, optimistic",
+  "bpm": 96,
+  "keyscale": "F major",
+  "ts": "4",
+  "seed": 1000
+ },
+ "sd-b2-10-r": {
+  "media": "social/media/socialdance101/b2_10_pasodoble.mp4",
+  "caption": "instrumental, no vocals, vintage ballroom dance music, live band, danceable, paso doble march, spanish guitar, trumpet fanfare, castanets, snare drum, dramatic and proud",
+  "bpm": 120,
+  "keyscale": "A minor",
+  "ts": "4",
+  "seed": 1010
+ },
+ "coffee-ep67-r": {
+  "media": "social/media/coffeestory101/ep67.mp4",
+  "caption": "instrumental, no vocals, cozy cafe mood, organic instruments, live played feel, tibetan inspired, plucked lute, wooden flute, hand drum, warm bass, gentle modern groove",
+  "bpm": 88,
+  "keyscale": "D minor",
+  "ts": "4",
+  "seed": 1020
+ },
+ "jazz-ep76-r": {
+  "media": "social/media/jazz101/jazz_ep76.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, 1940s slow torch ballad, tender piano, muted trumpet, upright bass, brushes",
+  "bpm": 76,
+  "keyscale": "Eb major",
+  "ts": "4",
+  "seed": 1030
+ },
+ "guitar-ep59-r": {
+  "media": "social/media/theguitarstory101/gs_ep59.mp4",
+  "caption": "instrumental, no vocals, electric guitar led, live played feel, warm tube amp, small room, 1960s psychedelic funk rock, wah wah guitar riff, round bass, dry drums, organ",
+  "bpm": 96,
+  "keyscale": "E minor",
+  "ts": "4",
+  "seed": 1040
+ },
+ "art-mh50-r": {
+  "media": "social/media/art101/mh/mh50.mp4",
+  "caption": "instrumental, no vocals, cinematic chamber music, museum documentary, organic instruments, heroic yet ironic, string quartet, snare drum, french horn, alpine wind mood",
+  "bpm": 92,
+  "keyscale": "C minor",
+  "ts": "4",
+  "seed": 1050
+ },
+ "ig-ck-n20-r": {
+  "media": "social/media/camerakong/n20_reel.mp4",
+  "caption": "instrumental, no vocals, cinematic chamber music, museum documentary, organic instruments, 19th century expedition, fingerpicked acoustic guitar, scottish fiddle, bamboo flute, soft hand drum",
+  "bpm": 78,
+  "keyscale": "G major",
+  "ts": "4",
+  "seed": 1060
+ },
+ "sd-b2-11-r": {
+  "media": "social/media/socialdance101/b2_11_jive.mp4",
+  "caption": "instrumental, no vocals, vintage ballroom dance music, live band, danceable, 1940s wartime jive, boogie woogie piano, saxophone section, walking bass, swinging drums",
+  "bpm": 168,
+  "keyscale": "F major",
+  "ts": "4",
+  "seed": 1070
+ },
+ "coffee-ep82-r": {
+  "media": "social/media/coffeestory101/ep82.mp4",
+  "caption": "instrumental, no vocals, cozy cafe mood, organic instruments, live played feel, brazilian bossa nova, nylon guitar, light shaker, soft piano, upright bass",
+  "bpm": 100,
+  "keyscale": "D major",
+  "ts": "4",
+  "seed": 1080
+ },
+ "jazz-ep77-r": {
+  "media": "social/media/jazz101/jazz_ep77.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, autumn mood parisian jazz, accordion, piano trio, brushes, walking bass, original melody",
+  "bpm": 112,
+  "keyscale": "G minor",
+  "ts": "4",
+  "seed": 1090
+ },
+ "guitar-ep60-r": {
+  "media": "social/media/theguitarstory101/gs_ep60.mp4",
+  "caption": "instrumental, no vocals, electric guitar led, live played feel, warm tube amp, small room, 1960s raga rock, buzzing electric sitar guitar, tabla, drone, tambourine",
+  "bpm": 104,
+  "keyscale": "D major",
+  "ts": "4",
+  "seed": 1100
+ },
+ "ig-ck-n12-r": {
+  "media": "social/media/camerakong/n12_reel.mp4",
+  "caption": "instrumental, no vocals, cinematic chamber music, museum documentary, organic instruments, curious victorian science, pizzicato strings, celesta, clarinet, light playful pulse",
+  "bpm": 84,
+  "keyscale": "A major",
+  "ts": "4",
+  "seed": 1110
+ },
+ "coffee-tp12-r": {
+  "media": "social/media/coffeestory101/tp12.mp4",
+  "caption": "instrumental, no vocals, cozy cafe mood, organic instruments, live played feel, playful and cute, pizzicato bass, ukulele, soft marimba, brushed snare",
+  "bpm": 92,
+  "keyscale": "G major",
+  "ts": "4",
+  "seed": 1120
+ },
+ "sd-b2-12-r": {
+  "media": "social/media/socialdance101/b2_12_shimsham.mp4",
+  "caption": "instrumental, no vocals, vintage ballroom dance music, live band, danceable, 1920s harlem swing for tap dance, stride piano, clarinet, muted trombone, wood block rhythm",
+  "bpm": 140,
+  "keyscale": "Bb major",
+  "ts": "4",
+  "seed": 1130
+ },
+ "coffee-ep69-r": {
+  "media": "social/media/coffeestory101/ep69.mp4",
+  "caption": "instrumental, no vocals, cozy cafe mood, organic instruments, live played feel, 1880s italian mechanical waltz feel, mandolin, accordion, ticking percussion, upright bass",
+  "bpm": 108,
+  "keyscale": "C major",
+  "ts": "4",
+  "seed": 1140
+ },
+ "jazz-ep78-r": {
+  "media": "social/media/jazz101/jazz_ep78.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, late 1950s protest hard bop, stomping bass riff, growling trombone, tenor saxophone, sarcastic mood",
+  "bpm": 132,
+  "keyscale": "F minor",
+  "ts": "4",
+  "seed": 1150
+ },
+ "guitar-ep61-r": {
+  "media": "social/media/theguitarstory101/gs_ep61.mp4",
+  "caption": "instrumental, no vocals, electric guitar led, live played feel, warm tube amp, small room, hawaiian steel guitar lead, sliding notes, ukulele strum, upright bass, sea breeze",
+  "bpm": 90,
+  "keyscale": "A major",
+  "ts": "4",
+  "seed": 1160
+ },
+ "art-mh42-r": {
+  "media": "social/media/art101/mh/mh42.mp4",
+  "caption": "instrumental, no vocals, cinematic chamber music, museum documentary, organic instruments, qing dynasty court mood, guzheng, pipa, dizi flute, light woodblock, playful",
+  "bpm": 80,
+  "keyscale": "D major",
+  "ts": "4",
+  "seed": 1170
+ },
+ "ig-ck-n10-r": {
+  "media": "social/media/camerakong/n10_reel.mp4",
+  "caption": "instrumental, no vocals, cozy cafe mood, organic instruments, live played feel, early 1980s synth pop, analog synth bass, drum machine, clean chorus guitar, nostalgic",
+  "bpm": 110,
+  "keyscale": "A minor",
+  "ts": "4",
+  "seed": 1180
+ },
+ "sd-b2-13-r": {
+  "media": "social/media/socialdance101/b2_13_teadance.mp4",
+  "caption": "instrumental, no vocals, vintage ballroom dance music, live band, danceable, 1910s tea dance tango and ragtime orchestra, violin, piano, light percussion, elegant",
+  "bpm": 116,
+  "keyscale": "C major",
+  "ts": "4",
+  "seed": 1190
+ },
+ "coffee-ep52-r": {
+  "media": "social/media/coffeestory101/ep52.mp4",
+  "caption": "instrumental, no vocals, cozy cafe mood, organic instruments, live played feel, 17th century english coffeehouse, harpsichord, recorder, baroque violin, lute, witty",
+  "bpm": 96,
+  "keyscale": "G minor",
+  "ts": "4",
+  "seed": 1200
+ },
+ "jazz-ep79-r": {
+  "media": "social/media/jazz101/jazz_ep79.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, avant garde free jazz, percussive piano clusters, restless drums, bowed bass, energetic but not chaotic",
+  "bpm": 120,
+  "keyscale": "C minor",
+  "ts": "4",
+  "seed": 1210
+ },
+ "guitar-ep62-r": {
+  "media": "social/media/theguitarstory101/gs_ep62.mp4",
+  "caption": "instrumental, no vocals, electric guitar led, live played feel, warm tube amp, small room, portuguese fado mood, bright twelve string portuguese guitar, classical guitar accompaniment, melancholic",
+  "bpm": 84,
+  "keyscale": "D minor",
+  "ts": "4",
+  "seed": 1220
+ },
+ "sd-b2-14-r": {
+  "media": "social/media/socialdance101/b2_14_austen.mp4",
+  "caption": "instrumental, no vocals, vintage ballroom dance music, live band, danceable, regency era english country dance, fiddle, fortepiano, cello, graceful",
+  "bpm": 112,
+  "keyscale": "G major",
+  "ts": "4",
+  "seed": 1230
+ },
+ "jazz-ep80-r": {
+  "media": "social/media/jazz101/jazz_ep80.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, slow blues jazz, blue notes, piano and tenor saxophone, upright bass, brushes",
+  "bpm": 80,
+  "keyscale": "C minor",
+  "ts": "4",
+  "seed": 1240
+ },
+ "guitar-ep63-r": {
+  "media": "social/media/theguitarstory101/gs_ep63.mp4",
+  "caption": "instrumental, no vocals, electric guitar led, live played feel, warm tube amp, small room, americana heartland, fingerpicked acoustic guitar and clean electric guitar, soft brushes, factory town nostalgia",
+  "bpm": 92,
+  "keyscale": "G major",
+  "ts": "4",
+  "seed": 1250
+ },
+ "art-mh53-r": {
+  "media": "social/media/art101/mh/mh53.mp4",
+  "caption": "instrumental, no vocals, cinematic chamber music, museum documentary, organic instruments, greek antiquity, harp, frame drum, low strings, wooden flute, majestic and mysterious",
+  "bpm": 76,
+  "keyscale": "E minor",
+  "ts": "4",
+  "seed": 1260
+ },
+ "sd-b2-15-r": {
+  "media": "social/media/socialdance101/b2_15_ella.mp4",
+  "caption": "instrumental, no vocals, vintage ballroom dance music, live band, danceable, 1930s harlem big band swing, brass riffs, clarinet, rhythm guitar, driving drums",
+  "bpm": 150,
+  "keyscale": "Eb major",
+  "ts": "4",
+  "seed": 1270
+ },
+ "jazz-ep81-r": {
+  "media": "social/media/jazz101/jazz_ep81.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, 1950s west coast cool jazz, baritone saxophone and trumpet counterpoint, bass and brushes, no piano",
+  "bpm": 126,
+  "keyscale": "F major",
+  "ts": "4",
+  "seed": 1280
+ },
+ "guitar-ep64-r": {
+  "media": "social/media/theguitarstory101/gs_ep64.mp4",
+  "caption": "instrumental, no vocals, electric guitar led, live played feel, warm tube amp, small room, late 19th century parlor music, mandolin lead, acoustic guitar, warm wooden room",
+  "bpm": 100,
+  "keyscale": "G major",
+  "ts": "4",
+  "seed": 1290
+ },
+ "coffee-ep50-t": {
+  "media": "social/media/coffeestory101/trial/coffee-ep50_t.mp4",
+  "caption": "instrumental, no vocals, cozy cafe mood, organic instruments, live played feel, renaissance venice, lute, viola da gamba, frame drum, mysterious apothecary mood",
+  "bpm": 84,
+  "keyscale": "A minor",
+  "ts": "4",
+  "seed": 1300
+ },
+ "sd-b2-16-r": {
+  "media": "social/media/socialdance101/b2_16_minuet.mp4",
+  "caption": "instrumental, no vocals, vintage ballroom dance music, live band, danceable, baroque minuet in 3/4, strings, harpsichord, oboe, elegant court dance",
+  "bpm": 104,
+  "keyscale": "G major",
+  "ts": "3",
+  "seed": 1310
+ },
+ "jazz-ep82-r": {
+  "media": "social/media/jazz101/jazz_ep82.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, intimate late night duo, upright bass and piano, soft brushes, tender and brave",
+  "bpm": 88,
+  "keyscale": "Db major",
+  "ts": "4",
+  "seed": 1320
+ },
+ "guitar-ep65-r": {
+  "media": "social/media/theguitarstory101/gs_ep65.mp4",
+  "caption": "instrumental, no vocals, electric guitar led, live played feel, warm tube amp, small room, solo classical nylon string guitar, spanish romantic style, expressive, concert hall",
+  "bpm": 72,
+  "keyscale": "E minor",
+  "ts": "4",
+  "seed": 1330
+ },
+ "sd-b2-17-r": {
+  "media": "social/media/socialdance101/b2_17_jitterbug.mp4",
+  "caption": "instrumental, no vocals, vintage ballroom dance music, live band, danceable, 1950s taiwan dance hall jitterbug, twangy guitar, saxophone, piano, swinging drums",
+  "bpm": 160,
+  "keyscale": "C major",
+  "ts": "4",
+  "seed": 1340
+ },
+ "jazz-ep83-r": {
+  "media": "social/media/jazz101/jazz_ep83.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, relaxed 1950s hard bop quintet, trumpet and tenor saxophone, piano, walking bass, ride cymbal",
+  "bpm": 120,
+  "keyscale": "Bb major",
+  "ts": "4",
+  "seed": 1350
+ },
+ "guitar-ep66-r": {
+  "media": "social/media/theguitarstory101/gs_ep66.mp4",
+  "caption": "instrumental, no vocals, electric guitar led, live played feel, warm tube amp, small room, 1960s british psychedelic rock, fuzzy telecaster guitar, driving bass, energetic drums",
+  "bpm": 112,
+  "keyscale": "A major",
+  "ts": "4",
+  "seed": 1360
+ },
+ "art-mh56-r": {
+  "media": "social/media/art101/mh/mh56.mp4",
+  "caption": "instrumental, no vocals, cinematic chamber music, museum documentary, organic instruments, 1940s crime caper, sneaky clarinet, pizzicato bass, muted trumpet, vibraphone, suspense",
+  "bpm": 96,
+  "keyscale": "B minor",
+  "ts": "4",
+  "seed": 1370
+ },
+ "sd-b2-18-r": {
+  "media": "social/media/socialdance101/b2_18_lambada-case.mp4",
+  "caption": "instrumental, no vocals, vintage ballroom dance music, live band, danceable, andean and brazilian dance, accordion, charango, bass, light latin percussion, original melody",
+  "bpm": 118,
+  "keyscale": "A minor",
+  "ts": "4",
+  "seed": 1380
+ },
+ "jazz-ep84-r": {
+  "media": "social/media/jazz101/jazz_ep84.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, 1970 electric jazz fusion, electric piano, echo trumpet, funky bass, dense percussion, dark",
+  "bpm": 100,
+  "keyscale": "E minor",
+  "ts": "4",
+  "seed": 1390
+ },
+ "guitar-ep67-r": {
+  "media": "social/media/theguitarstory101/gs_ep67.mp4",
+  "caption": "instrumental, no vocals, electric guitar led, live played feel, warm tube amp, small room, 1967 psychedelic pop rock, clean strat guitar, mellotron, melodic bass, tambourine, colorful",
+  "bpm": 104,
+  "keyscale": "D major",
+  "ts": "4",
+  "seed": 1400
+ },
+ "sd-b2-19-r": {
+  "media": "social/media/socialdance101/b2_19_stompin-savoy.mp4",
+  "caption": "instrumental, no vocals, vintage ballroom dance music, live band, danceable, 1930s savoy ballroom swing, saxophone section, brass, walking bass, hi-hat, joyful, original melody",
+  "bpm": 156,
+  "keyscale": "Db major",
+  "ts": "4",
+  "seed": 1410
+ },
+ "jazz-ep86-r": {
+  "media": "social/media/jazz101/jazz_ep86.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, 1970s latin jazz fusion, electric piano, nylon guitar intro, flute, samba drums, original melody",
+  "bpm": 124,
+  "keyscale": "B minor",
+  "ts": "4",
+  "seed": 1420
+ },
+ "guitar-ep68-r": {
+  "media": "social/media/theguitarstory101/gs_ep68.mp4",
+  "caption": "instrumental, no vocals, electric guitar led, live played feel, warm tube amp, small room, 1970s jam band rock, clean sparkling electric guitar improvisation, two drummers groove, organ, relaxed",
+  "bpm": 96,
+  "keyscale": "D major",
+  "ts": "4",
+  "seed": 1430
+ },
+ "art-mh43-r": {
+  "media": "social/media/art101/mh/mh43.mp4",
+  "caption": "instrumental, no vocals, cinematic chamber music, museum documentary, organic instruments, ancient chinese bronze bells, guqin, low drum, dark strings, solemn and tense",
+  "bpm": 72,
+  "keyscale": "D minor",
+  "ts": "4",
+  "seed": 1440
+ },
+ "art-mh54-r": {
+  "media": "social/media/art101/mh/mh54.mp4",
+  "caption": "instrumental, no vocals, cinematic chamber music, museum documentary, organic instruments, bright mediterranean, lyre and harp, hand percussion, light strings, colorful discovery",
+  "bpm": 100,
+  "keyscale": "G major",
+  "ts": "4",
+  "seed": 1450
+ },
+ "art-mh63-r": {
+  "media": "social/media/art101/mh/mh63.mp4",
+  "caption": "instrumental, no vocals, cinematic chamber music, museum documentary, organic instruments, post impressionist vineyard at sunset, solo violin, piano, cello, warm and bittersweet",
+  "bpm": 88,
+  "keyscale": "A major",
+  "ts": "4",
+  "seed": 1460
+ }
+}
