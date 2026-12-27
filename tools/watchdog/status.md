@@ -1,8 +1,8 @@
-# 系統健康日報 2026-12-27 01:38（台北）
+# 系統健康日報 2026-12-27 13:41（台北）
 
 這份每天自動更新（watchdog.yml）。🚨 有「新」問題時才會在 GitHub Issue〈🚨 系統需要處理〉通知你。
 
-## 現在的問題（81 件，其中 2 件是新的）
+## 現在的問題（81 件，其中 0 件是新的）
 
 - 🔴 庫存：讀完之後 只排到 2026-11-05（剩 -52 天），補 29 集可回到 14 天
 - 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -53 天），補 29 集可回到 14 天
@@ -79,12 +79,12 @@
 - ❌ YouTube 失敗：yt-ig-ck-a14-r（camerakong，2026-12-23 21:00）— 找不到檔案 social/media/camerakong/a14_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-c02-r（camerakong，2026-12-24 21:00）— 找不到檔案 social/media/camerakong/c02_reel.mp4
 - ❌ YouTube 失敗：yt-jazz-ep42-r（jazz，2026-12-21 12:00）— 找不到檔案 social/media/jazz101/jazz_ep42.mp4
-- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 8 則（例如 jazz-ep609-th）→ 帳號端可能出問題，先排 1 則影片測試
+- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 7 則（例如 jazz-ep609-th）→ 帳號端可能出問題，先排 1 則影片測試
 - 🔑 IG 帳號對不上：perfume101tw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 IG 帳號對不上：untold.rent：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 Threads 權杖：drinkstory.tw: 失敗 HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com 
-- 🛑 Actions 失敗：Gemini 寫稿（手動）（2026-12-26 10:38 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/51935769755 🆕
-- 🛑 Actions 失敗：Gemini 寫稿（手動）（2026-12-26 10:30 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/51934907370 🆕
+- 🛑 Actions 失敗：Gemini 寫稿（手動）（2026-12-26 10:38 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/51935769755
+- 🛑 Actions 失敗：Gemini 寫稿（手動）（2026-12-26 10:30 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/51934907370
 
 ## 各頻道庫存
 
