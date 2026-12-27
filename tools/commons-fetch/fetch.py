@@ -43,7 +43,19 @@ def search(q, limit):
     raw = get(API + "?" + urllib.parse.urlencode(p))
     if not raw:
         return []
-    pages = json.loads(raw).get("query", {}).get("pages", {})
+    j = json.loads(raw); pages = j.get("query", {}).get("pages", {})
+    for _ in range(6):  # 沒有一次給完 imageinfo 時照 continue 接著拿；被限流就等
+        if "error" in j:
+            print("  API", j["error"].get("code"), flush=True); time.sleep(15); cont = {}
+        elif "continue" in j and any(not x.get("imageinfo") for x in pages.values()):
+            cont = {k: v for k, v in j["continue"].items() if not k.startswith("gsr")}
+        else:
+            break
+        j = json.loads(get(API + "?" + urllib.parse.urlencode({**p, **cont})) or "{}")
+        for k, v in j.get("query", {}).get("pages", {}).items():
+            pages.setdefault(k, v).update({x: y for x, y in v.items() if y})
+        time.sleep(1)
+    print("  找到", len(pages), "張：", q, flush=True)
     pages = sorted(pages.values(), key=lambda x: x.get("index", 0))
     out = []
     for pg in pages:
