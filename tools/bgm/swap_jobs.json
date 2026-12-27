@@ -374,5 +374,13 @@
   "keyscale": "A major",
   "ts": "4",
   "seed": 1460
+ },
+ "jazz-ep87-r": {
+  "media": "social/media/jazz101/jazz_ep87.mp4",
+  "caption": "instrumental, no vocals, 1970s jazz fusion with big band energy, fretless electric bass melody, electric piano, synth brass, bright cymbals, joyful, original melody",
+  "bpm": 128,
+  "keyscale": "G major",
+  "ts": "4",
+  "seed": 1500
  }
 }
