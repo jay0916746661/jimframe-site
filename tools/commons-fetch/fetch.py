@@ -40,10 +40,17 @@ def search(q, limit):
         p = {"generator": "search", "gsrnamespace": 6, "gsrsearch": q + " filetype:bitmap", "gsrlimit": limit}
     p.update({"action": "query", "format": "json", "prop": "imageinfo",
               "iiprop": "url|extmetadata|size|mime", **size})
-    raw = get(API + "?" + urllib.parse.urlencode(p))
-    if not raw:
+    j = {}
+    for a in range(6):  # 被限流時 API 會回 200＋error，以前會被當成「沒結果」
+        raw = get(API + "?" + urllib.parse.urlencode(p))
+        j = json.loads(raw) if raw else {"error": "no response"}
+        if "error" not in j:
+            break
+        print("  API error，等一下再試", str(j["error"])[:120], flush=True); time.sleep(12 * (a + 1))
+    if "query" not in j:
+        print("  空結果", str(j)[:160], flush=True)
         return []
-    pages = json.loads(raw).get("query", {}).get("pages", {})
+    pages = j["query"].get("pages", {})
     pages = sorted(pages.values(), key=lambda x: x.get("index", 0))
     out = []
     for pg in pages:
@@ -76,7 +83,7 @@ def main():
             for c in search(one, 12):
                 if c["title"] not in [g["title"] for g in got]:
                     got.append(c)
-            time.sleep(1)
+            time.sleep(3)
         got = got[: a.per * len(qs)]
         print(key, "→", len(got), flush=True)
         d = out / key; d.mkdir(exist_ok=True)
