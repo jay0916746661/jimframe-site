@@ -39,20 +39,27 @@ def mix(v, m, under=-30.5, gap=-21):
     mg = m * g[:, None]; x = v + mg; x = x * 10 ** ((-14.5 - M.integrated_loudness(x)) / 20); pk = np.abs(x).max()
     if pk > .95: x = np.where(np.abs(x) > .75, np.sign(x) * (.75 + .2 * np.tanh((np.abs(x) - .75) / .2)), x)
     talk = np.repeat(k, 100)[:n] > .5; talk = np.pad(talk, (0, n - len(talk))); return x, dict(voice=round(db(v[talk]), 1), music=round(db(mg[talk]), 1), lufs=round(M.integrated_loudness(x), 1), peak=round(float(np.abs(x).max()), 2), talk=round(float(talk.mean()), 2))
-from acestep.handler import AceStepHandler
-from acestep.llm_inference import LLMHandler
-from acestep.inference import GenerationParams, GenerationConfig, generate_music
-V = {}
-for i in ids:
-    a = load('src/' + os.path.basename(J[i]['media'])); inst, vo = split(a); V[i] = vo; sf.write(f'out/{i}_voice.flac', vo, SR); print(i, len(a) / SR, 'voice', db(vo), 'old music', db(inst), flush=True)
-h = AceStepHandler(); print(h.initialize_service(project_root=root, config_path='acestep-v15-turbo', device='cpu'), flush=True)
-for i in ids:
-    j = J[i]; vo = V[i]; du = len(vo) / SR; C = []
-    for s in (j['seed'], j['seed'] + 1):
-        t = time.time(); r = generate_music(h, LLMHandler(), GenerationParams(caption=j['caption'], lyrics='[Instrumental]', instrumental=True, bpm=j['bpm'], keyscale=j['keyscale'], timesignature=j['ts'], duration=round(du + 5), inference_steps=8, seed=s, thinking=False, use_cot_metas=False, use_cot_caption=False, use_cot_language=False), GenerationConfig(batch_size=1, use_random_seed=False, seeds=[s], audio_format='wav'), save_dir='tmp')
-        if not r.success: print(i, s, r.error, flush=True); continue
-        y = load(r.audios[0]['path']); o, f = fit(y, du); f['seed'] = s; vs = split(o); f['vocal'] = round(db(vs[1]) - db(o), 1)
-        f['score'] = round(max(0, f['gap'] - .8) * 3 + max(0, du - 1.2 - f['last']) * 2 + max(0, f['vocal'] + 9) * .5, 2); C.append((f['score'], s, o, f)); print(i, f, round(time.time() - t), 's', flush=True)
-        sf.write('t.wav', o, SR); sp.run(['ffmpeg', '-v', 'error', '-y', '-i', 't.wav', '-b:a', '192k', f'out/{i}_{s}.mp3'], check=True)
-    C.sort(key=lambda c: c[:2]); x, k = mix(vo, C[0][2]); sf.write('t.wav', x, SR); sp.run(['ffmpeg', '-v', 'error', '-y', '-i', 't.wav', '-c:a', 'aac', '-b:a', '192k', f'out/{i}.m4a'], check=True)
-    json.dump(dict(id=i, pick=C[0][1], cands=[c[3] for c in C], mix=k), open(f'out/{i}.json', 'w'), default=float); print(i, 'pick', C[0][1], k, flush=True)
+stage = sys.argv[2]
+if stage == 'voice':
+    for i in ids:
+        a = load('src/' + os.path.basename(J[i]['media'])); inst, vo = split(a); sf.write(f'out/{i}_voice.flac', vo, SR); print(i, len(a) / SR, 'voice', db(vo), 'old music', db(inst), flush=True)
+elif stage == 'gen':  # 一次只生一首，跑完就釋放記憶體
+    from acestep.handler import AceStepHandler
+    from acestep.llm_inference import LLMHandler
+    from acestep.inference import GenerationParams, GenerationConfig, generate_music
+    i = ids[0]; j = J[i]; s = j['seed'] + int(sys.argv[3]); du = sf.info(f'out/{i}_voice.flac').duration; t = time.time()
+    h = AceStepHandler(); print(h.initialize_service(project_root=root, config_path='acestep-v15-turbo', device='cpu')[1], flush=True)
+    r = generate_music(h, LLMHandler(), GenerationParams(caption=j['caption'], lyrics='[Instrumental]', instrumental=True, bpm=j['bpm'], keyscale=j['keyscale'], timesignature=j['ts'], duration=round(du + 5), inference_steps=8, seed=s, thinking=False, use_cot_metas=False, use_cot_caption=False, use_cot_language=False), GenerationConfig(batch_size=1, use_random_seed=False, seeds=[s], audio_format='wav'), save_dir='tmp')
+    print(i, s, r.success, r.error, round(time.time() - t), 's', flush=True)
+    if not r.success: sys.exit(1)
+    os.makedirs('raw', exist_ok=True); os.replace(r.audios[0]['path'], f'raw/{i}_{s}.wav')
+else:
+    for i in ids:
+        vo = sf.read(f'out/{i}_voice.flac', dtype='float32')[0]; du = len(vo) / SR; C = []
+        for s in (J[i]['seed'], J[i]['seed'] + 1):
+            if not os.path.exists(f'raw/{i}_{s}.wav'): continue
+            o, f = fit(load(f'raw/{i}_{s}.wav'), du); f['seed'] = s; f['vocal'] = round(float(db(split(o)[1]) - db(o)), 1)
+            f['score'] = round(float(max(0, f['gap'] - .8) * 3 + max(0, du - 1.2 - f['last']) * 2 + max(0, f['vocal'] + 9) * .5), 2); C.append((f['score'], s, o, f)); print(i, f, flush=True)
+            sf.write('t.wav', o, SR); sp.run(['ffmpeg', '-v', 'error', '-y', '-i', 't.wav', '-b:a', '192k', f'out/{i}_{s}.mp3'], check=True)
+        C.sort(key=lambda c: c[:2]); x, k = mix(vo, C[0][2]); sf.write('t.wav', x, SR); sp.run(['ffmpeg', '-v', 'error', '-y', '-i', 't.wav', '-c:a', 'aac', '-b:a', '192k', f'out/{i}.m4a'], check=True)
+        json.dump(dict(id=i, pick=C[0][1], cands=[c[3] for c in C], mix=k), open(f'out/{i}.json', 'w'), default=float); print(i, 'pick', C[0][1], k, flush=True)

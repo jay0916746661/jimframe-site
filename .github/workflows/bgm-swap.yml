@@ -48,7 +48,11 @@ jobs:
               m = J[i]['media']; urllib.request.urlretrieve(f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/main/{m}", 'src/' + os.path.basename(m)); print(i, m)
           P
       - name: Swap
-        run: python tools/bgm/swap.py "$IDS"
+        run: |
+          sudo swapon --show; free -g
+          python tools/bgm/swap.py "$IDS" voice
+          for i in ${IDS//,/ }; do for n in 0 1; do python tools/bgm/swap.py "$i" gen $n 2>&1 | grep -E "^($i|True|False|Traceback|.*Error)" || true; done; done
+          python tools/bgm/swap.py "$IDS" mix
       - uses: actions/upload-artifact@v4
         if: always()
         with:
