@@ -1,21 +1,5 @@
 # jimframe-site｜Jim 的總部 repo
 
-## 📱 直接打開用
-
-用手機的 Chrome 或 Safari 開，不用安裝。
-
-### 街拍機 28
-**https://jay0916746661.github.io/jimframe-site/cam/**
-
-直接拍出底片色調
-
-### 名畫同框
-**https://art101tw.github.io/frame/**
-
-把名畫疊在眼前的街上一起拍
-
----
-
 > 📘 中文說明書（2026-11-28 整理）｜狀態：🟢 每天都在跑，**不要封存**
 > 全部 29 個 repo 的總表：[docs/repo地圖與封存建議.md](docs/repo地圖與封存建議.md)
 > 降級後怎麼讓它自己跑：**[docs/自動駕駛手冊.md](docs/自動駕駛手冊.md)**（先讀這份）
