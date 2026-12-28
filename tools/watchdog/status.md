@@ -1,8 +1,8 @@
-# 系統健康日報 2026-12-28 02:00（台北）
+# 系統健康日報 2026-12-28 14:23（台北）
 
 這份每天自動更新（watchdog.yml）。🚨 有「新」問題時才會在 GitHub Issue〈🚨 系統需要處理〉通知你。
 
-## 現在的問題（77 件，其中 1 件是新的）
+## 現在的問題（86 件，其中 10 件是新的）
 
 - 🔴 庫存：讀完之後 只排到 2026-11-05（剩 -53 天），補 29 集可回到 14 天
 - 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -54 天），補 30 集可回到 14 天
@@ -21,7 +21,7 @@
 - ❌ Threads 失敗：drink-ep20-thc（drinkstory.tw，2026-12-22 17:15）— 12-22 21:04 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-tn-1221-01（drinkstory.tw，2026-12-21 21:00）— 12-22 19:21 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-tn-1224-01（drinkstory.tw，2026-12-24 21:00）— 12-24 21:02 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
-- ❌ Threads 失敗：drink-tn-1227-01（drinkstory.tw，2026-12-27 21:00）— 12-27 21:03 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til 🆕
+- ❌ Threads 失敗：drink-tn-1227-01（drinkstory.tw，2026-12-27 21:00）— 12-27 21:03 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ⏸️ Threads 卡住：weekendmap-long-1203-1（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-2（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1203-3（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
@@ -67,6 +67,11 @@
 - ⏸️ Threads 卡住：perfume101-long-1220-3（perfume101tw）預定 2026-12-20 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1220-4（perfume101tw）預定 2026-12-20 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1220-5（perfume101tw）預定 2026-12-20 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：perfume101-long-1227-1（perfume101tw）預定 2026-12-27 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：perfume101-long-1227-2（perfume101tw）預定 2026-12-27 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：perfume101-long-1227-3（perfume101tw）預定 2026-12-27 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：perfume101-long-1227-4（perfume101tw）預定 2026-12-27 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：perfume101-long-1227-5（perfume101tw）預定 2026-12-27 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
 - ❌ YouTube 失敗：yt-jazz-ep57-r（jazz，2026-12-23 17:00）— 找不到檔案 social/media/jazz101/jazz_ep57.mp4
 - ❌ YouTube 失敗：yt-art-mh26-r（art，2026-12-21 18:00）— 找不到檔案 social/media/art101/mh/mh26_v2.mp4
 - ❌ YouTube 失敗：yt-art-mh27-r（art，2026-12-22 18:00）— 找不到檔案 social/media/art101/mh/mh27_v2.mp4
@@ -76,11 +81,15 @@
 - ❌ YouTube 失敗：yt-ig-ck-a13-r（camerakong，2026-12-22 21:00）— 找不到檔案 social/media/camerakong/a13_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a14-r（camerakong，2026-12-23 21:00）— 找不到檔案 social/media/camerakong/a14_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-c02-r（camerakong，2026-12-24 21:00）— 找不到檔案 social/media/camerakong/c02_reel.mp4
-- ❌ YouTube 失敗：yt-jazz-ep42-r（jazz，2026-12-21 12:00）— 找不到檔案 social/media/jazz101/jazz_ep42.mp4
 - 🎞️ Threads 影片變純文字：jazz101tw 3 天內 6 則（例如 jazz-ep609-th）→ 帳號端可能出問題，先排 1 則影片測試
+- 🔑 IG 帳號對不上：astro_labtw：找不到（粉專沒綁這個 IG 或權杖沒勾它） 🆕
 - 🔑 IG 帳號對不上：perfume101tw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
+- 🔑 IG 帳號對不上：reading.after：找不到（粉專沒綁這個 IG 或權杖沒勾它） 🆕
+- 🔑 IG 帳號對不上：taipei.weekendmap：找不到（粉專沒綁這個 IG 或權杖沒勾它） 🆕
+- 🔑 IG 帳號對不上：taiwan.mountainsea：找不到（粉專沒綁這個 IG 或權杖沒勾它） 🆕
 - 🔑 IG 帳號對不上：untold.rent：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 Threads 權杖：drinkstory.tw: 失敗 HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com 
+- 🛑 Actions 失敗：bgm-swap（2026-12-27 22:34 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52181962163 🆕
 
 ## 各頻道庫存
 
