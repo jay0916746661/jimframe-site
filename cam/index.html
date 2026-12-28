@@ -4,6 +4,8 @@
 <meta name="claude:search" content="A browser street-photography camera in Traditional Chinese with 56 labelled film looks modelled on Ricoh GR Image Control, Leica Looks and Fujifilm Film Simulation. The person opens the phone camera, sees the named look live in the viewfinder, browses every look in one table, tunes and saves their own film, frames at 28, 35 or 50 mm, makes a labelled 3 by 3 grid of nine looks from one shot, shoots photos, records video or imports a photo. Dark camera app layout.">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#151617"><meta name="apple-mobile-web-app-title" content="街拍機 28"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:title" content="街拍機 28"><meta property="og:description" content="手機打開就能拍，直接看到底片色調。"><meta property="og:image" content="https://jay0916746661.github.io/jimframe-site/cam/icon-512.png">
 <style>
 :root{color-scheme:dark;--bg:#151617;--panel:#212325;--ink:#f3f2ee;--dim:#a9abac;--ring:#58b6e8;--rec:#e5392f}
 *{box-sizing:border-box;min-width:0}
@@ -20,8 +22,9 @@ header{display:flex;align-items:center;gap:2px;padding:6px 6px 6px 12px}
 h1{font-size:17px;font-weight:700;margin:0 auto 0 0;white-space:nowrap}
 header button{background:none;padding:0 8px;font-size:15px;white-space:nowrap}
 header button[aria-pressed=true]{color:var(--ring)}
+#home{display:grid;place-items:center;width:32px;height:44px;margin-left:-8px;color:var(--ink);flex:none}#home:focus-visible{outline:2px solid var(--ring)}@media(display-mode:standalone){#home{display:none}}@media(orientation:landscape) and (max-height:520px){#home{display:none}}
 </style>
-<header><h1>街拍機 28</h1><button id="all">色調表</button><button id="ratio">3:2</button><button id="grid" aria-pressed="false">格線</button><button id="flip" hidden>翻轉</button><button id="full" hidden>全螢幕</button></header>
+<header><a id="home" href="../" aria-label="回 JimFrame"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></a><h1>街拍機 28</h1><button id="all">色調表</button><button id="ratio">3:2</button><button id="grid" aria-pressed="false">格線</button><button id="flip" hidden>翻轉</button><button id="full" hidden>全螢幕</button></header>
 <style>
 #finder{position:relative;display:grid;place-items:center;overflow:hidden}
 #frame{position:relative;touch-action:none}
@@ -251,4 +254,5 @@ const FE=document.documentElement;if(FE.requestFullscreen&&document.fullscreenEn
 addEventListener('keydown',e=>{if(e.code==='Space'&&$('view').hidden&&$('nine').hidden&&$('table').hidden&&!/BUTTON|INPUT/.test(e.target.tagName)){e.preventDefault();fire()}});
 strip();ui();center();if(imgs.length)loadDemo(wantDemo());
 }
+if(/Instagram|FBAN|FBAV|Barcelona|Threads|Line\/|Dcard/i.test(navigator.userAgent)){const d=document.createElement('p');d.textContent='鏡頭打不開的話，點右上角選單，改用 Chrome 或 Safari 開';d.style.cssText='position:fixed;z-index:4;left:0;right:0;top:0;margin:0;padding:calc(env(safe-area-inset-top) + 10px) 54px 10px 14px;background:#f3f2ee;color:#111;font-size:15px;font-weight:600';const b=document.createElement('button');b.textContent='關';b.style.cssText='position:absolute;right:4px;bottom:0;background:none;color:#111;padding:0 12px';b.onclick=()=>d.remove();d.append(b);document.body.append(d)}
 </script></body></html>

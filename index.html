@@ -388,13 +388,14 @@ button { font: inherit; color: inherit; }
   .album-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
   .search-field { width: 100%; }
   .tabbar {
-    position: fixed; z-index: 40; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(4, 1fr);
+    position: fixed; z-index: 40; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, 1fr);
     padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px));
     background: var(--bar); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-top: 0.5px solid var(--separator);
   }
   .tabbar a { display: grid; justify-items: center; gap: 2px; color: var(--label-2); font-size: 10px; font-weight: 500; }
   .tabbar a:active { color: var(--tint); }
   .tabbar .icon { width: 24px; height: 24px; }
+  .tabbar .tab-cam { color: var(--label); font-weight: 700; }
   .sheet-backdrop { align-items: flex-end; }
   .sheet { width: 100%; height: calc(100% - 8px - env(safe-area-inset-top, 0px)); border-radius: 12px 12px 0 0; }
   .sheet.is-viewer { height: 100%; border-radius: 0; }
@@ -1286,6 +1287,7 @@ html.xmas #finder [data-face-search] { box-shadow: 0 10px 28px rgba(226, 59, 78,
  <nav class="tabbar" aria-label="快速切換">
   <a href="#crush"><i data-icon="star"></i><span>首頁</span></a>
   <a href="#finder"><i data-icon="search"></i><span>找自己</span></a>
+  <a class="tab-cam" href="./cam/"><i data-icon="aperture"></i><span>街拍機</span></a>
   <a href="#archive"><i data-icon="albums"></i><span>相簿</span></a>
   <a href="#contact"><i data-icon="camera"></i><span>預約</span></a>
  </nav>
@@ -1351,6 +1353,7 @@ const ICONS={
  message:"M4.5 5.5h15a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H10l-4.5 3.5v-3.5h-1a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1Z",
  camera:"M4 8h3l1.8-2.5h6.4L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Zm8 8.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z",
  pin:"M12 21s6.5-5.8 6.5-11a6.5 6.5 0 0 0-13 0c0 5.2 6.5 11 6.5 11Zm0-8.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z",
+ aperture:"M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM14.3 8 20 17.7M9.7 8h11.1M7.4 12l5.6-8.9M9.7 16 4 6.3M14.3 16H3.2M16.6 12 11 20.9",
  star:"m12 3.8 2.5 5.1 5.6.8-4 4 .9 5.6-5-2.7-5 2.7.9-5.6-4-4 5.6-.8L12 3.8Z",
  albums:"M7 3.5h10M5.5 6.5h13M4.5 9.5h15a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1Z",
  sliders:"M5 7h9m4 0h1M5 12h3m4 0h7M5 17h11m4 0h-1M16 5v4M10 10v4M18 15v4",
@@ -1990,7 +1993,7 @@ DICT.ja={"精選": "ピックアップ", "相簿": "アルバム", "影片": "�
 Object.assign(DICT.en,{"首頁":"Home","最新":"Latest","圖庫":"Library","預約拍攝":"Book a shoot","舞池不只是一晚，而是值得留下的身份。":"The dance floor is more than one night — it is part of who you are.","台北舞蹈與活動攝影。把現場的速度、連結與情緒留下，讓每位舞者都能找到、收藏並分享屬於自己的畫面。":"Dance and event photography in Taipei. Find, save and share the moments that feel like yours.","把照片做成你的限動":"Turn your photos into Stories","選擇照片、版型與標記空間，直接輸出適合 Instagram 的 9:16 圖片。":"Choose a photo, layout and tag space, then export a ready-to-post 9:16 Story.","開啟限動工具":"Open IG Studio","載入更多相簿":"Load more albums"});
 Object.assign(DICT.ko,{"首頁":"홈","最新":"최신","圖庫":"라이브러리","預約拍攝":"촬영 예약","舞池不只是一晚，而是值得留下的身份。":"댄스 플로어의 순간은 하룻밤을 넘어, 나를 보여주는 기록입니다.","台北舞蹈與活動攝影。把現場的速度、連結與情緒留下，讓每位舞者都能找到、收藏並分享屬於自己的畫面。":"타이베이 댄스·이벤트 사진. 나만의 순간을 찾고 저장하고 공유하세요.","把照片做成你的限動":"사진을 스토리로 만들기","選擇照片、版型與標記空間，直接輸出適合 Instagram 的 9:16 圖片。":"사진과 레이아웃, 태그 공간을 선택해 Instagram용 9:16 이미지를 만드세요.","開啟限動工具":"IG 스튜디오 열기","載入更多相簿":"앨범 더 보기"});
 Object.assign(DICT.ja,{"首頁":"ホーム","最新":"最新","圖庫":"ライブラリー","預約拍攝":"撮影を予約","舞池不只是一晚，而是值得留下的身份。":"ダンスフロアの一夜を、自分らしさの記録に。","台北舞蹈與活動攝影。把現場的速度、連結與情緒留下，讓每位舞者都能找到、收藏並分享屬於自己的畫面。":"台北のダンス・イベント写真。自分だけの瞬間を見つけ、保存し、シェアできます。","把照片做成你的限動":"写真をストーリーに","選擇照片、版型與標記空間，直接輸出適合 Instagram 的 9:16 圖片。":"写真・レイアウト・タグスペースを選び、Instagram向け9:16画像を書き出せます。","開啟限動工具":"IG スタジオを開く","載入更多相簿":"アルバムをさらに表示"});
-DICT.en["彩虹霓虹"]="Neon";DICT.ko["彩虹霓虹"]="네온";DICT.ja["彩虹霓虹"]="ネオン";DICT.en["彩虹條紋"]="Rainbow stripes";DICT.ko["彩虹條紋"]="레인보우";DICT.ja["彩虹條紋"]="レインボー";DICT.en["顏色"]="Color";DICT.ko["顏色"]="색상";DICT.ja["顏色"]="カラー";DICT.en["彩虹"]="Rainbow";DICT.ko["彩虹"]="무지개";DICT.ja["彩虹"]="レインボー";DICT.en["粉紅"]="Pink";DICT.ko["粉紅"]="핑크";DICT.ja["粉紅"]="ピンク";DICT.en["紫"]="Purple";DICT.ko["紫"]="보라";DICT.ja["紫"]="パープル";DICT.en["藍"]="Blue";DICT.ko["藍"]="파랑";DICT.ja["藍"]="ブルー";DICT.en["青"]="Cyan";DICT.ko["青"]="청록";DICT.ja["青"]="シアン";DICT.en["綠"]="Green";DICT.ko["綠"]="초록";DICT.ja["綠"]="グリーン";DICT.en["黃"]="Yellow";DICT.ko["黃"]="노랑";DICT.ja["黃"]="イエロー";DICT.en["橘"]="Orange";DICT.ko["橘"]="주황";DICT.ja["橘"]="オレンジ";DICT.en["限動工具"]="IG Studio";DICT.ko["限動工具"]="IG 스튜디오";DICT.ja["限動工具"]="IG スタジオ";
+DICT.en["彩虹霓虹"]="Neon";DICT.ko["彩虹霓虹"]="네온";DICT.ja["彩虹霓虹"]="ネオン";DICT.en["彩虹條紋"]="Rainbow stripes";DICT.ko["彩虹條紋"]="레인보우";DICT.ja["彩虹條紋"]="レインボー";DICT.en["顏色"]="Color";DICT.ko["顏色"]="색상";DICT.ja["顏色"]="カラー";DICT.en["彩虹"]="Rainbow";DICT.ko["彩虹"]="무지개";DICT.ja["彩虹"]="レインボー";DICT.en["粉紅"]="Pink";DICT.ko["粉紅"]="핑크";DICT.ja["粉紅"]="ピンク";DICT.en["紫"]="Purple";DICT.ko["紫"]="보라";DICT.ja["紫"]="パープル";DICT.en["藍"]="Blue";DICT.ko["藍"]="파랑";DICT.ja["藍"]="ブルー";DICT.en["青"]="Cyan";DICT.ko["青"]="청록";DICT.ja["青"]="シアン";DICT.en["綠"]="Green";DICT.ko["綠"]="초록";DICT.ja["綠"]="グリーン";DICT.en["黃"]="Yellow";DICT.ko["黃"]="노랑";DICT.ja["黃"]="イエロー";DICT.en["橘"]="Orange";DICT.ko["橘"]="주황";DICT.ja["橘"]="オレンジ";DICT.en["街拍機"]="Film cam";DICT.ko["街拍機"]="필름 카메라";DICT.ja["街拍機"]="カメラ";DICT.en["限動工具"]="IG Studio";DICT.ko["限動工具"]="IG 스튜디오";DICT.ja["限動工具"]="IG スタジオ";
 Object.assign(DICT.en,{"每週精選":"Weekly picks","活動回顧":"Event recaps","萬聖節 2026":"Halloween 2026","特效相框 · 小遊戲":"Photo frames · Mini games","四個晚上的照片與影片":"Four nights of photos and clips","11/13–11/15 照片與影片":"Photos & videos, Nov 13–15"});
 Object.assign(DICT.ko,{"每週精選":"이번 주 픽","活動回顧":"지난 이벤트","萬聖節 2026":"할로윈 2026","特效相框 · 小遊戲":"포토 프레임 · 미니 게임","四個晚上的照片與影片":"나흘 밤의 사진과 영상","11/13–11/15 照片與影片":"11/13–11/15 사진과 영상"});
 Object.assign(DICT.ja,{"每週精選":"今週のピックアップ","活動回顧":"イベントの記録","萬聖節 2026":"ハロウィン 2026","特效相框 · 小遊戲":"フォトフレーム · ミニゲーム","四個晚上的照片與影片":"4夜分の写真と動画","11/13–11/15 照片與影片":"11/13–11/15 の写真と動画"});
