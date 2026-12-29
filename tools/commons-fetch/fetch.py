@@ -69,6 +69,33 @@ def search(q, limit):
     return out
 
 
+def videos(q, limit):
+    """真實影片：只存縮圖和片長、授權、來源，下載原片走 media-fetch。"""
+    p = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+         "gsrsearch": q + " filetype:video", "gsrlimit": limit, "prop": "imageinfo",
+         "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 960}
+    j = {}
+    for a in range(6):
+        raw = get(API + "?" + urllib.parse.urlencode(p))
+        j = json.loads(raw) if raw else {"error": "no response"}
+        if "error" not in j:
+            break
+        time.sleep(12 * (a + 1))
+    out = []
+    for pg in sorted(j.get("query", {}).get("pages", {}).values(), key=lambda x: x.get("index", 0)):
+        ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})
+        lic = strip(md.get("LicenseShortName", {}).get("value", ""))
+        if not OK.match(lic) or "nc" in lic.lower().split("-"):
+            continue
+        out.append({"kind": "video", "title": pg["title"], "thumb": ii.get("thumburl"), "url": ii.get("url"),
+                    "page": ii.get("descriptionurl"), "w": ii.get("width"), "h": ii.get("height"),
+                    "sec": round(ii.get("duration") or 0), "bytes": ii.get("size"), "license": lic,
+                    "artist": strip(md.get("Artist", {}).get("value", ""))[:120],
+                    "date": strip(md.get("DateTimeOriginal", {}).get("value", ""))[:40],
+                    "desc": strip(md.get("ImageDescription", {}).get("value", ""))[:200]})
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("spec"); ap.add_argument("--out", default="out"); ap.add_argument("--per", type=int, default=4)
@@ -80,7 +107,7 @@ def main():
         qs = q if isinstance(q, list) else [q]
         got = []
         for one in qs:
-            for c in search(one, 12):
+            for c in (videos(one[6:], 12) if one.startswith('video:') else search(one, 12)):
                 if c["title"] not in [g["title"] for g in got]:
                     got.append(c)
             time.sleep(3)
@@ -89,7 +116,7 @@ def main():
         d = out / key; d.mkdir(exist_ok=True)
         keep = []
         for i, c in enumerate(got):
-            b = get(c["thumb"])
+            b = get(c["thumb"]) if c.get("thumb") else None
             time.sleep(1.2)
             if not b:
                 continue

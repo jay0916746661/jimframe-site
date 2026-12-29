@@ -1,0 +1,64 @@
+{
+ "s1_a": [
+  "View from the Window at Le Gras",
+  "Niépce heliograph"
+ ],
+ "s1_b": "camera obscura",
+ "s1_c": "Nicéphore Niépce house Saint-Loup-de-Varennes",
+ "s1_d": "Harry Ransom Center",
+ "s1_v": "video:camera obscura",
+ "s2_a": [
+  "Robert Cornelius self portrait",
+  "Daguerreotype portrait 1840"
+ ],
+ "s2_b": "Louis Daguerre",
+ "s2_c": "Samuel Morse daguerreotype camera",
+ "s2_d": "daguerreotype camera",
+ "s2_e": "head clamp photography studio 19th century",
+ "s2_v": "video:daguerreotype",
+ "s3_a": [
+  "The artist's van Fenton",
+  "Roger Fenton Crimean War"
+ ],
+ "s3_b": "wet plate collodion process",
+ "s3_c": "Frederick Scott Archer",
+ "s3_d": "Balaklava 1855 Fenton",
+ "s3_v": "video:wet plate collodion",
+ "s4_a": [
+  "The Horse in Motion Muybridge",
+  "Sallie Gardner Muybridge"
+ ],
+ "s4_b": "Eadweard Muybridge",
+ "s4_c": "Leland Stanford Palo Alto stock farm",
+ "s4_d": "Muybridge animal locomotion",
+ "s4_v": "video:Muybridge",
+ "s5_a": [
+  "George Eastman Kodak",
+  "Kodak No. 1 camera 1888"
+ ],
+ "s5_b": "Kodak Brownie camera 1900",
+ "s5_c": "Kodak girl advertisement",
+ "s5_d": "Kodachrome 1940s",
+ "s5_e": "family snapshot 1900s Kodak circular",
+ "s5_v": "video:Kodak",
+ "s6_a": [
+  "Polaroid Model 95",
+  "Edwin Land Polaroid"
+ ],
+ "s6_b": "Polaroid camera 1950s",
+ "s6_c": "instant film developing",
+ "s6_v": "video:Polaroid camera",
+ "s7_a": [
+  "Steven Sasson digital camera",
+  "first digital camera Kodak"
+ ],
+ "s7_b": "CCD image sensor",
+ "s7_c": "cassette tape recorder 1970s",
+ "s7_d": "Canon EOS R3",
+ "s7_e": "high speed photography water drop",
+ "s7_v": "video:high speed slow motion",
+ "s8_a": "light trails long exposure Taipei",
+ "s8_b": "long exposure people street blur",
+ "s8_c": "photographer forest camera",
+ "s8_v": "video:time lapse city night"
+}

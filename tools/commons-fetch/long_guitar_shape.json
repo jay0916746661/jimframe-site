@@ -1,0 +1,65 @@
+{
+ "s1_a": [
+  "Rickenbacker frying pan guitar",
+  "Rickenbacker Electro A-22"
+ ],
+ "s1_b": "George Beauchamp guitar patent",
+ "s1_c": "lap steel guitar Hawaiian 1930s",
+ "s1_d": "guitar pickup coil",
+ "s1_v": "video:lap steel guitar",
+ "s2_a": [
+  "Les Paul The Log",
+  "Les Paul guitarist"
+ ],
+ "s2_b": "Epiphone archtop guitar 1940s",
+ "s2_c": "Les Paul and Mary Ford",
+ "s2_v": "video:Les Paul",
+ "s3_a": [
+  "Fender Telecaster 1950s",
+  "Fender Esquire",
+  "Fender Broadcaster"
+ ],
+ "s3_b": "Leo Fender",
+ "s3_c": "western swing band 1940s",
+ "s3_d": "Fender factory Fullerton",
+ "s3_v": "video:Telecaster guitar",
+ "s4_a": [
+  "Fender Stratocaster 1954",
+  "Stratocaster"
+ ],
+ "s4_b": "Stratocaster tremolo bridge",
+ "s4_c": "Bill Carson guitarist",
+ "s4_v": "video:electric guitar playing",
+ "s5_a": [
+  "Gibson Les Paul Goldtop 1952",
+  "Les Paul Goldtop"
+ ],
+ "s5_b": "P-90 pickup",
+ "s5_c": "Tune-o-matic bridge",
+ "s5_d": "Gibson factory Kalamazoo",
+ "s5_v": "video:guitar making luthier",
+ "s6_a": [
+  "Gibson SG 1961",
+  "Gibson SG"
+ ],
+ "s6_b": [
+  "Sister Rosetta Tharpe guitar",
+  "Sister Rosetta Tharpe"
+ ],
+ "s6_v": "video:Gibson guitar",
+ "s7_a": [
+  "Gibson Firebird"
+ ],
+ "s7_b": "Johnny Winter Firebird",
+ "s7_c": "Ray Dietrich car design",
+ "s7_d": "tail fin car 1950s",
+ "s8_a": [
+  "Steinberger guitar headless",
+  "Steinberger L2 bass"
+ ],
+ "s8_b": "headless guitar Strandberg",
+ "s8_c": "Ned Steinberger",
+ "s8_d": "multi-scale guitar fanned fret",
+ "s8_e": "guitar shop wall guitars",
+ "s8_v": "video:guitar shop"
+}
