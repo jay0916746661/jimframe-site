@@ -168,6 +168,30 @@ def BL_(d3,big,sub='',year=''):
         if sub:g.tx(sub,66,1122,44,CRM,TM,a=ea((t2-.4)/.4),mw=940)
         cred(g,'3D 示意動畫',1412)
     return d
+def BH_(sc,st,year='',cr='3D 示意動畫',first=False,dk=.80,up=130,g0=760):
+    """整集 3D：/tmp/bl/hd/<場景>/*.jpg 逐格原圖。st＝[(起秒,大字,小字)]，對照句會換第二段字"""
+    fs=sorted(__import__('glob').glob(f'/tmp/bl/hd/{sc}/*.jpg'));assert fs,sc
+    y_=np.arange(H,dtype=np.float32);al=1-dk*np.clip((y_-g0)/(1090-g0),0,1)**1.3;al*=1-.42*np.clip((300-y_)/300,0,1);al*=np.clip((H-up-20-y_)/420,0,1);al=al[:,None,None];ink=np.array(INK)[::-1]*255
+    R_=np.random.RandomState(7);gr=[R_.normal(0,3.2,(H//2,W//2)).astype(np.float32) for _ in range(6)]
+    def d(F,t,T,A):
+        i=min(len(fs)-1,int(t*30+.5));o=cv2.imread(fs[i]);z=1 if first else 1+.09*(1-ea(t/.32))   # 切點推一下
+        o=cv2.warpAffine(o,np.float32([[z,0,W/2*(1-z)],[0,z,H*.35*(1-z)-up]]),(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE) if z>1.001 else np.vstack([o[up:],np.repeat(o[-1:],up,0)])
+        n=cv2.resize(gr[i%6],(W,H))[:,:,None];o=o.astype(np.float32)*al+ink*(1-al)+n;F[:,:,:3]=o.clip(0,255);F[:,:,3]=255
+        g=C(F);k=max(j for j,x in enumerate(st) if t>=x[0]);t0,big,sub=st[k];t2=t-t0+(1 if first else .08);L=big.split('\n');sz=fsz(g,L,950,(152 if first else 128) if len(L)>1 else 180);last=1046 if sub else 1085;y=last-(len(L)-1)*sz*1.14
+        if year:g.rise(year,66,y-sz*1.02,72,(t2-.05)/.45,c=A,fam=AN)
+        else:g.rect(66,y-sz-34,150*ea((t-st[0][0]+.03+(1 if first else 0))/.4),12,A)
+        for i,l in enumerate(L):g.rise(l,64,y+i*sz*1.14,sz,(t2-.08-i*.1)/.45,fam=fam(l),c=A if k else CRM)
+        if sub:g.tx(sub,66,1122,44,CRM,TM,a=ea((t2-.4)/.4),mw=940)
+        cred(g,cr,1412)
+    return d
+P3='｜景深動態為後製'
+BHS={'psy13':{0:dict(sc='cover',st=[(0,'只印了\n600 本','他自認最重要的書')],cr='Max Halberstadt｜公有領域'+P3,first=True,up=235),
+ 1:dict(sc='books',st=[(0,'賣了 8 年','600 本才賣完，據說')]),2:dict(sc='book',st=[(0,'夢的解析','書上印的是 1900 年')],year='1899'),
+ 3:dict(sc='notebook',st=[(0,'分析\n自己的夢','父親過世之後')]),4:dict(sc='moon',up=60,st=[(0,'夢是願望\n的滿足','佛洛伊德的核心主張')]),
+ 5:dict(sc='mask',up=330,st=[(0,'白天\n不敢想','慾望先藏起來'),(1.55,'晚上\n換了偽裝','溜進夢裡')]),
+ 6:dict(sc='couch',up=60,g0=560,st=[(0,'通往\n潛意識','他說，解夢是康莊大道')],cr='ROBERT HUFFSTUTTER｜CC BY 2.0'+P3,dk=1),7:dict(sc='iceberg',up=0,st=[(0,'看不到\n的地方','你大部分的心思')]),
+ 8:dict(sc='salon',up=0,g0=470,st=[(0,'每週三\n聚會','讀者慢慢找上門')],cr='C.Stadler/Bwag｜CC BY-SA 4.0'+P3,dk=1),9:dict(sc='count',up=60,st=[(0,'第二版','終於出了')],year='1909'),
+ 10:dict(sc='corridor',st=[(0,'惡夢\n不是願望','他自己後來也承認')]),11:dict(sc='scale',st=[(0,'潛意識處理','大致成立'),(2.75,'夢是願望','證據很薄弱')]),12:dict(sc='ship',up=40,st=[(0,'接班人\n起了裂痕','下一集')])}}
 BLS={'psy13':{1:('booksF','賣了 8 年','600 本才賣完，據說',''),2:('bookF','夢的解析','書上印的是 1900 年','1899'),7:('icebergF','看不到\n的地方','你大部分的心思','')}}
 def convert(k):
     """回傳 [(句,英,shot)]、標籤"""
@@ -183,6 +207,7 @@ def convert(k):
             elif x=='n':sh=N_(big,sub,yr,bs)
             elif x=='c':sh=C_(big,sub,yr)
             if i in BLS.get(k,{}):sh=BL_(*BLS[k][i]);pv='ph'
+            if i in BHS.get(k,{}) and os.path.isdir('/tmp/bl/hd'):sh=BH_(**BHS[k][i]);pv='ph'
             out.append((l['zh'],l['en'],sh))
         return tag,out
     d=json.load(open(EP+('phi101_'+k[4:] if k[:4]=='phi-' else 'psy101_'+S2[k[-2:]])+'.json'))
@@ -223,7 +248,7 @@ def split(zh,en,a,b):
         idx=[0];acc=0
         for x in cut[:-1]:
             acc+=len(x)/tot;t=acc*len(w);c=[j for j in range(idx[-1]+2,len(w)-1)] or [idx[-1]+1]
-            idx.append(min(c,key=lambda j:abs(j-t)-(2.2 if w[j-1][-1] in ',.:;?' else 0)+(1.6 if w[j-1].lower() in ('in','of','the','a','to','and','on','at','for','his','was','is','but','by','with','from','that') else 0)))
+            idx.append(min(c,key=lambda j:abs(j-t)-(2.2 if w[j-1][-1] in ',.:;?' else 0)+(3 if w[j][:1].isdigit() else 0)+(1.6 if w[j-1].lower() in ('in','of','the','a','to','and','on','at','for','his','was','is','but','by','with','from','that') else 0)))
         idx.append(len(w));o=[(s[0],s[1],' '.join(w[idx[i]:idx[i+1]])) for i,s in enumerate(o)]
     return o
 def main(k,still=None,out=None):

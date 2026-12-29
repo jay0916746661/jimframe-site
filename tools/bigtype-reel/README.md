@@ -48,3 +48,9 @@
 - 配樂還是原片的，還沒跑 `bgm-swap`。
 - 配色：`PAL=A|B|C|D`（A＝照片原色＋米白＋暗金）；Jim 嫌紫橘染色怪，等他選定。
 - Blender 鏡頭：`phi_bl.py <books|iceberg|book> <資料夾> <秒> 30 720`，每格都要真的算，不要用補格（書和字會糊）；`phi_batch.py` 的 `BLS` 指定哪一句用哪個鏡頭。
+
+## 整集 3D 版（2026-12-29，psy13 樣片）
+- 場景寫在 `phi_bl.py`／`phi_bl2.py`；照片用 `photo()` 依深度圖做成立體網格，原機位看不變形。
+- 算圖：手動跑 `blender-render.yml`（jobs 填「場景:秒數:段數」），artifact 的 seg.mp4 拆成 `/tmp/bl/hd/<場景>/*.jpg`。
+- 組裝：`PAL=A OUT=… python3 phi_batch.py psy13`，每鏡設定在 `BHS`；音效 `sfx_psy13.py in.mp4 out.mp4`。
+- 照片鏡頭署名後要標「景深動態為後製」，3D 鏡頭標「3D 示意動畫」。
