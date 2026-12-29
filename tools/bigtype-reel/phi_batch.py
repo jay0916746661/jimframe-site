@@ -19,6 +19,8 @@ def wrapbig(s,n=6):
     if '／' in s:return '\n'.join(x.strip() for x in s.split('／')[:2])
     if len(s)<=n:return s
     if '，' in s:return s.replace('，','\n',1)
+    for x in '：:':
+        if x in s[1:-1]:return s.replace(x,'\n',1)
     m=(len(s)+1)//2;return s[:m]+'\n'+s[m:]
 def under(g,t,x,y,A,c=None):g.rect(x,y,190*ea((t-.35)/.5),14,c or A)
 def fsz(g,L,mw,mx):return min(mx,min(mx*mw/max(1,g.tw(l,fam(l),mx)) for l in L))
