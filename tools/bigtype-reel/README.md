@@ -54,3 +54,8 @@
 - 算圖：手動跑 `blender-render.yml`（jobs 填「場景:秒數:段數」），artifact 的 seg.mp4 拆成 `/tmp/bl/hd/<場景>/*.jpg`。
 - 組裝：`PAL=A OUT=… python3 phi_batch.py psy13`，每鏡設定在 `BHS`；音效 `sfx_psy13.py in.mp4 out.mp4`。
 - 照片鏡頭署名後要標「景深動態為後製」，3D 鏡頭標「3D 示意動畫」。
+
+## 哲學101 整批 3D 版（2026-12-30，72 支）
+- `phi_3d.py <key> [s]`：場景對照表 `MP`（哪一句用哪個場景）、照片景深、文字底（絲綢／紙頁）、每景合成音效。
+- 場景庫 34 景在 `phi_bl3.py`，用 `blender-render.yml` 算（場景:7:2、寬 810、SPP 14），影格放 `/tmp/bl/hd/<場景>/`；別的頻道可直接重用。
+- 新集只要在 `MP` 加一行就能出片。原音軌放 `SRC`（要用沒加過音效的版本）。
