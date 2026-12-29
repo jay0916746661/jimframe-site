@@ -30,7 +30,7 @@ def floor(c=INK,r=.35):
     me=box(1,1,1,[mat('fl',c,r)],parts=[(0,0,-.05,60,60,.1,0)]);return obj(me)
 def text(s,sz,m,loc,rot=(0,0,0),par=None,ex=.004):
     f=D.curves.new('t','FONT');f.body=s;f.size=sz;f.align_x='CENTER';f.align_y='CENTER';f.extrude=ex;f.materials.append(m)
-    f.font=D.fonts.load('/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf');o=obj(f,'t',loc);o.rotation_euler=rot
+    f.font=D.fonts.load(os.environ.get('ANTON','/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf'));o=obj(f,'t',loc);o.rotation_euler=rot
     if par:o.parent=par
     return o
 if sc=='books':        # 600 本書，八年慢慢賣完
@@ -106,8 +106,11 @@ elif sc=='book':       # 《夢的解析》，封面打開
     def upd(t):
         q=sm((t-T*.30)/(T*.42));H.rotation_euler=(0,-math.radians(158)*q,0);p=t/T
         look((-.35+.55*p,-3.7+.45*p,4.2-.1*p),(-.18*q+.05,-.05,.1))
+else:exec(compile(open(os.path.dirname(os.path.abspath(__file__))+'/phi_bl2.py').read(),'phi_bl2','exec'))
 R_=S.render;R_.engine='CYCLES';cy=S.cycles;cy.device='CPU';cy.samples=int(os.environ.get('SPP',20));cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE';cy.max_bounces=4;cy.transparent_max_bounces=6;cy.caustics_reflective=cy.caustics_refractive=False
 R_.use_persistent_data=True;R_.resolution_x=WD;R_.resolution_y=WD*16//9;R_.resolution_percentage=100;S.view_settings.view_transform='AgX';S.view_settings.look='AgX - Medium High Contrast';S.view_settings.exposure=float(os.environ.get('EXP',.35));R_.image_settings.file_format='PNG'
+if sc in('cover','couch','salon'):S.view_settings.view_transform='Standard';S.view_settings.look='None';S.view_settings.exposure=0   # 照片原色
+if os.environ.get('CH'):a,b=map(int,os.environ['CH'].split('/'));n_=int(round(T*FPS));only=list(range(n_*a//b,n_*(a+1)//b))
 os.makedirs(out,exist_ok=True);n=int(round(T*FPS))
 for f in only or range(n):
     p=f'{out}/{f:04d}.png'

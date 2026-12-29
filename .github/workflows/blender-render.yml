@@ -1,0 +1,76 @@
+name: Blender 算圖（手動）
+
+# 把 tools/bigtype-reel/phi_bl.py 的場景拆段，在多台免費 runner 上同時算，結果打包成 artifact。
+# 不改 repo、不發文。jobs 格式：場景:秒數:分幾段，空格隔開，例如 "cover:4.2:2 ship:6.87:3"
+
+on:
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: "場景:秒數:段數（空格隔開）"
+        required: true
+      width:
+        description: "寬"
+        default: "1080"
+      spp:
+        description: "取樣數"
+        default: "16"
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.p.outputs.m }}
+    steps:
+      - id: p
+        env:
+          JOBS: ${{ inputs.jobs }}
+        run: |
+          python3 - <<'P' >> "$GITHUB_OUTPUT"
+          import os,json,re
+          o=[]
+          for j in os.environ['JOBS'].split():
+              s,t,n=re.fullmatch(r'([a-z0-9]+):([\d.]+):(\d+)',j).groups()
+              o+=[dict(s=s,t=t,c=f'{i}/{n}',i=i) for i in range(int(n))]
+          print('m='+json.dumps(o))
+          P
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        j: ${{ fromJSON(needs.plan.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/bigtype-reel
+            tools/reel-render/styles/fonts
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 ffmpeg
+          pip install -q bpy numpy
+      - env:
+          SPP: ${{ inputs.spp }}
+          WD: ${{ inputs.width }}
+          CH: ${{ matrix.j.c }}
+          SC: ${{ matrix.j.s }}
+          T: ${{ matrix.j.t }}
+          ANTON: ${{ github.workspace }}/tools/reel-render/styles/fonts/Anton-Regular.ttf
+        run: |
+          python -u tools/bigtype-reel/phi_bl.py "$SC" out "$T" 30 "$WD" | grep '^F'
+          ffmpeg -v error -framerate 30 -pattern_type glob -i 'out/*.png' -c:v libx264 -preset fast -crf 8 -pix_fmt yuv444p seg.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bl-${{ matrix.j.s }}-${{ matrix.j.i }}
+          path: seg.mp4
+          retention-days: 5
