@@ -117,7 +117,7 @@ elif sc=='moon':      # 床浮在雲上，金月升起
     area((-3,-3,4),(0,0,0),2.5,170,(.72,.83,1));ML=area((0,3.6,2),(0,-.3,.2),1.6,260,(1,.78,.45));cam.lens=40;cam.shift_y=-.14
     def upd(t):
         q=t/T;z=.25+1.55*eo(q*1.05);MO.location=(.35,6,z);MO.rotation_euler=(0,0,.12*t);K.location=(0,-.2,.04*math.sin(t*1.6));K.rotation_euler=(.018*math.sin(t*1.3),.025*math.sin(t*1.1),-.42+.10*q);mo.location=(.10*t-.2,0,0);ML.location.z=.6+z;look((-.7+.6*q,-5.6+.5*q,2.05-.15*q),(0,0,.62))
-elif sc=='mask':      # 白天的慾望，晚上戴上面具溜進門裡
+elif sc in('mask','door'):      # 白天的慾望，晚上戴上面具溜進門裡
     wl=mat('wl',lin('#2B2521'),.85);fl_=floor(lin('#1A1613'),.32);Y=1.6
     obj(box(1,1,1,[wl],parts=[(-5.55,Y,3,10,.2,8,0),(5.55,Y,3,10,.2,8,0),(0,Y,4.75,1.2,.2,4.3,0)]));fr=mat('fr',lin('#6B4A2E'),.4);bev(obj(box(1,1,1,[fr],parts=[(-.62,Y-.12,1.3,.13,.1,2.65,0),(.62,Y-.12,1.3,.13,.1,2.65,0),(0,Y-.12,2.65,1.37,.1,.13,0)])),.015)
     H=empty((-.55,Y-.05,0));dr=bev(obj(box(1,1,1,[mat('dr',lin('#4A3322'),.42),gold()],parts=[(.55,0,1.29,1.1,.07,2.56,0),(.55,-.045,1.95,.72,.03,.95,0),(.55,-.045,.7,.72,.03,.95,0)])),.012);dr.parent=H;ball(.045,gold(),(.98,-.09,1.25),par=H)
@@ -139,7 +139,7 @@ elif sc=='mask':      # 白天的慾望，晚上戴上面具溜進門裡
     def upd(t):
         n=sm((t-1.5)/.8);SUN.data.energy=330*(1-n)+95*n;SUN.data.color=[a*(1-n)+b*n for a,b in zip((1,.93,.80),(.55,.70,1))]
         o_=sm((t-2.1)/.9);H.rotation_euler=(0,0,math.radians(100)*o_);DL.data.energy=230*o_
-        MK.location=(0,0,1.9*(1-eo((t-1.45)/.55))) if t<2.05 else (0,0,0);MK.hide_render=t<1.45
+        MK.location=(0,0,1.9*(1-eo((t-1.45)/.55))) if t<2.05 else (0,0,0);MK.hide_render=t<1.45 or sc=='door'
         g=sm((t-2.75)/1.35);hop=abs(math.sin(max(0,t-2.75)*math.pi*2.3))*.13*(1 if 0<g<1 else 0);bt=.03*math.sin(t*5) if t<1.4 else 0
         A_.location=(0,-.9+3.4*g,hop+abs(bt));A_.rotation_euler=(0,.10*math.sin(t*7)*(1 if g>0 else .25),.35*math.sin(t*1.7)*(1-n));q=t/T;look((.75-.6*q,-5.3+.7*q,1.75-.2*q),(0,0,.95))
 elif sc=='count':     # 年份滾輪 1900→1909
@@ -228,3 +228,4 @@ elif sc=='ship':      # 開往美國的船
         K.location=(-.75+.22*t,0,.05*math.sin(t*1.2));K.rotation_euler=(.03*math.sin(t*1.0),.022*math.sin(t*1.25+.6),0)
         for o,x,p,a,c in SM:u=(p+t*.16)%1;o.location=(K.location.x+x-.08-2.5*u,.35*a*u+.25*u,2.1+1.15*u**.7+.22*c*u);o.scale=(.55+2.4*u,)*3;o.hide_render=u>.93
         q=t/T;look((8.6-1.6*q,-8.6-.3*q,1.5+.25*q),(.35,0,.9))
+else:_ns=dict(globals());exec(compile(open(os.path.dirname(os.path.abspath(__file__))+'/phi_bl3.py').read(),'phi_bl3','exec'),_ns);upd=_ns['upd']   # 自己的命名空間，不被主迴圈的變數蓋掉
