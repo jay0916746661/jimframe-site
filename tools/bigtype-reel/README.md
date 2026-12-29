@@ -40,3 +40,9 @@
 
 ## 配樂（2026-12-28 Jim 定案，所有頻道）
 - 不用程式寫的配樂，改用 AI 生成，做法看 `tools/bgm/README.md`。`rv.py` 沿用原片音軌，所以出片後要再跑一次 `bgm-swap`。
+
+## 哲學101 整批換版（2026-12-29）
+- `phi_batch.py <key>`：讀 `reel-render/episodes/phi101/` 的舊腳本，沿用原片音軌，自動轉成大字版型；哲學紫 `#8E7BD8`、心理學橘 `#E8703A`。73 支待發 Reel 全換。
+- `phi_s1.py`＝心理學第一季 13–20 的分鏡；`phi_over.py`＝大字改寫與可用圖解；`phi_pick.json`＝照片對照；`phi_lic.json`＝照片來源與授權；`phi_tim.json`＝每句秒數。
+- 人臉偵測檔 haarcascade_frontalface_default.xml（opencv 4.x）放 `/tmp/ph/haar.xml`；照片放 `/tmp/vv/s/`。
+- 配樂還是原片的，還沒跑 `bgm-swap`。
