@@ -1,0 +1,86 @@
+name: 免費長片配音（夜間）
+# 只在 free-tts-night 分支、tools/free-tts/run.txt 有改動時跑。不發布、不用 ElevenLabs、不碰主線。
+on:
+  push:
+    branches: [free-tts-night]
+    paths: [tools/free-tts/run.txt]
+permissions:
+  contents: read
+concurrency:
+  group: free-tts
+env:
+  MODELS: /home/runner/tts-models
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/free-tts, persist-credentials: false }
+      - id: p
+        run: |
+          python3 - <<'P' >> "$GITHUB_OUTPUT"
+          import json
+          ids=[l.split()[0] for l in open("tools/free-tts/run.txt") if l.strip() and l[0]!="#"]
+          J=[{"id":i,"s":s} for i in ids for s in range(len(json.load(open(f"tools/free-tts/scripts/{i}.json"))["sections"]))]
+          print("jobs="+json.dumps(J));print("ids="+json.dumps(ids))
+          P
+      - id: c
+        uses: actions/cache@v4
+        with: { path: /home/runner/tts-models, key: free-tts-models-v1 }
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          pip install -q huggingface_hub
+          python3 - <<'P'
+          import os,time
+          from huggingface_hub import snapshot_download
+          for r,d in (("Qwen/Qwen3-TTS-12Hz-0.6B-Base","qwen"),("Systran/faster-whisper-small","whisper")):
+              for k in range(5):
+                  try: snapshot_download(r,local_dir=os.environ["MODELS"]+"/"+d,max_workers=2);break
+                  except Exception as e: print(e);time.sleep(60*(k+1))
+              else: raise SystemExit("download failed "+r)
+          P
+  voice:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 5   # 帳號同時最多 20 台，留給自動發文和算圖
+      matrix:
+        j: ${{ fromJSON(needs.plan.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/free-tts, persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache/restore@v4
+        with: { path: /home/runner/tts-models, key: free-tts-models-v1, fail-on-cache-miss: true }
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts==0.1.1 faster-whisper==1.2.1 pypinyin==0.56.0
+          sudo apt-get install -y -q sox >/dev/null
+      - run: python -u tools/free-tts/gen.py ${{ matrix.j.id }} ${{ matrix.j.s }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.j.id }}-${{ matrix.j.s }}", path: out/, retention-days: 7, if-no-files-found: error }
+  merge:
+    needs: [plan, voice]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/free-tts, persist-credentials: false }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "part-${{ matrix.id }}-*", path: parts, merge-multiple: true }
+      - run: sudo apt-get install -y -q ffmpeg >/dev/null; pip install -q numpy soundfile; python tools/free-tts/merge.py ${{ matrix.id }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "final-${{ matrix.id }}", path: final/, retention-days: 14 }
