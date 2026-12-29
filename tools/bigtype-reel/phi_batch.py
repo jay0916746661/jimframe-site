@@ -8,7 +8,10 @@ import phi_s1 as s1,phi_over as OV
 R='/home/claude/jimframe-site/';EP=R+'tools/reel-render/episodes/phi101/'
 S2={'01':'s21','02':'s25','03':'s26','04':'s27','05':'s28','06':'s22','07':'s23','08':'s24'}
 TIM=json.load(open(HERE+'/phi_tim.json'));PK=json.load(open(HERE+'/phi_pick.json'))
-AC2={'phi':hx('#8E7BD8'),'psy':hx('#E8703A')}
+# 配色：phi/psy 主色、照片 tint|color|bw、色塊 acc（主色）|crm（米白）
+PALS={'0':('#8E7BD8','#E8703A','tint','acc'),'A':('#C9A25E','#C9A25E','color','crm'),'B':('#3F5F8A','#3F5F8A','bw','crm'),'C':('#5E8C7A','#C08A5A','color','acc'),'D':('#D8B36A','#D8B36A','bw','ink')}
+PAL=PALS[os.environ.get('PAL','0')];AC2={'phi':hx(PAL[0]),'psy':hx(PAL[1])};PH_,PB=PAL[2],PAL[3]
+bm=lambda b:PB if b=='acc' else b
 def wrapbig(s,n=6):
     """大字斷行：最多兩行"""
     if '\n' in s or lat(s):return s
@@ -21,11 +24,13 @@ def under(g,t,x,y,A,c=None):g.rect(x,y,190*ea((t-.35)/.5),14,c or A)
 def fsz(g,L,mw,mx):return min(mx,min(mx*mw/max(1,g.tw(l,fam(l),mx)) for l in L))
 FIRST=[0]
 def raw(fn,base):
+    base=bm(base)
     off=1. if FIRST[0] else .1
     def d(F,t,T,A):
         t+=off;bg(F,{'ink':INK,'acc':A,'crm':CRM}[base]);g=C(F);fn(g,t,T,A,CRM if base!='crm' else INK)
     d.dk=base!='ink';return d
 def T_(big,sub,base='ink',year=''):
+    base=bm(base)
     """純大字：滿版字＋細格線，字一行一行升起"""
     L=big.split('\n')
     def f(g,t,T,A,c):
@@ -42,6 +47,7 @@ def T_(big,sub,base='ink',year=''):
         if sub:g.tx(sub,66,by+146,46,INK if base=='acc' else c,TM,a=ea((t-.4)/.4),mw=940)
     return raw(f,base)
 def Y_(yr,sub,base='ink'):
+    base=bm(base)
     n=int(re.sub(r'\D','',yr) or 0)
     def f(g,t,T,A,c):
         p=ea(t/.7);v=int(round(n-(1-p)*24)) if n>60 else n;s=str(v);sz=fsz(g,[s],950,520)
@@ -52,6 +58,7 @@ def Y_(yr,sub,base='ink'):
         g.rect(537,1024,6,90,hi);g.tx(s,540,950,sz,c,AN,al=.5);g.tx(sub,540,410,52,INK if base=='acc' else c,TM,al=.5,a=ea((t-.35)/.4),mw=940)
     return raw(f,base)
 def N_(v,unit,sub,base='acc',pre=''):
+    base=bm(base)
     def f(g,t,T,A,c):
         n=float(v);p=ea(t/.8);s=str(int(round(n*p)));hi=INK if base=='acc' else A
         su=(unit or '').strip();lz=140;wu=g.tw(su,BK,lz) if su else 0;w0=g.tw(str(int(n)),AN,620);sz=min(620,620*(900-wu)/w0);w=g.tw(s,AN,sz)
@@ -96,17 +103,18 @@ def ill(k):
     a,st_=c(al),c(sat);z=min(1000/a.shape[1],600/a.shape[0]);a=cv2.resize(a,None,fx=z,fy=z,interpolation=cv2.INTER_AREA if z<1 else cv2.INTER_CUBIC);st_=cv2.resize(st_,(a.shape[1],a.shape[0]))
     _il[k]=(a.clip(0,1),st_.clip(0,1));return _il[k]
 def I_(k,big,sub='',base='ink'):
+    base=bm(base)
     """原創圖解重新上色放大＋下方大字"""
     def d(F,t,T,A):
-        t+=.12;b={'ink':INK,'acc':A}[base];bg(F,b);a,s=ill(k);h,w=a.shape;z=1+.045*t/T;p=ea(t/.75)
-        hi=A if base=='ink' else CRM;lo=CRM if base=='ink' else INK
+        t+=.12;b={'ink':INK,'acc':A,'crm':CRM}[base];bg(F,b);a,s=ill(k);h,w=a.shape;z=1+.045*t/T;p=ea(t/.75)
+        hi=CRM if base=='acc' else A;lo=CRM if base=='ink' else INK
         hh,ww=int(h*z),int(w*z);a2=cv2.resize(a,(ww,hh));s2=cv2.resize(s,(ww,hh));x=(W-ww)//2;y=max(372,372+(600-hh)//2)
         x0=max(0,-x);x1=min(ww,W-x);a2,s2=a2[:,x0:x1],s2[:,x0:x1]
         a2=a2*np.clip((p*1.15-np.linspace(0,1,a2.shape[1]))*8,0,1)[None]
         col=np.array(lo)[None,None]*(1-s2[...,None])+np.array(hi)[None,None]*s2[...,None];roi=F[y:y+hh,x+x0:x+x1,:3].astype(np.float32)
         F[y:y+hh,x+x0:x+x1,:3]=(roi*(1-a2[...,None])+col[:,:,::-1]*255*a2[...,None]).clip(0,255).astype(np.uint8)
         g=C(F);L=big.split('\n');sz=fsz(g,[big],950,150) if len(L)==1 else 100;g.rect(66,996,150*ea(t/.4),12,hi)
-        g.rise(big.replace('\n',''),64,1016+min(sz,150)*.98,min(sz,150),(t-.1)/.45,c=lo if base=='acc' else CRM,fam=fam(big))
+        g.rise(big.replace('\n',''),64,1016+min(sz,150)*.98,min(sz,150),(t-.1)/.45,c=lo,fam=fam(big))
     d.dk=base!='ink';return d
 _k={};HC=cv2.CascadeClassifier('/tmp/ph/haar.xml')
 def face(g,fx,fy):
@@ -118,11 +126,16 @@ def face(g,fx,fy):
 def kimg(k,A,fx,fy,z,ty):
     key=(k,ty)
     if key in _k:return _k[key]
-    g=cv2.imread(f'/tmp/vv/s/{k}.jpg',0);fx,fy=face(g,fx,fy);s=max(W/g.shape[1],1080/g.shape[0])*1.1*z
+    gc=cv2.imread(f'/tmp/vv/s/{k}.jpg',1);g=cv2.cvtColor(gc,cv2.COLOR_BGR2GRAY);fx,fy=face(g,fx,fy);s=max(W/g.shape[1],1080/g.shape[0])*1.1*z
     g=cv2.resize(g,None,fx=s,fy=s,interpolation=cv2.INTER_AREA if s<1 else cv2.INTER_CUBIC);lo,hi=np.percentile(g,(1,99));g=np.clip((g.astype(np.float32)-lo)/(hi-lo)*235,0,255).astype(np.uint8)
     w2=int(W*1.1);x=int(cl(fx*g.shape[1]-w2/2,0,g.shape[1]-w2));y=int(max(0,min(fy*g.shape[0]-ty,g.shape[0]-1080)));g=g[y:y+2112,x:x+w2]
-    v=np.linspace(0,1,256)[:,None]**1.05;a=np.array(INK)*.75;c=np.array(CRM);m=np.array(A);L=np.where(v<.55,a*(1-v/.55)+m*(v/.55),m*(1-(v-.55)/.45)+c*(v-.55)/.45)
-    o=(L[:,::-1]*255).clip(0,255)[g];h=o.shape[0];top=480 if ty<450 else 560
+    s_=s;v=np.linspace(0,1,256)[:,None]**1.05;a=np.array(INK)*.75;c=np.array(CRM);m=np.array(A);L=np.where(v<.55,a*(1-v/.55)+m*(v/.55),m*(1-(v-.55)/.45)+c*(v-.55)/.45)
+    
+    if PH_=='bw':L=a*(1-v)+c*v
+    o=(L[:,::-1]*255).clip(0,255)[g]
+    if PH_=='color':
+        gc=cv2.resize(gc,None,fx=s_,fy=s_,interpolation=cv2.INTER_AREA if s_<1 else cv2.INTER_CUBIC)[y:y+2112,x:x+w2].astype(np.float32);o=(gc*.88+gc.mean(axis=2,keepdims=True)*.12)*np.array([.93,.97,1.])*.94
+    h=o.shape[0];top=480 if ty<450 else 560
     al=np.ones(h);e=min(h,1000 if ty<450 else 1080);yy=np.arange(h);al=1-np.clip((yy-top)/(e-top),0,1)**.8*.97;al[yy>=e]=.03 if h>e else 0
     ink=np.array(INK)[::-1]*255;o=o*al[:,None,None]+ink*(1-al[:,None,None]);o=np.dstack([o,np.full(o.shape[:2],255.)]).astype(np.uint8)
     _k[key]=o;return o
@@ -140,6 +153,22 @@ def photo_(p,big,sub,year,first=False,A=None):
         if sub:g.tx(sub,66,1122,44,CRM,TM,a=ea((t2-.4)/.4),mw=940)
         cred(g,cr,1412)
     return d
+_bf={}
+def BL_(d3,big,sub='',year=''):
+    """Blender 鏡頭（d3＝圖檔資料夾）＋下方大字"""
+    fs=sorted(__import__('glob').glob(f'/tmp/bl/{d3}/*.png'));mid=f'/tmp/bl/{d3}_30.npy'
+    if not os.path.exists(mid):np.save(mid,np.stack([cv2.imread(f) for f in fs]))
+    V_=np.load(mid,mmap_mode='r')
+    def d(F,t,T,A):
+        o=cv2.resize(np.asarray(V_[min(len(V_)-1,int(t*30+.5))]),(W,H),interpolation=cv2.INTER_CUBIC);F[:,:,:3]=o;F[:,:,3]=255
+        g=C(F);g.grad(0,1010,0,640,.93,0);g.rect(0,1010,W,H-1010,INK,.93);t2=t+.08;L=big.split('\n');sz=fsz(g,L,950,150 if len(L)>1 else 200);last=1040 if sub else 1085;y=last-(len(L)-1)*sz*1.14
+        if year:g.rise(year,66,y-sz*1.02,72,(t2-.05)/.45,c=A,fam=AN)
+        else:g.rect(66,y-sz-34,150*ea((t2-.05)/.4),12,A)
+        for i,l in enumerate(L):g.rise(l,64,y+i*sz*1.14,sz,(t2-.08-i*.1)/.45,fam=fam(l))
+        if sub:g.tx(sub,66,1122,44,CRM,TM,a=ea((t2-.4)/.4),mw=940)
+        cred(g,'3D 示意動畫',1412)
+    return d
+BLS={'psy13':{1:('booksF','賣了 8 年','600 本才賣完，據說',''),2:('bookF','夢的解析','書上印的是 1900 年','1899'),7:('icebergF','看不到\n的地方','你大部分的心思','')}}
 def convert(k):
     """回傳 [(句,英,shot)]、標籤"""
     pk=PK.get(k,{});out=[]
@@ -153,6 +182,7 @@ def convert(k):
             elif x=='y':sh=Y_(big,sub,bs)
             elif x=='n':sh=N_(big,sub,yr,bs)
             elif x=='c':sh=C_(big,sub,yr)
+            if i in BLS.get(k,{}):sh=BL_(*BLS[k][i]);pv='ph'
             out.append((l['zh'],l['en'],sh))
         return tag,out
     d=json.load(open(EP+('phi101_'+k[4:] if k[:4]=='phi-' else 'psy101_'+S2[k[-2:]])+'.json'))
@@ -193,15 +223,15 @@ def split(zh,en,a,b):
         idx=[0];acc=0
         for x in cut[:-1]:
             acc+=len(x)/tot;t=acc*len(w);c=[j for j in range(idx[-1]+2,len(w)-1)] or [idx[-1]+1]
-            idx.append(min(c,key=lambda j:abs(j-t)-(2.2 if w[j-1][-1] in ',.:;?' else 0)))
+            idx.append(min(c,key=lambda j:abs(j-t)-(2.2 if w[j-1][-1] in ',.:;?' else 0)+(1.6 if w[j-1].lower() in ('in','of','the','a','to','and','on','at','for','his','was','is','but','by','with','from','that') else 0)))
         idx.append(len(w));o=[(s[0],s[1],' '.join(w[idx[i]:idx[i+1]])) for i,s in enumerate(o)]
     return o
 def main(k,still=None,out=None):
     tag,L=convert(k);t=TIM[k]['t'];dur=TIM[k]['dur'];assert len(t)==len(L),(k,len(t),len(L))
     shots=[(a,l[2]) for a,l in zip(t,L)];caps=[]
     for i,l in enumerate(L):caps+=split(l[0],l[1],t[i],t[i+1] if i+1<len(t) else dur)
-    A=AC2['psy' if k.startswith('psy') or k in('phi-c21','phi-c22','phi-c23','phi-c24') else 'phi']
-    render(k,A,shots,caps,R+f'social/media/philosophy101/{k}.mp4',out or f'/tmp/ph/out/{k}.mp4',('PSYCHOLOGY 101' if A==AC2['psy'] else 'PHILOSOPHY 101'),dur,stills=still)
+    kd='psy' if k.startswith('psy') or k in('phi-c21','phi-c22','phi-c23','phi-c24') else 'phi';A=AC2[kd]
+    render(k,A,shots,caps,R+f'social/media/philosophy101/{k}.mp4',out or f'{os.environ.get("OUT","/tmp/ph/out")}/{k}.mp4',('PSYCHOLOGY 101' if kd=='psy' else 'PHILOSOPHY 101'),dur,stills=still)
 if __name__=='__main__':
     os.makedirs('/tmp/ph/out',exist_ok=True);k=sys.argv[1]
     main(k,f'/tmp/ph/st_{k}.jpg' if len(sys.argv)>2 else None)

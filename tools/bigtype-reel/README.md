@@ -46,3 +46,5 @@
 - `phi_s1.py`＝心理學第一季 13–20 的分鏡；`phi_over.py`＝大字改寫與可用圖解；`phi_pick.json`＝照片對照；`phi_lic.json`＝照片來源與授權；`phi_tim.json`＝每句秒數。
 - 人臉偵測檔 haarcascade_frontalface_default.xml（opencv 4.x）放 `/tmp/ph/haar.xml`；照片放 `/tmp/vv/s/`。
 - 配樂還是原片的，還沒跑 `bgm-swap`。
+- 配色：`PAL=A|B|C|D`（A＝照片原色＋米白＋暗金）；Jim 嫌紫橘染色怪，等他選定。
+- Blender 鏡頭：`phi_bl.py <books|iceberg|book> <資料夾> <秒> 30 720`，每格都要真的算，不要用補格（書和字會糊）；`phi_batch.py` 的 `BLS` 指定哪一句用哪個鏡頭。
