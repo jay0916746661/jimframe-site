@@ -1,15 +1,15 @@
-# 系統健康日報 2026-12-29 06:21（台北）
+# 系統健康日報 2026-12-29 15:02（台北）
 
 這份每天自動更新（watchdog.yml）。🚨 有「新」問題時才會在 GitHub Issue〈🚨 系統需要處理〉通知你。
 
-## 現在的問題（76 件，其中 2 件是新的）
+## 現在的問題（75 件，其中 0 件是新的）
 
 - 🔴 庫存：讀完之後 只排到 2026-11-05（剩 -54 天），補 30 集可回到 14 天
 - 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -55 天），補 30 集可回到 14 天
 - 🔴 庫存：JimFrame 拍照這件事 只排到 2026-12-29（剩 0 天），補 42 集可回到 14 天
 - 🔴 庫存：品牌的身世 只排到 2026-12-29（剩 0 天），補 14 集可回到 14 天
 - 🔴 庫存：台灣山與海 只排到 2026-12-29（剩 0 天），補 28 集可回到 14 天
-- ❌ IG 失敗：perfume-ep32-r（perfume101tw，2026-12-28 19:30）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）： 🆕
+- ❌ IG 失敗：perfume-ep32-r（perfume101tw，2026-12-28 19:30）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）：
 - ❌ Threads 失敗：drink-ep20-thc（drinkstory.tw，2026-12-22 17:15）— 12-22 21:04 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-tn-1224-01（drinkstory.tw，2026-12-24 21:00）— 12-24 21:02 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-tn-1227-01（drinkstory.tw，2026-12-27 21:00）— 12-27 21:03 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
@@ -70,7 +70,7 @@
 - ❌ YouTube 失敗：yt-ig-ck-a13-r（camerakong，2026-12-22 21:00）— 找不到檔案 social/media/camerakong/a13_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-a14-r（camerakong，2026-12-23 21:00）— 找不到檔案 social/media/camerakong/a14_reel.mp4
 - ❌ YouTube 失敗：yt-ig-ck-c02-r（camerakong，2026-12-24 21:00）— 找不到檔案 social/media/camerakong/c02_reel.mp4
-- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 6 則（例如 jazz-ep609-th）→ 帳號端可能出問題，先排 1 則影片測試
+- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 6 則（例如 jazz-ep610-th）→ 帳號端可能出問題，先排 1 則影片測試
 - 🔑 IG 帳號對不上：astro_labtw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 IG 帳號對不上：perfume101tw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 IG 帳號對不上：reading.after：找不到（粉專沒綁這個 IG 或權杖沒勾它）
@@ -78,8 +78,7 @@
 - 🔑 IG 帳號對不上：taiwan.mountainsea：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 IG 帳號對不上：untold.rent：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 Threads 權杖：drinkstory.tw: 失敗 HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com 
-- 🛑 Actions 失敗：IG 週報（每週一）（2026-12-28 07:57 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52252181581 🆕
-- 🛑 Actions 失敗：bgm-swap（2026-12-27 22:34 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52181962163
+- 🛑 Actions 失敗：IG 週報（每週一）（2026-12-28 07:57 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52252181581
 
 ## 各頻道庫存
 
