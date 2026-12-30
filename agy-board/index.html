@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <title>Antigravity 產出看板</title>
+  <meta name="description" content="Antigravity 每日自動更新的任務產出與 PR 狀態看板。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%231d1d1f%22/%3E%3Ctext x=%2232%22 y=%2240%22 font-family=%22Helvetica,Arial%22 font-weight=%22700%22 font-size=%2220%22 fill=%22white%22 text-anchor=%22middle%22%3EAGY%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #f2f2f7;
+      --surface: #ffffff;
+      --label: #1d1d1f;
+      --label-2: rgba(60, 60, 67, 0.65);
+      --label-3: rgba(60, 60, 67, 0.38);
+      --separator: rgba(60, 60, 67, 0.16);
+      --fill: rgba(118, 118, 128, 0.12);
+      --fill-strong: rgba(118, 118, 128, 0.2);
+      --tint: #007aff;
+      --tint-soft: rgba(0, 122, 255, 0.12);
+      --amber: #c96a00;
+      --amber-soft: rgba(255, 149, 0, 0.16);
+      --green: #1d8348;
+      --green-soft: rgba(52, 199, 89, 0.16);
+      --gray: #636366;
+      --gray-soft: rgba(142, 142, 147, 0.16);
+      --bar: rgba(249, 249, 251, 0.82);
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 6px 20px rgba(0, 0, 0, 0.05);
+      --font-text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+      --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --radius-l: 18px;
+      --radius-m: 12px;
+      --radius-s: 8px;
+      --gutter: 16px;
+      --content: 920px;
+      color-scheme: light;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #000000;
+        --surface: #1c1c1e;
+        --label: #f5f5f7;
+        --label-2: rgba(235, 235, 245, 0.64);
+        --label-3: rgba(235, 235, 245, 0.36);
+        --separator: rgba(84, 84, 88, 0.6);
+        --fill: rgba(118, 118, 128, 0.24);
+        --fill-strong: rgba(118, 118, 128, 0.36);
+        --tint: #0a84ff;
+        --tint-soft: rgba(10, 132, 255, 0.22);
+        --amber: #ff9f0a;
+        --amber-soft: rgba(255, 159, 10, 0.2);
+        --green: #30d158;
+        --green-soft: rgba(48, 209, 88, 0.2);
+        --gray: #98989d;
+        --gray-soft: rgba(142, 142, 147, 0.24);
+        --bar: rgba(22, 22, 24, 0.78);
+        --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+        color-scheme: dark;
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #000000;
+      --surface: #1c1c1e;
+      --label: #f5f5f7;
+      --label-2: rgba(235, 235, 245, 0.64);
+      --label-3: rgba(235, 235, 245, 0.36);
+      --separator: rgba(84, 84, 88, 0.6);
+      --fill: rgba(118, 118, 128, 0.24);
+      --fill-strong: rgba(118, 118, 128, 0.36);
+      --tint: #0a84ff;
+      --tint-soft: rgba(10, 132, 255, 0.22);
+      --amber: #ff9f0a;
+      --amber-soft: rgba(255, 159, 10, 0.2);
+      --green: #30d158;
+      --green-soft: rgba(48, 209, 88, 0.2);
+      --gray: #98989d;
+      --gray-soft: rgba(142, 142, 147, 0.24);
+      --bar: rgba(22, 22, 24, 0.78);
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+      color-scheme: dark;
+    }
+
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--label);
+      font-family: var(--font-text);
+      font-size: 16px;
+      line-height: 1.45;
+      letter-spacing: -0.01em;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: var(--tint); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    :focus-visible { outline: 3px solid var(--tint); outline-offset: 2px; border-radius: 6px; }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px max(var(--gutter), calc((100% - var(--content)) / 2));
+      background: var(--bar);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 0.5px solid var(--separator);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--label);
+    }
+    .brand-mark {
+      flex: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      display: grid;
+      place-items: center;
+      background: var(--label);
+      color: var(--bg);
+      font: 700 10px/1 var(--font-display);
+      letter-spacing: 0.03em;
+    }
+    .brand-title {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: none;
+    }
+    .updated-tag {
+      font-size: 12px;
+      color: var(--label-2);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .theme-btn {
+      border: 0;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--fill);
+      color: var(--label);
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .container {
+      width: min(100% - 2 * var(--gutter), var(--content));
+      margin: 18px auto 48px;
+    }
+
+    /* 週總結（最上面一行） */
+    .summary-card {
+      background: var(--surface);
+      border-radius: var(--radius-l);
+      box-shadow: var(--shadow);
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+    .summary-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .summary-title {
+      margin: 0;
+      font: 700 14px/1.3 var(--font-display);
+      color: var(--label-2);
+    }
+    .summary-sub {
+      font-size: 12px;
+      color: var(--label-3);
+    }
+    .summary-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .stat {
+      background: var(--fill);
+      border-radius: var(--radius-m);
+      padding: 10px 6px;
+      text-align: center;
+      min-width: 0;
+    }
+    .stat-num {
+      display: block;
+      font: 700 22px/1.15 var(--font-display);
+      font-variant-numeric: tabular-nums;
+      color: var(--label);
+    }
+    .stat-label {
+      display: block;
+      margin-top: 3px;
+      font-size: 12px;
+      color: var(--label-2);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .stat.is-pending {
+      background: var(--amber-soft);
+    }
+    .stat.is-pending .stat-num {
+      color: var(--amber);
+    }
+    .stat.is-merged .stat-num {
+      color: var(--green);
+    }
+
+    /* 篩選列 */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .filter-pill {
+      border: 0;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--label-2);
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    }
+    .filter-pill[aria-pressed="true"] {
+      background: var(--label);
+      color: var(--bg);
+    }
+
+    /* 卡片列表（一張卡一列） */
+    .board-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: var(--radius-l);
+      box-shadow: var(--shadow);
+      padding: 14px 16px;
+      border-left: 4px solid transparent;
+      min-width: 0;
+    }
+    .card[data-status="等合併"] { border-left-color: var(--amber); }
+    .card[data-status="做中"] { border-left-color: var(--tint); }
+    .card[data-status="已合併"] { border-left-color: var(--green); }
+    .card[data-status="關閉"] { border-left-color: var(--gray); }
+
+    .card-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .card-badges {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+    .task-id {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: var(--radius-s);
+      background: var(--fill);
+      color: var(--label);
+    }
+    .status-badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .status-等合併 { background: var(--amber-soft); color: var(--amber); }
+    .status-做中 { background: var(--tint-soft); color: var(--tint); }
+    .status-已合併 { background: var(--green-soft); color: var(--green); }
+    .status-關閉 { background: var(--gray-soft); color: var(--gray); }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--label-2);
+      font-variant-numeric: tabular-nums;
+      flex-wrap: wrap;
+    }
+    .duration-pill {
+      font-weight: 600;
+      color: var(--label);
+    }
+
+    .card-what {
+      margin: 0 0 10px;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--label);
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .card-orig-title {
+      margin: -6px 0 10px;
+      font-size: 13px;
+      color: var(--label-2);
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 0.5px solid var(--separator);
+      font-size: 13px;
+    }
+    .link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--tint-soft);
+      color: var(--tint);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .link-btn:hover { text-decoration: none; filter: brightness(0.95); }
+
+    .artifact-box {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      max-width: 100%;
+      min-width: 0;
+      padding: 4px 10px;
+      border-radius: var(--radius-s);
+      background: var(--fill);
+      color: var(--label-2);
+      font-size: 12px;
+    }
+    .artifact-path {
+      font-family: var(--font-mono);
+      color: var(--label);
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .copy-btn {
+      border: 0;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--fill-strong);
+      color: var(--label);
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .muted-note {
+      font-size: 12px;
+      color: var(--label-3);
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border-radius: var(--radius-l);
+      padding: 32px 16px;
+      text-align: center;
+      color: var(--label-2);
+      font-size: 15px;
+    }
+
+    .footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--label-3);
+    }
+
+    @media (max-width: 420px) {
+      .summary-card { padding: 12px; }
+      .summary-row { gap: 6px; }
+      .stat { padding: 8px 4px; }
+      .stat-num { font-size: 20px; }
+      .stat-label { font-size: 11px; }
+      .card { padding: 12px 14px; }
+      .updated-tag { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">AGY</span>
+      <span class="brand-title">Antigravity 產出看板</span>
+    </div>
+    <div class="nav-right">
+      <span class="updated-tag" id="updated-tag">載入中…</span>
+      <button type="button" class="theme-btn" id="theme-btn" aria-label="切換深淺模式">外觀</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="summary-card" aria-label="本週總結">
+      <div class="summary-head">
+        <h1 class="summary-title">本週總結（近 7 天）</h1>
+        <span class="summary-sub" id="updated-mobile"></span>
+      </div>
+      <div class="summary-row" id="summary-row">
+        <div class="stat">
+          <span class="stat-num" id="stat-tasks">-</span>
+          <span class="stat-label">本週派了幾張</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" id="stat-prs">-</span>
+          <span class="stat-label">交幾個 PR</span>
+        </div>
+        <div class="stat is-merged">
+          <span class="stat-num" id="stat-merged">-</span>
+          <span class="stat-label">合併幾個</span>
+        </div>
+        <div class="stat is-pending">
+          <span class="stat-num" id="stat-pending">-</span>
+          <span class="stat-label">等合併幾個</span>
+        </div>
+      </div>
+    </section>
+
+    <nav class="filters" id="filters" aria-label="依狀態篩選"></nav>
+
+    <section class="board-list" id="board-list" aria-live="polite">
+      <div class="empty-state">正在讀取最新看板資料…</div>
+    </section>
+
+    <footer class="footer">
+      每天 08:00、20:00（台北）由 GitHub Actions 自動更新 · 資料來源 <code>agy-board/data.json</code>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const STATUS_ORDER = { "等合併": 0, "做中": 1, "已合併": 2, "關閉": 3 };
+      const FILTER_OPTIONS = ["全部", "等合併", "做中", "已合併", "關閉"];
+      let allItems = [];
+      let activeFilter = "全部";
+
+      // 主題切換
+      const themeBtn = document.getElementById("theme-btn");
+      function applyTheme(theme) {
+        if (theme === "dark" || theme === "light") {
+          document.documentElement.setAttribute("data-theme", theme);
+        } else {
+          document.documentElement.removeAttribute("data-theme");
+        }
+        const isDark = theme === "dark" || (!theme && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        themeBtn.textContent = isDark ? "淺色" : "深色";
+      }
+      const savedTheme = localStorage.getItem("agy-board-theme");
+      applyTheme(savedTheme);
+      themeBtn.addEventListener("click", () => {
+        const current = document.documentElement.getAttribute("data-theme");
+        const isDark = current === "dark" || (!current && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        const next = isDark ? "light" : "dark";
+        localStorage.setItem("agy-board-theme", next);
+        applyTheme(next);
+      });
+
+      function formatTaipeiShort(isoStr) {
+        if (!isoStr) return "";
+        const d = new Date(isoStr);
+        if (Number.isNaN(d.getTime())) return "";
+        return new Intl.DateTimeFormat("zh-TW", {
+          timeZone: "Asia/Taipei",
+          month: "2-digit",
+          day: "2-digit",
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false,
+        }).format(d);
+      }
+
+      function formatTaipeiDate(isoStr) {
+        if (!isoStr) return "";
+        const d = new Date(isoStr);
+        if (Number.isNaN(d.getTime())) return "";
+        return new Intl.DateTimeFormat("zh-TW", {
+          timeZone: "Asia/Taipei",
+          month: "2-digit",
+          day: "2-digit",
+        }).format(d);
+      }
+
+      function cleanTitle(title) {
+        return (title || "")
+          .replace(/^\s*\[?T\d{3,}\]?\s*[：:–-]?\s*/i, "")
+          .trim() || title || "（未填標題）";
+      }
+
+      function sortItems(items) {
+        return [...items].sort((a, b) => {
+          const sa = STATUS_ORDER[a.status] ?? 99;
+          const sb = STATUS_ORDER[b.status] ?? 99;
+          if (sa !== sb) return sa - sb;
+          const ta = Date.parse(a.created_at || "") || 0;
+          const tb = Date.parse(b.created_at || "") || 0;
+          if (ta !== tb) return tb - ta;
+          return (b.number || 0) - (a.number || 0);
+        });
+      }
+
+      function renderSummary(items) {
+        const now = Date.now();
+        const weekAgo = now - 7 * 24 * 60 * 60 * 1000;
+        const weekCreated = items.filter((item) => {
+          const t = Date.parse(item.created_at || "");
+          return !Number.isNaN(t) && t >= weekAgo;
+        });
+        const uniqueTasks = new Set(weekCreated.map((i) => i.task_id || `#${i.number}`));
+        const weekMerged = items.filter((item) => {
+          if (!item.merged_at) return false;
+          const t = Date.parse(item.merged_at);
+          return !Number.isNaN(t) && t >= weekAgo;
+        });
+        const pendingCount = items.filter((i) => i.status === "等合併").length;
+
+        document.getElementById("stat-tasks").textContent = String(uniqueTasks.size);
+        document.getElementById("stat-prs").textContent = String(weekCreated.length);
+        document.getElementById("stat-merged").textContent = String(weekMerged.length);
+        document.getElementById("stat-pending").textContent = String(pendingCount);
+      }
+
+      function renderFilters(items) {
+        const nav = document.getElementById("filters");
+        nav.innerHTML = "";
+        const counts = { "全部": items.length };
+        for (const item of items) {
+          counts[item.status] = (counts[item.status] || 0) + 1;
+        }
+        for (const label of FILTER_OPTIONS) {
+          const count = counts[label] || 0;
+          if (label !== "全部" && count === 0) continue;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "filter-pill";
+          btn.setAttribute("aria-pressed", String(activeFilter === label));
+          btn.textContent = `${label} ${count}`;
+          btn.addEventListener("click", () => {
+            activeFilter = label;
+            renderFilters(allItems);
+            renderList(allItems);
+          });
+          nav.appendChild(btn);
+        }
+      }
+
+      function createArtifactElement(linkText) {
+        const text = (linkText || "").trim();
+        if (!text || text === "無" || text === "-" || text === "—") {
+          const span = document.createElement("span");
+          span.className = "muted-note";
+          span.textContent = "產出連結：無";
+          return span;
+        }
+        if (/^https?:\/\//i.test(text)) {
+          const a = document.createElement("a");
+          a.className = "link-btn";
+          a.href = text;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          a.textContent = "產出連結 ↗";
+          return a;
+        }
+        const box = document.createElement("span");
+        box.className = "artifact-box";
+        const pathEl = document.createElement("span");
+        pathEl.className = "artifact-path";
+        pathEl.textContent = text;
+        const copyBtn = document.createElement("button");
+        copyBtn.type = "button";
+        copyBtn.className = "copy-btn";
+        copyBtn.textContent = "複製路徑";
+        copyBtn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(text);
+            copyBtn.textContent = "已複製";
+            setTimeout(() => { copyBtn.textContent = "複製路徑"; }, 1500);
+          } catch (_) {
+            copyBtn.textContent = "無法複製";
+          }
+        });
+        box.append(pathEl, copyBtn);
+        return box;
+      }
+
+      function renderList(items) {
+        const container = document.getElementById("board-list");
+        const filtered = activeFilter === "全部"
+          ? items
+          : items.filter((i) => i.status === activeFilter);
+
+        container.innerHTML = "";
+        if (!filtered.length) {
+          const empty = document.createElement("div");
+          empty.className = "empty-state";
+          empty.textContent = "目前沒有符合條件的任務卡片。";
+          container.appendChild(empty);
+          return;
+        }
+
+        for (const item of filtered) {
+          const card = document.createElement("article");
+          card.className = "card";
+          card.setAttribute("data-status", item.status || "");
+
+          const out = item.output || {};
+          const summaryText = (out.summary || "").trim();
+          const cleanedTitle = cleanTitle(item.title);
+          const durationText = (out.duration || "").trim();
+
+          // Top row
+          const top = document.createElement("div");
+          top.className = "card-top";
+
+          const badges = document.createElement("div");
+          badges.className = "card-badges";
+
+          const idEl = document.createElement("span");
+          idEl.className = "task-id";
+          idEl.textContent = item.task_id || `#${item.number}`;
+
+          const statusEl = document.createElement("span");
+          statusEl.className = `status-badge status-${item.status || "關閉"}`;
+          statusEl.textContent = item.status || "未知";
+
+          badges.append(idEl, statusEl);
+
+          const meta = document.createElement("div");
+          meta.className = "card-meta";
+
+          const durEl = document.createElement("span");
+          durEl.className = durationText ? "duration-pill" : "";
+          durEl.textContent = durationText ? `花多久：${durationText}` : "花多久：—";
+
+          const filesEl = document.createElement("span");
+          filesEl.textContent = `${item.changed_files ?? 0} 檔`;
+
+          const dateLabel = item.merged_at
+            ? `合併 ${formatTaipeiDate(item.merged_at)}`
+            : `建立 ${formatTaipeiDate(item.created_at)}`;
+          const dateEl = document.createElement("span");
+          dateEl.textContent = dateLabel;
+
+          meta.append(durEl, filesEl, dateEl);
+          top.append(badges, meta);
+
+          // Plain-language description
+          const what = document.createElement("p");
+          what.className = "card-what";
+          what.textContent = summaryText || cleanedTitle;
+
+          card.append(top, what);
+
+          if (summaryText && cleanedTitle && summaryText !== cleanedTitle) {
+            const orig = document.createElement("p");
+            orig.className = "card-orig-title";
+            orig.textContent = `PR：${cleanedTitle}`;
+            card.appendChild(orig);
+          }
+
+          // Links row
+          const links = document.createElement("div");
+          links.className = "card-links";
+
+          if (item.url) {
+            const prLink = document.createElement("a");
+            prLink.className = "link-btn";
+            prLink.href = item.url;
+            prLink.target = "_blank";
+            prLink.rel = "noopener noreferrer";
+            prLink.textContent = `PR #${item.number} ↗`;
+            links.appendChild(prLink);
+          }
+
+          links.appendChild(createArtifactElement(out.link));
+          card.appendChild(links);
+          container.appendChild(card);
+        }
+      }
+
+      async function load() {
+        try {
+          const resp = await fetch("./data.json", { cache: "no-cache" });
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          const data = await resp.json();
+          const updatedText = data.updated_at ? `更新 ${formatTaipeiShort(data.updated_at)}` : "尚未更新";
+          document.getElementById("updated-tag").textContent = updatedText;
+          document.getElementById("updated-mobile").textContent = updatedText;
+
+          allItems = sortItems(Array.isArray(data.items) ? data.items : []);
+          renderSummary(allItems);
+          renderFilters(allItems);
+          renderList(allItems);
+        } catch (err) {
+          document.getElementById("updated-tag").textContent = "讀取失敗";
+          const container = document.getElementById("board-list");
+          container.innerHTML = "";
+          const empty = document.createElement("div");
+          empty.className = "empty-state";
+          empty.textContent = `無法載入看板資料（${err.message}）。請確認 agy-board/data.json 是否存在。`;
+          container.appendChild(empty);
+        }
+      }
+
+      load();
+    })();
+  </script>
+</body>
+</html>
