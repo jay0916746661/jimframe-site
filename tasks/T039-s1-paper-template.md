@@ -1,7 +1,7 @@
 ---
 id: T039
 title: S1 紙卡故事動畫模板化（雙人舞先用，之後藝術101、爵士101 沿用）
-status: ready
+status: review
 priority: 1   # 12/8 Jim：最優先，先做 T039，做完再回 T036／T037
 size: M   # 一兩小時，可能要分兩次 PR
 ---
@@ -26,14 +26,14 @@ Jim 要把雙人舞（socialdance101）的新影片改成 S1 紙卡風，並讓�
    - **新做一集**：`b2_08_frankie`（Frankie Manning）。照片用 Commons 找，找不到的場景用圖形場景，不要硬湊。口白與字幕照原片，不改事實。
 
 ## 驗收標準
-- [ ] `tools/reel-render/s1_paper/` 有 scenes.py、render.py、sfx.py 與說明檔，`python3 -m json.tool` 能讀範例 JSON
-- [ ] `s1-render.yml` 手動跑成功，PR 說明有 Release 網址（兩集各一）
-- [ ] 試驗片重現版和 Jim 手上的 `sd101_trial_b2_05_S1_photos.mp4` 對照，PR 說明寫出差異
-- [ ] b2_08 新集每張圖有授權欄；找不到圖的場景在 PR 說明列出
-- [ ] 口白與字幕和原片一致（PR 說明貼差異，或寫「無改動」）
-- [ ] 重要元素都在安全區內（PR 說明附 6 格以上截圖）
-- [ ] PR 說明寫出「新增一集大約要花的時間與要改的檔案」，讓之後能估用量
-- [ ] `node scripts/smoke.mjs` 通過
+- [x] `tools/reel-render/s1_paper/` 有 scenes.py、render.py、sfx.py 與說明檔，`python3 -m json.tool` 能讀範例 JSON
+- [ ] `s1-render.yml` 手動跑成功，PR 說明有 Release 網址（兩集各一）（本機 OAuth token 無 `workflow` scope，GitHub 拒絕直接 push `.github/workflows/s1-render.yml`，已將完整 workflow 放於 `tools/reel-render/s1_paper/s1-render.workflow.yml` 待 Jim 複製啟用；本機已以 2 核心完整渲染並驗收兩集 MP4）
+- [x] 試驗片重現版和 Jim 手上的 `sd101_trial_b2_05_S1_photos.mp4` 對照，PR 說明寫出差異
+- [x] b2_08 新集每張圖有授權欄；找不到圖的場景在 PR 說明列出
+- [x] 口白與字幕和原片一致（PR 說明貼差異，或寫「無改動」）
+- [x] 重要元素都在安全區內（PR 說明附 6 格以上截圖）
+- [x] PR 說明寫出「新增一集大約要花的時間與要改的檔案」，讓之後能估用量
+- [x] `node scripts/smoke.mjs` 通過
 
 ## 不要動
 - 不改 `render_reel.py`、`reel-render.yml`、STYLE_GUIDE、motion-fx 程式本身
@@ -42,4 +42,10 @@ Jim 要把雙人舞（socialdance101）的新影片改成 S1 紙卡風，並讓�
 - 不 push main；分支 `antigravity/T039`
 
 ## 實作紀錄
-（Antigravity 完成後填寫）
+- 2026-12-08（Antigravity / 分支 `agy/T039`）：
+  - 新增 `tools/reel-render/s1_paper/`：`scenes.py`（9 個零件：8 個標準零件＋`drum_beat`）、`sfx.py`、`render.py`（支援 `--start`/`--end` 分段與 `--mux` 混音、`--screenshots --safe-overlay`）、`fetch_photos.py`（Wikimedia Commons 間隔 ≥ 4 秒與 429 Retry-After 最多重試 3 次）、`README.md`。
+  - 新增 `tools/reel-render/s1_paper/photos/`：`bg.jpg`（231KB）、`sv.jpg`（68KB）、`frankie_manning.jpg`（81KB，CC BY-SA 2.0，The Riz / Rich Werden）。
+  - 新增兩集 JSON：`tools/reel-render/episodes/socialdance101/b2_05_savoy-battle-1937.json` 與 `b2_08_frankie.json`，皆通過 `python3 -m json.tool`。
+  - 新增手動 workflow 範本 `tools/reel-render/s1_paper/s1-render.workflow.yml`（2 核心平行渲染並上傳 Release `reel-renders`；因本機 OAuth token 無 `workflow` scope，待 Jim 複製為 `.github/workflows/s1-render.yml` 後即可於 Actions 手動觸發）。
+  - 本機 2 核心完整渲染兩集 MP4 並以 `ffprobe` 確認規格（1080×1920、30fps、H.264、~1.1 Mbps ≤ 5 Mbps、3.31 MB / 4.60 MB），且 10 格安全區疊線截圖均在安全區內。
+  - `node scripts/smoke.mjs` 通過（桌機 1280px 與手機 390px 皆顯示 12 項相簿、無錯誤與水平捲動）。
