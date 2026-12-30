@@ -1,3 +1,3 @@
 # 稿id 模型 最多次數 段號 [前幾句]
-coffee-v3h qwen17 12 all
-jazz-v3h qwen17 12 all
+coffee-v3i qwen17 10 all
+jazz-v3i qwen17 10 all
