@@ -1,0 +1,339 @@
+1
+00:00:00,269 --> 00:00:03,150
+Going out for breakfast, would you bring a camera?
+
+2
+00:00:03,150 --> 00:00:05,157
+If it's heavy, probably not.
+
+3
+00:00:05,297 --> 00:00:07,637
+Over a hundred years ago, one man had the same problem.
+
+4
+00:00:07,637 --> 00:00:09,312
+His name was Barnack.
+
+5
+00:00:12,852 --> 00:00:16,252
+Barnack was a precision mechanic in Germany who loved photographing landscapes.
+
+6
+00:00:16,252 --> 00:00:17,527
+But he had asthma.
+
+7
+00:00:17,667 --> 00:00:21,247
+Common cameras of the day used 13 by 18 centimeter glass plates.
+
+8
+00:00:21,247 --> 00:00:25,286
+Body, tripod, plate after plate: all carried uphill on his back.
+
+9
+00:00:25,426 --> 00:00:29,246
+So he didn't ask how to take better pictures. He asked how to make the camera smaller.
+
+10
+00:00:29,246 --> 00:00:31,139
+Small enough to always have with him.
+
+11
+00:00:31,279 --> 00:00:32,099
+Here's the problem.
+
+12
+00:00:32,099 --> 00:00:34,139
+A smaller camera means smaller film.
+
+13
+00:00:34,139 --> 00:00:36,193
+Would the pictures get worse too?
+
+14
+00:00:39,163 --> 00:00:43,980
+In 1911, Barnack joined a company that made microscopes. It was called Leitz.
+
+15
+00:00:44,120 --> 00:00:46,420
+His job involved movie cameras.
+
+16
+00:00:46,420 --> 00:00:49,960
+Movie film was narrow and long, with many frames on one roll.
+
+17
+00:00:50,100 --> 00:00:52,620
+In a movie camera, film runs up and down.
+
+18
+00:00:52,620 --> 00:00:55,562
+Each frame is about 18 by 24 millimeters.
+
+19
+00:00:55,702 --> 00:00:57,682
+Barnack turned it sideways.
+
+20
+00:00:57,682 --> 00:01:01,796
+Each frame became 24 by 36, exactly twice the area.
+
+21
+00:01:01,936 --> 00:01:03,536
+We still use that size today.
+
+22
+00:01:03,536 --> 00:01:06,164
+It's what we call full frame.
+
+23
+00:01:06,304 --> 00:01:09,404
+Around 1913 the first prototype was ready.
+
+24
+00:01:09,404 --> 00:01:11,162
+It fit in the hand.
+
+25
+00:01:11,302 --> 00:01:14,862
+His idea was simple: small negative, big picture.
+
+26
+00:01:14,862 --> 00:01:17,530
+Shoot small, then enlarge it for viewing.
+
+27
+00:01:17,670 --> 00:01:20,570
+Working on a bench doesn't mean working on the street.
+
+28
+00:01:20,570 --> 00:01:22,171
+So he took it outside.
+
+29
+00:01:25,141 --> 00:01:29,584
+From 1914, Barnack used the prototype to photograph his town.
+
+30
+00:01:29,724 --> 00:01:31,824
+In 1920 the town flooded.
+
+31
+00:01:31,824 --> 00:01:34,775
+Streets became rivers, and people passed by in boats.
+
+32
+00:01:34,915 --> 00:01:38,246
+He walked into the flooded streets and shot a whole series.
+
+33
+00:01:38,386 --> 00:01:42,006
+A big camera needs a tripod and people holding still.
+
+34
+00:01:42,006 --> 00:01:43,542
+A flood won't wait for you.
+
+35
+00:01:43,682 --> 00:01:45,322
+A small camera can follow people.
+
+36
+00:01:45,322 --> 00:01:49,236
+One shot of the street, the next of a person, the next from another angle.
+
+37
+00:01:49,376 --> 00:01:51,476
+Those photos still exist today.
+
+38
+00:01:51,616 --> 00:01:53,716
+But useful doesn't mean people will buy it.
+
+39
+00:01:53,716 --> 00:01:56,216
+Now came the hard part.
+
+40
+00:01:59,186 --> 00:02:03,926
+In 1923 the company made a small batch for photographers and dealers to try.
+
+41
+00:02:03,926 --> 00:02:05,844
+Later people called it the 0-Series.
+
+42
+00:02:05,984 --> 00:02:07,564
+Opinions were divided.
+
+43
+00:02:07,564 --> 00:02:12,886
+Those used to big cameras couldn't believe such tiny film would enlarge into a good photo.
+
+44
+00:02:13,026 --> 00:02:14,586
+You may know the feeling.
+
+45
+00:02:14,586 --> 00:02:18,619
+The new thing is easier, but the old one feels safer.
+
+46
+00:02:18,759 --> 00:02:21,099
+Some inside the company opposed production.
+
+47
+00:02:21,099 --> 00:02:24,539
+It was a huge investment, and no one knew if it would work.
+
+48
+00:02:24,679 --> 00:02:28,734
+In 1924, the owner decided: we're making it.
+
+49
+00:02:28,874 --> 00:02:32,014
+In 1925 it debuted at the Leipzig fair in Germany.
+
+50
+00:02:32,014 --> 00:02:35,496
+The name joined the company's name with the word camera.
+
+51
+00:02:35,636 --> 00:02:37,787
+Leitz plus camera: Leica.
+
+52
+00:02:40,757 --> 00:02:45,271
+In 1932, French photographer Cartier-Bresson began using a Leica.
+
+53
+00:02:45,411 --> 00:02:48,211
+Before that, he had used a bulkier box camera.
+
+54
+00:02:48,211 --> 00:02:51,382
+With a small one, he could walk the streets all day.
+
+55
+00:02:51,522 --> 00:02:56,200
+That same year, behind a Paris train station, he took a photo that became famous.
+
+56
+00:02:56,340 --> 00:02:58,220
+A man leaps across standing water.
+
+57
+00:02:58,220 --> 00:03:00,780
+His heel is just about to touch it.
+
+58
+00:03:00,920 --> 00:03:02,680
+A moment later, the reflection breaks.
+
+59
+00:03:02,680 --> 00:03:04,849
+A moment earlier, he hasn't jumped yet.
+
+60
+00:03:04,989 --> 00:03:07,589
+On the wall behind is a dancer on a poster.
+
+61
+00:03:07,589 --> 00:03:09,481
+She happens to be leaping too.
+
+62
+00:03:09,621 --> 00:03:12,121
+You can't arrange a picture like this.
+
+63
+00:03:12,121 --> 00:03:15,441
+You just have to be there, camera in hand.
+
+64
+00:03:15,581 --> 00:03:18,241
+The small camera didn't choose when to press the shutter.
+
+65
+00:03:18,241 --> 00:03:20,009
+It just kept him there.
+
+66
+00:03:22,979 --> 00:03:26,299
+The camera travelled with photographers, and changed something else.
+
+67
+00:03:26,439 --> 00:03:32,149
+In 1947, Cartier-Bresson and several photographers founded Magnum Photos.
+
+68
+00:03:32,289 --> 00:03:35,791
+The rights to the pictures belong to the photographer, not the magazine.
+
+69
+00:03:35,931 --> 00:03:40,301
+That gave photographers more say in where to go and what to shoot.
+
+70
+00:03:40,441 --> 00:03:43,041
+Of course, one camera didn't do this alone.
+
+71
+00:03:43,041 --> 00:03:46,921
+Film, printing, magazines and many people all played a part.
+
+72
+00:03:47,061 --> 00:03:51,821
+But the first step was simple: one man didn't want to carry such a heavy camera.
+
+73
+00:03:54,791 --> 00:03:57,131
+Now there's a camera in your pocket.
+
+74
+00:03:57,131 --> 00:03:59,688
+Smaller and lighter than Barnack's.
+
+75
+00:03:59,828 --> 00:04:01,708
+Weight is solved.
+
+76
+00:04:01,708 --> 00:04:03,328
+Do we shoot more?
+
+77
+00:04:03,328 --> 00:04:04,108
+We do.
+
+78
+00:04:04,108 --> 00:04:05,368
+Do we look closer?
+
+79
+00:04:05,368 --> 00:04:06,068
+Not necessarily.
+
+80
+00:04:06,208 --> 00:04:10,248
+Next time you get breakfast on the same route, try taking just one photo.
+
+81
+00:04:10,388 --> 00:04:14,196
+Of something you pass every day but have never stopped to see.
+
+82
+00:04:14,336 --> 00:04:17,636
+It took someone more than ten years to shrink the camera.
+
+83
+00:04:17,636 --> 00:04:20,826
+For moments like this, when it's simply with you.
+
+84
+00:04:20,966 --> 00:04:24,706
+Near your home, what do you pass every day but have never photographed?
+
+85
+00:04:24,706 --> 00:04:25,885
+Tell me in the comments.
