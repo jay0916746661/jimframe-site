@@ -1,7 +1,3 @@
 # 一行一個稿 id；改這個檔並推上 free-tts-night 就會開跑
-coffee-tw
-jazz-tw
-photo-time
-coffee-dripper
-guitar-shape
-guitar-five
+dj-job
+film-talk
