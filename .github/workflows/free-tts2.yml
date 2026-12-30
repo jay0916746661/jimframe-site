@@ -51,7 +51,7 @@ jobs:
           python3 - <<'P'
           import os,time
           from huggingface_hub import snapshot_download
-          m="${{ matrix.j.m }}"
+          m="${{ matrix.j.m }}".rstrip("L")
           for r,d in (({"qwen":"Qwen/Qwen3-TTS-12Hz-0.6B-Base","qwen17":"Qwen/Qwen3-TTS-12Hz-1.7B-Base"}[m],m),("deepdml/faster-whisper-large-v3-turbo-ct2","turbo")):
               for k in range(5):
                   try: snapshot_download(r,local_dir=os.environ["MODELS"]+"/"+d,max_workers=2);break

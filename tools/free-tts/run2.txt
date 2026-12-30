@@ -1,3 +1,4 @@
 # 稿id 模型 最多次數 段號 [前幾句]
-coffee-v3 qwen 4 0,4 8
-coffee-v3 qwen17 4 0,4 8
+coffee-v3 qwen17L 4 4 8
+coffee-v3 qwen17L 4 0 8
+coffee-v3 qwen17 6 1,2,3,5,6,7
