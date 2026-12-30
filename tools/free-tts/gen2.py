@@ -7,8 +7,9 @@ from faster_whisper import WhisperModel
 from qwen_tts import Qwen3TTSModel
 from norm import norm
 H=os.path.dirname(os.path.abspath(__file__));id,sec,mod,N=sys.argv[1],int(sys.argv[2]),sys.argv[3],int(sys.argv[4]);lim=int(sys.argv[5]) if len(sys.argv)>5 else 999
+CPU=open("/proc/cpuinfo").read()
 torch.set_num_threads(os.cpu_count());torch.set_grad_enabled(False);M=os.environ["MODELS"]
-m=Qwen3TTSModel.from_pretrained(f"{M}/{mod.rstrip('L')}",device_map="cpu",dtype=torch.bfloat16 if "17" in mod else torch.float32)
+m=Qwen3TTSModel.from_pretrained(f"{M}/{mod.rstrip('L')}",device_map="cpu",dtype=torch.bfloat16 if "17" in mod and ("avx512_bf16" in CPU or "amx_bf16" in CPU) else torch.float32)
 L=mod.endswith("L");REF=("refL.wav","這週二、三，台北地下室有一場超狂的爵士現場。美國鋼琴家 Uri Caine，出生費城，曾獲葛萊美提名，最擅長把馬勒、巴赫、貝多芬拆開，直接接進爵士即興。十二月十五號第一晚，他找來謝明諺、黃偉駿、陳穎達等五位台灣樂手，用小提琴、薩克斯風與吉他展開跨界碰撞。") if L else ("refB.wav","這週二、三，台北地下室有一場超狂的爵士現場。美國鋼琴家 Uri Caine，出生費城，曾獲葛萊美提名。")
 pr=m.create_voice_clone_prompt(ref_audio=f"{H}/{REF[0]}",ref_text=REF[1])
 W=WhisperModel(f"{M}/turbo",compute_type="int8")
@@ -22,7 +23,7 @@ def errs(a,b):
         if op!="equal":n+=max(j-i,l-k)
     return n
 S=json.load(open(f"{H}/scripts/{id}.json"))["sections"][sec];os.makedirs("out",exist_ok=True);tag=f"out/{id}_{sec}_{mod}"
-t0=time.time();rep=[]
+t0=time.time();rep=[];print("bf16:","avx512_bf16" in CPU or "amx_bf16" in CPU,flush=True)
 for j,c in enumerate(S["chunks"][:lim]):
     t=c["say"];best=None;T=[]
     for k in range(N):

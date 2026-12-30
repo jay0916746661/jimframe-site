@@ -33,10 +33,10 @@ jobs:
   voice:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 75
     strategy:
       fail-fast: false
-      max-parallel: 8
+      max-parallel: 11
       matrix:
         j: ${{ fromJSON(needs.plan.outputs.jobs) }}
     steps:
