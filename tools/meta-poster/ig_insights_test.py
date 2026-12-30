@@ -537,5 +537,120 @@ class FetchTests(unittest.TestCase):
         self.assertIn("***", text)
 
 
+class AudienceGraph(FakeGraph):
+    def __init__(self):
+        super().__init__()
+        self.audience = {}
+        self.audience_errors = {}
+
+    def _insights(self, target_id, params):
+        if params.get("metric") == "follower_demographics":
+            bd = params.get("breakdown")
+            if (target_id, bd) in self.audience_errors:
+                raise RuntimeError(self.audience_errors[(target_id, bd)])
+            if target_id in self.audience_errors:
+                raise RuntimeError(self.audience_errors[target_id])
+            pairs = self.audience.get((target_id, bd), [])
+            results = [{"dimension_values": [k], "value": v} for k, v in pairs]
+            return {
+                "data": [
+                    {
+                        "name": "follower_demographics",
+                        "total_value": {"breakdowns": [{"results": results}]},
+                    }
+                ]
+            }
+        return super()._insights(target_id, params)
+
+
+class AudienceTests(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+
+        self._dir = tempfile.TemporaryDirectory()
+        self.tmp = Path(self._dir.name)
+
+    def tearDown(self):
+        self._dir.cleanup()
+
+    def test_audience_csv_and_under_100_account(self):
+        graph = AudienceGraph()
+        add_account(graph, "igcoffee", "coffeestory101", 500, 10, [media("c1")])
+        add_account(graph, "iguntold", "untold.trip0", 87, 5, [media("u1")])
+        graph.metrics["c1"] = base_metrics(120)
+        graph.metrics["u1"] = base_metrics(30)
+        graph.audience[("igcoffee", "city")] = [("Taipei, Taipei", 142), ("Xinbei, New Taipei City", 80)]
+        graph.audience[("igcoffee", "country")] = [("TW", 410), ("HK", 25)]
+        graph.audience[("igcoffee", "age")] = [("25-34", 230), ("35-44", 150)]
+        graph.audience[("igcoffee", "gender")] = [("M", 220), ("F", 180)]
+
+        code, csv_path, _summary_path = run_in(self.tmp, graph)
+        self.assertEqual(code, 0)
+        with csv_path.open(encoding="utf-8-sig", newline="") as fh:
+            self.assertEqual(next(csv.reader(fh)), ig.COLUMNS)
+
+        aud_csv = self.tmp / "ig_audience_20261105.csv"
+        aud_md = self.tmp / "ig_audience_summary.md"
+        self.assertTrue(aud_csv.exists())
+        self.assertTrue(aud_md.exists())
+
+        rows = read_csv(aud_csv)
+        with aud_csv.open(encoding="utf-8-sig", newline="") as fh:
+            self.assertEqual(next(csv.reader(fh)), ig.AUDIENCE_COLUMNS)
+
+        coffee_city = [r for r in rows if r["username"] == "coffeestory101" and r["breakdown"] == "city"]
+        self.assertEqual([(r["key"], r["value"]) for r in coffee_city], [("Taipei, Taipei", "142"), ("Xinbei, New Taipei City", "80")])
+
+        untold_rows = [r for r in rows if r["username"] == "untold.trip0"]
+        self.assertEqual(len(untold_rows), 1)
+        self.assertEqual(untold_rows[0]["breakdown"], "note")
+        self.assertEqual(untold_rows[0]["key"], "追蹤數不足100")
+        self.assertEqual(untold_rows[0]["value"], "0")
+
+        untold_calls = [p for p, _ in graph.gets if p == "iguntold/insights"]
+        self.assertEqual(untold_calls, [])
+
+        md_text = aud_md.read_text(encoding="utf-8")
+        self.assertIn("| coffeestory101 | 500 |", md_text)
+        self.assertNotIn("| untold.trip0 |", md_text)
+        self.assertIn("untold.trip0（87）", md_text)
+
+    def test_audience_permission_and_unsupported_breakdown_do_not_crash(self):
+        import contextlib
+        import io
+
+        graph = AudienceGraph()
+        add_account(graph, "igjazz", "jazz101tw", 500, 1, [media("j1")])
+        add_account(graph, "igart", "art101.tw", 300, 1, [media("a1")])
+        graph.metrics["j1"] = base_metrics(10)
+        graph.metrics["a1"] = base_metrics(20)
+        graph.audience_errors["igjazz"] = "(#200) Requires instagram_manage_insights permission access_token=" + TOKEN
+        graph.audience_errors[("igart", "city")] = "(#100) breakdown city is not supported"
+        graph.audience[("igart", "country")] = [("TW", 250)]
+        graph.audience[("igart", "age")] = [("25-34", 120)]
+        graph.audience[("igart", "gender")] = [("F", 150)]
+
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            code, _csv_path, _summary_path = run_in(self.tmp, graph)
+        self.assertEqual(code, 0)
+
+        printed = out.getvalue()
+        self.assertIn("粉絲輪廓略過 jazz101tw", printed)
+        self.assertIn("粉絲輪廓略過 art101.tw（city）", printed)
+        self.assertNotIn(TOKEN, printed)
+
+        jazz_aud_calls = [p for p, params in graph.gets if p == "igjazz/insights" and params.get("metric") == "follower_demographics"]
+        self.assertEqual(len(jazz_aud_calls), 1)
+
+        aud_csv = self.tmp / "ig_audience_20261105.csv"
+        rows = read_csv(aud_csv)
+        art_country = [r for r in rows if r["username"] == "art101.tw" and r["breakdown"] == "country"]
+        self.assertEqual([(r["key"], r["value"]) for r in art_country], [("TW", "250")])
+        blob = aud_csv.read_text(encoding="utf-8-sig") + (self.tmp / "ig_audience_summary.md").read_text(encoding="utf-8")
+        self.assertNotIn(TOKEN, blob)
+        self.assertNotIn(USER, blob)
+
+
 if __name__ == "__main__":
     unittest.main()

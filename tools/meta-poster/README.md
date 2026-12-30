@@ -58,3 +58,33 @@ Reels 還要符合 Facebook 的規格，程式不會事先量：mp4、直式 9:1
 - `POST /{粉專}/video_reels`：Reels 的 `start` 和 `finish`
 - `POST` 到回傳的 `rupload.facebook.com` 網址：用 `file_url` 標頭把影片網址交給 Facebook
 - `GET /{影片 id}?fields=status`：等上傳或處理結束
+
+## IG 數據與粉絲輪廓（`ig_insights.py`）
+
+只讀抓取 IG 專業帳號成效（只送 `GET`，沿用 `META_USER_TOKEN`），除了既有的每則貼文成效（`social/insights/ig_insights_<YYYYMMDD>.csv` 與 `ig_insights_summary.md`），也會對每個追蹤數 ≥ 100 的帳號呼叫帳號層級受眾 API：
+
+- `GET /{ig-user-id}/insights?metric=follower_demographics&period=lifetime&metric_type=total_value&breakdown=<維度>`
+- 維度依序查詢：`age`、`gender`、`city`、`country`。
+
+### 受眾輸出檔
+
+- `social/insights/ig_audience_<YYYYMMDD>.csv`：各帳號受眾明細（UTF-8 BOM）。
+- `social/insights/ig_audience_summary.md`：各帳號性別、年齡前 2、城市前 3、國家前 3 摘要（供週報使用）。
+
+`ig_audience_<YYYYMMDD>.csv` 欄位：
+
+| 欄位 | 說明 |
+|---|---|
+| `date` | 抓取日期（台北時間，`YYYY-MM-DD`） |
+| `username` | IG 帳號名稱 |
+| `followers_count` | 帳號追蹤數 |
+| `breakdown` | 維度：`age`、`gender`、`city`、`country`，或追蹤數不足時的 `note` |
+| `key` | 該維度的項目值（例：`Taipei, Taipei`、`TW`、`25-34`、`F`；追蹤數不足時為 `追蹤數不足100`） |
+| `value` | 該項目的人數（追蹤數不足時為 `0`） |
+| `note` | 備註或錯誤原因（正常為空） |
+
+### 容錯與權限
+
+- 追蹤數不足 100 的帳號（Meta 不提供受眾輪廓）不會呼叫受眾 API，會在 CSV 寫入一列 `breakdown=note`、`key=追蹤數不足100`、`value=0` 後繼續下一個帳號。
+- 缺少 `instagram_manage_insights` 權限或單一維度不支援時，會印出原因並記錄在 `note` 欄位，略過該帳號／維度、不中斷整支程式（結束碼仍為 `0`）。
+- 設環境變數 `IG_AUDIENCE=0` 可略過受眾抓取，只跑貼文成效。
