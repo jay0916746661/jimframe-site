@@ -1,0 +1,487 @@
+1
+00:00:00,269 --> 00:00:02,930
+Your phone takes a photo in under a second.
+
+2
+00:00:02,930 --> 00:00:06,439
+Two hundred years ago, one photo could take days.
+
+3
+00:00:06,579 --> 00:00:11,084
+This film follows one question: how long did it take us to catch a single moment?
+
+4
+00:00:14,624 --> 00:00:16,204
+France, 1827.
+
+5
+00:00:16,204 --> 00:00:22,024
+Niépce put a bitumen-coated metal plate in a dark box and aimed it out his window.
+
+6
+00:00:22,164 --> 00:00:24,324
+Where light hit, the bitumen hardened.
+
+7
+00:00:24,324 --> 00:00:25,844
+Where it didn't, it washed away.
+
+8
+00:00:25,844 --> 00:00:29,317
+Roofs and walls slowly settled onto the plate.
+
+9
+00:00:29,457 --> 00:00:32,577
+The photo still exists, at a university in Texas.
+
+10
+00:00:32,577 --> 00:00:37,283
+The roofs are blurry, but light and dark are still there.
+
+11
+00:00:37,423 --> 00:00:38,823
+How long was the exposure?
+
+12
+00:00:38,823 --> 00:00:39,903
+People used to say eight hours.
+
+13
+00:00:39,903 --> 00:00:42,583
+Later research suggests several days.
+
+14
+00:00:42,583 --> 00:00:44,808
+Nobody knows for sure.
+
+15
+00:00:44,948 --> 00:00:47,688
+He had captured images as early as 1816.
+
+16
+00:00:47,688 --> 00:00:48,968
+But they wouldn't stay.
+
+17
+00:00:48,968 --> 00:00:53,915
+He spent over ten years on one problem: making light stay.
+
+18
+00:00:54,055 --> 00:00:55,955
+A house doesn't move, so it can wait.
+
+19
+00:00:55,955 --> 00:00:58,064
+But how do you photograph a person?
+
+20
+00:01:01,034 --> 00:01:05,974
+Imagine a friend asks you to hold one expression for twenty minutes.
+
+21
+00:01:05,974 --> 00:01:07,714
+You'd ask: are you done yet?
+
+22
+00:01:07,854 --> 00:01:10,894
+In 1839, Daguerre revealed the daguerreotype.
+
+23
+00:01:10,894 --> 00:01:14,855
+The image sits on a metal plate, in remarkable detail.
+
+24
+00:01:14,995 --> 00:01:17,075
+A busy Paris boulevard.
+
+25
+00:01:17,075 --> 00:01:22,270
+There were people and carriages, but anything moving nearly vanished.
+
+26
+00:01:22,410 --> 00:01:24,270
+Only one figure remains, bottom left.
+
+27
+00:01:24,270 --> 00:01:26,601
+He is said to have stopped for a shoeshine.
+
+28
+00:01:26,741 --> 00:01:30,561
+The Met holds an 1840 portrait of a young man.
+
+29
+00:01:30,561 --> 00:01:35,164
+He may have held still for twenty to thirty minutes.
+
+30
+00:01:35,304 --> 00:01:39,899
+Meanwhile in Philadelphia, a thirty-year-old whose family sold lamps…
+
+31
+00:01:40,039 --> 00:01:47,189
+In autumn 1839 he set up a camera in the yard, stepped in front, and stood still for ten to fifteen minutes.
+
+32
+00:01:47,329 --> 00:01:50,009
+Messy hair, untidy collar.
+
+33
+00:01:50,009 --> 00:01:53,108
+One of the earliest selfies we can still see.
+
+34
+00:01:53,248 --> 00:01:56,427
+The next year he improved the plates with a scientist.
+
+35
+00:01:56,428 --> 00:02:00,546
+From as long as twenty-five minutes down to thirty seconds to two minutes.
+
+36
+00:02:00,686 --> 00:02:02,666
+Portraits finally hurt less.
+
+37
+00:02:02,666 --> 00:02:05,993
+But shooting out on the street was another matter.
+
+38
+00:02:08,963 --> 00:02:13,610
+1855: British photographer Fenton heads to the war in Crimea.
+
+39
+00:02:13,750 --> 00:02:14,550
+This is his van.
+
+40
+00:02:14,550 --> 00:02:18,150
+It looks like a cargo cart, but inside is a darkroom.
+
+41
+00:02:18,150 --> 00:02:20,328
+That's his assistant on top.
+
+42
+00:02:20,468 --> 00:02:21,988
+Why bring a darkroom?
+
+43
+00:02:21,988 --> 00:02:23,648
+Because of the wet plate.
+
+44
+00:02:23,648 --> 00:02:28,316
+Coat the glass, then shoot and develop before it dries.
+
+45
+00:02:28,456 --> 00:02:30,156
+Too late, and it was useless.
+
+46
+00:02:30,156 --> 00:02:33,296
+So wherever the photographer went, the darkroom followed.
+
+47
+00:02:33,436 --> 00:02:35,096
+The van once belonged to a wine merchant.
+
+48
+00:02:35,096 --> 00:02:40,540
+Fenton converted it, tested it around Britain, and sailed the next February.
+
+49
+00:02:40,680 --> 00:02:42,640
+He photographed the camps and the harbor.
+
+50
+00:02:42,640 --> 00:02:46,000
+But fast movement was still out of reach.
+
+51
+00:02:46,140 --> 00:02:49,940
+What if the plate could be prepared ahead, with no rush?
+
+52
+00:02:52,910 --> 00:02:57,170
+In 1871 came a new plate that no longer had to be wet.
+
+53
+00:02:57,170 --> 00:02:59,587
+A few years later, factories mass-produced them.
+
+54
+00:02:59,727 --> 00:03:01,507
+No more darkroom on the road.
+
+55
+00:03:01,507 --> 00:03:04,380
+Exposure fell to a fraction of a second.
+
+56
+00:03:04,520 --> 00:03:11,161
+One question the eye couldn't answer: do all four feet of a running horse leave the ground?
+
+57
+00:03:11,301 --> 00:03:13,221
+California, 1878.
+
+58
+00:03:13,221 --> 00:03:18,696
+Muybridge lined up cameras along the track and stretched wires across it.
+
+59
+00:03:18,836 --> 00:03:21,969
+As the horse hit each wire, the shutter fired itself.
+
+60
+00:03:22,109 --> 00:03:23,589
+It was a racehorse.
+
+61
+00:03:23,589 --> 00:03:26,579
+Twelve frames froze every stride.
+
+62
+00:03:26,719 --> 00:03:27,719
+The answer is yes.
+
+63
+00:03:27,719 --> 00:03:32,322
+And it happens with the legs tucked under, not stretched out.
+
+64
+00:03:32,462 --> 00:03:35,202
+Until then, photography asked people not to move.
+
+65
+00:03:35,202 --> 00:03:39,367
+From here, cameras could see what eyes can't.
+
+66
+00:03:39,507 --> 00:03:41,866
+So when could ordinary people take their own photos?
+
+67
+00:03:44,836 --> 00:03:47,216
+At twenty-four, Eastman worked in a bank.
+
+68
+00:03:47,216 --> 00:03:49,916
+He wanted to travel, so he bought a camera.
+
+69
+00:03:50,056 --> 00:03:54,935
+It turned out he'd need a whole kit, even a tent.
+
+70
+00:03:55,075 --> 00:03:56,855
+The trip was cancelled.
+
+71
+00:03:56,855 --> 00:03:58,355
+But he fell in love with photography.
+
+72
+00:03:58,495 --> 00:04:02,767
+Bank by day, and by night, experiments in his mother's kitchen.
+
+73
+00:04:02,907 --> 00:04:05,447
+In 1888 he launched the Kodak camera.
+
+74
+00:04:05,447 --> 00:04:08,707
+Inside: no glass, but a full roll of light-sensitive paper.
+
+75
+00:04:08,707 --> 00:04:10,623
+Transparent film came a year later.
+
+76
+00:04:10,763 --> 00:04:14,303
+In 1900 came the cheaper Brownie.
+
+77
+00:04:14,303 --> 00:04:18,858
+Trips, birthdays, kids growing up: anyone could press the shutter.
+
+78
+00:04:18,998 --> 00:04:21,778
+In 1935, Kodak released color film.
+
+79
+00:04:21,778 --> 00:04:24,974
+Movies first, regular cameras a year later.
+
+80
+00:04:25,114 --> 00:04:26,694
+One thing hadn't changed.
+
+81
+00:04:26,694 --> 00:04:27,874
+You still had to wait.
+
+82
+00:04:27,874 --> 00:04:30,238
+For the roll to finish, for the prints to come back.
+
+83
+00:04:33,208 --> 00:04:34,988
+New York, February 1947.
+
+84
+00:04:34,988 --> 00:04:39,060
+At a science meeting, Land demonstrated a new way to take pictures.
+
+85
+00:04:39,200 --> 00:04:42,993
+About a minute after the shot, he peeled two sheets apart. There was the photo.
+
+86
+00:04:43,133 --> 00:04:46,163
+The next November, the first instant camera went on sale.
+
+87
+00:04:46,303 --> 00:04:50,708
+Here's a common mix-up: one minute was not the exposure.
+
+88
+00:04:50,848 --> 00:04:54,268
+The shutter was fast, up to a sixtieth of a second.
+
+89
+00:04:54,268 --> 00:04:56,953
+The minute was you, waiting for the picture.
+
+90
+00:04:57,093 --> 00:05:01,833
+Rollers inside spread the chemicals between two sheets.
+
+91
+00:05:01,833 --> 00:05:04,456
+So every photo carried its own tiny darkroom.
+
+92
+00:05:04,596 --> 00:05:08,037
+From then on, you could show someone the photo right away.
+
+93
+00:05:08,177 --> 00:05:10,403
+And next, photos wouldn't even need paper.
+
+94
+00:05:13,373 --> 00:05:18,212
+In 1975, a Kodak engineer built a prototype digital camera.
+
+95
+00:05:18,352 --> 00:05:22,012
+Black and white, just 100 by 100 pixels.
+
+96
+00:05:22,012 --> 00:05:25,710
+Any phone photo today has over a thousand times more.
+
+97
+00:05:25,850 --> 00:05:27,850
+Taking a shot took 0.05 seconds.
+
+98
+00:05:27,850 --> 00:05:30,930
+Saving it to tape took twenty-three.
+
+99
+00:05:31,070 --> 00:05:32,730
+And it had no screen.
+
+100
+00:05:32,730 --> 00:05:36,758
+The tape went into another machine to show the photo on a TV.
+
+101
+00:05:36,898 --> 00:05:40,098
+That December they first saw a person on the screen:
+
+102
+00:05:40,098 --> 00:05:43,468
+a young technician who worked next door.
+
+103
+00:05:43,608 --> 00:05:49,093
+For almost a year before that, they could only read numbers on instruments and guess.
+
+104
+00:05:49,233 --> 00:05:50,493
+Shooting was already fast.
+
+105
+00:05:50,493 --> 00:05:53,016
+The slow part was saving and viewing.
+
+106
+00:05:53,156 --> 00:05:55,676
+Later it all went into one body.
+
+107
+00:05:55,676 --> 00:05:59,356
+Some cameras today reach 1/64,000 of a second.
+
+108
+00:05:59,496 --> 00:06:01,876
+From several days to 1/64,000 of a second.
+
+109
+00:06:01,876 --> 00:06:03,517
+It took us almost two hundred years.
+
+110
+00:06:06,487 --> 00:06:07,987
+So is faster always better?
+
+111
+00:06:07,987 --> 00:06:08,767
+Not really.
+
+112
+00:06:08,907 --> 00:06:11,567
+A fast shutter hangs water in mid-air.
+
+113
+00:06:11,567 --> 00:06:13,989
+A slow one turns it into mist.
+
+114
+00:06:14,129 --> 00:06:17,908
+People on the street can be a clear face, or just a shadow.
+
+115
+00:06:18,048 --> 00:06:20,328
+Two centuries ago, we waited because we had to.
+
+116
+00:06:20,328 --> 00:06:22,227
+Today, waiting is a choice.
+
+117
+00:06:22,367 --> 00:06:27,657
+The engineer who built that digital camera later loved walking in the woods with one.
+
+118
+00:06:27,797 --> 00:06:32,983
+Sometimes, he said, he took no photos, but by going slowly he saw what he would have missed.
+
+119
+00:06:33,123 --> 00:06:35,943
+So next time you pick up a camera, don't press yet.
+
+120
+00:06:35,943 --> 00:06:39,178
+Ask yourself: how long do I want to stay with this?
+
+121
+00:06:39,318 --> 00:06:42,018
+What about you: which moment would you keep?
+
+122
+00:06:42,018 --> 00:06:43,205
+Tell me in the comments.
