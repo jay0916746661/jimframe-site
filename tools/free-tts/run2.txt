@@ -1,1 +1,6 @@
-film-talk-v3 qwen17 6 all
+film-s0a1 qwen17 4 0
+film-s0a2 qwen17 4 0
+film-s0b1 qwen17 4 0
+film-s0b2 qwen17 4 0
+film-s0c1 qwen17 4 0
+film-s0c2 qwen17 4 0
