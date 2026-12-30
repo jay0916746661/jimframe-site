@@ -1,0 +1,65 @@
+name: 免費長片配音第二代
+# 只在 free-tts-night 分支、tools/free-tts/run2.txt 有改動時跑。每行：稿id 模型 最多次數 段號(逗號) [只做前幾句]。不發布、不用 ElevenLabs。
+on:
+  push:
+    branches: [free-tts-night]
+    paths: [tools/free-tts/run2.txt]
+permissions:
+  contents: read
+concurrency:
+  group: free-tts2
+env:
+  MODELS: /home/runner/tts-models2
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/free-tts, persist-credentials: false }
+      - id: p
+        run: |
+          python3 - <<'P' >> "$GITHUB_OUTPUT"
+          import json
+          J=[]
+          for l in open("tools/free-tts/run2.txt"):
+              l=l.split()
+              if not l or l[0][0]=="#":continue
+              n=len(json.load(open(f"tools/free-tts/scripts/{l[0]}.json"))["sections"]);S=range(n) if l[3]=="all" else [int(x) for x in l[3].split(",")]
+              J+=[dict(id=l[0],m=l[1],n=l[2],s=s,lim=l[4] if len(l)>4 else "999") for s in S]
+          print("jobs="+json.dumps(J))
+          P
+  voice:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        j: ${{ fromJSON(needs.plan.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/free-tts, persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts==0.1.1 faster-whisper==1.2.1 pypinyin==0.56.0 huggingface_hub
+          sudo apt-get install -y -q sox >/dev/null
+          python3 - <<'P'
+          import os,time
+          from huggingface_hub import snapshot_download
+          m="${{ matrix.j.m }}"
+          for r,d in (({"qwen":"Qwen/Qwen3-TTS-12Hz-0.6B-Base","qwen17":"Qwen/Qwen3-TTS-12Hz-1.7B-Base"}[m],m),("deepdml/faster-whisper-large-v3-turbo-ct2","turbo")):
+              for k in range(5):
+                  try: snapshot_download(r,local_dir=os.environ["MODELS"]+"/"+d,max_workers=2);break
+                  except Exception as e: print(e);time.sleep(45*(k+1))
+              else: raise SystemExit("download failed "+r)
+          P
+          free -g; df -h / | tail -1
+      - run: python -u tools/free-tts/gen2.py ${{ matrix.j.id }} ${{ matrix.j.s }} ${{ matrix.j.m }} ${{ matrix.j.n }} ${{ matrix.j.lim }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "v2-${{ matrix.j.id }}-${{ matrix.j.s }}-${{ matrix.j.m }}", path: out/, retention-days: 7 }
