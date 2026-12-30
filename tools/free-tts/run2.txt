@@ -1,2 +1,14 @@
 # 稿id 模型 最多次數 段號 [前幾句]
-lv-test qwen17 4 all
+coffee-dripper-v3f qwen17 4 all
+guitar-shape-v3 qwen17 3 all
+art-nightwatch-v3 qwen17 3 all
+jazz-kob-v3 qwen17 3 all
+art-vermeer-v3 qwen17 3 all
+art-jo-v3 qwen17 3 all
+jazz-sax-v3 qwen17 3 all
+guitar-torres-v3 qwen17 3 all
+coffee-house-v3 qwen17 3 all
+guitar-hawaii-v3 qwen17 3 all
+coffee-instant-v3 qwen17 3 all
+jazz-369-v3 qwen17 3 all
+coffee-brazil-v3 qwen17 3 all
