@@ -149,10 +149,17 @@ def main():
         sys.exit("單集稿要填題目（topic）。不知道寫什麼就先跑「選題」。")
     if len(topics) > 10:
         sys.exit("一次最多 10 集，避免免費額度被用完")
-    made = []
+    made, failed = [], []
     for t in topics:
-        made += run_one(ch, a.kind, t, a.count, a.model or None, not a.no_search, outdir)
+        try:
+            made += run_one(ch, a.kind, t, a.count, a.model or None, not a.no_search, outdir)
+        except (gemini.GeminiError, OSError) as e:  # 一集失敗不要整批作廢
+            failed.append(t)
+            print(f"沒寫成：{t}：{e}")
+            continue
         print("已寫：", made[-1].relative_to(ROOT))
+    if failed and not made:
+        sys.exit("全部失敗：" + "、".join(failed))
     if a.list_file:
         Path(a.list_file).write_text("\n".join(str(m.relative_to(ROOT)) for m in made) + "\n", encoding="utf-8")
     return 0

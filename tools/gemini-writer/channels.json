@@ -19,5 +19,6 @@
   "camerakong":   {"name": "相機控", "accounts": ["camerakong.tw"]},
   "dessert":      {"name": "甜點的身世", "accounts": ["dessert.origins"]},
   "flower":       {"name": "花語之外", "accounts": ["flower.origins"]},
-  "zhinv":        {"name": "直女日記", "accounts": ["zhinv.diary"]}
+  "zhinv":        {"name": "直女日記", "accounts": ["zhinv.diary"]},
+  "movie100": {"name": "電影一百年", "accounts": ["movie100.tw"], "min_chars": 170, "max_chars": 230}
 }
