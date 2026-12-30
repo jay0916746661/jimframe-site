@@ -7,7 +7,7 @@
      → 三版（配音配樂版／人聲音效版／只有人聲版）→ -14 LUFS → 自動驗收。
 episode 格式見 ../STYLE_GUIDE.md 第 4 節與 ../episodes/camerakong_a02_tech.json。
 """
-import argparse, json, subprocess, sys, asyncio
+import argparse, json, os, shutil, subprocess, sys, asyncio
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import render_reel as base          # 沿用 v1 的配音、抓圖、對時、驗收
@@ -15,6 +15,66 @@ import audio as au
 
 LEAD, TAIL, FPS = 0.35, 1.1, 30
 HERE = Path(__file__).resolve().parent
+VEO_EXT = (".mp4", ".mov", ".m4v", ".webm")
+MIN_SPEED = 0.6          # 影片比該句短時最慢放到 0.6 倍，再不夠就定格最後一格
+
+
+def veo_dir():
+    """Veo 影片資料夾：環境變數 VEO_DIR，沒設就找 Mac 的 Google Drive 同步路徑。"""
+    if os.environ.get("VEO_DIR"):
+        return Path(os.environ["VEO_DIR"]).expanduser()
+    for d in sorted(Path.home().glob("Library/CloudStorage/GoogleDrive-*/*/AI 共同大腦/20_Gemini交件/veo影片")):
+        return d
+    return Path.home() / "Library/CloudStorage/GoogleDrive/AI 共同大腦/20_Gemini交件/veo影片"
+
+
+def find_veo(code):
+    """依檔名或代號（V001、L-003…）找影片；找不到回傳 None。"""
+    d = veo_dir()
+    if not d.is_dir():
+        return None
+    p = d / code
+    if p.is_file():
+        return p
+    key = code.lower()
+    vids = sorted(f for f in d.iterdir() if f.suffix.lower() in VEO_EXT)
+    for f in vids:                       # 代號完全等於檔名（不含副檔名）
+        if f.stem.lower() == key:
+            return f
+    for f in vids:                       # 檔名以代號開頭，例如 V001_咖啡.mp4
+        if f.stem.lower().startswith(key):
+            return f
+    return None
+
+
+def veo_frames(src, length, work, idx):
+    """把影片裁成 9:16、對成該句長度，抽成 30fps 的 JPG，回傳 {pattern, count, fps}。"""
+    out = work / f"veo{idx}"
+    shutil.rmtree(out, ignore_errors=True); out.mkdir(parents=True)
+    need = length + 0.5                  # 前後淡入淡出多留一點
+    cd = base.probe_duration(src)
+    speed = 1.0 if cd >= need else max(MIN_SPEED, cd / need)   # <1 ＝放慢
+    # 裁掉右下角浮水印區（右 6%、下 10%），再置中裁成 9:16 滿版
+    vf = (f"crop=iw*0.94:ih*0.90:0:0,scale=-2:{base.H}:flags=lanczos,crop={base.W}:{base.H},"
+          f"setpts=PTS/{speed:.4f},fps={FPS},tpad=stop_mode=clone:stop_duration={need:.2f}")
+    base.sh(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-an", "-vf", vf, "-t", f"{need:.2f}",
+             "-q:v", "3", str(out / "f_%04d.jpg")])
+    count = len(list(out.glob("f_*.jpg")))
+    print(f"Veo 第 {idx + 1} 句：{src.name}，片長 {cd:.1f}s → 句長 {length:.1f}s，速度 {speed:.2f}x", flush=True)
+    return {"pattern": out.as_uri() + "/f_%04d.jpg", "count": count, "fps": FPS}
+
+
+def resolve_veo(v, length, work, idx):
+    """["veo", 代號, 說明, (英文)] → 有檔就回 veo 場景；沒檔或失敗就退回 word 卡（只警告、不中斷）。"""
+    code, note = v[1], (v[2] if len(v) > 2 else "")
+    try:
+        src = find_veo(code)
+        if src:
+            return ["veo", code, note, veo_frames(src, length, work, idx)]
+        print(f"⚠️ 找不到 Veo 影片「{code}」（VEO_DIR={veo_dir()}），第 {idx + 1} 句退回 word 卡", flush=True)
+    except Exception as e:                # 壞檔、ffmpeg 失敗也照樣出片
+        print(f"⚠️ Veo「{code}」處理失敗（{e}），第 {idx + 1} 句退回 word 卡", flush=True)
+    return ["word", note or code] + ([v[3]] if len(v) > 3 else [])
 
 
 def prep(ep, ep_dir, work, no_align):
@@ -32,6 +92,8 @@ def prep(ep, ep_dir, work, no_align):
         st = a + LEAD - (0.18 if i else LEAD)
         en = (spans[i + 1][0] + LEAD - 0.18) if i + 1 < len(spans) else dur - 0.4
         v = list(line["v"])
+        if v[0] == "veo":
+            v = resolve_veo(v, en - st, work, i)
         if v[0] == "photo":
             key = v[1]
             credit = ep["images"][key].get("credit", "")
@@ -52,11 +114,14 @@ async def frames(data, dur, out_mp4, preview=None, prevdir=None):
         await pg.goto((HERE / "engine.html").as_uri())
         await pg.evaluate("d=>build(d)", data)
         await pg.evaluate("Promise.all([...document.images].map(i=>i.decode().catch(()=>0)))")
+        has_veo = any(s["v"][0] == "veo" for s in data["scenes"])
+        VDEC = "Promise.all([...document.querySelectorAll('.vv img')].map(i=>i.src?i.decode().catch(()=>0):0))"
         await pg.evaluate("document.fonts.ready")
         if preview:
             prevdir.mkdir(parents=True, exist_ok=True)
             for t in preview:
                 await pg.evaluate(f"render({t})")
+                if has_veo: await pg.evaluate(VDEC)
                 await pg.screenshot(path=str(prevdir / f"prev_{t:05.1f}.jpg"), type="jpeg", quality=85)
             await b.close(); return
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS),
@@ -65,6 +130,7 @@ async def frames(data, dur, out_mp4, preview=None, prevdir=None):
         n = int(dur * FPS)
         for i in range(n):
             await pg.evaluate(f"render({i / FPS:.4f})")
+            if has_veo: await pg.evaluate(VDEC)
             ff.stdin.write(await pg.screenshot(type="jpeg", quality=92))
             if i % 150 == 0: print(f"畫面 {i}/{n}", flush=True)
         ff.stdin.close(); ff.wait(); await b.close()
