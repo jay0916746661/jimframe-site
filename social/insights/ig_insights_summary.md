@@ -1,6 +1,6 @@
 # IG 數據摘要（2026-12-30）
 
-抓取時間：2026-12-30 16:25（台北）
+抓取時間：2026-12-30 21:48（台北）
 介面：https://graph.facebook.com/v21.0，只送 GET（不發文、不改帳號）。
 每個帳號最多抓最近 100 則。資料檔：`ig_insights_20261230.csv`。
 帳號來源：GET /me/accounts 的 instagram_business_account，沒有才用 connected_instagram_account。
@@ -9,12 +9,12 @@
 這次關心的帳號：jazz101tw、art101.tw、socialdance101、coffeestory101、reading.after、love.manual.tw、theguitarstory101、astro_labtw、taipei.weekendmap、tech101_ai、philosophy101.tw、untold.trip0。
 不在關心清單、但權杖看得到：brand.origins.tw、bubbletea.origins、camerakong.tw、dessert.origins、djstory.tw、drinkstory.tw、flower.origins、movie100.tw、oneman.game。
 
-狀態：缺少 reading.after、love.manual.tw、astro_labtw、taipei.weekendmap、tech101_ai；略過指標 follows×645、plays×645。
+狀態：缺少 reading.after、love.manual.tw、astro_labtw、taipei.weekendmap、tech101_ai；略過指標 follows×650、plays×650。
 
 略過原因：
 
-- follows × 645（REELS）：(#100) The Media Insights API does not support the follows metric for this media product type.
-- plays × 645（REELS）：(#100) metric[0] must be one of the following values: impressions, reach, replies, saved, likes, comments, shares, total_interactions, follows, profile_visits, profile_activity, na
+- follows × 650（REELS）：(#100) The Media Insights API does not support the follows metric for this media product type.
+- plays × 650（REELS）：(#100) metric[0] must be one of the following values: impressions, reach, replies, saved, likes, comments, shares, total_interactions, follows, profile_visits, profile_activity, na
 
 ## 各帳號
 
@@ -22,9 +22,9 @@
 
 - 粉專：藝術101
 - 追蹤：1,479
-- 貼文總數：286
+- 貼文總數：287
 - 這次列入：100 則，其中 Reels 75 則
-- Reels 平均觀看：547.5（75 則有觀看數）
+- Reels 平均觀看：546.8（75 則有觀看數）
 
 觀看前 5：
 
@@ -86,17 +86,17 @@
 ### camerakong.tw
 
 - 粉專：相機控｜相機的故事
-- 追蹤：63
-- 貼文總數：91
-- 這次列入：61 則，其中 Reels 38 則
-- Reels 平均觀看：317.3（38 則有觀看數）
+- 追蹤：64
+- 貼文總數：92
+- 這次列入：62 則，其中 Reels 39 則
+- Reels 平均觀看：319.5（39 則有觀看數）
 
 觀看前 5：
 
 1. 1,716 次｜2026-12-06｜REELS/VIDEO｜D-Day 最有名的照片，可能藏著一個謊言 🎞️ 1944 年 6 月 6 日，羅伯．卡帕帶著兩台 Contax 衝上奧馬哈海灘。 ▍傳統說法 他說拍了 106｜https://www.instagram.com/reel/Dgm7BS6hqRD/
-2. 1,351 次｜2026-12-17｜REELS/VIDEO｜跨年煙火，用相機怎麼拍？🎆 ▍時間（查證 2026/11/29） 台北101：2027/1/1 00:00 倒數後施放，主題和秒數官方還沒公布，往年約 5–6 ｜https://www.instagram.com/reel/DhDQwhlz1Bj/
+2. 1,354 次｜2026-12-17｜REELS/VIDEO｜跨年煙火，用相機怎麼拍？🎆 ▍時間（查證 2026/11/29） 台北101：2027/1/1 00:00 倒數後施放，主題和秒數官方還沒公布，往年約 5–6 ｜https://www.instagram.com/reel/DhDQwhlz1Bj/
 3. 1,249 次｜2026-12-27｜REELS/VIDEO｜一個小時的腦力激盪，換來一座諾貝爾獎 📷 1969年十月，美國新澤西州的貝爾實驗室，兩個科學家站在一塊黑板前面。他們叫博伊爾和史密斯。上面要他們做的，其實是一種｜https://www.instagram.com/reel/Dhc_6c-P9ex/
-4. 930 次｜2026-12-29｜REELS/VIDEO｜被稱為第一張彩色照片的，是一條格子緞帶 🎀 1861 年，物理學家 James Clerk Maxwell 想證明，紅、綠、藍三種光就能拼出色彩。攝影師 Tho｜https://www.instagram.com/reel/DhiJMD-yB7Z/
+4. 1,223 次｜2026-12-29｜REELS/VIDEO｜被稱為第一張彩色照片的，是一條格子緞帶 🎀 1861 年，物理學家 James Clerk Maxwell 想證明，紅、綠、藍三種光就能拼出色彩。攝影師 Tho｜https://www.instagram.com/reel/DhiJMD-yB7Z/
 5. 549 次｜2026-12-28｜REELS/VIDEO｜一百五十多年前，有人帶著玻璃走進台灣的內山 📷 1871 年 4 月，蘇格蘭攝影師 John Thomson 從廈門搭船到打狗，也就是今天的高雄。他先北上台灣府｜https://www.instagram.com/reel/Dhfkx9-JgYC/
 
 觀看後 3：
@@ -108,18 +108,18 @@
 ### coffeestory101
 
 - 粉專：Coffeestory101
-- 追蹤：1,534
-- 貼文總數：156
-- 這次列入：100 則，其中 Reels 85 則
-- Reels 平均觀看：1,364.7（85 則有觀看數）
+- 追蹤：1,537
+- 貼文總數：158
+- 這次列入：100 則，其中 Reels 84 則
+- Reels 平均觀看：1,367.6（84 則有觀看數）
 
 觀看前 5：
 
-1. 23,650 次｜2026-12-26｜REELS/VIDEO｜🔥☕ 北歐有一場烘豆比賽，沒有評審，由兩百多位業界人士盲測投票。二〇一三年，拿下冠軍的是一位台灣人。 他叫陳志煌，Fika Fika Cafe 的創辦人，把北歐｜https://www.instagram.com/reel/DhZcwNmv9dg/
-2. 7,709 次｜2026-12-13｜REELS/VIDEO｜☕ 全世界最紅的手沖濾杯，賣點竟然是「不幫你控制流速」。 ▍從實驗室玻璃開始 哈里歐（HARIO）一九二一年創立，本業是科學玻璃。早期員工就地取材：錐形瓶漏斗＋｜https://www.instagram.com/reel/Dg42qwFAOKJ/
-3. 4,583 次｜2026-12-28｜REELS/VIDEO｜🌳☕ 1998 年 3 月 28 日，台灣第一家星巴克在台北天母開幕。隔年的雜誌寫著：一杯熱拿鐵，105 元。 ▍統一和星巴克 經營它的公司，是統一集團和美國星｜https://www.instagram.com/reel/DhemR4uNuxo/
-4. 3,281 次｜2026-12-21｜REELS/VIDEO｜在衣索比亞，喝一次咖啡要坐兩個小時、喝三杯 🇪🇹☕☕☕ ▍儀式現場 主持的通常是家中女主人，這被視為榮耀。地上鋪青草和小黃花，點乳香、沒藥或檀香。生豆在平底鐵鍋｜https://www.instagram.com/reel/DhNKpLgtfKv/
-5. 3,166 次｜2026-12-29｜REELS/VIDEO｜🏆☕ 十五克粉、兩百五十毫升水、兩分鐘。這是一杯世界冠軍手沖。 二〇一七年六月，布達佩斯世界盃沖煮大賽，冠軍是台灣的王策。報導說，他是第一位拿下這項冠軍的華人。｜https://www.instagram.com/reel/DhhLBZEB5Y5/
+1. 23,801 次｜2026-12-26｜REELS/VIDEO｜🔥☕ 北歐有一場烘豆比賽，沒有評審，由兩百多位業界人士盲測投票。二〇一三年，拿下冠軍的是一位台灣人。 他叫陳志煌，Fika Fika Cafe 的創辦人，把北歐｜https://www.instagram.com/reel/DhZcwNmv9dg/
+2. 7,713 次｜2026-12-13｜REELS/VIDEO｜☕ 全世界最紅的手沖濾杯，賣點竟然是「不幫你控制流速」。 ▍從實驗室玻璃開始 哈里歐（HARIO）一九二一年創立，本業是科學玻璃。早期員工就地取材：錐形瓶漏斗＋｜https://www.instagram.com/reel/Dg42qwFAOKJ/
+3. 4,672 次｜2026-12-28｜REELS/VIDEO｜🌳☕ 1998 年 3 月 28 日，台灣第一家星巴克在台北天母開幕。隔年的雜誌寫著：一杯熱拿鐵，105 元。 ▍統一和星巴克 經營它的公司，是統一集團和美國星｜https://www.instagram.com/reel/DhemR4uNuxo/
+4. 3,284 次｜2026-12-21｜REELS/VIDEO｜在衣索比亞，喝一次咖啡要坐兩個小時、喝三杯 🇪🇹☕☕☕ ▍儀式現場 主持的通常是家中女主人，這被視為榮耀。地上鋪青草和小黃花，點乳香、沒藥或檀香。生豆在平底鐵鍋｜https://www.instagram.com/reel/DhNKpLgtfKv/
+5. 3,194 次｜2026-12-29｜REELS/VIDEO｜🏆☕ 十五克粉、兩百五十毫升水、兩分鐘。這是一杯世界冠軍手沖。 二〇一七年六月，布達佩斯世界盃沖煮大賽，冠軍是台灣的王策。報導說，他是第一位拿下這項冠軍的華人。｜https://www.instagram.com/reel/DhhLBZEB5Y5/
 
 觀看後 3：
 
@@ -133,15 +133,15 @@
 - 追蹤：64
 - 貼文總數：61
 - 這次列入：61 則，其中 Reels 26 則
-- Reels 平均觀看：583.3（26 則有觀看數）
+- Reels 平均觀看：584.4（26 則有觀看數）
 
 觀看前 5：
 
-1. 2,173 次｜2026-12-27｜REELS/VIDEO｜潘娜朵妮的名字，傳說來自一個叫 Toni 的人 🍞 義大利潘娜朵妮（Panettone）。最有名的傳說：十五世紀米蘭，一位貴族愛上麵包師 Toni 的女兒，幫忙｜https://www.instagram.com/reel/DhdM-ICNVeg/
+1. 2,182 次｜2026-12-27｜REELS/VIDEO｜潘娜朵妮的名字，傳說來自一個叫 Toni 的人 🍞 義大利潘娜朵妮（Panettone）。最有名的傳說：十五世紀米蘭，一位貴族愛上麵包師 Toni 的女兒，幫忙｜https://www.instagram.com/reel/DhdM-ICNVeg/
 2. 1,510 次｜2026-12-13｜REELS/VIDEO｜黑森林蛋糕的「黑森林」，可能不是在講森林 🍒 它的德文全名是「黑森林櫻桃蛋糕」，關鍵是一種酒：黑森林地區的櫻桃白蘭地（Kirschwasser）。在德國，沒加這｜https://www.instagram.com/reel/Dg5J57SBmBL/
 3. 1,493 次｜2026-12-12｜REELS/VIDEO｜鯛魚燒為什麼是一條魚？🐟 一九零九年，東京一家叫浪花家的小店，原本賣圓形的今川燒，生意不太好，老闆就把模具改成鯛魚形狀。 ▍便宜的喜氣 鯛魚在日本是喜慶的魚，平｜https://www.instagram.com/reel/Dg2r49zOcq_/
-4. 1,435 次｜2026-12-18｜REELS/VIDEO｜這個聖誕麵包，曾經要教宗點頭才能放奶油 🎄 德國史多倫（Stollen），最有名的在德勒斯登。中世紀將臨期要齋戒，教會禁止用奶油烘焙，麵包只能用油、麵粉和水。 ｜https://www.instagram.com/reel/DhGCD-NARY2/
-5. 1,382 次｜2026-12-24｜REELS/VIDEO｜聖誕夜吃一塊「木頭」，因為以前真的要燒木頭 🪵 法國木柴蛋糕（Bûche de Noël），模仿的是歐洲過冬時燒的那根大木頭（Yule log）。最早的文字描述｜https://www.instagram.com/reel/DhVecpoBDh1/
+4. 1,436 次｜2026-12-18｜REELS/VIDEO｜這個聖誕麵包，曾經要教宗點頭才能放奶油 🎄 德國史多倫（Stollen），最有名的在德勒斯登。中世紀將臨期要齋戒，教會禁止用奶油烘焙，麵包只能用油、麵粉和水。 ｜https://www.instagram.com/reel/DhGCD-NARY2/
+5. 1,383 次｜2026-12-24｜REELS/VIDEO｜聖誕夜吃一塊「木頭」，因為以前真的要燒木頭 🪵 法國木柴蛋糕（Bûche de Noël），模仿的是歐洲過冬時燒的那根大木頭（Yule log）。最早的文字描述｜https://www.instagram.com/reel/DhVecpoBDh1/
 
 觀看後 3：
 
@@ -159,7 +159,7 @@
 
 觀看前 5：
 
-1. 1,372 次｜2026-11-29｜REELS/VIDEO｜他擊落的敵機比紅男爵還多，卻幾乎沒人記得他。✈️ 一次大戰，德國飛行員里希特霍芬把飛機漆成刺眼的紅色。只受訓 24 小時，一個月就擊落 6 架；光 1917 年｜https://www.instagram.com/reel/DgUzwE8B7JC/
+1. 1,373 次｜2026-11-29｜REELS/VIDEO｜他擊落的敵機比紅男爵還多，卻幾乎沒人記得他。✈️ 一次大戰，德國飛行員里希特霍芬把飛機漆成刺眼的紅色。只受訓 24 小時，一個月就擊落 6 架；光 1917 年｜https://www.instagram.com/reel/DgUzwE8B7JC/
 2. 249 次｜2026-11-03｜REELS/VIDEO｜離山頂只剩一小段，你會掉頭嗎？🏔️ 1996 年，聖母峰。 領隊羅伯．霍爾跟所有客人說：攻頂那天，下午一點，一定要折返。 不管你離山頂多近。 ▍他自己最清楚 前｜https://www.instagram.com/reel/DfQ-Tyej_yg/
 3. 228 次｜2026-11-01｜REELS/VIDEO｜你上次睡飽，是什麼時候？😴 《鬥陣俱樂部》的主角，失眠了好幾個月。 每一天，都像活在半夢半醒之間。 他去參加各種互助團體，只為了哭一場，換一晚好睡。 到最後，連｜https://www.instagram.com/reel/DfL0vU-lEIT/
 4. 181 次｜2026-12-03｜REELS/VIDEO｜離山頂只差 3 小時，你走得掉嗎？🏔️ 1996 年，聖母峰攻頂日。加拿大醫師哈奇森、澳洲醫師塔斯克、美國律師凱西斯基，已經從四號營爬了將近 12 小時。前面的｜https://www.instagram.com/reel/DgfGEiNhVgZ/
@@ -197,9 +197,9 @@
 
 - 粉專：花語之外
 - 追蹤：36
-- 貼文總數：52
-- 這次列入：52 則，其中 Reels 38 則
-- Reels 平均觀看：283.4（38 則有觀看數）
+- 貼文總數：53
+- 這次列入：53 則，其中 Reels 39 則
+- Reels 平均觀看：276.3（39 則有觀看數）
 
 觀看前 5：
 
@@ -211,25 +211,25 @@
 
 觀看後 3：
 
-1. 6 次｜2026-12-07｜FEED/CAROUSEL_ALBUM｜家裡有貓，百合花別帶回家 🌿 很多人不知道，連花瓶水都危險 1️⃣ 真百合和萱草最危險：真百合、萱草最危險 2️⃣ 整株都有毒：花葉莖、花粉、花瓶水都有毒 3️｜https://www.instagram.com/p/DgptjmWFx-J/
-2. 8 次｜2026-12-02｜FEED/CAROUSEL_ALBUM｜花束帶回家，怎麼放久一點？6 件事 💐 1️⃣ 一到家先剪：剪掉一公分以上，斜口 2️⃣ 會泡到水的葉子全拔掉 3️⃣ 花店給的保鮮劑要用 4️⃣ 離水果遠一點｜https://www.instagram.com/p/Dgc2P4dmqGB/
-3. 8 次｜2026-12-09｜REELS/VIDEO｜十九世紀的英國，有錢人得了一種病：蘭花狂熱 🌸 為了一株沒見過的蘭花，他們派人到世界另一頭——這些人叫蘭花獵人。熱病、野獸、競爭對手，很多人死在路上，有人在船上｜https://www.instagram.com/reel/DguxfOgBLnh/
+1. 1 次｜2026-12-30｜REELS/VIDEO｜蒲公英會飛的降落傘 🌿 一朵花的身分證 1️⃣ 一朵其實是很多朵：黃色的頭是上百朵小花，每朵結一顆種子。 2️⃣ 降落傘的祕密：2018 年研究發現，傘毛上方會｜https://www.instagram.com/reel/Dhktz-qqlys/
+2. 6 次｜2026-12-07｜FEED/CAROUSEL_ALBUM｜家裡有貓，百合花別帶回家 🌿 很多人不知道，連花瓶水都危險 1️⃣ 真百合和萱草最危險：真百合、萱草最危險 2️⃣ 整株都有毒：花葉莖、花粉、花瓶水都有毒 3️｜https://www.instagram.com/p/DgptjmWFx-J/
+3. 8 次｜2026-12-02｜FEED/CAROUSEL_ALBUM｜花束帶回家，怎麼放久一點？6 件事 💐 1️⃣ 一到家先剪：剪掉一公分以上，斜口 2️⃣ 會泡到水的葉子全拔掉 3️⃣ 花店給的保鮮劑要用 4️⃣ 離水果遠一點｜https://www.instagram.com/p/Dgc2P4dmqGB/
 
 ### jazz101tw
 
 - 粉專：Jazz101
-- 追蹤：3,803
-- 貼文總數：249
+- 追蹤：3,805
+- 貼文總數：250
 - 這次列入：100 則，其中 Reels 64 則
-- Reels 平均觀看：2,075.1（64 則有觀看數）
+- Reels 平均觀看：2,039.0（64 則有觀看數）
 
 觀看前 5：
 
-1. 44,868 次｜2026-12-07｜REELS/VIDEO｜十二月在台北聽爵士，三個地方先記下來。🎷 第一，十二月十九日晚上的中山堂，早稻田大學 High Society Orchestra 和臺北爵士大樂隊。 第二，同｜https://www.instagram.com/reel/Dgpju0qh0An/
+1. 44,870 次｜2026-12-07｜REELS/VIDEO｜十二月在台北聽爵士，三個地方先記下來。🎷 第一，十二月十九日晚上的中山堂，早稻田大學 High Society Orchestra 和臺北爵士大樂隊。 第二，同｜https://www.instagram.com/reel/Dgpju0qh0An/
 2. 12,686 次｜2026-12-07｜FEED/CAROUSEL_ALBUM｜一百首爵士，不知道從哪裡聽起？我們把百大歌單做成 Spotify 播放清單了🎧 1️⃣ 照順序聽：從 1923 聽到 2023，一百年的變化會自己跑出來 2️⃣｜https://www.instagram.com/p/DgooseFjBz4/
 3. 9,123 次｜2026-12-12｜REELS/VIDEO｜有人說，現代爵士鼓的聲音，是一個鼓手偷懶想出來的。🥁 他是鼓手 Kenny Clarke。 以前的爵士鼓手，大多用大鼓一拍一拍踩著節奏。 據說有一次曲子太快，腳｜https://www.instagram.com/reel/Dg2QpkSTD2J/
-4. 8,911 次｜2026-12-07｜REELS/VIDEO｜一百首爵士，不知道從哪裡聽起？我們把百大歌單做成 Spotify 播放清單了🎧 1️⃣ 照順序聽：從 1923 聽到 2023，一百年的變化會自己跑出來 2️⃣｜https://www.instagram.com/reel/DgosMe_hdra/
-5. 4,504 次｜2026-12-13｜FEED/CAROUSEL_ALBUM｜下週二、三晚上，台北林森北路的地下室有一場超狂的爵士現場！🎹 美國爵士鋼琴家暨作曲家 Uri Caine（尤里・凱恩）出生於費城，曾師事當代大師 George ｜https://www.instagram.com/p/Dg4t3Mcjlzw/
+4. 8,914 次｜2026-12-07｜REELS/VIDEO｜一百首爵士，不知道從哪裡聽起？我們把百大歌單做成 Spotify 播放清單了🎧 1️⃣ 照順序聽：從 1923 聽到 2023，一百年的變化會自己跑出來 2️⃣｜https://www.instagram.com/reel/DgosMe_hdra/
+5. 4,509 次｜2026-12-13｜FEED/CAROUSEL_ALBUM｜下週二、三晚上，台北林森北路的地下室有一場超狂的爵士現場！🎹 美國爵士鋼琴家暨作曲家 Uri Caine（尤里・凱恩）出生於費城，曾師事當代大師 George ｜https://www.instagram.com/p/Dg4t3Mcjlzw/
 
 觀看後 3：
 
@@ -240,18 +240,20 @@
 ### movie100.tw
 
 - 粉專：電影一百年
-- 追蹤：3
-- 貼文總數：1
-- 這次列入：1 則，其中 Reels 1 則
-- Reels 平均觀看：125（1 則有觀看數）
+- 追蹤：4
+- 貼文總數：2
+- 這次列入：2 則，其中 Reels 2 則
+- Reels 平均觀看：130.5（2 則有觀看數）
 
 觀看前 5：
 
-1. 125 次｜2026-12-29｜REELS/VIDEO｜二十多家出版社退稿，最後是一家出修車手冊的公司，出版了《沙丘》。 1957 年，記者法蘭克・赫伯特飛到奧勒岡海邊，看一個快被沙丘吞掉的小鎮。報導沒登出來，他卻開｜https://www.instagram.com/reel/DhiCo3siYd5/
+1. 134 次｜2026-12-30｜REELS/VIDEO｜《鐵達尼號》 卡麥隆 2009 年受訪時承認，吸引他的是那艘沉船，不是拍電影這件事。 為了這部片，他和團隊下潛了 12 次。 你為了喜歡的東西，做過最誇張的事是｜https://www.instagram.com/reel/DhkoHdihgnY/
+2. 127 次｜2026-12-29｜REELS/VIDEO｜二十多家出版社退稿，最後是一家出修車手冊的公司，出版了《沙丘》。 1957 年，記者法蘭克・赫伯特飛到奧勒岡海邊，看一個快被沙丘吞掉的小鎮。報導沒登出來，他卻開｜https://www.instagram.com/reel/DhiCo3siYd5/
 
 觀看後 3：
 
-1. 125 次｜2026-12-29｜REELS/VIDEO｜二十多家出版社退稿，最後是一家出修車手冊的公司，出版了《沙丘》。 1957 年，記者法蘭克・赫伯特飛到奧勒岡海邊，看一個快被沙丘吞掉的小鎮。報導沒登出來，他卻開｜https://www.instagram.com/reel/DhiCo3siYd5/
+1. 127 次｜2026-12-29｜REELS/VIDEO｜二十多家出版社退稿，最後是一家出修車手冊的公司，出版了《沙丘》。 1957 年，記者法蘭克・赫伯特飛到奧勒岡海邊，看一個快被沙丘吞掉的小鎮。報導沒登出來，他卻開｜https://www.instagram.com/reel/DhiCo3siYd5/
+2. 134 次｜2026-12-30｜REELS/VIDEO｜《鐵達尼號》 卡麥隆 2009 年受訪時承認，吸引他的是那艘沉船，不是拍電影這件事。 為了這部片，他和團隊下潛了 12 次。 你為了喜歡的東西，做過最誇張的事是｜https://www.instagram.com/reel/DhkoHdihgnY/
 
 ### oneman.game
 
@@ -279,9 +281,9 @@
 
 - 粉專：AI Tech 101
 - 追蹤：80
-- 貼文總數：63
-- 這次列入：52 則，其中 Reels 35 則
-- Reels 平均觀看：403.7（35 則有觀看數）
+- 貼文總數：64
+- 這次列入：53 則，其中 Reels 36 則
+- Reels 平均觀看：392.6（36 則有觀看數）
 
 觀看前 5：
 
@@ -293,25 +295,25 @@
 
 觀看後 3：
 
-1. 23 次｜2026-12-27｜REELS/VIDEO｜精神分析之父，年輕時曾寫文章大力推薦古柯鹼。 一八八四年春天，二十七歲的佛洛伊德拿到第一份古柯鹼。他自己試了，覺得精神百倍，寫信跟未婚妻瑪莎說吃了會想一連講話好｜https://www.instagram.com/reel/DhdDAarNyZk/
-2. 25 次｜2026-12-29｜REELS/VIDEO｜佛洛伊德自認一生最重要的書，初版只印了六百本，據說花了八年才賣完。 這本書是《夢的解析》，一八九九年十一月出版，書上卻印著一九零零年。父親過世後，他開始一個人分｜https://www.instagram.com/reel/DhiMWaWAOrJ/
-3. 30 次｜2026-11-29｜FEED/CAROUSEL_ALBUM｜心理學是哲學生的小孩 兩千多年來，研究人心的不是科學家，全都是哲學家。心理學變成科學，其實才一百多年。 心理學是怎麼來的 EP01。完整故事看今晚 9 點半的影｜https://www.instagram.com/p/DgT7J-hDpEx/
+1. 3 次｜2026-12-30｜REELS/VIDEO｜跨年願望用「我要開始」寫，比「我不要再」成功率高。亞里斯多德：我們做正義的事，才成為正義的人。 （那句「卓越是一種習慣」其實是 Will Durant 1926｜https://www.instagram.com/reel/Dhkw_tCJ1Kc/
+2. 23 次｜2026-12-27｜REELS/VIDEO｜精神分析之父，年輕時曾寫文章大力推薦古柯鹼。 一八八四年春天，二十七歲的佛洛伊德拿到第一份古柯鹼。他自己試了，覺得精神百倍，寫信跟未婚妻瑪莎說吃了會想一連講話好｜https://www.instagram.com/reel/DhdDAarNyZk/
+3. 26 次｜2026-12-29｜REELS/VIDEO｜佛洛伊德自認一生最重要的書，初版只印了六百本，據說花了八年才賣完。 這本書是《夢的解析》，一八九九年十一月出版，書上卻印著一九零零年。父親過世後，他開始一個人分｜https://www.instagram.com/reel/DhiMWaWAOrJ/
 
 ### socialdance101
 
 - 粉專：Social Dance 101
-- 追蹤：263
+- 追蹤：264
 - 貼文總數：82
 - 這次列入：81 則，其中 Reels 67 則
-- Reels 平均觀看：497（67 則有觀看數）
+- Reels 平均觀看：499.4（67 則有觀看數）
 
 觀看前 5：
 
-1. 6,502 次｜2026-11-24｜REELS/VIDEO｜搖擺舞＝紅衛兵？差了四十年，也差了半個地球 🎷 最近有人說，跳搖擺舞的人看起來像紅衛兵。 我們把兩支舞的歷史攤開來比。 ▍搖擺舞 1920 年代誕生在紐約 Ha｜https://www.instagram.com/reel/DgHIXbiDXi1/
+1. 6,503 次｜2026-11-24｜REELS/VIDEO｜搖擺舞＝紅衛兵？差了四十年，也差了半個地球 🎷 最近有人說，跳搖擺舞的人看起來像紅衛兵。 我們把兩支舞的歷史攤開來比。 ▍搖擺舞 1920 年代誕生在紐約 Ha｜https://www.instagram.com/reel/DgHIXbiDXi1/
 2. 2,428 次｜2026-11-24｜REELS/VIDEO｜搖擺舞、接案、立場：一次講清楚 🎷 這幾天舞圈很熱鬧。一支搖擺舞團在選舉活動上表演，網路上有人說像紅衛兵，圈內也吵成兩派：接這種案子，是不是就代表選邊站？ 我想｜https://www.instagram.com/reel/DgHSyu5CSgs/
 3. 1,979 次｜2026-12-10｜REELS/VIDEO｜💃 這集的舞｜國標倫巴：今天的跳法從這趟古巴之行來 1947 年，一位倫敦的舞蹈老師去了古巴。 大家叫他 Monsieur Pierre。這個法國人在倫敦教倫巴｜https://www.instagram.com/reel/DgxIgrZS43d/
 4. 1,935 次｜2026-11-28｜REELS/VIDEO｜💃 這集的舞｜Piazzolla：舞台探戈和新派探戈常用他的曲子 有人罵他是「殺死探戈的兇手」。 他叫 Piazzolla，1921 年生在阿根廷。他在紐約長大｜https://www.instagram.com/reel/DgSNklRAfy0/
-5. 1,463 次｜2026-12-26｜REELS/VIDEO｜第一個把舞伴拋上天的人，是誰？🕺✨ ▍1935 年的 Savoy Harlem 的 Savoy 舞廳，Frankie Manning 和舞伴 Frieda Wa｜https://www.instagram.com/reel/DhZgNPYojED/
+5. 1,467 次｜2026-12-26｜REELS/VIDEO｜第一個把舞伴拋上天的人，是誰？🕺✨ ▍1935 年的 Savoy Harlem 的 Savoy 舞廳，Frankie Manning 和舞伴 Frieda Wa｜https://www.instagram.com/reel/DhZgNPYojED/
 
 觀看後 3：
 
@@ -322,38 +324,38 @@
 ### theguitarstory101
 
 - 粉專：Guitarstory101
-- 追蹤：199
-- 貼文總數：116
-- 這次列入：100 則，其中 Reels 51 則
-- Reels 平均觀看：1,538.6（51 則有觀看數）
+- 追蹤：200
+- 貼文總數：117
+- 這次列入：100 則，其中 Reels 52 則
+- Reels 平均觀看：1,512.3（52 則有觀看數）
 
 觀看前 5：
 
 1. 11,763 次｜2026-11-03｜REELS/VIDEO｜范海倫最有名的吉他，是用 50 美元的瑕疵品拼出來的。⚡️ 1977 年，Eddie Van Halen 買了一塊有木節的瑕疵琴身，只要 50 美元。 再花 8｜https://www.instagram.com/reel/DfR8KxAG7gn/
-2. 4,888 次｜2026-12-18｜REELS/VIDEO｜Fender 為了一個一直燒壞音箱的人，硬是做出了更大的音箱。🌊 他是衝浪搖滾之王迪克．戴爾，Dick Dale，把右手吉他倒過來彈的左撇子。 他在加州 Bal｜https://www.instagram.com/reel/DhF3Kq5h40k/
-3. 4,514 次｜2026-12-27｜REELS/VIDEO｜你彈的細弦，是一個樂器行老闆看客人推不動弦，才做出來的。🎸 1957 年，厄尼．包爾，Ernie Ball，在加州 Tarzana 開了一間吉他店。 當時電吉他｜https://www.instagram.com/reel/Dhc4oIfqhoO/
+2. 4,910 次｜2026-12-18｜REELS/VIDEO｜Fender 為了一個一直燒壞音箱的人，硬是做出了更大的音箱。🌊 他是衝浪搖滾之王迪克．戴爾，Dick Dale，把右手吉他倒過來彈的左撇子。 他在加州 Bal｜https://www.instagram.com/reel/DhF3Kq5h40k/
+3. 4,576 次｜2026-12-27｜REELS/VIDEO｜你彈的細弦，是一個樂器行老闆看客人推不動弦，才做出來的。🎸 1957 年，厄尼．包爾，Ernie Ball，在加州 Tarzana 開了一間吉他店。 當時電吉他｜https://www.instagram.com/reel/Dhc4oIfqhoO/
 4. 3,966 次｜2026-11-20｜REELS/VIDEO｜有一把吉他掛著 Les Paul 的名字，可是 Les Paul 本人不喜歡它。😈 1961 年，Gibson 把又厚又重的 Les Paul，整個改頭換面。 ｜https://www.instagram.com/reel/Df9n7CwlSPW/
 5. 3,493 次｜2026-12-12｜REELS/VIDEO｜有一種吉他木頭，就算你只是揹著吉他出國，都可能在海關被沒收。🛃 它叫巴西玫瑰木，Brazilian rosewood，學名 Dalbergia nigra，是吉｜https://www.instagram.com/reel/Dg2Q4FNTvgZ/
 
 觀看後 3：
 
 1. 51 次｜2026-11-12｜FEED/CAROUSEL_ALBUM｜有一把傳奇的古典吉他，背板和側板是用紙做的。📜 他叫安東尼奧．托雷斯，西班牙製琴師，被稱為現代古典吉他之父。 十九世紀，他在西班牙南部的塞維亞做琴。 1862 ｜https://www.instagram.com/p/DfpK2sgFOSs/
-2. 63 次｜2026-11-21｜FEED/CAROUSEL_ALBUM｜世界上最貴的木吉他之一，是一個牛仔歌手訂做的。🤠 1933 年，唱西部歌曲的吉恩．奧崔，跟 Martin 訂了一把最大、最華麗的吉他。 Martin 用大號的 ｜https://www.instagram.com/p/Df_U_sgF8P2/
-3. 63 次｜2026-12-30｜FEED/CAROUSEL_ALBUM｜夏威夷有個少年，把吉他平放在腿上彈，發明了一種新聲音。🌺 他叫約瑟夫．凱庫庫，Joseph Kekuku，來自歐胡島的 Laie。 1880 年代，他在檀香山的｜https://www.instagram.com/p/DhjwSmMjari/
+2. 53 次｜2026-12-30｜REELS/VIDEO｜夏威夷有個少年，把吉他平放在腿上彈，發明了一種新聲音。🌺 他叫約瑟夫．凱庫庫，Joseph Kekuku，來自歐胡島的 Laie。 1880 年代，他在檀香山的｜https://www.instagram.com/reel/DhknBIUQHwX/
+3. 63 次｜2026-11-21｜FEED/CAROUSEL_ALBUM｜世界上最貴的木吉他之一，是一個牛仔歌手訂做的。🤠 1933 年，唱西部歌曲的吉恩．奧崔，跟 Martin 訂了一把最大、最華麗的吉他。 Martin 用大號的 ｜https://www.instagram.com/p/Df_U_sgF8P2/
 
 ### untold.trip0
 
 - 粉專：觀光客沒說的事
 - 追蹤：126
-- 貼文總數：157
-- 這次列入：100 則，其中 Reels 47 則
-- Reels 平均觀看：1,757.3（47 則有觀看數）
+- 貼文總數：158
+- 這次列入：100 則，其中 Reels 48 則
+- Reels 平均觀看：1,724.1（48 則有觀看數）
 
 觀看前 5：
 
 1. 13,842 次｜2026-11-28｜REELS/VIDEO｜日本岐阜縣白川鄉合掌村，有居民在家吃飯時，拉門直接被觀光客打開。 拍照的時候，你有確認過自己踩的是不是別人家院子嗎？ 村莊現況整理在今天的輪播，收藏起來出發前再｜https://www.instagram.com/reel/DgST_JNBIAf/
-2. 9,921 次｜2026-11-30｜REELS/VIDEO｜京都錦市場，四百年的「京都的廚房」，現在在地客人只剩大約兩成。 以前，京都的主婦來這裡買醃菜、魚板、豆皮，一條街就能買齊一桌菜。 現在走進去，整排是串燒、章魚燒｜https://www.instagram.com/reel/DgWg4XRN1K1/
-3. 8,247 次｜2026-11-25｜REELS/VIDEO｜大阪黑門市場，全長五百八十公尺的商店街，現在幾乎聽不到關西腔。 去大阪，你還會特地排時間去黑門市場嗎？ 物價對比整理在今天的輪播，收藏起來出發前再看。 照片：S｜https://www.instagram.com/reel/DgKlrcSBZJi/
+2. 9,927 次｜2026-11-30｜REELS/VIDEO｜京都錦市場，四百年的「京都的廚房」，現在在地客人只剩大約兩成。 以前，京都的主婦來這裡買醃菜、魚板、豆皮，一條街就能買齊一桌菜。 現在走進去，整排是串燒、章魚燒｜https://www.instagram.com/reel/DgWg4XRN1K1/
+3. 8,249 次｜2026-11-25｜REELS/VIDEO｜大阪黑門市場，全長五百八十公尺的商店街，現在幾乎聽不到關西腔。 去大阪，你還會特地排時間去黑門市場嗎？ 物價對比整理在今天的輪播，收藏起來出發前再看。 照片：S｜https://www.instagram.com/reel/DgKlrcSBZJi/
 4. 4,601 次｜2026-12-09｜REELS/VIDEO｜冰島藍湖溫泉，歐美網紅穿著比基尼在乳藍色的水裡敷火山泥。 花幾千塊去泡發電廠廢水，還可能遇上臨時疏散，你覺得值得嗎？ 溫泉身世整理在今天的輪播，收藏起來出發前再｜https://www.instagram.com/reel/Dguv0tiRq0e/
 5. 4,260 次｜2026-12-10｜REELS/VIDEO｜泰國清邁郊區的保育大象營，觀光客拿著香蕉開心地餵食小象。 如果沒有洗澡餵食的環節，你還會花錢去看大象嗎？ 大象營真相整理在今天的輪播，收藏起來出發前再看。 照片｜https://www.instagram.com/reel/DgxOHxbhclk/
 
