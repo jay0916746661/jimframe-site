@@ -68,5 +68,35 @@
   "bpm": 74,
   "keyscale": "G major",
   "caption": "instrumental, bittersweet tender waltz, solo violin and piano with small string ensemble, early 1930s silent comedy romance feeling, warm, nostalgic, gentle ending"
+ },
+ "film_chase": {
+  "bpm": 138,
+  "keyscale": "G major",
+  "caption": "fast silent comedy chase, honky-tonk upright piano, xylophone, slide whistle hints, brushed snare, tuba, breathless and cheeky, instrumental, storytelling underscore for a short film-history video, no vocals"
+ },
+ "film_organ": {
+  "bpm": 66,
+  "keyscale": "D minor",
+  "caption": "gothic theater pipe organ, low strings, slow creeping suspense, deep bell, 1920s horror cinema, instrumental, storytelling underscore for a short film-history video, no vocals"
+ },
+ "film_zombie": {
+  "bpm": 78,
+  "keyscale": "E minor",
+  "caption": "1960s low budget horror, eerie theremin, tremolo guitar, low analog drone, sparse toms, vibraphone, uneasy groove, instrumental, storytelling underscore for a short film-history video, no vocals"
+ },
+ "film_machine": {
+  "bpm": 100,
+  "keyscale": "C minor",
+  "caption": "art deco machine city, driving low brass ostinato, timpani, metallic percussion, urgent strings, 1920s futurism, grand, instrumental, storytelling underscore for a short film-history video, no vocals"
+ },
+ "film_moon": {
+  "bpm": 88,
+  "keyscale": "A-flat major",
+  "caption": "whimsical celesta and harmonium waltz, glockenspiel, small strings, fairground magic, wonder of space, 1900s, instrumental, storytelling underscore for a short film-history video, no vocals"
+ },
+ "film_west": {
+  "bpm": 108,
+  "keyscale": "A minor",
+  "caption": "old west, banjo, twangy guitar, harmonica, stomps and claps, jaw harp, galloping rhythm, playful outlaw, instrumental, storytelling underscore for a short film-history video, no vocals"
  }
 }
