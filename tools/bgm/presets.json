@@ -48,5 +48,15 @@
   "bpm": 104,
   "keyscale": "A minor",
   "caption": "instrumental, modern minimal funk and lo-fi electronic, clean muted electric guitar chops, warm rhodes, round synth bass, tight dry drums with finger snaps, light percussion, curious and slightly urgent, layered, storytelling, clean ending"
+ },
+ "photo_chill": {
+  "bpm": 88,
+  "keyscale": "D major",
+  "caption": "instrumental, warm lo-fi neo soul, rhodes piano chords, clean electric guitar licks, soft round bass, laid back dry drums, vinyl warmth, light percussion, holiday morning walk in the city, layered, storytelling, clean ending"
+ },
+ "photo_play": {
+  "bpm": 116,
+  "keyscale": "F major",
+  "caption": "instrumental, playful upbeat funk pop, plucky marimba, handclaps, bouncy synth bass, tight drums, clean guitar chops, bright and curious, quiz game mood, layered, clean ending"
  }
 }
