@@ -1,13 +1,3 @@
 # 稿id 模型 最多次數 段號 [前幾句]
-guitar-five-v3h qwen17 5 all
-coffee-dripper-v3h qwen17 5 all
-art-vermeer-v3h qwen17 5 all
-art-jo-v3h qwen17 5 all
-art-nightwatch-v3h qwen17 5 all
-jazz-kob-v3h qwen17 5 all
-jazz-sax-v3h qwen17 5 all
-guitar-torres-v3h qwen17 5 all
-guitar-shape-v3h qwen17 5 all
-guitar-hawaii-v3h qwen17 5 all
-coffee-house-v3h qwen17 5 all
-coffee-instant-v3h qwen17 5 all
+jazz-369-v3h qwen17 5 all
+coffee-brazil-v3h qwen17 5 all
