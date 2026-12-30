@@ -1,2 +1,2 @@
-# 攝影長片補錄
-photo-fix qwen17 7 all
+# 攝影長片補錄 2
+photo-fix2 qwen17 7 all
