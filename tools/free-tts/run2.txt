@@ -1,2 +1,2 @@
-# 攝影長片 02 補錄 1
-leica-fix qwen17 8 all
+# 補錄 2
+leica-fix2 qwen17 8 all
