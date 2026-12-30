@@ -1,0 +1,48 @@
+name: AI 先審 PR
+
+# 有人開 PR 或更新 PR 時，先跑固定檢查（刪檔、金鑰、大檔、發文排程），再請 Gemini 用白話審一次，寫成一則留言。
+# 只留言，不合併、不關閉、不改檔案。用的是既有的 GEMINI_API_KEY；沒額度時固定檢查照跑。
+# 審查程式一律從 main 取，不執行 PR 裡的程式碼。外部人 fork 來的 PR 不跑（拿不到金鑰）。
+# 舊的 PR 要補審：Actions → 這個 workflow → Run workflow → 填 PR 編號。
+
+on:
+  pull_request:
+    types: [opened, reopened, ready_for_review, synchronize]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: "PR 編號"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: pr-review-${{ github.event.pull_request.number || inputs.pr }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.pull_request.head.repo.full_name == github.repository && !github.event.pull_request.draft) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            tools/pr-review
+            tools/gemini-writer
+      - name: 審查並留言
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          PR: ${{ github.event.pull_request.number || inputs.pr }}
+        run: |
+          if [ ! -f tools/pr-review/review.py ]; then echo "main 還沒有審查程式，這次略過"; exit 0; fi
+          python3 tools/pr-review/review.py --pr "$PR" --post
