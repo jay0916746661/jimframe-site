@@ -1,2 +1,2 @@
-# 攝影長片補錄 3
-photo-fix3 qwen17 7 all
+# 攝影長片 02 小相機
+photo-leica qwen17 6 all
