@@ -1,0 +1,38 @@
+/* 咖啡101 EP206｜北歐蛋咖啡（音檔 75.12 秒；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時） */
+var CFG={channel:'咖啡101',ep:'EP206',short:'北歐蛋咖啡',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP206_timing.json',
+sc:[
+ {k:0,c:C2('越南有','蛋咖啡'),a:{fx:'cup',fill:'#d9a441',label:'EGG COFFEE'},s:[['glass',0.4]]},
+ {k:2,c:C2('牛仔和北歐移民','整顆蛋丟進去煮'),a:{fx:'cards',items:[{t:'美國西部牛仔',at:0.4},{t:'北歐移民',at:1.4},{t:'整顆雞蛋連殼',at_k:3}]},s:[['pop',0.5],['pop',1.5],['pop','k3']]},
+ {k:4,c:C2('不是黑暗料理','是天然過濾術'),a:{fx:'stamp',t:'天然過濾'},s:[['stamp','k6']]},
+ {k:7,c:C2('十九世紀','荒野牛仔營地'),a:{fx:'mappin',t:'美國中西部',sub:'北歐移民社區 · 牛仔營地'},s:[['pop',0.5]]},
+ {k:9,c:C2('大鐵壺','直接煮滾'),a:{fx:'cup',fill:'#3a2214',label:'鐵壺煮'},s:[['sizzle',0.6]]},
+ {k:11,c:C2('問題來了','滿嘴都是渣'),a:{fx:'list',items:[{t:'滿嘴咖啡渣',at_k:12,mark:'✗'},{t:'又苦又澀',at_k:13,mark:'✗'}]},s:[['buzz','k12'],['buzz','k13']]},
+ {k:14,c:C2('打一顆生雞蛋','連殼捏碎'),a:{fx:'cards',items:[{t:'生雞蛋拌勻',at_k:15},{t:'連殼一起煮',at_k:16}]},s:[['pop','k15'],['pop','k16']]},
+ {k:17,c:C2('奇蹟','發生了'),a:{fx:'stamp',t:'奇蹟'},s:[['stamp',0.5]]},
+ {k:18,c:C2('蛋白質凝固','把渣抓在一起'),a:{fx:'list',items:[{t:'蛋白質凝固成塊',at_k:19,mark:'✓'},{t:'抓住咖啡細渣',at_k:20,mark:'✓'},{t:'抓住苦澀物質',at_k:21,mark:'✓'}]},s:[['ding','k19'],['ding','k20'],['ding','k21']]},
+ {k:22,c:C2('結成一大團','浮起或沉底'),a:{fx:'beans',lock:1},s:[['clunk',0.5]]},
+ {k:23,c:C2('倒點冷水','琥珀般清澈'),a:{fx:'cup',fill:'#a8642a',label:'琥珀色'},s:[['pour',0.3],['ding','k24']]},
+ {k:25,c:C2('露營忘帶濾紙','你敢試嗎？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'Vietnam has "egg coffee" made with raw egg yolk,'],
+ [1,'but did you know?'],
+ [2,'Cowboys in the American West and Nordic immigrants in the Midwest used to brew coffee'],
+ [3,'by crushing a "whole egg, shell and all" right into the grounds and boiling it together!'],
+ [4,'This isn\'t some weird dark cuisine,'],
+ [5,'but our ancestors\' super clever "natural filtration trick" from the days before filter paper!'],
+ [7,'In 19th-century Nordic immigrant communities in the Midwest, and at cowboy camps in the wilderness,'],
+ [9,'people just tossed coffee grounds and water into a big iron pot and boiled it.'],
+ [11,'Here\'s the problem: coffee brewed this way is full of grit,'],
+ [13,'and tastes bitter and harsh. What to do?'],
+ [14,'Someone discovered that if you first beat a raw egg into the grounds,'],
+ [16,'even crushing the shell into the pot to boil,'],
+ [17,'a miracle happens!'],
+ [18,'As the water comes to a boil, the proteins in the egg white instantly set into clumps,'],
+ [20,'grabbing the fine coffee bits floating in the water'],
+ [21,'along with the astringent polyphenols,'],
+ [22,'forming a big mass that floats to the top or sinks to the bottom.'],
+ [23,'Finally, add a splash of cold water to cool it down,'],
+ [24,'and you can pour a clear, amber-like, super smooth, much less bitter cup of "Scandinavian egg coffee"!'],
+ [25,'Next time you go camping and forget filter paper, would you dare try this trick with an egg?']
+]};

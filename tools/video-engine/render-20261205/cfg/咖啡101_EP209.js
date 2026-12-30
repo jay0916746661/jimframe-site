@@ -1,0 +1,38 @@
+/* 咖啡101 EP209｜濃縮杯又厚又圓（音檔 75.76 秒；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時） */
+var CFG={channel:'咖啡101',ep:'EP209',short:'濃縮咖啡杯',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP209_timing.json',
+sc:[
+ {k:0,c:C2('濃縮咖啡杯','厚得像裝甲車'),a:{fx:'cup',fill:'#3a2214',label:'ESPRESSO'},s:[['glass',0.4]]},
+ {k:3,c:C2('底部圓滾滾','倒扣在機器上'),a:{fx:'list',items:[{t:'杯壁超厚',at:0.3,mark:'✓'},{t:'底部圓滾滾',at:0.9,mark:'✓'},{t:'倒扣在機器頂上',at_k:4,mark:'✓'}]},s:[['pop',0.4],['pop',1.0],['pop','k4']]},
+ {k:5,c:C2('不是為了耐摔','救 30 毫升'),a:{fx:'count',to:30,u:'毫升 · 一份濃縮'},s:[['tick',0.3],['ding','k6']]},
+ {k:7,c:C2('為什麼','要先溫杯？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:10,c:C2('份量太小','熱量被杯子吸光'),a:{fx:'stamp',t:'熱量被吸光'},s:[['whoosh','k12']]},
+ {k:13,c:C2('瞬間降溫','風味跑掉'),a:{fx:'list',items:[{t:'油脂消散',at_k:14,mark:'✗'},{t:'焙烤香減弱',at:2.4,mark:'✗'},{t:'酸感突出',at_k:15,mark:'✗'}]},s:[['buzz','k14'],['buzz',2.5],['buzz','k15']]},
+ {k:16,c:C2('厚陶瓷＋溫杯','鎖住溫度'),a:{fx:'stamp',t:'保溫'},s:[['stamp','k17'],['ding','k18']]},
+ {k:19,c:C2('再看','杯底'),a:{fx:'cards',items:[{t:'蛋形',at_k:21},{t:'鬱金香形',at:2.8}]},s:[['pop','k21'],['pop',2.9]]},
+ {k:22,c:C2('順著圓弧滑落','不衝破 Crema'),a:{fx:'cup',fill:'#b97a3c',label:'CREMA'},s:[['pour',0.3],['ding','k24']]},
+ {k:25,c:C2('油脂完整','香氣往上集中'),a:{fx:'stamp',t:'香氣集中'},s:[['stamp',0.6]]},
+ {k:26,c:C2('小小咖啡杯','滿滿物理巧思'),a:{fx:'trophy'},s:[['ding','k27']]},
+ {k:28,c:C2('你有','專屬咖啡杯嗎？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'Have you ever noticed that the little cups cafés use for espresso'],
+ [2,'have walls as thick as an armored car, rounded bottoms,'],
+ [4,'and are always upside down on top of the coffee machine?'],
+ [5,'It\'s not for durability; every detail is there to save this tiny 30 ml shot of espresso!'],
+ [7,'First, why are the walls so thick,'],
+ [9,'and why "warm the cup" on top of the machine first?'],
+ [10,'Because an espresso is so small that if you pour it into a cold or thin cup,'],
+ [12,'the cup soaks up the heat within seconds,'],
+ [13,'the whole shot cools instantly, the crema fades easily, the roasty aroma weakens,'],
+ [15,'and the acidity becomes especially pronounced.'],
+ [16,'Thick ceramic plus pre-warming gives it super strong heat retention,'],
+ [18,'locking in the best drinking temperature.'],
+ [19,'Now look at the bottom of the cup!'],
+ [20,'Inside, a professional espresso cup usually has a rounded "egg" or "tulip" shaped bottom.'],
+ [22,'When espresso flows from the portafilter spouts into the cup,'],
+ [23,'it slides down the smooth curved walls,'],
+ [24,'so it\'s less likely to break the precious golden layer of crema on top,'],
+ [25,'keeping the crema more intact and lifting the aroma up to your nose.'],
+ [26,'A tiny coffee cup packed with clever physics!'],
+ [28,'Do you have a favorite coffee cup at home that just feels especially nice to drink from?']
+]};

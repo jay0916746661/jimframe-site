@@ -1,0 +1,37 @@
+/* 咖啡101 EP215｜蒸氣棒排氣（音檔 81.12 秒；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時） */
+var CFG={channel:'咖啡101',ep:'EP215',short:'蒸氣棒排氣',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP215_timing.json',
+sc:[
+ {k:0,c:C2('吧台傳來','「嘶～」一聲'),a:{fx:'cup',fill:'#c9a77c',label:'LATTE'},s:[['whoosh','k1']]},
+ {k:2,c:C2('不是耍帥','忘了會很噁心'),a:{fx:'stamp',t:'很噁心'},s:[['stamp','k4']]},
+ {k:5,c:C2('行話叫「排氣」','英文 Purge'),a:{fx:'cards',items:[{t:'排氣',at:0.4},{t:'Purge',at_k:6}]},s:[['pop',0.5],['pop','k6']]},
+ {k:7,c:C2('打之前','打之後都要噴'),a:{fx:'onetwo'},s:[['whoosh','k8']]},
+ {k:9,c:C2('打之前噴','排掉凝結水'),a:{fx:'list',items:[{t:'管線殘留水珠',at_k:10},{t:'熱水打進拿鐵',at_k:12,mark:'✗'},{t:'奶泡變稀',at_k:13,mark:'✗'}]},s:[['pop','k10'],['buzz','k12'],['buzz','k13']]},
+ {k:14,c:C2('更關鍵','打完後那一下'),a:{fx:'stamp',t:'打完再噴'},s:[['whoosh',0.5],['stamp',1.2]]},
+ {k:15,c:C2('關掉蒸氣','牛奶被倒吸'),a:{fx:'stamp',t:'倒吸'},s:[['stamp','k17']]},
+ {k:18,c:C2('不噴不擦','牛奶結塊發臭'),a:{fx:'list',items:[{t:'馬上噴出殘留牛奶',at:0.4,mark:'✓'},{t:'濕布擦乾淨',at_k:19,mark:'✓'},{t:'不做：乾掉、結塊、發臭',at_k:20,mark:'✗'}]},s:[['whoosh',0.5],['pop','k19'],['buzz','k20']]},
+ {k:22,c:C2('下一杯','經過奶垢噴進去'),a:{fx:'question'},s:[['buzz','k24']]},
+ {k:25,c:C2('這聲「嘶～」','衛生標準動作'),a:{fx:'stamp',t:'標準動作'},s:[['whoosh',0.3],['stamp','k26']]},
+ {k:27,c:C2('下次聽到','幫咖啡師加分'),a:{fx:'trophy'},s:[['ding','k28']]},
+ {k:29,c:C2('你會觀察','咖啡師細節嗎？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'When you order a latte at a café, have you heard a super loud "hiss" coming from the bar?'],
+ [2,'Don\'t think the barista is showing off: if they forget this move,'],
+ [4,'your latte could be pretty gross!'],
+ [5,'In barista lingo this is called "purging",'],
+ [7,'and it\'s done not only after steaming milk, but also "before" steaming!'],
+ [9,'You purge first because the steam wand line often holds water droplets condensed as it cooled;'],
+ [11,'steam milk without purging and you blast a bunch of hot water into the latte,'],
+ [13,'making the foam thin and the texture watery.'],
+ [14,'Even more important is that "hiss" afterward!'],
+ [15,'The moment a barista finishes steaming, shuts off the steam in the milk and pulls out the pitcher,'],
+ [16,'the sudden pressure drop and cooling create slight suction,'],
+ [17,'which can easily "suck back" a little milk into the wand tip.'],
+ [18,'If they don\'t immediately blast out the leftover milk with hot steam and wipe it with a clean damp cloth,'],
+ [20,'that milk dries and clumps in the hot, dark tube, and can even go rancid!'],
+ [22,'Imagine: the steam for the next latte passes through that milk gunk and into your cup.'],
+ [24,'Goosebumps, right?'],
+ [25,'So that "hiss" is a standard move professional baristas use to protect hygiene and quality.'],
+ [27,'Next time you hear it, give the barista a bonus point in your head!'],
+ [29,'When you go to a café, do you pay attention to the details of how baristas make coffee?']
+]};

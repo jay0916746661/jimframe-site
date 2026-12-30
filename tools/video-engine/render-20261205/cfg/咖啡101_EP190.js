@@ -1,0 +1,35 @@
+/* 咖啡101 EP190｜A Cup of Joe（音檔 76.96 秒；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時；括號英文音檔都有念） */
+var CFG={channel:'咖啡101',ep:'EP190',short:'Cup of Joe',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP190_timing.json',
+sc:[
+ {k:0,c:C2('A Cup of Joe','一杯咖啡'),a:{fx:'cup',fill:'#3b2316',label:'JOE'},s:[['glass',0.4]]},
+ {k:3,c:C2('這個「喬」','到底是誰？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:5,c:C2('最廣為流傳','跟美國海軍有關'),a:{fx:'mappin',t:'美國海軍',sub:'U.S. NAVY'},s:[['pin2',0.4]]},
+ {k:7,c:C2('1914 年','海軍部長'),a:{fx:'year',v:1914},s:[['stamp',0.6]]},
+ {k:8,c:C2('約瑟夫斯·丹尼爾斯','Josephus Daniels'),a:{fx:'stamp',t:'禁酒令'},s:[['stamp','k9']]},
+ {k:11,c:C2('沒酒喝','狂喝咖啡'),a:{fx:'cup',fill:'#3b2316',adds:[{t:'咖啡',at_k:13,col:'#3b2316'}]},s:[['pour','k13']]},
+ {k:14,c:C2('約瑟夫的杯子','Cup of Joe'),a:{fx:'cards',items:[{t:'約瑟夫的杯子',at_k:15},{t:'Cup of Joe',at_k:16}]},s:[['pop','k15'],['ding','k16']]},
+ {k:17,c:C2('很有畫面','對吧？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:18,c:C2('語言學家','一直有爭議'),a:{fx:'stamp',t:'有爭議'},s:[['stamp','k19']]},
+ {k:20,c:C2('文獻最早','1930 年'),a:{fx:'year',v:1930},s:[['stamp','k22']]},
+ {k:23,c:C2('Java＋Mocha','Jamoke'),a:{fx:'cards',items:[{t:'Java',at_k:24},{t:'Mocha',at:1.6},{t:'Jamoke',at:3.2}]},s:[['pop','k24'],['pop',1.7],['ding',3.3]]},
+ {k:25,c:C2('普通人','Average Joe'),a:{fx:'cards',items:[{t:'Average Joe',at:0.4}]},s:[['pop',0.5]]},
+ {k:26,c:C2('不管真相','紅了快一百年'),a:{fx:'count',to:100,u:'年'},s:[['tick',0.4]]},
+ {k:28,c:C2('你最常講','哪個英文咖啡單字？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'When watching American TV shows, you often hear characters ask for "a cup of Joe,"'],
+ [2,'which simply means "a cup of coffee."'],
+ [3,'But have you ever wondered who this "Joe" actually is?'],
+ [5,'The most widely told story has to do with the U.S. Navy!'],
+ [7,'In 1914, the U.S. Secretary of the Navy, Josephus Daniels, issued a very strict ban:'],
+ [10,'no alcoholic drinks on U.S. Navy ships.'],
+ [11,'With no alcohol, the sailors were furious and had to drink lots of coffee on board to stay alert,'],
+ [14,'and with a touch of sarcasm, they called coffee "Josephus\'s cup," which later became "Cup of Joe."'],
+ [17,'Paints a vivid picture, right?'],
+ [18,'However, linguists have long disputed this story,'],
+ [20,'because "Cup of Joe" first appears in written records more than ten years after the alcohol ban; the earliest known is 1930.'],
+ [23,'So some think it actually evolved from the old slang "Jamoke," a mix of "Java" and "Mocha,"'],
+ [25,'or simply refers to the "everyday drink of the Average Joe."'],
+ [26,'Whatever the truth, this slang has been popular for nearly a hundred years.'],
+ [28,'When you order coffee, which English coffee word do you use most?']
+]};

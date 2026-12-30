@@ -1,0 +1,37 @@
+/* 咖啡101 EP216｜Tall、Grande、Venti（音檔 84.88 秒；句首沿用 12/3 coffee_timing，子句 12/8 自跑對時；不放品牌標誌） */
+var CFG={channel:'咖啡101',ep:'EP216',short:'杯型命名',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP216_timing.json',
+sc:[
+ {k:0,c:C2('三種杯名','霧煞煞？'),a:{fx:'cards',items:[{t:'Tall',at:0.6},{t:'Grande',at:1.2},{t:'Venti',at:1.8}]},s:[['pop',0.7],['pop',1.3],['pop',1.9]]},
+ {k:2,c:C2('Tall 是「高」','卻是最小杯？'),a:{fx:'question'},s:[['pop',0.4]]},
+ {k:4,c:C2('一段','菜單演變史'),a:{fx:'stamp',t:'演變史'},s:[['stamp',0.6]]},
+ {k:5,c:C2('前執行長舒茲','義大利考察'),a:{fx:'mappin',t:'義大利',sub:'咖啡館考察'},s:[['pop',0.5]]},
+ {k:7,c:C2('1983 考察','1987 收購'),a:{fx:'list',items:[{t:'1983 年 義大利考察',at:0.4},{t:'1986 年 開 Il Giornale',at_k:8},{t:'1987 年 收購星巴克',at_k:9}]},s:[['pop',0.5],['pop','k8'],['pop','k9']]},
+ {k:10,c:C2('最初','三種尺寸'),a:{fx:'bars',max:20,items:[{t:'Short',v:8,lab:'8 盎司',at_k:11},{t:'Tall',v:12,lab:'12 盎司',at:2.6},{t:'Grande',v:16,lab:'16 盎司',at_k:12}]},s:[['pop','k11'],['pop',2.7],['pop','k12']]},
+ {k:13,c:C2('原本邏輯','非常清楚'),a:{fx:'stamp',t:'很清楚'},s:[['stamp',0.4]]},
+ {k:14,c:C2('越喝越大杯','推出 Venti'),a:{fx:'bars',max:20,items:[{t:'Grande',v:16,lab:'16 盎司',at:0.4},{t:'Venti',v:20,lab:'20 盎司',at_k:15}]},s:[['pop',0.5],['ding','k15']]},
+ {k:16,c:C2('義大利文 20','Venti'),a:{fx:'count',to:20,u:'Venti · 義大利文的 20'},s:[['tick',0.3],['ding','k17']]},
+ {k:18,c:C2('Short','從看板拿掉'),a:{fx:'truefalse',a:'Short',l1:'下架看板',b:'Tall',l2:'變最小'},s:[['stamp','k19'],['stamp','k20']]},
+ {k:21,c:C2('「高」的 Tall','成了中杯'),a:{fx:'stamp',t:'中杯'},s:[['stamp','k23']]},
+ {k:24,c:C2('很多門市','點得到 Short'),a:{fx:'stamp',t:'隱藏版'},s:[['stamp',0.5]]},
+ {k:26,c:C2('中杯大杯','還是英文名？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'The first time you ordered at Starbucks, did "Tall, Grande, Venti" leave you totally confused?'],
+ [2,'Tall means "tall", so why is it the smallest size?'],
+ [4,'There\'s actually a whole history of menu changes behind it!'],
+ [5,'This alien-sounding size naming is tied to former CEO Howard Schultz\'s trip to study Italian coffee bars.'],
+ [7,'After visiting Italy in 1983, Schultz opened his Italian-style coffee bar Il Giornale in 1986,'],
+ [9,'and after acquiring Starbucks in 1987, he brought the whole menu over.'],
+ [10,'At first the menu actually had three sizes:'],
+ [11,'small, 8 ounces, called "Short"; medium, 12 ounces, called "Tall";'],
+ [12,'and the largest, 16 ounces, borrowed the Italian word for "large": "Grande".'],
+ [13,'The original logic was very clear!'],
+ [14,'Then Americans kept drinking bigger and bigger, so Starbucks launched a 20-ounce extra large,'],
+ [16,'and named it with the Italian number 20: "Venti".'],
+ [18,'Later, fewer and fewer customers ordered the smallest Short,'],
+ [19,'so Starbucks simply took Short off the main menu board, leaving only Tall, Grande, Venti.'],
+ [21,'Which led to today\'s absurd situation:'],
+ [22,'Tall, which literally means "tall", became the menu\'s "medium" — the smallest option!'],
+ [24,'But at many stores, you can still order the hidden "Short" size.'],
+ [26,'When you order at Starbucks, do you say "medium, large, extra large", or the English names?']
+]};

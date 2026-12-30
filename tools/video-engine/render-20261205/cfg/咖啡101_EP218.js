@@ -1,0 +1,37 @@
+/* 咖啡101 EP218｜手沖壺拿高拿低（音檔 77.60 秒；無 12/3 對時，12/8 自跑句首與子句對時） */
+var CFG={channel:'咖啡101',ep:'EP218',short:'注水高度',theme:'coffee',tag:'COFFEE 101 · 咖啡小故事',mood:'cafe',timing:'咖啡101_EP218_timing.json',
+sc:[
+ {k:0,c:C2('手沖壺','你拿多高？'),a:{fx:'pourover',pours:[0.6,2.4]},s:[['pour',0.6],['pour',2.4]]},
+ {k:2,c:C2('五公分','決定好不好喝'),a:{fx:'truefalse',a:'乾淨甜美',l1:'或是',b:'又苦又澀',l2:'差五公分'},s:[['stamp','k3'],['stamp','k4']]},
+ {k:5,c:C2('背後是','流體力學'),a:{fx:'stamp',t:'流體力學'},s:[['stamp',0.6]]},
+ {k:6,c:C2('壓低壺嘴','慢慢柔沖'),a:{fx:'list',items:[{t:'水流平順',at_k:7,mark:'✓'},{t:'少翻攪粉床',at_k:8,mark:'✓'},{t:'水溫流失少',at_k:9,mark:'✓'}]},s:[['pour',0.3],['ding','k7'],['ding','k8'],['ding','k9']]},
+ {k:10,c:C2('沖出來','乾淨、溫潤'),a:{fx:'cup',fill:'#6a3a1c',label:'溫潤'},s:[['ding',0.6]]},
+ {k:11,c:C2('拉高到','臨界點'),a:{fx:'pourover',pours:[0.4,1.8,3.2]},s:[['pour',0.4],['pour',1.8],['pour',3.2]]},
+ {k:14,c:C2('帶進氣泡','均勻湍流'),a:{fx:'stamp',t:'萃取率 ↑'},s:[['whoosh',0.4],['stamp','k15']]},
+ {k:16,c:C2('別拉太高','散成水珠'),a:{fx:'list',items:[{t:'水柱散成水珠',at_k:17,mark:'✗'},{t:'空氣阻力太大',at_k:18,mark:'✗'},{t:'翻攪不到底部',at_k:20,mark:'✗'}]},s:[['buzz','k17'],['buzz','k18'],['buzz','k20']]},
+ {k:21,c:C2('沖太快太久','細粉塞濾紙'),a:{fx:'stamp',t:'過度萃取'},s:[['stamp','k23'],['buzz','k24']]},
+ {k:25,c:C2('低位柔沖','vs 臨界高度'),a:{fx:'cards',items:[{t:'低位柔沖',at:0.6},{t:'臨界高度',at:2.0}]},s:[['pop',0.7],['pop',2.1]]},
+ {k:27,c:C2('貼近粉面','還是拉高沖？'),a:{fx:'question'},s:[['pop',0.4]]}
+],
+en:[
+ [0,'When you make pour-over, have you noticed how high you hold your kettle?'],
+ [2,'Don\'t underestimate a mere 5 cm height difference:'],
+ [3,'it directly decides whether your cup is "clean and sweet", or "bitter and harsh"!'],
+ [5,'Behind it is some really fun fluid dynamics!'],
+ [6,'When you hold the gooseneck kettle low, close to the surface, and pour "slowly and gently",'],
+ [7,'the stream is smooth and gentle, disturbing the coffee bed less,'],
+ [9,'and losing less heat, so the coffee usually comes out cleaner and mellower.'],
+ [11,'On the other hand, if you raise the kettle a bit,'],
+ [13,'to the tipping point where "the stream\'s surface starts to ripple but hasn\'t broken into drops",'],
+ [14,'the stream carries the right amount of air bubbles into the bed, creating even turbulence,'],
+ [15,'stirring the grounds thoroughly and raising extraction!'],
+ [16,'But never raise it too high:'],
+ [17,'once the stream breaks into droplets mid-air and splashes noisily,'],
+ [18,'air resistance becomes too great, it only hits the top layer,'],
+ [20,'and can\'t stir the grounds at the bottom at all!'],
+ [21,'Still, if the flow is too fast and you stay at the strongest stirring height for too long,'],
+ [22,'over-agitation pushes fines down to clog the filter,'],
+ [23,'slowing the flow and over-extracting, and the coffee turns bitter and muddy!'],
+ [25,'Next time you brew, try comparing "low, gentle pouring" with the "tipping-point height".'],
+ [27,'When you brew pour-over, do you usually keep the spout close to the grounds, or pour from up high?']
+]};
