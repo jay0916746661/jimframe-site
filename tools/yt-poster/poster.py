@@ -86,6 +86,8 @@ def list_due():
     rows = list(csv.DictReader(QUEUE.open(encoding="utf-8")))
     for r in due_rows(rows):
         print(r["檔案"])
+        if "yt_long/" in r["檔案"]:
+            print(r["檔案"].rsplit(".", 1)[0] + "_thumb.jpg")
 
 
 def run():
@@ -132,6 +134,14 @@ def run():
             r["狀態"], r["影片ID"] = "已發", res["id"]
             r["備註"] = f"{now:%m-%d %H:%M} 上傳；狀態 {res['status']['privacyStatus']}"
             print(f"[已發] {r['id']} → https://youtu.be/{res['id']}")
+            thumb = f.with_name(f.stem + "_thumb.jpg")  # 長片縮圖（選用）：同名加 _thumb.jpg
+            if thumb.exists():
+                try:
+                    yt.thumbnails().set(videoId=res["id"], media_body=MediaFileUpload(str(thumb))).execute()
+                    r["備註"] += "；縮圖已設"
+                except Exception as e:  # noqa: BLE001
+                    r["備註"] += "；縮圖沒設成"
+                    print(f"[縮圖失敗] {r['id']}: {str(e)[:200]}")
             done += 1
         except Exception as e:  # noqa: BLE001
             msg = str(e)
