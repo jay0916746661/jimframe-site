@@ -1,2 +1,2 @@
-# 攝影曝光時間史 第二版稿
-photo-v2 qwen17 5 all
+# 攝影長片補錄
+photo-fix qwen17 7 all
