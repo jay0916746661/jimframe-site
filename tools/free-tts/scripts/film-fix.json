@@ -1,0 +1,15 @@
+{
+ "id": "film-fix",
+ "title": "電影_補句",
+ "sections": [
+  {
+   "title": "補句",
+   "chunks": [
+    {
+     "show": "一九二六年，Case 的專利賣給了 Fox，Phonofilm 失去關鍵的技術夥伴。這並沒有終結把聲音印在底片上的構想。",
+     "say": "一九二六年，Case 的專利賣給了 Fox，Phonofilm 失去關鍵的技術夥伴。這並沒有終結把聲音印在底片上的構想。"
+    }
+   ]
+  }
+ ]
+}
