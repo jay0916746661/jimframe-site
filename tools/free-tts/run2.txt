@@ -1,3 +1,2 @@
-# 稿id 模型 最多次數 段號 [前幾句]
-coffee-v3g qwen17 8 all
-jazz-v3g qwen17 8 all
+# 攝影曝光時間史 第二版稿
+photo-v2 qwen17 5 all

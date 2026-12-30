@@ -2,7 +2,7 @@ name: 免費長片配音第二代
 # 只在 free-tts-night 分支、tools/free-tts/run2.txt 有改動時跑。每行：稿id 模型 最多次數 段號(逗號) [只做前幾句]。不發布、不用 ElevenLabs。
 on:
   push:
-    branches: [free-tts-night]
+    branches: [photo-long-tts]
     paths: [tools/free-tts/run2.txt]
 permissions:
   contents: read
