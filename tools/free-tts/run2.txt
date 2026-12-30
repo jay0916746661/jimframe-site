@@ -1,3 +1,2 @@
 # 稿id 模型 最多次數 段號 [前幾句]
-coffee-dripper-v3 qwen17 6 all
-guitar-five-v3 qwen17 6 all
+lv-test qwen17 4 all
