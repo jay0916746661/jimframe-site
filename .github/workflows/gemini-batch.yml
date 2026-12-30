@@ -1,0 +1,46 @@
+name: Gemini 批次寫稿（攝影分支）
+# 只在 photo-long-tts 分支、tools/gemini-writer/batch.json 有改動時跑。逐篇寫，草稿只放 artifact；不改 main、不改佇列、不發文、不配音。
+on:
+  push:
+    branches: [photo-long-tts]
+    paths: [tools/gemini-writer/batch.json]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { jobs: "${{ steps.p.outputs.jobs }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/gemini-writer, persist-credentials: false }
+      - id: p
+        run: echo "jobs=$(python3 -c "import json;print(json.dumps(json.load(open('tools/gemini-writer/batch.json'))))")" >> "$GITHUB_OUTPUT"
+  write:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy: { fail-fast: false, max-parallel: 2, matrix: { j: "${{ fromJSON(needs.plan.outputs.jobs) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/gemini-writer/
+            /tools/meta-poster/ig_queue.csv
+            /tools/threads-poster/queue.csv
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          C: ${{ matrix.j.c }}
+          T: ${{ matrix.j.t }}
+        run: |
+          for i in 1 2 3; do
+            python3 tools/gemini-writer/write.py --channel "$C" --kind 單集稿 --topic "$T" --count 1 --list-file /tmp/made.txt || true
+            [ -d drafts ] && [ -n "$(find drafts -name '*.md')" ] && break; sleep $((i*90)); done
+          find drafts -name '*.md' | grep -q .
+      - uses: actions/upload-artifact@v4
+        with: { name: "draft-${{ matrix.j.n }}", path: drafts/, retention-days: 14 }
