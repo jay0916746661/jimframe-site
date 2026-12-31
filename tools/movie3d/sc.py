@@ -336,5 +336,5 @@ if TEST:
     for i,f in enumerate([int(N*x) for x in(.12,.45,.7,.97)]):
         t=time.time();s.frame_set(f);s.render.filepath=B+f'rd/t_{S}_{i}.'+('png' if S=='sink' else 'jpg');bpy.ops.render.render(write_still=True);print('T',S,f,round(time.time()-t,1))
 else:
-    a,n=int(sys.argv[2]),int(sys.argv[3]);s.frame_start=1+a;s.frame_step=n;C.samples=20;C.threads=0
+    a,n=int(sys.argv[2]),int(sys.argv[3]);s.frame_start=1+a;s.frame_step=n;C.samples=20
     os.makedirs(B+f'rd/{S}',exist_ok=True);s.render.use_overwrite=False;s.render.use_placeholder=True;s.render.filepath=B+f'rd/{S}/';bpy.ops.render.render(animation=True)
