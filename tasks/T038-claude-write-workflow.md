@@ -1,7 +1,7 @@
 ---
 id: T038
 title: 新增 claude-write.yml（用 Claude API 寫稿，跟 gemini-write.yml 同一套）
-status: todo
+status: review
 size: S
 ---
 
@@ -34,4 +34,13 @@ Claude 訂閱額度要省，但 Jim 另外有 Claude API。做一個跟 gemini-w
 - 不合併、不推 main
 
 ## 實作紀錄
-（Antigravity 完成後填寫）
+2026-12-31（Claude，分支 `claude/T038-claude-write-v2`，參考 Antigravity 12/9 的 PR #39 重寫）
+- 新增 `claude-write.yml`，更新 `docs/自動駕駛手冊.md`。程式放在 workflow 裡，頻道規則和範本共用 `tools/gemini-writer/`，沒有改到它。
+- 跟卡片不同的三處：
+  1. 保留 `search`（預設勾選）並另外加 `check`。沒有搜尋就拿不到真的網址，做不到「數字要寫出處網址」。
+  2. 預設模型改 `claude-sonnet-5-6`（單價跟 5.5 一樣）。
+  3. `max_tokens` 改 16000。模型思考也算在裡面，8000 容易寫到一半被切掉。
+- 防編造：程式把草稿裡的網址逐個跟搜尋結果比對，對不上的標 ⚠️；文末附搜尋結果的原文摘句。這只能確認網址是真的，內容仍要人工抽查。
+- 驗證：假 API 測試 23 項通過（沒金鑰、401／404／429／500、額度用完、寫到一半、部分失敗、21 個頻道 × 5 種類）；沒金鑰時 summary 顯示「缺少 ANTHROPIC_API_KEY」並正常結束；存檔步驟在本機假遠端跑過。
+- 還沒驗證：真的呼叫 Claude API（還沒有金鑰）；Actions 頁的按鈕要合併進 main 才看得到。
+- `node scripts/smoke.mjs` 沒跑成：這個環境沒有瀏覽器。這次沒有改到任何網頁檔。
