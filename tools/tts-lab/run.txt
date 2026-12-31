@@ -1,7 +1,4 @@
-instc0 cosy3:p,cosy3:p2
-instc1 cosy3:p,cosy3:p2
-instc2 cosy3:p,cosy3:p2
-instc3 cosy3:p,cosy3:p2
-instc4 cosy3:p,cosy3:p2
-instc5 cosy3:p,cosy3:p2
-instc6 cosy3:p,cosy3:p2
+Lfix0 cosy3:p,cosy3:p2
+Lfix1 cosy3:p,cosy3:p2
+Lfix2 cosy3:p,cosy3:p2
+Lfix3 cosy3:p,cosy3:p2
