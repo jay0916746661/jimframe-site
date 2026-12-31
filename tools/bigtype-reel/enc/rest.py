@@ -56,7 +56,7 @@ def build(n,mode):
     if n==2:
         s.shot(0,s.portrait(C+'/lemaitre/0.jpg'),[('1927','num',300,'w'),('神父勒梅特','zh',130,'a')],'攝影者不詳，1930 年，公有領域','')
         s.shot(at(3),s.still(C2+'/person/7.jpg',(1.0,1.08),gain=1.15),[('宇宙不會變？','zh',180,'w')],'Rami Ammoun，CC BY 3.0','')
-        s.shot(at(5),s.still(C+'/lemaitre/2.jpg',(1.0,1.18),(.5,.2),(.62,.12) if V else (.5,.1),mono=1),[('他算出來','zh',170,'w'),('在變大','zh',200,'a')],'1933 年，加州理工學院，公有領域','左起：密立根、勒梅特、愛因斯坦',delay=d(5,6))
+        s.shot(at(5),s.still(C+'/lemaitre/2.jpg',(1.0,1.18),(.5,.2),(.62,.12) if V else (.5,.1),mono=1),[('他算出來','zh',170,'w'),('在變大','zh',200,'a')],'1933 年，加州理工學院，公有領域','勒梅特，右邊是愛因斯坦' if V else '左起：密立根、勒梅特、愛因斯坦',delay=d(5,6))
         s.shot(at(7),s.still(hub+'/2.jpg',(1.0,1.12),(.5,.12),(.5,.10),mono=1),[('哈伯','zh',230,'w')],'Johan Hagemeyer，1931 年，公有領域','')
         G=part.Field(W,H,D+'/s2_hubble_deep_field.jpg'); t8=at(8); s.shot(t8,F(lambda s,t,T:G.draw(.55+.75*(t/T)**1.3,.8)),[('越遠，越快','zh',190,'w')],'星系影像：NASA / ESA / Hubble',SH)
         s.shot(at(9),F(lambda s,t,T:G.draw(1.30*(1-ease(t/T))**1.25+.035,1.0*(t/T>.05),max(0,t/T-.55)*2.1)),[('倒著放','zh',240,'a')],'星系影像：NASA / ESA / Hubble',SH,delay=.1)

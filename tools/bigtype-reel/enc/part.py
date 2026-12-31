@@ -46,7 +46,7 @@ def trio(W,H,t,join=1.0,scale=1.0,spin=2.6,cx=.5,cy=.42,amp=1,storm=1.0,shell=1.
     return np.clip(glow(b,W,H,k),0,420)
 class Field:
     """星系遠離／倒帶：真實哈伯影像裡的小星系當貼圖"""
-    def __init__(s,W,H,path,n=620,seed=4):
+    def __init__(s,W,H,path,n=1100,seed=4):
         im=cv2.imread(path).astype(np.float32); s.W,s.H=W,H; r=np.random.default_rng(seed); g=cv2.GaussianBlur(im.mean(-1),(0,0),5); s.t=[]
         for _ in range(46):
             y,x=np.unravel_index(np.argmax(g),g.shape); R=26
@@ -59,7 +59,7 @@ class Field:
         for i in range(len(s.x)):
             x=W*cx+s.x[i]*D*sc; y=H*cy+s.y[i]*D*sc; 
             for q in range(1+3*(streak>0)):
-                f=1-q*.05*streak; X=W*cx+(x-W*cx)*f; Y=H*cy+(y-H*cy)*f; z=max(.12,s.z[i]*(.45+.75*min(1.4,sc))); S=int(46*z*z); S=max(4,S); x0,y0=int(X-S/2),int(Y-S/2)
+                f=1-q*.05*streak; X=W*cx+(x-W*cx)*f; Y=H*cy+(y-H*cy)*f; z=max(.12,s.z[i]*(.45+.75*min(1.4,sc))); S=int(31*z*z); S=max(4,S); x0,y0=int(X-S/2),int(Y-S/2)
                 if x0<-S or y0<-S or x0>=W or y0>=H: continue
                 t=cv2.resize(s.t[s.k[i]],(S,S),interpolation=cv2.INTER_AREA if S<52 else cv2.INTER_CUBIC); t=cv2.warpAffine(t,cv2.getRotationMatrix2D((S/2,S/2),s.r[i],1),(S,S)); a0,b0,a1,b1=max(0,x0),max(0,y0),min(W,x0+S),min(H,y0+S)
                 if a1>a0 and b1>b0: b[b0:b1,a0:a1]+=t[b0-y0:b1-y0,a0-x0:a1-x0]*(.9 if q==0 else .30/q)
