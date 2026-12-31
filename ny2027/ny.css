@@ -1,0 +1,66 @@
+/* 2027 新年鏡球版：html.ny 才生效；期間結束後首頁自動回到常駐版 */
+html.ny, html.ny[data-theme="dark"] { --bg: #0B070D; --surface: #19121D; --separator: #33283A; --tint: #D9326F; --tint-soft: rgba(217, 50, 111, .16); --bar: rgba(11, 7, 13, .88); --on-tint: #FFFFFF; --eyebrow: #F3B8D2; --tint-deep: #3A0F22; --tint-pale: #F8B3CD; --segment: #33283A; }
+html.ny #latest { order: 2; } html.ny #ny-light { order: 3; } html.ny #finder { order: 4; } html.ny #videos { order: 5; } html.ny #work { order: 6; }
+html.ny #recap { order: 7; } html.ny #archive { order: 8; } html.ny #ny-more { order: 9; } html.ny #contact { order: 10; } html.ny #support { order: 11; }
+html.ny .app > .footer { order: 12; } html.ny .app > .secondary-picks { order: 13; }
+html.ny .app > .studio-feature { display: none; }
+html.ny .app > .section .section-head .title2 { font-size: clamp(24px, 2.8vw, 34px); }
+html.ny .app > .section .section-head .title2::before, html.ny #latest .footnote { display: none; }
+html.ny .app > #finder { margin-top: 0; padding-block: 26px; scroll-margin-top: 60px; }
+html.ny #finder [data-face-search] { box-shadow: 0 10px 28px rgba(217, 50, 111, .32); }
+
+/* 首屏 */
+html.ny .app > section.hero-b { display: block; height: min(100svh, 900px); min-height: 660px; background: #0B070D; }
+html.ny .hero-b::after { z-index: -2; background: radial-gradient(circle at 50% 38%, rgba(10,4,12,.12), rgba(10,4,12,.62) 85%), linear-gradient(transparent 55%, #0B070D); }
+.ny-bg { position: absolute; z-index: -3; inset: -4%; width: 108%; height: 108%; max-width: none; object-fit: cover; opacity: 0; transition: opacity 3.5s linear; }
+.ny-bg.on { opacity: 1; } .ny-bg.under { opacity: 1; z-index: -4; transition: none; }
+.ny-hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ny-spots { z-index: -1; }
+.ny-ball { touch-action: pan-y; cursor: grab; } .ny-ball:active { cursor: grabbing; }
+.ny-poster { position: absolute; left: 50%; top: 38.5%; width: min(86vw, 60vh, 540px); transform: translate(-50%, -50%); }
+.ny-hero.is-live .ny-poster { display: none; }
+.ny-say { position: absolute; z-index: 1; bottom: 96px; left: 50%; transform: translateX(-50%); width: min(100% - 2 * var(--gutter), var(--content)); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px; pointer-events: none; text-shadow: 0 2px 18px rgba(0,0,0,.6); }
+.ny-say h1 { margin: 0; font: 900 clamp(32px, 5.4vw, 58px)/1.2 var(--font-serif); color: #FBF5EE; }
+.ny-say a { pointer-events: auto; display: flex; align-items: center; justify-content: center; gap: 10px; height: 54px; padding: 0 24px; border-radius: 27px; font-size: 17px; font-weight: 700; color: #FBF5EE; text-decoration: none; text-shadow: none; }
+.ny-glass { background: linear-gradient(160deg, rgba(255,255,255,.24), rgba(255,255,255,.07) 45%, rgba(255,255,255,.13)); box-shadow: inset 0 1px 0 rgba(255,255,255,.45), inset 0 0 0 1px rgba(255,255,255,.14), 0 10px 30px rgba(0,0,0,.35); }
+@media (max-width: 600px) { .ny-say a { width: 100%; } }
+@media (min-width: 721px) { .ny-say { bottom: 44px; } }
+
+/* 最新相簿：大卡橫滑 */
+html.ny #latest .latest-row { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding: 0 var(--gutter) 46px; scroll-padding-inline: var(--gutter); }
+html.ny #latest .latest-row::-webkit-scrollbar { display: none; }
+html.ny #latest .latest-card { flex: 0 0 min(76vw, 380px); display: block; position: relative; scroll-snap-align: start; border-radius: 20px; box-shadow: 0 22px 48px -14px var(--glow, #A33CFF); }
+html.ny #latest .latest-card:nth-child(1) { --glow: rgba(255, 74, 158, .55); } html.ny #latest .latest-card:nth-child(2) { --glow: rgba(150, 90, 255, .6); }
+html.ny #latest .latest-card:nth-child(3) { --glow: rgba(84, 120, 255, .6); } html.ny #latest .latest-card:nth-child(4) { --glow: rgba(255, 138, 61, .5); }
+html.ny #latest .latest-card img, html.ny #latest .latest-card:first-child img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 20px; transform: none; }
+html.ny #latest .latest-card::after, html.ny #latest .latest-card:first-child::after { content: ""; position: absolute; inset: 0; border-radius: 20px; background: linear-gradient(transparent 62%, rgba(0,0,0,.72)); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), inset 0 0 0 1px rgba(255,255,255,.1); pointer-events: none; }
+html.ny #latest .latest-card:first-child::before { display: none; }
+html.ny #latest .latest-card .latest-meta { position: absolute; z-index: 1; left: 18px; right: 18px; bottom: 14px; padding: 0; }
+html.ny #latest .latest-card .latest-meta b, html.ny #latest .latest-card:first-child .latest-meta b { font-size: 19px; font-weight: 700; color: #FBF5EE; }
+html.ny #latest .latest-card .latest-meta small, html.ny #latest .latest-card:first-child .latest-meta small { font-size: 14px; color: #E9E0E6; }
+
+/* 2026 的光：依現場燈光顏色排列 */
+.app > #ny-light { width: 100%; max-width: none; margin-inline: 0; padding-inline: 0; overflow: hidden; }
+#ny-light .section-head { width: min(100% - 2 * var(--gutter), var(--content)); margin-inline: auto; }
+.ny-row { display: flex; gap: 6px; width: max-content; margin-bottom: 6px; animation: ny-drift var(--t) linear infinite alternate; }
+.ny-row:nth-child(even) { animation-direction: alternate-reverse; }
+@keyframes ny-drift { from { transform: translateX(0); } to { transform: translateX(calc(100vw - 100%)); } }
+.ny-row button { flex: none; height: clamp(128px, 17vw, 220px); padding: 0; border: 0; border-radius: 6px; overflow: hidden; background: #19121D; cursor: pointer; }
+.ny-row img { display: block; height: 100%; width: auto; max-width: none; }
+.ny-row:hover, .ny-row:focus-within, .ny-pause .ny-row { animation-play-state: paused; }
+
+/* 四個入口 */
+#ny-more .ny-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 700px) { #ny-more .ny-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.ny-tiles a { position: relative; isolation: isolate; aspect-ratio: 1.25; display: flex; align-items: flex-end; padding: 14px; border-radius: 18px; overflow: hidden; font-size: 18px; font-weight: 700; color: #FBF5EE; text-decoration: none; text-shadow: 0 1px 10px #000; }
+.ny-tiles img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.ny-tiles a::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 18px; background: linear-gradient(transparent 40%, rgba(0,0,0,.65)); box-shadow: inset 0 1px 0 rgba(255,255,255,.4), inset 0 0 0 1px rgba(255,255,255,.12); }
+
+/* 手機底部選單：浮起來的玻璃膠囊（格數由選單自己決定） */
+@media (max-width: 720px) {
+  html.ny .tabbar { left: 50%; right: auto; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); width: min(94vw, 440px); transform: translateX(-50%); grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 1fr; padding: 8px 10px; border: 0; border-radius: 30px; background: linear-gradient(160deg, rgba(255,255,255,.2), rgba(255,255,255,.05) 45%, rgba(255,255,255,.1)), rgba(28, 18, 32, .92); box-shadow: inset 0 1px 0 rgba(255,255,255,.4), 0 10px 30px rgba(0,0,0,.4); }
+  html.ny .tabbar a { color: #FBF5EE; font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .ny-bg { transition: none; } .ny-row { animation: none; width: auto; overflow-x: auto; } }
+html.ny #latest .text-link { color: var(--eyebrow); }
+html.ny #support .button-tinted { color: var(--tint-pale); }

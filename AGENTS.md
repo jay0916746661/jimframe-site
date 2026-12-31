@@ -42,6 +42,11 @@ node scripts/smoke.mjs http://localhost:8000/
 沒有 Playwright 就先 `npm i -g playwright && npx playwright install chromium`；若裝在全域，執行時加 `NODE_PATH=$(npm root -g)`。
 `scripts/smoke.mjs` 會用 Playwright 開頁面（桌機 + 手機寬度），檢查：沒有 JS 錯誤、相簿區有內容、沒有水平捲動。Google Drive 圖片在沙盒裡載不到是正常的，腳本會忽略圖片的網路錯誤。若環境沒有 Playwright，至少用 `node --check` 檢查抽出的 JS，並在 PR 說明。
 
+## 相簿日期與年份（2027 起）
+- 2026 年的相簿維持四碼 `MMDD`。**2027 年起一律八碼 `YYYYMMDD`**，例如 `ALBUM_DATA` 寫 `["20270102","Flow","",["L20270102-A0000001",…]]`，照片放 `photos/20270102/`、縮圖放 `photos/20270102/t/`。
+- `ALBUM_THEME`、`ALBUM_COVERS`、`COLOR_DATA`、`FACE_INDEXES` 等以日期為鍵的資料也用同一個八碼。寫成四碼會被當成 2026 年，排到舊相簿裡。
+- 新年鏡球版在 `ny2027/`，`index.html` 的 `NY_ON` 控制期間（台北時間 2027-01-01 到 2027-02-28）；預覽用 `?season=newyear`。
+
 ## 檔案地圖
 - `index.html`：整個網站。重要區塊：`ALBUM_DATA`（相簿資料）、`UPCOMING_EVENTS`（近期活動）、`renderAlbums`、`renderEvents`、`renderSheet`（相簿頁）、`withCredit`（下載前的致謝提示）。
 - `tasks/`：任務板。`tasks/README.md` 說明格式。
