@@ -1,2 +1,2 @@
 # 稿id 模型 最多次數 段號 [前幾句]
-pod-fix2 qwen17 3 all
+film-fix3 qwen17 2 all
