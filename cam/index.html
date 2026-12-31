@@ -211,14 +211,25 @@ $('iso').onclick=async()=>{if(rec||busyS)return;S.iso=(S.iso+1)%3;keep();isoUI()
 const wantDemo=()=>film.p.m?1:0;
 // 鏡頭
 function stop(){stream?.getTracks().forEach(t=>t.stop());stream=null}
-async function openCam(){if(!navigator.mediaDevices?.getUserMedia)return noCam();say('等你按允許…');$('start').hidden=false;
- try{stop();stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:facing},width:{ideal:1920},height:{ideal:1440},frameRate:{ideal:30}}});
-  video.srcObject=stream;await video.play();for(let i=0;i<60&&!video.videoWidth;i++)await new Promise(r=>setTimeout(r,50));const f=stream.getVideoTracks()[0].getSettings().facingMode;if(f)facing=f;else if(!/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent))facing='user';
-  setSrc(video,'cam');setEC();$('flip').hidden=false;$('flip').textContent='翻轉'}catch(e){stop();if(src===video){kind='demo';loadDemo(wantDemo())}noCam(e)}}
-function noCam(e){$('start').hidden=false;say(e?.name==='NotFoundError'?'這台裝置找不到鏡頭。可以用右下角「選照片」試風格。':e?.name==='NotReadableError'?'鏡頭正被別的程式用著，關掉它再按一次。':'這裡開不了鏡頭。請用手機的 Chrome 或 Safari 打開這一頁；在 Claude app 裡，先按右下角「選照片」現拍一張來套。')}
+let camNo=0,camMsg='';
+const camSay=t=>{camMsg=t;say(t);if(R0)rset(R0)},camLive=()=>stream?.getVideoTracks()[0]?.readyState==='live';
+async function askCam(){const G=v=>navigator.mediaDevices.getUserMedia({audio:false,video:v}),w=t=>new Promise(r=>setTimeout(r,t));
+ try{return await G({facingMode:{ideal:facing},width:{ideal:1920},height:{ideal:1440},frameRate:{ideal:30}})}catch(e){if(/NotAllowed|Security|NotFound/.test(e.name))throw e}
+ await w(500);try{return await G({facingMode:facing})}catch(e){}
+ await w(700);return G(true)}
+async function openCam(){if(!navigator.mediaDevices?.getUserMedia)return noCam();const no=++camNo;$('open').hidden=false;$('start').hidden=false;camSay('等你按允許…');
+ const late=setTimeout(()=>{if(no===camNo)camSay('還沒收到允許。看一下有沒有跳出相機權限的視窗，沒有就再按一次「開鏡頭」。')},8000);
+ try{stop();const st=await askCam();if(no!==camNo){st.getTracks().forEach(t=>t.stop());return}stream=st;const tr=st.getVideoTracks()[0];tr.addEventListener('ended',()=>{if(stream===st)lostCam()});
+  video.srcObject=st;await Promise.race([video.play(),new Promise(r=>setTimeout(r,3000))]);for(let i=0;i<60&&!video.videoWidth;i++)await new Promise(r=>setTimeout(r,50));if(no!==camNo)return;if(!video.videoWidth)throw new DOMException('no picture','NotReadableError');
+  const f=tr.getSettings().facingMode;if(f)facing=f;else if(!/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent))facing='user';
+  camMsg='';setSrc(video,'cam');if(R0)rset(R0);setEC();$('flip').hidden=false;$('flip').textContent='翻轉'}
+ catch(e){if(no!==camNo)return;stop();backDemo();noCam(e)}finally{clearTimeout(late)}}
+function backDemo(){if(src===video){kind='demo';loadDemo(wantDemo())}}
+function lostCam(){if(rec)$('shutter').click();stop();backDemo();$('open').hidden=false;$('start').hidden=false;camSay('鏡頭斷掉了，再按一次「開鏡頭」。')}
+function noCam(e){$('open').hidden=false;$('start').hidden=false;const n=e?.name;camSay(n==='NotFoundError'?'這台裝置找不到鏡頭。可以用右下角「選照片」試風格。':n==='NotReadableError'||n==='AbortError'?'鏡頭正被別的程式用著，關掉它再按一次。':'鏡頭沒有被允許。如果你是在 Claude app 或 IG 裡面打開，請改用手機的 Chrome 打開這一頁；已經在 Chrome，就點網址旁邊的圖示，把相機改成允許。')}
 video.addEventListener('resize',fit);
 $('open').onclick=openCam;$('flip').onclick=()=>{if(rec||busyS)return;if(kind==='cam')facing=facing==='user'?'environment':'user';openCam()};
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&kind==='cam')video.play().catch(()=>{})});
+document.addEventListener('visibilitychange',()=>{if(document.hidden||kind!=='cam')return;if(camLive())video.play().catch(()=>{});else if(!rec)openCam()});
 $('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f||rec||busyS)return;try{const u=URL.createObjectURL(f),im=new Image();im.src=u;await im.decode();const k=Math.min(1,3000/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=im.naturalWidth*k;c.height=im.naturalHeight*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);stop();$('flip').hidden=false;$('flip').textContent='回鏡頭';setSrc(c,'photo');$('open').hidden=true;$('start').hidden=false;say('按快門就會存進底片。');setTimeout(()=>{if(kind==='photo')$('start').hidden=true},2500)}catch(x){$('start').hidden=false;say('這張照片打不開，換一張 JPG 或 PNG 試試。')}};
 // 拍照、錄影
 const shots=[];let cur=0;
@@ -270,7 +281,7 @@ $('neach').onclick=async()=>{if(busy)return;busy=true;try{const fs=N.ids.map(fin
 const RF=window.REFS||[],GR=window.REF_GROUPS||[];let rv='',rorder=RF.map((_,i)=>i),own=[],fav=[];
 try{own=JSON.parse(localStorage.getItem('cam28-refs')||'[]').filter(x=>x&&x.f&&x.w)}catch(e){}try{fav=JSON.parse(localStorage.getItem('cam28-fav')||'[]')}catch(e){}
 const ownSave=()=>{try{localStorage.setItem('cam28-refs',JSON.stringify(own));return true}catch(e){return false}};
-function rset(x){R0=x;const f=$('finder');f.classList.toggle('has',!!x);f.classList.toggle('two',!!x&&!ghostOn);$('refp').hidden=!x||ghostOn;$('ghost').hidden=!x||!ghostOn;$('rbar').hidden=!x;$('rghost').setAttribute('aria-pressed',ghostOn);if(x){const v=fav.includes(x.id);$('rfav').hidden=!!x.own;$('rfav').setAttribute('aria-pressed',v);$('rfav').textContent=v?'已收藏':'收藏';$('refp').src=$('ghost').src=x.f;$('refp').alt='參考照片：'+x.t;$('rbar').querySelector('b').textContent=(x.w>x.h*1.1&&innerHeight>innerWidth?'手機轉橫拍。':'')+x.how;$('rbar').querySelector('span').textContent=x.where?'去哪找：'+x.where:''}fit()}
+function rset(x){R0=x;const f=$('finder');f.classList.toggle('has',!!x);f.classList.toggle('two',!!x&&!ghostOn);$('refp').hidden=!x||ghostOn;$('ghost').hidden=!x||!ghostOn;$('rbar').hidden=!x;$('rghost').setAttribute('aria-pressed',ghostOn);if(x){const v=fav.includes(x.id);$('rfav').hidden=!!x.own;$('rfav').setAttribute('aria-pressed',v);$('rfav').textContent=v?'已收藏':'收藏';$('refp').src=$('ghost').src=x.f;$('refp').alt='參考照片：'+x.t;$('rbar').querySelector('b').textContent=camMsg||(x.w>x.h*1.1&&innerHeight>innerWidth?'手機轉橫拍。':'')+x.how;$('rbar').querySelector('span').textContent=x.where?'去哪找：'+x.where:''}fit()}
 const near=x=>{const q=Math.max(x.w/x.h,x.h/x.w);return[0,1,2].sort((a,b)=>Math.abs(RATIOS[a][1]-q)-Math.abs(RATIOS[b][1]-q))[0]};
 const choose=x=>{S.r=near(x);ui();rset(x)};
 const rshown=()=>rv==='my'?own:rv==='fav'?RF.filter(x=>fav.includes(x.id)):rv===''||rv==='like'?rorder.map(i=>RF[i]):RF.filter(x=>x.g===rv);
@@ -287,7 +298,7 @@ $('rfav').onclick=()=>{if(!R0||R0.own)return;fav=fav.includes(R0.id)?fav.filter(
 function look(im,w,h){const c=document.createElement('canvas');c.width=c.height=12;const x=c.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';x.drawImage(im,0,0,w,h,0,0,12,12);const d=x.getImageData(0,0,12,12).data,Y=[],C=[0,0];for(let i=0;i<144;i++){const r=d[i*4],g=d[i*4+1],b=d[i*4+2];Y.push(.3*r+.59*g+.11*b);C[0]+=(r-g)/144;C[1]+=(b-g)/144}const m=Y.reduce((a,b)=>a+b)/144,s=Math.sqrt(Y.reduce((a,b)=>a+(b-m)**2,0)/144)+8;return{y:Y.map(v=>(v-m)/s),m,s,c:C}}
 const far=(a,b)=>Math.sqrt(a.y.reduce((q,v,i)=>q+(v-b.y[i])**2,0)/144)+Math.abs(a.m-b.m)/90+Math.abs(a.s-b.s)/90+Math.hypot(a.c[0]-b.c[0],a.c[1]-b.c[1])/60;
 $('rlike').onclick=async()=>{const b=$('rlike');if(src!==video||video.readyState<2)return;b.textContent='比對中…';try{const me=look(video,video.videoWidth,video.videoHeight);await Promise.all(RF.map(async x=>{if(x.k)return;const m=new Image();m.src=x.s;try{await m.decode();x.k=look(m,m.naturalWidth,m.naturalHeight)}catch(e){}}));rorder=RF.map((x,i)=>[x.k?far(me,x.k):99,i]).sort((p,q)=>p[0]-q[0]).map(p=>p[1]);b.textContent='找跟我眼前最像的';go('like')}catch(e){b.textContent='找跟我眼前最像的'}};
-$('comp').onclick=()=>{if(rec||busyS)return;$('ref').hidden=false;go('')};$('rshut').onclick=()=>{$('ref').hidden=true;dirty=true};
+$('comp').onclick=()=>{if(rec||busyS)return;$('ref').hidden=false;go('')};$('rshut').onclick=()=>{$('ref').hidden=true;dirty=true;if(kind==='cam'&&!camLive())openCam()};
 $('roff').onclick=()=>{if(!rec){ghostOn=false;rset(null)}};$('rghost').onclick=()=>{if(!rec){ghostOn=!ghostOn;rset(R0)}};$('rnext').onclick=()=>{if(rec)return;const L=rshown();if(!L.length)return;choose(L[(L.indexOf(R0)+1)%L.length])};
 function rcred(L){const p=$('rcr'),A=L.filter(x=>x.u);p.replaceChildren();if(L.some(x=>!x.u&&!x.own))p.append('沒標名字的是 Jim 拍的台北。');if(A.length)p.append('照片出處：');A.forEach((x,i)=>{p.append(i?'、':'');const a=document.createElement('a');a.href=x.u;a.target='_blank';a.rel='noopener';a.textContent=x.by+'（'+x.l+'）';p.append(a)})}
 // 介面
