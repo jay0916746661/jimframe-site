@@ -1,1 +1,3 @@
-Lfix7 cosy3:p,cosy3:p2
+instd1 cosy3:p,cosy3:p2,cosy3:p3
+instd2 cosy3:p,cosy3:p2,cosy3:p3,cosy3:p4
+instd3 cosy3:p,cosy3:p2,cosy3:p3
