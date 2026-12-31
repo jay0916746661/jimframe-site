@@ -12,17 +12,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Encyclopedia footage
-        if: startsWith(inputs.urls, 'enc ')
+        if: startsWith(inputs.urls, 'enc')
         env:
           ARGS: ${{ inputs.urls }}
           REF: ${{ github.ref_name }}
         run: |
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           curl -sSfL -o fetch.py "https://raw.githubusercontent.com/${{ github.repository }}/$REF/tools/bigtype-reel/enc/fetch.py"
-          python3 fetch.py ${ARGS#enc }
+          B="https://raw.githubusercontent.com/${{ github.repository }}/$REF/tools/bigtype-reel/enc"
+          case "$ARGS" in
+            "enc2 "*) set -- ${ARGS#enc2 }; curl -sSfL -o fetch2.py "$B/fetch2.py"; curl -sSfL -o q.json "$B/$2"; python3 fetch2.py "$1" q.json ;;
+            *) python3 fetch.py ${ARGS#enc } ;;
+          esac
           du -sh out
       - name: Download
-        if: ${{ !startsWith(inputs.urls, 'enc ') }}
+        if: ${{ !startsWith(inputs.urls, 'enc') }}
         env:
           URLS: ${{ inputs.urls }}
         run: |
