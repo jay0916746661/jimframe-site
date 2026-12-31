@@ -1,0 +1,29 @@
+name: 旁白逐字對時
+# 只在 free-tts-night 分支、tools/free-tts/align.txt 有改動時跑。每行一個免費配音的 run id。不發布、不改檔。
+on:
+  push:
+    branches: [free-tts-night]
+    paths: [tools/free-tts/align.txt]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: { i: [0, 1, 2] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/free-tts, persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q soundfile numpy pypinyin==0.56.0
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: for r in $(grep -v '^#' tools/free-tts/align.txt); do gh run download $r -R ${{ github.repository }} -p 'v2-*' -D raw/$r || echo skip $r; done; find raw -name '*.wav' | wc -l
+      - run: python -u tools/free-tts/align.py raw ${{ matrix.i }} 3
+      - uses: actions/upload-artifact@v4
+        with: { name: "align-${{ matrix.i }}", path: al/, retention-days: 14 }
