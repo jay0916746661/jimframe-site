@@ -12,7 +12,8 @@ def js(u):
         except Exception: pass
         print('  重試',x[:90].replace(chr(10),' '),flush=True); time.sleep(20*(k+1))
     return {}
-os.makedirs('out',exist_ok=True); Q=json.load(open(sys.argv[2])); L=[]
+if __name__!="__main__": sys.argv=["x","-","q.json"]
+os.makedirs("out",exist_ok=True); Q=json.load(open(sys.argv[2])); L=[]
 def commons(q,kind):
     d=js('https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=420&gsrsearch='+U.quote(q+' filetype:'+kind)); r=sorted(d.get('query',{}).get('pages',{}).values(),key=lambda p:p.get('index',9)); n=0
     for p in r:
@@ -38,7 +39,7 @@ if sys.argv[1]=='list':
     for x in L:
         if x.get('th'): get(x['th'],f"out/{x['id']}.jpg",60); time.sleep(.5)
     json.dump(L,open('out/list.json','w'),ensure_ascii=False,indent=1)
-else:
+elif sys.argv[1]=="get":
     for x in Q:
         n=x['n']; t0=x.get('ss',0); d=x.get('dur',40)
         if x['k']=='ci':
