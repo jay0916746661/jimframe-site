@@ -39,7 +39,7 @@ jobs:
           sudo apt-get install -y -q sox libsox-dev >/dev/null
           T="$GITHUB_WORKSPACE/tools/tts-lab"; case ${{ matrix.j.e }} in
           qwen*) pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip install -q qwen-tts==0.1.1 opencc-python-reimplemented;;
-          vox2) pip install -q torch torchaudio torchcodec --index-url https://download.pytorch.org/whl/cpu; pip install -q voxcpm==2.0.3 opencc-python-reimplemented;;
+          vox2) pip install -q torch==2.8.0 torchaudio==2.8.0 torchcodec==0.7.0 --index-url https://download.pytorch.org/whl/cpu; pip install -q voxcpm==2.0.3 opencc-python-reimplemented;;
           breezy) git clone -q --recursive --depth 1 https://github.com/mtkresearch/BreezyVoice e; cd e
             pip install -q "setuptools<70" wheel; pip install -q torch==2.3.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cpu
             grep -vE "^(--extra|https|deepspeed|onnxruntime|torch|gradio|tensorboard|fastapi|grpcio|openai-whisper|protobuf|gdown|matplotlib)" requirements.txt > r.txt
