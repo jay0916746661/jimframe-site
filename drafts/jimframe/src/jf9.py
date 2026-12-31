@@ -22,7 +22,7 @@ def pho(name,hd,box,pts,t0,lab,foot):
         for u in np.linspace(0,1,14,endpoint=False):Q.append(.5*((2*b)+(-a+c)*u+(2*a-5*b+4*c-d)*u*u+(-a+3*b-3*c+d)*u**3))
     Q.append(P[-1])
     def d(F,t,T,A):
-        bg(F,INK);paste(F,im,X,Y,cl(t/.25));g=C(F);title(g,t+.1,hd,64,390,950,140);n=int(len(Q)*io((t-t0)/1.1))
+        bgi(F,im,name);paste(F,im,X,Y,cl(t/.25));g=C(F);title(g,t+.1,hd,64,390,950,140);n=int(len(Q)*io((t-t0)/1.1))
         if n>1:
             L=[tuple(q) for q in Q[:n]];g.line(L,INK,20,.45);g.line(L,A,11)
         p=ea((t-t0-1.)/.3)
@@ -31,7 +31,7 @@ def pho(name,hd,box,pts,t0,lab,foot):
         g.tx(foot,1016,1412,32,CRM,TM,al=1,a=.7,mw=950)
     d.n=1;return d
 def pair(F,t,T,A):
-    bg(F,INK);p=io((t-3.3)/.4)*(1-io((t-5.9)/.4));q=io((t-6.0)/.4)
+    bgi(F,face,'face');p=io((t-3.3)/.4)*(1-io((t-5.9)/.4));q=io((t-6.0)/.4)
     im=cv2.resize(face,(440,int(face.shape[0]*440/face.shape[1])),interpolation=cv2.INTER_AREA)[:610];h=im.shape[0]
     g=C(F);title(g,t+.1,'同一張臉',64,390,950,140)
     for x,k,i in((64,p,im[:,::-1]),(576,q,im)):
