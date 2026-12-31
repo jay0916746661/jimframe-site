@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       urls:
-        description: "space-separated file URLs (Wikimedia Commons / archive.org)"
+        description: "space-separated file URLs (Wikimedia Commons / archive.org)，或 mixkit:<網頁網址結尾 slug-id>"
         required: true
 permissions:
   contents: read
@@ -12,11 +12,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Download
+        env:
+          URLS: ${{ inputs.urls }}
         run: |
-          mkdir -p out
-          for u in ${{ inputs.urls }}; do
-            case "$u" in https://upload.wikimedia.org/*|https://archive.org/*) ;; *) echo "skip $u"; continue;; esac
-            curl -sSL --retry 5 --retry-delay 10 -A "jimframe-media-fetch/1.0 (https://github.com/jay0916746661/jimframe-site)" -o "out/$(basename "${u%%\?*}")" "$u"
+          mkdir -p out; which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          UA="jimframe-media-fetch/1.0 (https://github.com/jay0916746661/jimframe-site)"
+          for u in $URLS; do
+            case "$u" in
+              https://upload.wikimedia.org/*|https://archive.org/*)
+                curl -sSL --retry 5 --retry-delay 10 -A "$UA" -o "out/$(basename "${u%%\?*}")" "$u" ;;
+              mixkit:*)
+                s="${u#mixkit:}"; id="${s##*-}"; p="https://mixkit.co/free-stock-video/$s/"
+                h=$(curl -sSL --retry 2 -A "$UA" "$p" || true)
+                # 只收標明 Free License 的；Restricted 或查不到授權就跳過
+                if ! grep -q "Stock Video Free License" <<<"$h"; then echo "SKIP $s 授權不明或頁面不存在" | tee -a out/skip.txt; continue; fi
+                if grep -q "available under the[^.]*Restricted" <<<"$h"; then echo "SKIP $s Restricted" | tee -a out/skip.txt; continue; fi
+                for r in 1080 720; do
+                  if curl -sSfL -A "$UA" -o "/tmp/$id.mp4" "https://assets.mixkit.co/videos/$id/$id-$r.mp4"; then break; fi
+                done
+                [ -s "/tmp/$id.mp4" ] || { echo "SKIP $s 沒檔案" | tee -a out/skip.txt; continue; }
+                ffmpeg -v error -y -t 12 -i "/tmp/$id.mp4" -an -r 30 -vf "scale='if(gt(iw/ih,1),-2,1080)':'if(gt(iw/ih,1),1440,-2)'" -c:v libx264 -crf 20 -preset veryfast "out/mx$id.mp4"
+                echo "$id $s" >> out/list.txt; sleep 1 ;;
+              *) echo "skip $u" ;;
+            esac
           done
           ls -la out
       - uses: actions/upload-artifact@v4
