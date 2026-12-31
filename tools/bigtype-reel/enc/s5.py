@@ -18,18 +18,18 @@ def pct(s,t,T):
 def build(mode):
     s=Film(mode); V=s.V; W,H=s.W,s.H; w=json.load(open(A+'/tts/w5.json')); s.subs=subs.align(w,CH,DUR); T0=[x[0] for x in s.subs]; at=lambda k:T0[k]; s.b99=at(5)-at(4)+.05
     tri=lambda t0,a,b,**k:s.fn(lambda s,t,T:part.trio(W,H,t+t0,1,a+(b-a)*t/T,cx=.5 if V else .63,cy=.40 if V else .43,**k))
-    s.shot(0,s.still(C+'/scale/1.jpg',(1.0,1.16),(.62,.5) if V else (.5,.2),(.66,.5) if V else (.5,.3),mono=1,gain=.85),[('你的體重','zh',190,'w'),('大部分是能量','zh',150,'a')],'Steve Snodgrass，CC BY 2.0','')
+    s.shot(0,s.still(C+'/scale/1c.jpg',(1.0,1.16),(.62,.5) if V else (.5,.2),(.66,.5) if V else (.5,.3),mono=1,gain=.85),[('你的體重','zh',190,'w'),('大部分是能量','zh',150,'a')],'Steve Snodgrass，CC BY 2.0，已修去牌名','')
     s.shot(at(2),tri(2,.9,1.25,storm=.55),[('三個夸克','zh',200,'w')],'','示意動畫')
     s.shot(at(4),s.fn(pct),[],'','比例圖：三個夸克的質量約占 1%',scrim=False)
     s.shot(at(7),tri(30,1.5,2.0,spin=5.2,storm=.9,amp=1.7),[('跑得非常快','zh',180,'w')],'','示意動畫',delay=.4)
     s.shot(at(8),tri(60,2.5,1.35,spin=3.8,storm=2.0,amp=1.4),[('都是能量','zh',220,'a')],'','示意動畫',delay=at(9)-at(8)+.5)
     s.shot(at(10),s.still(C+'/einstein/0.jpg',(1.0,1.12),(.5,.05) if V else (.5,.12),(.5,.02) if V else (.5,.10),mono=1,gain=.95),[('E = mc²','en',250,'w')],'Ferdinand Schmutzer，1921 年，公有領域','',delay=1.6)
     s.shot(at(13),s.frames(A+('/bl/e5/*.jpg' if V else '/bl/e5h/*.jpg'),0,min(1.05,7.9/(at(17)-at(13))),gain=1.10),[('關住的風暴','zh',180,'a')],'','3D 示意動畫',pos=None if not V else None,delay=1.9)
-    s.shot(at(17),s.still(s3hand(),(1.0,1.22),(.5,.5),(.5,.5),mono=.45),[('你的手','zh',220,'w')],HAND[1],'',delay=.9)
+    s.shot(at(17),s.still(s3hand(),(1.0,1.20),(.48,.5),(.56,.45),mono=.3),[('你的手','zh',220,'w')],HAND[1],'',delay=.9)
     s.shot(at(19),tri(90,.5,2.6,spin=3.2,storm=1.7),[('被關住的能量','zh',150,'a')],'','示意動畫',delay=.9)
     s.shot(at(21),s.fn(hero),[('還蓋不出世界','zh',150,'w')],'','示意動畫',scrim=False,delay=at(22)-at(21)+.6)
     return s
-HAND=[C+'/scale/2.jpg','Nemat Zadeh Mohammad，CC0']
+HAND=[A+'/dl/c2/commons-candidates/hand/2.jpg','Liane Metzler，CC0']
 def s3hand(): return HAND[0]
 if __name__=='__main__':
     m,what,dst=sys.argv[1:4]; s=build(m); st=[x['t'] for x in s.shots]+[DUR]

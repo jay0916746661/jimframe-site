@@ -31,6 +31,13 @@ class Film:
             g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY).astype(np.float32); tn=np.stack([g*.93,g*.985,g*1.04],-1); im=np.clip(im*(1-mono)+tn*mono,0,255).astype(np.uint8)
         def f(t,T): u=t/T; q=ease(u)*.35+u*.65; L=lambda p,r:p+(r-p)*q; return s.cover(im,L(*z),L(a[0],b[0]),L(a[1],b[1]),L(*rot)).astype(np.float32)*gain
         return f
+    def portrait(s,path,cx=.72,z=(1.0,1.07),mono=1,gain=1):
+        """橫式放直式人像：整張放右側，左側用同一張的暗色模糊延伸"""
+        if s.V: return s.still(path,(1.0,1.14),(.5,.15),(.5,.12),mono=mono,gain=gain)
+        im=cv2.imread(path); g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY).astype(np.float32); im=np.stack([g*.93,g*.985,g*1.04],-1); h,w=im.shape[:2]; bg=cv2.GaussianBlur(s.cover(im,1.3),(0,0),40)*.42; x=np.arange(s.W,dtype=np.float32)
+        def f(t,T):
+            k=s.H/h*(z[0]+(z[1]-z[0])*t/T); M=np.array([[k,0,s.W*cx-w*k/2],[0,k,-(h*k-s.H)*.25]],np.float32); fg=cv2.warpAffine(im,M,(s.W,s.H),flags=cv2.INTER_CUBIC); hw=w*k/2; a=np.clip((hw-np.abs(x-s.W*cx))/230,0,1); a=(a*a*(3-2*a))[None,:,None]; return (bg*(1-a)+fg*a)*gain
+        return f
     def clip(s,path,t0=0,speed=1,z=(1,1.06),fx=.5,fy=.5,gain=1):
         cap=cv2.VideoCapture(path); fps=cap.get(5); st={'i':-1,'im':None}
         def f(t,T):
@@ -98,7 +105,7 @@ class Film:
                 s.text(im,(s.W-font(BLK,zs).getlength(zh))/2,zy,zh,BLK,zs,(22,20,20) if sh['dark'] else (255,255,255),u,sh=not sh['dark']); s.text(im,(s.W-font(INT,es).getlength(en))/2,ey,en,INT,es,(60,56,52) if sh['dark'] else CRM,u*.92,sh=not sh['dark'])
         return np.clip(im,0,255).astype(np.uint8)
     def render(s,dst,dur,a=0,b=None):
-        N=round((b or dur)*FPS); p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{s.W}x{s.H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','medium','-crf','14','-pix_fmt','yuv420p',dst],stdin=subprocess.PIPE)
+        N=round((b or dur)*FPS); p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{s.W}x{s.H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','11','-pix_fmt','yuv420p',dst],stdin=subprocess.PIPE)
         for k in range(round(a*FPS),N): p.stdin.write(s.frame(k/FPS,dur,k).tobytes())
         p.stdin.close(); p.wait()
     def sheet(s,ts,dur,dst,h=640):
