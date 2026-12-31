@@ -10,6 +10,7 @@ body.dk{color-scheme:dark;background:#050608;color:#f5f5f7;--ink:#f5f5f7;--soft:
 button{font:500 16px/1.2 Inter,"Noto Sans TC",sans-serif;color:inherit;background:none;border:0;cursor:pointer;min-height:44px}
 :focus-visible{outline:2px solid #2f7bff;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#reel figure.wide{width:min(86vw,900px);flex:0 0 auto}#reel figure.wide video{aspect-ratio:16/9;width:100%}
 </style></head><body>
 <style>
 #c{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}#c:active{cursor:grabbing}
@@ -35,7 +36,7 @@ dialog{border:0;padding:0;width:100%;height:100%;max-width:none;max-height:none;
 <section id="say" aria-live="polite"><h1 id="h">你身體裡最老的東西</h1><p id="p">你喝的水裡有氫。氫的中心是一顆質子，它在宇宙誕生沒多久就在了。</p></section>
 <div id="big"></div>
 <footer><div id="dock"></div><nav id="nav" aria-label="章節"></nav></footer>
-<dialog id="dlg" aria-labelledby="dh"><div><div class="top"><h2 id="dh">短片</h2><button id="cls">關閉</button></div><div class="reel" id="reel"></div></div></dialog>
+<dialog id="dlg" aria-labelledby="dh"><div><div class="top"><h2 id="dh">影片</h2><button id="cls">關閉</button></div><div class="reel" id="reel"></div></div></dialog>
 <script src="https://cdn.jsdelivr.net/npm/three@0.150.1/build/three.min.js"></script>
 <script>
 {
@@ -91,8 +92,8 @@ const fit=()=>{const w=innerWidth,h=innerHeight;R.setSize(w,h,false);cam.aspect=
 let t=0,last=performance.now();function loop(n){requestAnimationFrame(loop);const dt=Math.min(.05,(n-last)/1000);last=n;if(document.hidden||$('dlg').open)return;if(!still||P.size||t<.1)t+=dt;if(!P.size){yaw+=vy;vy*=.94}if(S.dark)setDk(S.dark());S.tick(t);const D=(S.dist?S.dist():S.d)*zoom*(innerWidth<innerHeight&&!(S.dist&&S.dist()<1)?1.32:1);dist+=(D-dist)*.09;cam.position.set(Math.sin(yaw)*Math.cos(pit)*dist,Math.sin(pit)*dist,Math.cos(yaw)*Math.cos(pit)*dist);cam.lookAt(0,0,0);R.render(scene,cam)}
 const m=/^#c([1-8])$/.exec(location.hash);go(m?m[1]-1:4);requestAnimationFrame(loop);
 }
-const V=[['s1','你身體裡最老的東西','43 秒'],['s2','一位神父，算出宇宙有開頭','45 秒'],['s3','差點怪到鴿子頭上','48 秒'],['s4','差一點就不存在','42 秒'],['s6','宇宙的第一道菜','42 秒'],['s7','一次只來一顆','50 秒'],['s8','霧散了','46 秒']];
-$('reel').innerHTML=V.map(v=>`<figure><video src="v/${v[0]}.mp4" poster="v/${v[0]}.jpg" controls playsinline preload="none"></video><figcaption>${v[1]}<span>${v[2]}</span></figcaption></figure>`).join('');
+const V=[['long','長片第 1 集《舞台出現》','6 分 07 秒'],['s1','你身體裡最老的東西','43 秒'],['s2','一位神父，算出宇宙有開頭','45 秒'],['s3','差點怪到鴿子頭上','48 秒'],['s4','差一點就不存在','42 秒'],['s5','你的體重，大部分是能量','48 秒'],['s6','宇宙的第一道菜','42 秒'],['s7','一次只來一顆','50 秒'],['s8','霧散了','46 秒']];
+$('reel').innerHTML=V.map(v=>`<figure class="${v[0]=='long'?'wide':''}"><video src="v/${v[0]}.mp4" poster="v/${v[0]}.jpg" controls playsinline preload="none"></video><figcaption>${v[1]}<span>${v[2]}</span></figcaption></figure>`).join('');
 $('film').onclick=()=>$('dlg').showModal();$('cls').onclick=()=>$('dlg').close();$('dlg').onclose=()=>document.querySelectorAll('video').forEach(v=>v.pause());
 }
 </script></body></html>
