@@ -7,6 +7,11 @@ sc,T,fps,W=sys.argv[1],float(sys.argv[3]),int(sys.argv[4]),int(sys.argv[5]); LAN
 spp=int(os.environ.get('SPP',16)); i,n=map(int,os.environ.get('CH','0/1').split('/')); N=round(T*fps)
 ease=lambda x:x*x*(3-2*x)
 def look(o,to): o.rotation_euler=(Vector(to)-o.location).to_track_quat('-Z','Y').to_euler()
+if sc[0]=='a':
+    import apl; s,upd=apl.anim(sc,W,Hh,spp,T); s.cycles.use_animated_seed=True; s.cycles.max_bounces=10; s.cycles.transmission_bounces=10; s.render.use_persistent_data=True; os.makedirs(OUT,exist_ok=True)
+    only=os.environ.get('ONLY'); fr=[int(float(k)*fps) for k in only.split(',')] if only else range(N*i//n,N*(i+1)//n)
+    for k in fr: upd(k/fps); s.frame_set(k+1); go(f'{OUT}/{k:05d}.png'); print('F',k,flush=True)
+    sys.exit()
 s=getattr(scenes,{'e3':'s3','e4':'s4','e5':'s5','e7':'s7','e8':'s8','e1':'s1','e9':'s9','e6':'s6'}[sc])(W,Hh,spp)
 c=s.camera; s.cycles.use_animated_seed=True
 if sc=='e3':
