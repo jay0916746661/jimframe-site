@@ -40,7 +40,7 @@ def build(n,mode):
             q=ex(nm,1)
             if not q: miss.append('照片 '+nm); f=heroF
             else:
-                cr=CR.get(q,''); im=cv2.imread(PH+q+'.jpg'); fx,fy=FC.get(q,(.5,.35)); fx=1.0 if q=='sat' and s.V else fx; g=s.still(PH+q+'.jpg',(1.02,1.14) if i%2 else (1.14,1.02),(fx,fy),(fx,fy),mono=MONO.get(q,0))
+                cr=CR.get(q,''); im=cv2.imread(PH+q+'.jpg'); fx,fy=FC.get(q,(.5,.35)); fx=.46 if q=='sat' and s.V else fx; g=s.still(PH+q+'.jpg',(1.02,1.14) if i%2 else (1.14,1.02),(fx,fy),(fx,fy),mono=MONO.get(q,0))
                 f=g if k=='p' else (lambda t,T,im=im,fx=fx,fy=fy:card2(s,im,t,T,fx,fy)); 
                 if k=='c': light=True; low=False; lay='card'
         elif k=='s':
@@ -52,7 +52,7 @@ def build(n,mode):
             of=o.get('off',0); f=(lambda t,T,g=g,of=of,T1=T1:g(s,t+of,T1+of)); cr=SH if nm not in('blackhole','bh2','bhfar','wh') else '示意動畫，光線路徑依相對論公式計算'
             if nm=='tunnel': cr='示意動畫，解薛丁格方程式得到，穿過的部分放大畫'
             if nm=='galaxies': cr='示意動畫：先照看得見的質量算，再換成實際量到的'
-            if nm=='clocks': light=True; low=False; cr='示意動畫，比例 7：1'
+            if nm=='clocks': light=True; low=False; lay='plain'; cr='示意動畫，比例 7：1'
         elif k=='f': h_='' if s.V else 'h'; f=s.frames(A+f'/bl/{nm}{h_}/*.jpg',0,7.9/max(2,T1)*(1 if nm=='e6' else .5),glow=.3); cr='3D 示意動畫'
         elif k=='n':
             low=False; light=True; lay='big'; f=lambda t,T:s.blank()

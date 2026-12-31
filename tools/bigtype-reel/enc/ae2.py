@@ -2,7 +2,7 @@
 import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from mix import *; from arest import drip,water,crackle; import e2
 A=e2.A
-BG={1:('doc',11),2:('doc',22),3:('tense',11),4:('tense',22),5:('doc',11),6:('tense',11),7:('tense',22),8:('doc',22)}
+BG={1:('drift',11),2:('drift',22),3:('fire',11),4:('tense',11),5:('doc',22),6:('fire',22),7:('fire',11),8:('drift',11)}
 def go(n):
     s,D=e2.build(n,'L'); L=e2.SHOTS[n]; T=[x['t'] for x in s.shots]+[D]; f=Fx(D); f.boom(0,.36)
     for i,(a,(k,nm,o)) in enumerate(L):
@@ -31,6 +31,6 @@ def go(n):
         if q=='levels': f.boom(t+.6,.22,70)
     if n==6: i=[j for j,x in enumerate(L) if x[1][1]=='onion'][0]; W=s.subs[11][0]-T[i]; x=T[i]+W*.62; f.riser(x-1.5,1.45,.10); f.boom(x,.70,34,3.0); f.hiss(x,2.5,.06,.02,2.0,80,1800)
     if n==8: f.boom(D-1.2,.4,42,1.2)
-    b,sd=BG[n]; build(A+f'/e2/t{n}/elevenlabs-tts-mp3/speech.mp3',D,f,A+f'/dl/bgm/bgm-cosmos_{b}/cosmos_{b}_{sd}.wav',(A+f'/e2/mix{n}_a.wav',A+f'/e2/mix{n}_b.wav'),bgm_off=18 if n>4 else 0)
+    b,sd=BG[n]; build(A+f'/e2/t{n}/elevenlabs-tts-mp3/speech.mp3',D,f,A+f'/dl/bgm/bgm-cosmos_{b}/cosmos_{b}_{sd}.wav',(A+f'/e2/mix{n}_a.wav',A+f'/e2/mix{n}_b.wav'),bgm_off=8 if n>4 else 0)
 if __name__=='__main__':
     for n in map(int,sys.argv[1:] or '12345678'): go(n)
