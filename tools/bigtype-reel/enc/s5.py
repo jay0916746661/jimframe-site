@@ -12,7 +12,7 @@ def pct(s,t,T):
     W,H=s.W,s.H; V=s.V; im=np.zeros((H,W,3),np.float32); im[:]=(20,15,12); L=np.zeros((H,W,3),np.uint8); n=10; g=78 if V else 62; x0=(W-n*g)//2 if V else 1130; y0=270 if V else 150; b=s.b99
     for k in range(100):
         i,j=k%10,k//10; x,y=x0+i*g,y0+j*g; u=out((t-.02*k*.35)/.3); on=k==99; q=out((t-b-.004*(99-k))/.35)
-        c=(224,238,244) if on else tuple(int(v) for v in np.array([52,46,42])*(1-q)+np.array([30,92,215])*q); p=int(6+(1-u)*g*.4); cv2.rectangle(L,(x+p,y+p),(x+g-p,y+g-p),tuple(int(v*u) for v in c),-1 if (on or q>0) else 2,cv2.LINE_AA)
+        c=(224,238,244) if on else tuple(int(v) for v in np.array([52,46,42])*(1-q)+np.array([235,168,92])*q); p=int(6+(1-u)*g*.4); cv2.rectangle(L,(x+p,y+p),(x+g-p,y+g-p),tuple(int(v*u) for v in c),-1 if (on or q>0) else 2,cv2.LINE_AA)
     x=L.astype(np.float32); G=cv2.GaussianBlur(cv2.resize(x,None,fx=.25,fy=.25),(0,0),9); im+=x+cv2.resize(G,(W,H))*.8
     a=1-out((t-b)/.25); s.text(im,64 if V else 96,(1090 if V else 440),'1%',(ANTON,0),290 if V else 330,CRM,out(t/.35)*a); s.text(im,64 if V else 96,(1090 if V else 440),'99%',(ANTON,0),290 if V else 330,ACC,1-a); return im
 def build(mode):

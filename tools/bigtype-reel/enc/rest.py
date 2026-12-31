@@ -14,11 +14,11 @@ def tri(s,t):   # 圓餅：四分之三氫、四分之一氦
     pass
 def pie(s,t,T,a2):
     W,H=s.W,s.H;V=s.V;im=np.zeros((H,W,3),np.float32);im[:]=(20,15,12);cx,cy,R=(W//2,600,330) if V else (1390,460,300);L=np.zeros((H,W,3),np.uint8);u=out(t/.9);q=out((t-a2)/.7)
-    cv2.ellipse(L,(cx,cy),(R,R),-90,0,int(270*u),(40,122,255),-1,cv2.LINE_AA)
-    if q>0: cv2.ellipse(L,(cx,cy),(R,R),180,0,int(90*q),(205,160,110),-1,cv2.LINE_AA)
+    cv2.ellipse(L,(cx,cy),(R,R),-90,0,int(270*u),(255,214,170),-1,cv2.LINE_AA)
+    if q>0: cv2.ellipse(L,(cx,cy),(R,R),180,0,int(90*q),(150,98,52),-1,cv2.LINE_AA)
     cv2.circle(L,(cx,cy),int(R*.56),(12,15,20),-1,cv2.LINE_AA);x=L.astype(np.float32);im=np.where(x>0,x,im);G=cv2.GaussianBlur(cv2.resize(x,None,fx=.25,fy=.25),(0,0),12);im+=cv2.resize(G,(W,H))*.45
     m=64 if V else 96; s.text(im,m if not V else 150,1080 if V else 300,'氫',BLK,170 if V else 180,ACC,u); s.text(im,(m+230) if not V else 370,1110 if V else 330,'約 3/4',BLK,96,CRM,u)
-    s.text(im,m if not V else 150,1270 if V else 530,'氦',BLK,170 if V else 180,(150,190,235),q); s.text(im,(m+230) if not V else 370,1300 if V else 560,'約 1/4',BLK,96,CRM,q); return im
+    s.text(im,m if not V else 150,1270 if V else 530,'氦',BLK,170 if V else 180,(110,165,225),q); s.text(im,(m+230) if not V else 370,1300 if V else 560,'約 1/4',BLK,96,CRM,q); return im
 def years(n0,n1,unit):
     def g(s,t,T):
         im=hero(s,t,T)*.55; v=n0+(n1-n0)*out((t-.1)/(T*.75)); x=f'{int(v):,}'; W,H=s.W,s.H; z=250 if s.V else 330; ft=font((ANTON,0),z); s.text(im,64 if s.V else 96,1050 if s.V else 400,x,(ANTON,0),z,CRM,1); s.text(im,64 if s.V else 96,1340 if s.V else 770,unit,BLK,90 if s.V else 78,ACC,1); return im
@@ -65,7 +65,7 @@ def build(n,mode):
         s.shot(at(15),s.clip(D+'/s6_phoenix_prominence_video.mp4',88,1.2,(1.0,1.1),gain=.9),[('餘溫在哪裡？','zh',170,'a')],'NASA / SDO','示意：用太陽代表高溫',delay=d(15,16))
     if n==6:
         s.shot(0,s.clip(D+'/s6_phoenix_prominence_video.mp4',14,1.2,(1.0,1.12)),[('3 分鐘','zh',240,'w'),('宇宙的第一道菜','zh',130,'a')],'NASA / SDO','示意：用太陽代表高溫')
-        s.shot(at(2),s.frames(B('e6',V),0,7.9/d(2,4,0)),[('黏成了氦','zh',210,'a')],'','3D 示意動畫，橘＝質子，藍＝中子',delay=d(2,3,1.2))
+        s.shot(at(2),s.frames(B('e6',V),0,7.9/d(2,4,0)),[('黏成了氦','zh',210,'a')],'','3D 示意動畫，白＝質子，黑＝中子',delay=d(2,3,1.2))
         S=part.Soup(W,H,420,12); s.shot(at(4),F(lambda s,t,T:S.draw(30+2*(1-math.exp(-t*.8)),1,1.4-.4*ease(t/T),cool=ease(t/T),trail=3)),[('20 分鐘','zh',220,'w'),('就冷掉了','zh',150,'a')],'',SH,delay=d(4,5))
         a2=d(6,8,0); s.shot(at(6),F(lambda s,t,T:pie(s,max(0,t-.6),T,a2-.6)),[],'','比例用重量算',scrim=False)
         s.shot(at(9),s.still(D+'/s1_pillars.jpg',(1.05,1.18),(.5,.4),(.5,.35),mono=1,gain=.42),[('沒有碳','zh',170,'w'),('沒有氧','zh',170,'w'),('沒有鐵','zh',170,'w')],'NASA / ESA / Hubble','')

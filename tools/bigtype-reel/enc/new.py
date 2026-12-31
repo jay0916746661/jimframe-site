@@ -28,11 +28,15 @@ class FilmN(Film2):
         cr='　'.join(x for x in(tag,credit) if x)
         if cr: s.text(im,m,(150 if V else (s.H-60)),cr,MD,25 if V else 20,ink,.60*out(q/.4),sh=not lt)
         if not big or l in('none','plain'): return
-        main=w[-1] if len(w)>1 and big[-1][3]=='a' else w[0]; sub=''.join(x for x in w if x!=main) if len(w)>1 else ''
+        if w==['最初的','百萬分之幾秒']: w=['宇宙最初的','百萬分之幾秒']
+        if w==['物質','反物質']: w=['碰在一起就消失','物質和反物質']
+        if not lt:   # 上方漸暗，讓標題在亮畫面上也清楚
+            g=1-.62*out(q2/.5)*np.clip(1-np.arange(s.H,dtype=np.float32)/(s.H*(.30 if V else .52)),0,1)[:,None,None]**.8; im*=g
+        main=w[-1] if len(w)>1 and big[-1][3]=='a' else w[0]; sub='、'.join(x for x in w if x!=main) if len(w)>1 else ''
         if l=='number': main,sub=w[0],(w[1] if len(w)>1 else '')
         if l=='number':
             x=70 if V else 110; y=330; u=out(q2/.7); s.grad(im,main,IS,260,SIL,x,y+(1-u)*36,u,'lm'); s.grad(im,sub,MD,46,(PALE,PALE),x+8,y+190,out((q2-.2)/.7),'lm')
-        elif l=='corner':
+        elif l=='corner' or (not V and l!='card'):
             y=260 if V else 170; u=out(q2/.7); s.grad(im,main,BD,82,SIL,m,y+(1-u)*24,u,'lm'); n=int(300*u); im[y+66:y+68,m:m+n]=im[y+66:y+68,m:m+n]*.4+110
             if sub: s.grad(im,sub,MD,38,(PALE,PALE),m,y+108,out((q2-.2)/.7),'lm')
         elif l=='card':
@@ -47,7 +51,36 @@ class FilmN(Film2):
         else: s.title(im,q2,main,sub,False,300 if V else 190,124 if V else 112)
 for M in(s3,s4,rest): M.Film=FilmN; M.ACC=ICE; M.hero=heroN
 s3.CRM=rest.CRM=(255,255,255)
-def make(n,mode): return (s3.build(mode),s3.DUR) if n==3 else (s4.build(mode),s4.DUR) if n==4 else (rest.build(n,mode),rest.DUR[n])
+import s5
+s5.Film=FilmN; s5.ACC=ICE; s5.hero=heroN; s5.CRM=(255,255,255)
+_rp=part.ripple; part.ripple=lambda *a,**k:_rp(*a,**k)[...,::-1].copy()
+_pc={}
+def trioN(W,H,t,join=1,scale=1.,*a,**k):
+    """改用網站錄下來的玻璃質子；scale 決定鏡頭遠近"""
+    d=A+'/bl/prot'+('' if H>W else 'h'); n=360; i=int(t*30)%(2*n-2); i=i if i<n else 2*n-2-i
+    if (d,i) not in _pc:
+        if len(_pc)>8: _pc.clear()
+        _pc[(d,i)]=cv2.imread(f'{d}/{i:05d}.jpg')
+    im=_pc[(d,i)]; z=min(2.6,max(1.0,scale)); cx,cy=(.5,.43) if H>W else (.63,.5); vw,vh=W/z,H/z; M=np.array([[z,0,-(W*cx-vw*cx)*z],[0,z,-(H*cy-vh*cy)*z]],np.float32); return cv2.warpAffine(im,M,(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE).astype(np.float32)*(.25+.75*ease(join))
+part.trio=trioN
+from s3 import A
+def fogclear(s):
+    a=cv2.imread(rest.C2+'/fog/7.jpg'); b=cv2.imread(rest.C2+'/person/0.jpg')
+    def f(t,T):
+        u=ease((t-.5)/(T*.62)); x=s.cover(a,1.06+.10*t/T,.5,.45).astype(np.float32); x=x.mean(-1,keepdims=True)*np.array([1.04,1,.95],np.float32); y=s.cover(b,1.14-.08*t/T,.5,.3).astype(np.float32)*1.5; return x*(1-u)+y*u
+    return f
+def make(n,mode):
+    s,D=_make(n,mode); h='' if mode=='V' else 'h'; L=lambda k:A+f'/bl/{k}{h}/*.jpg'; st=[x['t'] for x in s.shots]+[D]
+    if n==8:
+        s.shots[2]['f']=fogclear(s); s.shots[2]['over']=lambda s,im,q,T:s.lay(im,q,T,[('霧散了','zh',1,'a')],1.6,'center','Famartin，CC BY-SA 4.0；NPS，公有領域','',2)
+        s.shots[-3]['f']=s.frames(L('gas0'),glow=.2); T2,T1=st[-2]-st[-3],st[-1]-st[-2]; s.shots[-2]['f']=s.frames(L('gas'),0,4.9/T2,glow=.2); s.shots[-1]['f']=s.frames(L('gas'),4.9,3.3/T1,glow=.12)
+    if n==5: s.shots[6]['f']=s.frames(L('e5s'),0,7.9/(st[7]-st[6]),glow=0); s.shots[6]['light']=True; s.shots[6]['low']=False; s.shots[6]['over']=None
+    return s,D
+def _make(n,mode):
+    if n==5: return s5.build(mode),s5.DUR
+    return __make(n,mode)
+def __make(n,mode):
+    return (s3.build(mode),s3.DUR) if n==3 else (s4.build(mode),s4.DUR) if n==4 else (rest.build(n,mode),rest.DUR[n])
 if __name__=='__main__':
     n=int(sys.argv[1]);m,what,dst=sys.argv[2:5];s,D=make(n,m);st=[x['t'] for x in s.shots]+[D]
     if what=='sheet': s.sheet([st[i]+(st[i+1]-st[i])*.80 for i in range(len(st)-1)],D,dst,400 if m=='V' else 300)
