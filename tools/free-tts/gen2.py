@@ -22,14 +22,19 @@ def errs(a,b):
     for op,i,j,k,l in difflib.SequenceMatcher(None,a,b,autojunk=False).get_opcodes():
         if op!="equal":n+=max(j-i,l-k)
     return n
+TC=os.environ.get("TONE")=="1"
+if TC:
+    import tone,opencc;TM=tone.mk_ph();CC=opencc.OpenCC("t2s")
 S=json.load(open(f"{H}/scripts/{id}.json"))["sections"][sec];os.makedirs("out",exist_ok=True);tag=f"out/{id}_{sec}_{mod}"
 t0=time.time();rep=[];print("bf16:","avx512_bf16" in CPU or "amx_bf16" in CPU,flush=True)
 for j,c in enumerate(S["chunks"][:lim]):
     t=c["say"];best=None;T=[]
     for k in range(N):
         torch.manual_seed(7919*sec+101*j+k+11)
-        w,sr=m.generate_voice_clone(text=t,language="Chinese",voice_clone_prompt=pr,max_new_tokens=int(len(t)*4.5+40))
+        w,sr=m.generate_voice_clone(text=CC.convert(t) if TC and k%2 else t,language="Chinese",voice_clone_prompt=pr,max_new_tokens=int(len(t)*4.5+40))
         y=np.asarray(w[0]).squeeze().astype("float32");h=hear(y,sr);d=len(y)/sr;e=errs(py(t),py(h))+(3 if d>len(t)*.42+2 else 0)
+        if TC:
+            q,z=tone.check(TM,c["show"],F.resample(torch.tensor(y,dtype=torch.float32),sr,16000).numpy());z=[x for x in z if x[3] not in c.get("ig",[])];e=round(2*e+sum(x[2] for x in z),1);h+=" ｜ "+" ".join(f"{x[0]}{x[1]}" for x in z)
         T.append(e)
         if best is None or e<best[0]:best=(e,y,h,k)
         if e==0:break

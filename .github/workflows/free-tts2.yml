@@ -33,7 +33,7 @@ jobs:
   voice:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 110
     strategy:
       fail-fast: false
       max-parallel: 11
@@ -46,7 +46,8 @@ jobs:
         with: { python-version: "3.12" }
       - run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q qwen-tts==0.1.1 faster-whisper==1.2.1 pypinyin==0.56.0 huggingface_hub
+          pip install -q qwen-tts==0.1.1 faster-whisper==1.2.1 pypinyin==0.56.0 huggingface_hub sherpa-onnx opencc-python-reimplemented
+          mkdir -p $MODELS && curl -sfL https://github.com/k2-fsa/sherpa-onnx/releases/download/kws-models/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01.tar.bz2 | tar xj -C $MODELS
           sudo apt-get install -y -q sox >/dev/null
           python3 - <<'P'
           import os,time
@@ -59,7 +60,8 @@ jobs:
               else: raise SystemExit("download failed "+r)
           P
           free -g; df -h / | tail -1
-      - run: python -u tools/free-tts/gen2.py ${{ matrix.j.id }} ${{ matrix.j.s }} ${{ matrix.j.m }} ${{ matrix.j.n }} ${{ matrix.j.lim }}
+      - env: { TONE: "${{ startsWith(matrix.j.id, 'film-') && '1' || '0' }}" }
+        run: python -u tools/free-tts/gen2.py ${{ matrix.j.id }} ${{ matrix.j.s }} ${{ matrix.j.m }} ${{ matrix.j.n }} ${{ matrix.j.lim }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "v2-${{ matrix.j.id }}-${{ matrix.j.s }}-${{ matrix.j.m }}", path: out/, retention-days: 7 }
