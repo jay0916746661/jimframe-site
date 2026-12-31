@@ -5,7 +5,7 @@ import numpy as np,torch,soundfile as sf
 torch.set_grad_enabled(False)
 REF=os.path.join(H,"../free-tts/refB.wav");RT="這週二、三，台北地下室有一場超狂的爵士現場。美國鋼琴家 Uri Caine，出生費城，曾獲葛萊美提名。"
 import opencc
-cv=opencc.OpenCC("t2s");PIN=lambda s:s.replace("即溶","[j][í][r][óng]")
+cv=opencc.OpenCC("t2s");PIN=lambda s:re.sub("(?<=栽)种|种(?=植)|(?<=就)种(?=在)","[zh][òng]",s.replace("即溶","[j][í][r][óng]"))
 S=lambda s:cv.convert(s.replace("著","着"))
 if eng=="breezy":
     sys.path[:0]=[os.getcwd(),os.getcwd()+"/third_party/Matcha-TTS"]
