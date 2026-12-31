@@ -1,0 +1,58 @@
+[
+ [
+  {
+   "at": "1|0",
+   "say": "那間酒吧叫 Minton's Playhouse，在一百一十八街的一家旅館裡。",
+   "show": "那間酒吧叫 Minton's Playhouse，在一百一十八街的一家旅館裡。",
+   "pin": "那間酒吧叫 Minton's Playhouse，在一百一十八街的一家旅館裡。"
+  },
+  {
+   "at": "1|1",
+   "say": "老闆 Henry Minton 以前自己也吹薩克斯風。",
+   "show": "老闆 Henry Minton 以前自己也吹薩克斯風。",
+   "pin": "老闆 Henry Minton 以前自己也吹[s][à]克斯風。"
+  }
+ ],
+ [
+  {
+   "at": "1|5",
+   "say": "Teddy Hill 找來四個人，當店裡的固定樂手。",
+   "show": "Teddy Hill 找來四個人，當店裡的固定樂手。",
+   "pin": "Teddy Hill 找來四個人，當店裡的固定樂手。"
+  },
+  {
+   "at": "1|6",
+   "say": "打鼓的是 Kenny Clarke，彈鋼琴的是 Thelonious Monk。",
+   "show": "打鼓的是 Kenny Clarke，彈鋼琴的是 Thelonious Monk。",
+   "pin": "[d][á]鼓的是 Kenny Clarke，彈鋼琴的是 Thelonious Monk。"
+  }
+ ],
+ [
+  {
+   "at": "1|7",
+   "say": "吹小號的是 Joe Guy，彈低音大提琴的是 Nick Fenton。",
+   "show": "吹小號的是 Joe Guy，彈低音大提琴的是 Nick Fenton。",
+   "pin": "吹小號的是 Joe Guy，[d][àn][d][ī]音大提琴的是 Nick Fenton。"
+  },
+  {
+   "at": "1|8",
+   "say": "其實他們以前就認識，Kenny Clarke 還被 Teddy Hill 開除過。",
+   "show": "其實他們以前就認識，Kenny Clarke 還被 Teddy Hill 開除過。",
+   "pin": "其實他們以前就認識，Kenny Clarke 還被 Teddy Hill 開除過。"
+  }
+ ],
+ [
+  {
+   "at": "1|9",
+   "say": "現在老闆不管他們怎麼打，只要大家願意來就好。",
+   "show": "現在老闆不管他們怎麼打，只要大家願意來就好。",
+   "pin": "現在老闆不管他們怎麼[d][ǎ]，只要大家願意來就好。"
+  },
+  {
+   "at": "1|10",
+   "say": "而且星期一晚上，店裡會準備吃的，請樂手吃飯。",
+   "show": "而且星期一晚上，店裡會準備吃的，請樂手吃飯。",
+   "pin": "而且星期一晚上，店裡會準備吃的，請樂手吃飯。"
+  }
+ ]
+]
