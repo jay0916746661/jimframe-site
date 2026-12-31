@@ -32,4 +32,5 @@ def go(n):
         f.boom(.8,.28,60); f.rumble(T[1],T[2]-T[1],.13); f.hiss(T[1],T[2]-T[1],.03,.3,.8,150,1200); f.riser(T[2]-.9,.9,.05); f.boom(T[2]+.05,.44,40,2.6); f.hiss(T[4],T[5]-T[4],.05,.1,.3); f.boom(T[4],.3); q=f.t(T[6]-T[5]); u=q/q[-1]; f.put(np.sin(2*np.pi*np.cumsum(330*(1/9.)**u)/SR)*np.minimum(1,q/.2)*(1-u)**.6,T[5],.10,rev=.5); f.rumble(T[6],D-T[6],.05); f.riser(T[8],D-T[8]-.9,.06); f.heart(T[7]+.6,3,.20,1.4); f.boom(D-1.0,.45,42,1.2)
     b,s=dict([(1,('doc',11)),(2,('doc',22)),(6,('tense',22)),(7,('tense',11)),(8,('doc',11))])[n]
     build(A+f'/tts/{n}/elevenlabs-tts-mp3/speech.mp3',D,f,A+f'/dl/bgm/bgm-cosmos_{b}/cosmos_{b}_{s}.wav',(A+f'/mix{n}_a.wav',A+f'/mix{n}_b.wav'))
-for n in map(int,sys.argv[1:] or '12678'): go(n)
+if __name__=='__main__':
+    for n in map(int,sys.argv[1:] or '12678'): go(n)
