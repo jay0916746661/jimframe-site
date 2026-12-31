@@ -32,6 +32,14 @@ if w=='thumbs':
     json.dump(dict(mix=J,commons=F,ia=IA),open('out/list.json','w'),ensure_ascii=False,indent=1)
 else:
     for s in sys.argv[2:]:
+        if s.startswith('cq:'):         # Commons 影片搜尋：縮圖＋清單
+            F={}
+            for q in s[3:].split(','):
+                q=q.replace('_',' '); d=json.loads(get('https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=9&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=420&gsrsearch='+urllib.parse.quote(q+' filetype:video')) or '{}'); F[q]=[]
+                for p in d.get('query',{}).get('pages',{}).values():
+                    I=p['imageinfo'][0]; m=I.get('extmetadata',{}); F[q].append(dict(id=p['pageid'],t=p['title'],u=I['url'],mb=round(I['size']/1e6),d=I.get('duration'),wh=(I.get('width'),I.get('height')),lic=m.get('LicenseShortName',{}).get('value'),by=re.sub('<[^>]+>','',m.get('Artist',{}).get('value',''))[:60])); get(I.get('thumburl',''),f"out/{p['pageid']}.jpg"); time.sleep(.6)
+                print(q,len(F[q]),flush=True); time.sleep(1)
+            json.dump(F,open('out/commons.json','w'),ensure_ascii=False,indent=1); continue
         if s.startswith('terms:'):      # 補抓清單縮圖，放慢
             J={}
             for t in s[6:].split(','):
@@ -46,7 +54,7 @@ else:
         if s.startswith('film:'):
             n,u=s[5:].split('=',1); ok=get(u,f'/tmp/{n}'); subprocess.run(['ffmpeg','-v','error','-y','-i',f'/tmp/{n}','-an','-r','30','-vf',"scale=-2:'min(1080,ih)'",'-c:v','libx264','-crf','21','-preset','veryfast',f'out/film_{n}.mp4']); print(n,ok,flush=True); continue
         i=s.split('-')[-1]; h=get(f'https://mixkit.co/free-stock-video/{s}/')
-        if 'Stock Video Free License' not in h or re.search(r'available under the[^.]*Restricted',h): print('SKIP',s,flush=True); continue
+        if 'Stock Video Free License' not in h or re.search(r'available under the[^.]*Restricted',h): print('SKIP',s,len(h),'Restricted' if 'Restricted' in h else 'no-licence-text',flush=True); time.sleep(3); continue
         for r in(1080,720):
             if get(f'https://assets.mixkit.co/videos/{i}/{i}-{r}.mp4',f'/tmp/{i}.mp4'): break
         else: print('NOFILE',s); continue
