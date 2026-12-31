@@ -1,2 +1,1 @@
-L-mona-9 cosy3:p
-L-leica-9 cosy3:p
+W-death-2 cosy3:s2,cosy3:s3,cosy3:s5
