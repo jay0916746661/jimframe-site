@@ -20,6 +20,7 @@ SHOTS={
 6:[(0,C('songmap',ti='1054',sub='宋朝',num=1)),(1,V('4124',2,3)),(2,V('3128',0,1.6,.38,ti='23 天',d=.5)),(3,P('dunhuang')),(4,V('1964',5,1)),(5,S('onion',to=11,at=.62,ti='中心是鐵',d=.8,off_ti=3.6)),(10,V('snfl',1.3,1.1)),(11,P('crab',ti='蟹狀星雲',d=.6)),(12,V('snfl',4.2,1)),(13,V('41180',0,1,.55)),(14,V('682',8,1)),(15,h()),(16,V('1964',8,1)),(17,S('bhfar'))],
 7:[(0,S('blackhole',to=2,ti='黑洞',d=2.4)),(2,V('bhfly2',14,1.5)),(3,C('schwarz',ti='史瓦西',sub='1915 年')),(4,V('1962',2,1)),(5,S('clocks')),(6,V('bhnasa',34.5,1)),(7,S('clocks',off=3.5)),(8,S('bh2')),(9,V('4180',2,1,.45)),(10,P('sat')),(11,V('4326',1,1,.45,ti='38 微秒',d=.4)),(12,V('41375',5,2)),(13,P('m87',ti='2019',d=.4)),(14,V('bhfall',26,2.2)),(16,S('wh',to=17,short=1))],
 8:[(0,V('4124',1,2)),(1,C('sagan',ti='卡爾・薩根',sub='寫一本小說')),(2,V('bhfly',18,2)),(3,C('thorne',ti='索恩')),(4,S('bh2')),(5,V('1622',2,1)),(6,V('43330',2,1,.4)),(7,S('wh',to=9,ti='蟲洞',d=2.3)),(9,V('4616',2,1)),(10,V('1610',1,2)),(12,C('hawking',ti='2009',sub='霍金的派對',num=1)),(13,V('682',.5,1)),(14,V('39822',6,3,.45)),(15,V('4747',5,1,ti='沒有人來',d=.3)),(16,V('22728',1,1,.4)),(17,P('ppdart')),(18,V('4396',1,1))]}
+EP='e2'; SOPT={}
 SKY1=PH+'sky1.jpg'; SKY2=PH+'sky2.jpg'
 def ex(k,photo=False):
     for q in k.split('|'):
@@ -27,7 +28,7 @@ def ex(k,photo=False):
             if os.path.exists(p): return q
     return None
 def build(n,mode):
-    s=FilmN(mode); s.V=mode=='V'; W,Hh=s.W,s.H; W0=json.load(open(A+f'/e2/w{n}.json')); D=round(DUR[n],2); s.subs=subs.align(W0,ep2.CH[n],D); T=[x[0] for x in s.subs]+[D]; at=lambda k:T[k] if not isinstance(k,tuple) else T[k[0]]+k[1]
+    s=FilmN(mode); s.V=mode=='V'; W,Hh=s.W,s.H; W0=json.load(open(A+f'/{EP}/w{n}.json')); D=round(DUR[n],2); s.subs=subs.align(W0,ep2.CH[n],D); T=[x[0] for x in s.subs]+[D]; at=lambda k:T[k] if not isinstance(k,tuple) else T[k[0]]+k[1]
     y,x=np.mgrid[0:Hh,0:W].astype(np.float32); r=np.hypot((x-W/2)/(W/2),(y-Hh/2)/(Hh/2)); s.vig2=(1-.30*np.clip((r-.55)/.9,0,1)**1.5)[...,None]
     s.shots=[]; L=SHOTS[n]; st=[at(a) for a,_ in L]+[D]; miss=[]
     for i,(a,(k,nm,o)) in enumerate(L):
@@ -48,10 +49,12 @@ def build(n,mode):
             elif nm=='bhfar': g=sc2.blackhole(46,30,8,60,-8)
             elif nm=='galaxies': g=lambda s,t,T,sw=o['sw']:sc2.galaxies(s,t,T,sw)
             elif nm in('ignite','carbon','onion') and 'at' in o: b=getattr(sc2,nm); g=lambda s,t,T,b=b,a=o['at']:b(s,t,T,a)
+            elif 'at' in o: b=sc2.SC[nm]; g=lambda s,t,T,b=b,a=o['at']:b(s,t,T,a)
             else: g=sc2.SC[nm]
             of=o.get('off',0); f=(lambda t,T,g=g,of=of,T1=T1:g(s,t+of,T1+of)); cr=SH if nm not in('blackhole','bh2','bhfar','wh') else '示意動畫，光線路徑依相對論公式計算'
             if nm=='tunnel': cr='示意動畫，解薛丁格方程式得到，穿過的部分放大畫'
             if nm=='galaxies': cr='示意動畫：先照看得見的質量算，再換成實際量到的'
+            if nm in SOPT: q_=SOPT[nm]; cr=q_.get('cr',SH); light=q_.get('light',light); low=q_.get('low',low); lay=q_.get('lay',lay)
             if nm=='clocks': light=True; low=False; lay='plain'; cr='示意動畫，比例 7：1'
         elif k=='f': h_='' if s.V else 'h'; f=s.frames(A+f'/bl/{nm}{h_}/*.jpg',0,7.9/max(2,T1)*(1 if nm=='e6' else .5),glow=.3); cr='3D 示意動畫'
         elif k=='n':

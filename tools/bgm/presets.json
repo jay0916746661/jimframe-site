@@ -63,5 +63,10 @@
     "bpm": 68,
     "keyscale": "C major",
     "caption": "instrumental, intimate cinematic space film score, solo cello melody over warm organ pads, gentle glockenspiel, soft felt piano arpeggio, slow breathing analog synth, lonely but hopeful, spacious reverb, tender resolved ending"
+  },
+  "cosmos_life": {
+    "bpm": 96,
+    "keyscale": "G major",
+    "caption": "instrumental, cinematic nature documentary score, playful marimba and kalimba ostinato, warm plucked strings, soft hand percussion, water drop textures, round double bass, flute and clarinet fragments, sense of life emerging and growing, organic and curious, blooms into full warm strings, gentle resolved ending"
   }
 }
