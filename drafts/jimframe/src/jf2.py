@@ -100,7 +100,7 @@ lyS=lambda:st('lyS',lambda:shadows(f1(ly()),1.7));lyH=lambda:st('lyH',lambda:hig
 lyP=lambda:st('lyP',lambda:sharp(sat(highs(shadows(f1(ly()),1.7)),1.35),1.6));lyX=lambda:st('lyX',lambda:sharp(sat(highs(shadows(f1(ly()),1.7)),1.35),3.6))
 lyF=lambda:st('lyF',lambda:sat(highs(shadows(f1(ly()),1.7)),1.2))
 def merge(F,t,T,A):
-    bg(F,INK);im_=ly();w,h=630,560;s=cv2.resize(im_,(w,h),interpolation=cv2.INTER_AREA);p=io((t-2.3)/.8)
+    bgi(F,'s/mrt.jpg','mrtb');im_=ly();w,h=630,560;s=cv2.resize(im_,(w,h),interpolation=cv2.INTER_AREA);p=io((t-2.3)/.8)
     for i in range(5):
         e=ea((t-.25-i*.32)/.3)
         if e<=0:continue

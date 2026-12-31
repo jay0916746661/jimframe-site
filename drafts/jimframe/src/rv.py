@@ -52,6 +52,7 @@ def B(k,big,sub='',year='',tint=True,credit='',first=False,ty=860,**q):
 # ── 實拍底：N() 字卡不再用純色底
 import os as _os
 FCL=['/tmp/vv/mx/','/home/claude/L/film/clip/'];FOOT=[];_fc={};_fi=[0]
+OX={}
 def fframe(n,t):
     """讀素材第 t 秒，cover 成 1080x1920 BGR；播完來回播"""
     c=_fc.get(n)
@@ -62,7 +63,7 @@ def fframe(n,t):
         if k!=c[2]+1:c[0].set(1,k)
         ok,x=c[0].read();c[2]=k
         if ok:
-            h,w=x.shape[:2];s=max(1080/w,1920/h);x=cv2.resize(x,(int(w*s+.5),int(h*s+.5)),interpolation=cv2.INTER_LINEAR);ox=(x.shape[1]-1080)//2;oy=(x.shape[0]-1920)//2;c[3]=x[oy:oy+1920,ox:ox+1080];l=c[3][::16,::16].mean();q=min(.95,max(.34,64/max(l,1)));c.append(q) if len(c)<6 else c.__setitem__(5,c[5]*.95+q*.05)
+            h,w=x.shape[:2];s=max(1080/w,1920/h);x=cv2.resize(x,(int(w*s+.5),int(h*s+.5)),interpolation=cv2.INTER_LINEAR);ox=int((x.shape[1]-1080)*OX.get(n,.5));oy=(x.shape[0]-1920)//2;c[3]=x[oy:oy+1920,ox:ox+1080];l=c[3][::16,::16].mean();q=min(.95,max(.34,64/max(l,1)));c.append(q) if len(c)<6 else c.__setitem__(5,c[5]*.95+q*.05)
     return c[3]
 _yy=np.arange(1920,dtype=np.float32);_dm=(1-.25*np.clip((_yy-1000)/400,0,1))[:,None,None]
 class CK(C):
