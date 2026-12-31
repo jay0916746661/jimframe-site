@@ -2,7 +2,7 @@
 import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 import random,math
-FB='/usr/share/fonts/opentype/inter/InterDisplay-SemiBold.otf'
+FB=os.path.join(os.path.dirname(os.path.abspath(__file__)),'fonts/InterDisplay-SemiBold.otf')
 def P(m): return [n for n in m.node_tree.nodes if n.type=='BSDF_PRINCIPLED'][0]
 def setp(m,**k):
     p=P(m)
