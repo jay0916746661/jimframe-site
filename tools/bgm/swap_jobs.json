@@ -518,5 +518,93 @@
   "keyscale": "C major",
   "ts": "4",
   "seed": 3160
+ },
+ "guitar-ep74-r": {
+  "media": "social/media/theguitarstory101/gs_ep74.mp4",
+  "caption": "instrumental, no vocals, live played feel, layered arrangement that builds, warm analog recording, early 1960s surf rock, spring reverb guitar with tremolo picking, driving floor toms, saxophone, turning into raw late 1970s garage punk energy",
+  "bpm": 150,
+  "keyscale": "E minor",
+  "ts": "4",
+  "seed": 3300
+ },
+ "guitar-ep75-r": {
+  "media": "social/media/theguitarstory101/gs_ep75.mp4",
+  "caption": "instrumental, no vocals, live played feel, layered arrangement that builds, warm analog recording, 1950s rock and roll double stop guitar riffs, boogie piano, slap bass, shuffling drums, cosmic analog synth pads drifting in, wonder and adventure",
+  "bpm": 144,
+  "keyscale": "Bb major",
+  "ts": "4",
+  "seed": 3310
+ },
+ "guitar-ep76-r": {
+  "media": "social/media/theguitarstory101/gs_ep76.mp4",
+  "caption": "instrumental, no vocals, live played feel, layered arrangement that builds, warm analog recording, latin rock groove, singing sustained lead guitar, congas, timbales, hammond organ, deep bass, backstage excitement",
+  "bpm": 116,
+  "keyscale": "A minor",
+  "ts": "4",
+  "seed": 3320
+ },
+ "guitar-ep77-r": {
+  "media": "social/media/theguitarstory101/gs_ep77.mp4",
+  "caption": "instrumental, no vocals, live played feel, layered arrangement that builds, warm analog recording, heavy slow doom rock groove, thick downtuned guitar riff, pounding drums, factory metal percussion, determined and triumphant",
+  "bpm": 84,
+  "keyscale": "C# minor",
+  "ts": "4",
+  "seed": 3330
+ },
+ "guitar-ep78-r": {
+  "media": "social/media/theguitarstory101/gs_ep78.mp4",
+  "caption": "instrumental, no vocals, live played feel, layered arrangement that builds, warm analog recording, 1940s country jazz guitar swing, sparkling fast clean electric guitar, brushes, upright bass, gentle clarinet, resilient and hopeful",
+  "bpm": 128,
+  "keyscale": "G major",
+  "ts": "4",
+  "seed": 3340
+ },
+ "coffee-ep60-r": {
+  "media": "social/media/coffeestory101/ep60.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, 1900s chicago ragtime with modern pulse, upright piano, clarinet, tuba bass, wood blocks, japanese koto touches, inventive laboratory curiosity",
+  "bpm": 110,
+  "keyscale": "F major",
+  "ts": "4",
+  "seed": 3350
+ },
+ "coffee-ep80-r": {
+  "media": "social/media/coffeestory101/ep80.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, warm soul jazz groove, rhodes, muted guitar, upright bass, crisp brushes, flute, curious storytelling mood",
+  "bpm": 98,
+  "keyscale": "D minor",
+  "ts": "4",
+  "seed": 3360
+ },
+ "jazz-ep88-r": {
+  "media": "social/media/jazz101/jazz_ep88.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, brilliant trumpet lead, hard bop swing, piano, walking bass, ride cymbal, short baroque style brass interlude, proud",
+  "bpm": 140,
+  "keyscale": "Bb major",
+  "ts": "4",
+  "seed": 3370
+ },
+ "jazz-ep89-r": {
+  "media": "social/media/jazz101/jazz_ep89.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, early 1990s jazz hip hop, deep upright bass riff up front, dusty boom bap drums, muted trumpet, rhodes",
+  "bpm": 92,
+  "keyscale": "D minor",
+  "ts": "4",
+  "seed": 3380
+ },
+ "jazz-ep90-r": {
+  "media": "social/media/jazz101/jazz_ep90.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, mechanical orchestra feel, marimba, vibraphone, many small percussion, warm hollow jazz guitar melody, playful interlocking rhythm",
+  "bpm": 120,
+  "keyscale": "G major",
+  "ts": "4",
+  "seed": 3390
+ },
+ "jazz-ep91-r": {
+  "media": "social/media/jazz101/jazz_ep91.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, quiet intimate piano ballad, soft brushes, upright bass, warm acoustic guitar, late night rain, tender",
+  "bpm": 72,
+  "keyscale": "Db major",
+  "ts": "4",
+  "seed": 3400
  }
 }
