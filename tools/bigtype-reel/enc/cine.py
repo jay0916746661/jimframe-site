@@ -14,7 +14,7 @@ CUTS={
 7:[(2.5,4.2,'4747',5,1,.5),(4.2,5.76,'4326',1,1,.4),(11.3,13.4,'slit',8,20,.5),(15.94,17.3,'1280',2,1,.5),(17.3,18.56,'106',3,1,.5),(22.6,25.5,'4616',2,1,.5),(30.94,33.5,'atomhq','O',1,.5),(42.3,45.2,'18308',.5,1,.35),(45.2,47.6,'3352',4,1,.5)],
 8:[(6.6,9.3,'fogsf',2,1.5,.55),(9.3,11.6,'22728',1,1,.4),(13.9,15.7,'3128',2,2,.4),(15.7,18.28,'4124',5,2,.5),(20.4,23.36,'2648',.5,1,.5),(27.0,28.94,'41180',3,1,.55),(32.4,33.68,'1962',2,1,.5),(35.0,37.0,'cosmos',5,2,.5),(37.0,38.6,'154',2,1,.4),(38.6,42.7,'cosmos',12,2.2,.5)]}
 FILM={'moonbw':'《Excursion dans la lune》，Segundo de Chomón，1908 年，公有領域','einstein':'《The Einstein Theory of Relativity》，1923 年，公有領域','atomhq':'動畫《A is for Atom》，1953 年，公有領域','slit':'真實實驗影像：Bach 等人，2013 年，CC BY 3.0','cosmos':'電腦模擬：NCSA / NASA，CC BY 3.0','fogsf':'Eugenia Loli，CC BY 3.0','lava':'USGS，公有領域','lava2':'USGS，公有領域','lavasea':'夏威夷火山國家公園，公有領域','iss':'NASA，從國際太空站拍攝','icegold':'NASA，公有領域'}
-OLD=('moonbw','einstein','atomhq'); POS={}   # 老電影的秒數在 main 之前依實際檔案填
+OLD=('moonbw','einstein','einstein_o','atomhq'); POS={}   # 老電影的秒數在 main 之前依實際檔案填
 if os.path.exists(M+'pos.json'):
     import json; POS=json.load(open(M+'pos.json'))
 def fitclip(s,p,t0,sp,k):
@@ -30,13 +30,14 @@ def fitclip(s,p,t0,sp,k):
         q=min(1080/w,1100/h) if s.V else min(1700/w,800/h); q*=1+.03*t/T; w2,h2=int(w*q),int(h*q); a=cv2.resize(a,(w2,h2),interpolation=cv2.INTER_CUBIC); o=np.zeros((s.H,s.W,3),np.float32); x=(s.W-w2)//2; y=int((s.H*.42 if s.V else 460)-h2/2); sx=max(0,-x); x=max(0,x); y=max(0,y); a=a[:,sx:sx+s.W]; o[y:y+h2,x:x+a.shape[1]]=a; return o
     return f
 def foot(s,k,t0,sp,fx,i):
+    fitE=k=='atomhq' and t0=='E'
+    if isinstance(t0,str): t0=POS[k+t0]
     p=M+k+('_o' if k=='einstein' and t0<20 else '')+'.mp4'; old=k in OLD
     if k=='einstein' and t0<20: t0=0
     if s.V: fx={'43331':.24,'18308':.60,'4180':.35,'einstein':.42}.get(k,fx)
-    fit=k=='slit' or (k=='atomhq' and t0=='E')
-    if isinstance(t0,str): t0=POS[k+t0]
+    fit=k=='slit' or fitE
     z=[(1.0,1.09),(1.10,1.0),(1.04,1.12)][i%3]
-    if old or k in('lava','lava2'): z=(1.07,1.14)
+    if old or k in('lava','lava2','bhnasa'): z=(1.10,1.17)
     g=s.clip(p,t0,sp,z,fx,.45) if not fit else fitclip(s,p,t0,sp,k)
     def f(t,T):
         im=g(t,T)/255

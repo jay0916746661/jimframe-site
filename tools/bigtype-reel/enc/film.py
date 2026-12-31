@@ -39,9 +39,9 @@ class Film:
             k=s.H/h*(z[0]+(z[1]-z[0])*t/T); M=np.array([[k,0,s.W*cx-w*k/2],[0,k,-(h*k-s.H)*.25]],np.float32); fg=cv2.warpAffine(im,M,(s.W,s.H),flags=cv2.INTER_CUBIC); hw=w*k/2; a=np.clip((hw-np.abs(x-s.W*cx))/230,0,1); a=(a*a*(3-2*a))[None,:,None]; return (bg*(1-a)+fg*a)*gain
         return f
     def clip(s,path,t0=0,speed=1,z=(1,1.06),fx=.5,fy=.5,gain=1):
-        cap=cv2.VideoCapture(path); fps=cap.get(5); st={'i':-1,'im':None}
+        cap=cv2.VideoCapture(path); fps=cap.get(5); N=max(1,int(cap.get(7))-2); st={'i':-1,'im':None}
         def f(t,T):
-            n=int((t0+t*speed)*fps)
+            n=int((t0+t*speed)*fps)%N
             if n<st['i'] or n-st['i']>60: cap.set(1,n); st['i']=n-1
             while st['i']<n:
                 ok,im=cap.read(); st['i']+=1

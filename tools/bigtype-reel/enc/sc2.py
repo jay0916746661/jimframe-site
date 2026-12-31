@@ -81,12 +81,12 @@ def spacetime(s,t,T):
     a=np.linspace(max(0,t-1.0),t,34); w=np.clip((a-1.3)/5.2,0,1); rr=3.9*(1-w**1.5*.80); an=2.3+w*7.5/(rr**.6); P=np.stack([rr*np.cos(an),hh(rr*np.cos(an),rr*np.sin(an))+.12,rr*np.sin(an)],1); x,y,z=A(P); b=np.zeros((s.H//2,s.W//2,3),np.float32)
     for j in range(len(a)): part.splat(b,[x[j]/2],[y[j]/2],[np.array([255,205,150.])*(1.4 if j==len(a)-1 else .5*(j/len(a))**2)],[7 if j==len(a)-1 else 3.5])
     return np.clip(im+part.glow(b,s.W,s.H,2),0,300)
-def galaxies(s,t,T):
+def galaxies(s,t,T,sw=None):
     """同一個星系兩種轉法：照看得見的質量（外圈慢）→ 實際量到的（外圈一樣快）"""
     if not hasattr(s,'_gx'):
         r=np.random.default_rng(8); n=26000; R=r.gamma(2.2,.62,n).clip(.05,4.2); arm=r.integers(0,2,n)*np.pi; A=arm+np.log(R+.25)*2.5+r.normal(0,.34,n)*(1.1-.12*R); s._gx=(R,A,r.normal(0,.05,n)*np.exp(-R/2),r.uniform(.3,1,n)**3,R/4.2,r)
-    R,A,Y,B,C,_=s._gx; k=2; w,h=s.W//k,s.H//k; im=np.zeros((h,w,3),np.float32); u=ease((t-T*.42)/(T*.12)); cx,cy=(.5,.40) if s.V else (.58,.44)
-    v0=1.5*np.sqrt(np.minimum(R,.8)/.8)*np.sqrt(.8/np.maximum(R,.8)); v1=1.5*np.minimum(1,R/.8)**.6; t1=T*.45; a=A-(v0/R.clip(.2))*min(t,t1)*.35-(v1/R.clip(.2))*max(0,t-t1)*.35; P=np.stack([R*np.cos(a),Y,R*np.sin(a)],1)
+    R,A,Y,B,C,_=s._gx; k=2; w,h=s.W//k,s.H//k; im=np.zeros((h,w,3),np.float32); t0=T*.45 if sw is None else sw; u=ease((t-t0)/.8); cx,cy=(.5,.40) if s.V else (.58,.44)
+    v0=1.5*np.sqrt(np.minimum(R,.8)/.8)*np.sqrt(.8/np.maximum(R,.8)); v1=1.5*np.minimum(1,R/.8)**.6; t1=t0; a=A-(v0/R.clip(.2))*min(t,t1)*.35-(v1/R.clip(.2))*max(0,t-t1)*.35; P=np.stack([R*np.cos(a),Y,R*np.sin(a)],1)
     x,y,z=cam3(P,s,.4,.62 if s.V else .52,11.2 if s.V else 9.6,44,cx,cy); xi,yi=(x/k).astype(int),(y/k).astype(int); m=(xi>0)&(xi<w-1)&(yi>0)&(yi<h-1); base=np.stack([np.interp(C,[0,.35,1],[120,190,255]),np.interp(C,[0,.35,1],[190,205,190]),np.interp(C,[0,.35,1],[255,225,140])],1); hot=np.clip((C-.5)*2.4,0,1)[:,None]*u; col=base*(1-hot*.6)+np.array([255,225,150.])*hot*1.5; np.add.at(im,(yi[m],xi[m]),(col[m]*B[m][:,None]*.62).astype(np.float32)); im=im+cv2.GaussianBlur(im,(0,0),1.6)*1.5+cv2.GaussianBlur(im,(0,0),9)*1.6+cv2.GaussianBlur(im,(0,0),30)*.8; return np.clip(up(im,s),0,300)
 def ignite(s,t,T,at=.58):
     """氣體團被壓緊 → 點亮。at＝點亮的時間比例"""
@@ -162,7 +162,7 @@ def levels(s,t,T):
     for e,c in((0,170),(4.44,120),(9.0,90)): cv2.line(L,(int(x0),int(y(e))),(int(x1),int(y(e))),(c,c,c),5,cv2.LINE_AA)
     n=int(x0+(x1-x0)*q); cv2.line(L,(int(x0),int(y(7.65))),(max(int(x0),n),int(y(7.65))),(255,214,150),9,cv2.LINE_AA); yb2=y(7.28); 
     for k in range(18): a=x0+(x1-x0)*k/18; cv2.line(L,(int(a),int(yb2)),(int(a+(x1-x0)/36),int(yb2)),(110,150,235),3,cv2.LINE_AA)
-    im=bloom(im+L.astype(np.float32),1.0,10); s.text(im,x0,y(0)+18,'碳',MED,40,(210,212,216)); s.text(im,x0,y(7.28)+14,'三顆氦合起來的能量',MED,32,(235,170,130)); s.text(im,x0,y(7.65)-62,'剛剛好的那一階',MED,40,(170,220,255),q); return np.clip(im,0,300)
+    im=bloom(im+L.astype(np.float32),1.0,10); s.text(im,x0,y(0)+18,'碳',MED,46,(210,212,216)); s.text(im,x0,y(7.28)+14,'三顆氦合起來的能量',MED,38,(235,170,130)); s.text(im,x0,y(7.65)-74,'剛剛好的那一階',MED,50,(170,220,255),q); return np.clip(im,0,300)
 SC=dict(blackhole=blackhole(),bh2=blackhole(15,9,14,70,-14),spacetime=spacetime,galaxies=galaxies,ignite=ignite,tunnel=tunnel,carbon=carbon,repel=repel,onion=onion,clocks=clocks,levels=levels)
 if __name__=='__main__':
     import time; from film2 import Film2
