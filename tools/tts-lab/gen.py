@@ -32,11 +32,12 @@ elif eng in("qwent","qwens"):
     def say(t,o):
         torch.manual_seed(11);w,sr=m.generate_voice_clone(text=X(t),language="Chinese",voice_clone_prompt=pr,max_new_tokens=int(len(t)*4.5+40));sf.write(o,np.asarray(w[0]).squeeze().astype("float32"),sr)
 O=os.path.join(os.environ["GITHUB_WORKSPACE"],"out");os.makedirs(O,exist_ok=True);R=[]
+sd=int(mode[1:] or 1);mode0=mode[0]
 for i,p in enumerate(json.load(open(os.path.join(H,sf_)))):
-    J=[(c["at"],c["say"]) for c in p] if mode=="s" else [(f"P{i}","".join(c["say"] for c in p))]
+    J=[(c["at"],c["say"]) for c in p] if mode0=="s" else [(f"P{i}","".join(c["say"] for c in p))]
     for at,t in J:
-        o=f"{O}/{eng}_{mode}_{at}.wav";t0=time.time()
-        try:say(t,o);d=sf.info(o).duration;R.append(dict(e=eng,m=mode,at=at,say=t,f=os.path.basename(o),dur=d,sec=time.time()-t0));print(at,round(d,1),round(time.time()-t0),flush=True)
+        o=f"{O}/{sf_[:-5]}_{eng}_{mode}_{at}.wav";t0=time.time()
+        try:torch.manual_seed(1000*sd+i);say(t,o);d=sf.info(o).duration;R.append(dict(e=eng,m=mode,at=at,say=t,ats=[c['at'] for c in p],f=os.path.basename(o),dur=d,sec=time.time()-t0));print(at,round(d,1),round(time.time()-t0),flush=True)
         except Exception:traceback.print_exc()
-        json.dump(R,open(f"{O}/{eng}_{mode}.json","w"),ensure_ascii=False)
+        json.dump(R,open(f"{O}/{sf_[:-5]}_{eng}_{mode}.json","w"),ensure_ascii=False)
 if not R:sys.exit(1)

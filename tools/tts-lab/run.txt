@@ -1,1 +1,8 @@
-set1 vox2:p,vox2:s
+inst0 cosy3:p,cosy3:p2
+inst1 cosy3:p,cosy3:p2
+inst2 cosy3:p,cosy3:p2
+inst3 cosy3:p,cosy3:p2
+inst4 cosy3:p,cosy3:p2
+inst5 cosy3:p,cosy3:p2
+inst6 cosy3:p,cosy3:p2
+inst7 cosy3:p,cosy3:p2
