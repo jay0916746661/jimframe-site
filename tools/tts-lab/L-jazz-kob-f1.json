@@ -1,0 +1,82 @@
+[
+ [
+  {
+   "at": "1|4",
+   "say": "領軍人物是小號手 Miles Davis，當時三十二歲。",
+   "show": "領軍人物是小號手 Miles Davis，當時 32 歲。",
+   "pin": "領軍人物是小號手 Miles Davis，當時三十二歲。"
+  },
+  {
+   "at": "1|5",
+   "say": "管樂組有兩位薩克斯風手。",
+   "show": "管樂組有兩位薩克斯風手。",
+   "pin": "管樂組有兩位薩克斯風手。"
+  },
+  {
+   "at": "1|6",
+   "say": "吹奏中音薩克斯風的是 Cannonball Adderley，",
+   "show": "吹奏中音薩克斯風的是 Cannonball Adderley，",
+   "pin": "吹奏中[y][īn]薩克[s][ī]風的是 Cannonball Adderley，"
+  },
+  {
+   "at": "1|7",
+   "say": "吹奏次中音薩克斯風的是 John Coltrane。",
+   "show": "吹奏次中音薩克斯風的是 John Coltrane。",
+   "pin": "吹奏次中音薩克斯風的是 John Coltrane。"
+  }
+ ],
+ [
+  {
+   "at": "1|10",
+   "say": "這七個人裡，除了Blue in Green一曲沒有用到中音薩克斯風，",
+   "show": "這七個人裡，除了〈Blue in Green〉一曲沒有用到中音薩克斯風，",
+   "pin": "這[q][ī]個人裡，除了Blue in Green一曲沒有用到中音[s][à]克斯風，"
+  },
+  {
+   "at": "1|11",
+   "say": "其餘曲目都是六人編制。這幾位樂手在進門前對要錄的曲子幾乎一無所知。",
+   "show": "其餘曲目都是六人編制。這幾位樂手在進門前對要錄的曲子幾乎一無所知。",
+   "pin": "其餘曲目都是六人編制。這幾位樂手在進門前對要錄的曲子幾乎一無所知。"
+  },
+  {
+   "at": "1|12",
+   "say": "他們要怎麼在兩天之內完成整張專輯？",
+   "show": "他們要怎麼在兩天之內完成整張專輯？",
+   "pin": "他們要怎麼在兩天之內完成整張專輯？"
+  }
+ ],
+ [
+  {
+   "at": "2|4",
+   "say": "分別是So What、Freddie Freeloader與Blue in Green。",
+   "show": "分別是〈So What〉、〈Freddie Freeloader〉與〈Blue in Green〉。",
+   "pin": "分別是So What、Freddie Freeloader與Blue in Green。"
+  },
+  {
+   "at": "2|5",
+   "say": "其中Blue in Green在前面四次中斷後，於第五次錄製成功。",
+   "show": "其中〈Blue in Green〉在前面四次中斷後，於第五次錄製成功。",
+   "pin": "其中Blue in Green在前面四次中斷後，[y][ú]第五次錄製成功。"
+  }
+ ],
+ [
+  {
+   "at": "2|6",
+   "say": "第二次錄音隔了五十一天，在一九五九年四月二十二日星期三下午兩點半到五點半進行。",
+   "show": "第二次錄音隔了 51 天，在 1959 年 4 月 22 日星期三下午兩點半到五點半進行。",
+   "pin": "第二次錄音隔了五十一天，在一九五九年四月二十二日星期三下午兩點半到五點半進行。"
+  },
+  {
+   "at": "2|7",
+   "say": "這天完成了 B 面的兩首長曲，",
+   "show": "這天完成了 B 面的兩首長曲，",
+   "pin": "這天完成了 B 面的兩[sh][óu]長曲，"
+  },
+  {
+   "at": "2|8",
+   "say": "分別是All Blues與Flamenco Sketches。",
+   "show": "分別是〈All Blues〉與〈Flamenco Sketches〉。",
+   "pin": "[f][ēn]別是All Blues與Flamenco Sketches。"
+  }
+ ]
+]
