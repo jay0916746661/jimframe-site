@@ -3891,20 +3891,24 @@ yt-jf-e04-t,photo,2027-01-17 13:00,social/media/jimframe/trial/jf_e04.mp4,有些
 攝影這件事｜IG @jimframe
 
 #攝影 #相機 #錄影 #冷知識 #Sony #Shorts",攝影|相機|錄影|冷知識|攝影這件事|Shorts,public,待發,,E04 相機裡面有電風扇
-yt-jf-e03-t,photo,2027-01-23 20:30,social/media/jimframe/trial/jf_e03.mp4,被叫做夜王的相機，畫素反而很低 #Shorts,"有些相機被叫做夜王，但是它的畫素，反而很低。
+yt-jf-e03-t,photo,2027-01-23 20:30,social/media/jimframe/trial/jf_e03.mp4,夜王講的是錄影：很多人不知道的第二個 ISO #Shorts,"有些相機被叫做夜王，講的大多是錄影，不是拍照。
 
-一樣大的一片，切成比較少格，每一格就比較大，收到的光也比較多。晚上錄影的時候特別有用。
+像 Sony A7S III，只有 1,200 萬畫素。一樣大的一片感光元件，格子少，每一格就大，收到的光比較多。
 
-不過如果是拍照，再把照片縮小來看，差別就沒那麼大了。
+很多人不知道的是，它的 ISO 有兩個起點。用 S-Log3 錄影，一個在 640，一個在 12,800。所以開到 12,800，雜訊反而比 10,000 還少。
 
-你晚上拍照，最怕雜訊，還是手震？
+大家常叫它雙原生 ISO，不過 Sony 官方沒有這樣叫。
 
-照片：lumoplank（CC0）、昼落ち（CC BY-SA 4.0）、Zachariah Chou（CC BY-SA 4.0）、Felix Filnkoessl（CC BY-SA 2.0）、D-Kuru（CC BY-SA 4.0）、Zairon（CC BY-SA 4.0）
+你晚上錄影，最高敢開到多少？
+
+資料：Philip Bloom、CineD 等實測
+照片：lumoplank（CC0）、Henry Söderlund（CC BY 2.0）、昼落ち（CC BY-SA 4.0）、Zairon（CC BY-SA 4.0）
+影片：Mixkit
 部分畫面為 AI 生成示意（Gemini）
 
 攝影這件事｜IG @jimframe
 
-#攝影 #夜拍 #相機 #夜景 #感光元件 #Shorts",攝影|夜拍|相機|夜景|感光元件|攝影這件事|Shorts,public,待發,,E03 夜王畫素反而低
+#攝影 #夜拍 #錄影 #A7S3 #雙原生ISO #Shorts",攝影|夜拍|錄影|A7S3|雙原生ISO|攝影這件事|Shorts,public,待發,,E03 夜王（兩個 ISO 起點）
 yt-jf-g03-t,photo,2027-01-12 20:30,social/media/jimframe/trial/jf_g03.mp4,自拍怪怪的，不一定是你的問題 #Shorts,"自拍看起來怪怪的，不一定是你的問題。
 
 你每天在鏡子裡看到的自己是左右相反的，早就看習慣了。1977 年有人做過實驗，多數人比較喜歡反過來的自己，朋友卻比較喜歡正的那一張。
@@ -3976,3 +3980,35 @@ yt-jf-g19-t,photo,2027-01-20 20:30,social/media/jimframe/trial/jf_g19.mp4,台北
 攝影這件事｜IG @jimframe
 
 #攝影 #台北 #鄧南光 #老照片 #街拍 #Shorts",攝影|台北|鄧南光|老照片|街拍|攝影這件事|Shorts,public,待發,,G19 台北相機街 90 年前
+yt-jf-h01-t,photo,2027-01-24 13:00,social/media/jimframe/trial/jf_h01.mp4,"雙原生 ISO 是什麼？開 5,000 比 4,000 乾淨 #Shorts","ISO 開高，畫面就一定比較髒嗎？不一定。
+
+一般相機把 ISO 調高，就是把訊號放大，雜訊也一起變明顯。
+
+有些相機的感光元件後面有兩條電路，一條給亮的地方，一條給暗的地方，這個就叫雙原生 ISO。像 Panasonic 的電影機 VariCam 35，兩個起點是 800 和 5,000。
+
+所以光不夠的時候，不要停在 4,000，直接切到 5,000，反而比較乾淨。
+
+先查一下，你的相機有幾個起點？
+
+資料：Panasonic 官方、Digital Cinema Society 測試
+照片：Bautsch（CC0）、Zairon（CC BY-SA 4.0）
+影片：Mixkit
+
+攝影這件事｜IG @jimframe
+
+#攝影 #錄影 #ISO #雙原生ISO #相機 #Shorts",攝影|錄影|ISO|雙原生ISO|相機|攝影這件事|Shorts,public,待發,,H01 雙原生 ISO
+yt-jf-h02-t,photo,2027-01-30 20:30,social/media/jimframe/trial/jf_h02.mp4,光圈、快門、ISO 到底差在哪？ #Shorts,"光圈、快門、ISO，三個都能讓照片變亮。差別在，每一個要付出的代價都不一樣。
+
+光圈開大：背景變糊。拍人、拍咖啡，先調它。
+快門放慢：會動的東西會糊。拍小孩、拍跳舞，先顧快門，從 1/500 秒開始試。
+ISO 開高：顆粒變多。最後才調。
+
+記一句話：不會動的先看光圈，會動的先看快門，還是太暗才加 ISO。
+
+你最常忘記調的，是哪一個？
+
+影片：Mixkit（慢快門與光軌為疊格模擬）
+
+攝影這件事｜IG @jimframe
+
+#攝影 #攝影教學 #光圈 #快門 #ISO #Shorts",攝影|攝影教學|光圈|快門|ISO|攝影這件事|Shorts,public,待發,,H02 光圈快門 ISO
