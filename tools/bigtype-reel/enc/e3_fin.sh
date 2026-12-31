@@ -1,0 +1,3 @@
+cd /home/claude/enc/e3; M=/home/claude/jimframe-site/tools/bigtype-reel/enc/mux.sh
+i=0; for t in 被鉛打敗的人 撞出來的月亮 瓶子裡的海 抄錯的字 別人吐掉的垃圾 你為什麼沒有散掉 八百六十億顆 你有一個洞; do i=$((i+1)); until grep -q "${i}V ok" batch.log; do sleep 5; done; P=../final/百科EP3_0${i}_$t; [ -f u$i.done ] && continue; bash $M k${i}V.mp4 mix${i}_a.wav mix${i}_b.wav $P 
+ffmpeg -v error -y -i ${P}_配音配樂版.mp4 -vf scale=720:-2 -c:v libx264 -preset fast -crf 27 -maxrate 800k -bufsize 2000k -c:a aac -b:a 96k -movflags +faststart ../site/www/v/u$i.mp4; ffmpeg -v error -y -ss 9 -i ${P}_配音配樂版.mp4 -frames:v 1 -vf scale=360:-2 -q:v 4 ../site/www/v/u$i.jpg; touch u$i.done; done; echo FIN
