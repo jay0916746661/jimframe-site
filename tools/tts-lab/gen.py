@@ -5,7 +5,8 @@ import numpy as np,torch,soundfile as sf
 torch.set_grad_enabled(False)
 REF=os.path.join(H,"../free-tts/refB.wav");RT="這週二、三，台北地下室有一場超狂的爵士現場。美國鋼琴家 Uri Caine，出生費城，曾獲葛萊美提名。"
 import opencc
-cv=opencc.OpenCC("t2s");S=lambda s:cv.convert(s.replace("著","着"))
+cv=opencc.OpenCC("t2s");PIN=lambda s:s.replace("即溶","[j][í][r][óng]")
+S=lambda s:cv.convert(s.replace("著","着"))
 if eng=="breezy":
     sys.path[:0]=[os.getcwd(),os.getcwd()+"/third_party/Matcha-TTS"]
     import single_inference as B
@@ -19,7 +20,7 @@ elif eng=="cosy3":
     from huggingface_hub import snapshot_download
     snapshot_download("FunAudioLLM/Fun-CosyVoice3-0.5B-2512",local_dir="c3");m=AutoModel(model_dir="c3")
     def say(t,o):
-        y=torch.cat([x["tts_speech"] for x in m.inference_zero_shot(S(t),"You are a helpful assistant.<|endofprompt|>"+S(RT),REF,stream=False)],1);sf.write(o,y[0].numpy(),m.sample_rate)
+        y=torch.cat([x["tts_speech"] for x in m.inference_zero_shot(PIN(S(t)),"You are a helpful assistant.<|endofprompt|>"+S(RT),REF,stream=False)],1);sf.write(o,y[0].numpy(),m.sample_rate)
 elif eng=="vox2":
     from voxcpm import VoxCPM
     m=VoxCPM.from_pretrained("openbmb/VoxCPM2",load_denoiser=False,optimize=False,device="cpu")
