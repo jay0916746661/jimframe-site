@@ -1,6 +1,1 @@
-film-hwa qwen17 5 0
-film-hwb qwen17 5 0
-film-hwc qwen17 5 0
-film-aja qwen17 5 0
-film-ajb qwen17 5 0
-film-ajc qwen17 5 0
+film-jump-v1 qwen17 3 all
