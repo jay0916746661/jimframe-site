@@ -32,6 +32,17 @@ if w=='thumbs':
     json.dump(dict(mix=J,commons=F,ia=IA),open('out/list.json','w'),ensure_ascii=False,indent=1)
 else:
     for s in sys.argv[2:]:
+        if s.startswith('terms:'):      # 補抓清單縮圖，放慢
+            J={}
+            for t in s[6:].split(','):
+                h=get(f'https://mixkit.co/free-stock-video/{t}/'); L=list(dict.fromkeys(re.findall(r'/free-stock-video/([a-z0-9-]+-\d+)/',h)))[:9]; J[t]=L; print(t,len(L),len(h),h[:80].replace(chr(10),' ') if not L else '',flush=True)
+                for x in L: i=x.split('-')[-1]; get(f'https://assets.mixkit.co/videos/{i}/{i}-thumb-360-0.jpg',f'out/{i}.jpg')
+                time.sleep(6)
+            json.dump(dict(mix=J),open('out/list.json','w')); continue
+        if s.startswith('ia:'):         # archive.org：挑 300MB 以下最大的 mp4
+            n,i=s[3:].split('=',1); fs=[(int(f.get('size',0)),f['name']) for f in json.loads(get('https://archive.org/metadata/'+i) or '{}').get('files',[]) if f['name'].lower().endswith('.mp4')]; print(i,fs,flush=True); fs=sorted(f for f in fs if f[0]<3.2e8) or sorted(fs)[:1]
+            if not fs: continue
+            s=f'film:{n}=https://archive.org/download/{i}/'+urllib.parse.quote(fs[-1][1])
         if s.startswith('film:'):
             n,u=s[5:].split('=',1); ok=get(u,f'/tmp/{n}'); subprocess.run(['ffmpeg','-v','error','-y','-i',f'/tmp/{n}','-an','-r','30','-vf',"scale=-2:'min(1080,ih)'",'-c:v','libx264','-crf','21','-preset','veryfast',f'out/film_{n}.mp4']); print(n,ok,flush=True); continue
         i=s.split('-')[-1]; h=get(f'https://mixkit.co/free-stock-video/{s}/')
@@ -39,4 +50,4 @@ else:
         for r in(1080,720):
             if get(f'https://assets.mixkit.co/videos/{i}/{i}-{r}.mp4',f'/tmp/{i}.mp4'): break
         else: print('NOFILE',s); continue
-        subprocess.run(['ffmpeg','-v','error','-y','-t','14','-i',f'/tmp/{i}.mp4','-an','-r','30','-vf',"scale='if(gt(iw/ih,1),-2,1080)':'if(gt(iw/ih,1),1080,-2)'",'-c:v','libx264','-crf','19','-preset','veryfast',f'out/mx{i}.mp4']); print('ok',s,flush=True); time.sleep(.5)
+        subprocess.run(['ffmpeg','-v','error','-y','-t','14','-i',f'/tmp/{i}.mp4','-an','-r','30','-vf',"scale='if(gt(iw/ih,1),-2,1080)':'if(gt(iw/ih,1),1080,-2)'",'-c:v','libx264','-crf','19','-preset','veryfast',f'out/mx{i}.mp4']); print('ok',s,flush=True); time.sleep(2.5)
