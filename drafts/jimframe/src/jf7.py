@@ -7,7 +7,7 @@ big=jf3.big
 def d3(n,hd,foot='',ss=0):
     def d(F,t,T,A):
         bg(F,INK);x=vf_('d3_'+n,t+ss)
-        m=np.minimum(1,np.minimum(np.arange(790)/60.,(789-np.arange(790))/20.))[:,None,None];b0=F[405:1195,:,:3].astype(np.float32);F[405:1195,:,:3]=(x[:,:1080]*m+b0*(1-m)).astype(np.uint8);g=C(F);title(g,t+.1,hd,64,390,950,150)
+        m=np.minimum(1,np.minimum(np.arange(790)/20.,(789-np.arange(790))/20.))[:,None,None];b0=F[405:1195,:,:3].astype(np.float32);F[405:1195,:,:3]=(x[:,:1080]*m+b0*(1-m)).astype(np.uint8);g=C(F);title(g,t+.1,hd,64,390,950,150)
         if foot:g.tx(foot,1016,1412,32,CRM,TM,al=1,a=.7,mw=950)
     d.n=1;return d
 if 1:
