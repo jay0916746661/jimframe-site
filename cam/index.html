@@ -35,9 +35,10 @@ header button[aria-pressed=true]{color:var(--ring)}
 #open{background:var(--ink);color:#151617;font-weight:700;font-size:18px;padding:0 28px;min-height:54px;border-radius:27px}
 #msg{background:#151617d9;border-radius:8px;padding:6px 12px;font-size:14px;max-width:34em}
 #tag{position:absolute;left:8px;top:8px;max-width:calc(100% - 16px);background:#151617d9;border-radius:8px;padding:5px 11px 6px;pointer-events:none}#tag b{display:block;font-size:17px;line-height:1.25}#tag span{display:block;font-size:13px;color:#d6d7d6}
+#iso{position:absolute;right:8px;bottom:8px;min-height:44px;background:#151617d9;font-size:15px;font-weight:700;padding:0 14px}#iso.on{background:var(--ink);color:#151617}
 #time{position:absolute;bottom:10px;left:10px;background:var(--rec);color:#fff;border-radius:6px;padding:2px 10px;font-size:15px;font-variant-numeric:tabular-nums}
 </style>
-<main id="finder"><div id="frame"><canvas id="gl" aria-label="即時預覽，按住可看原本畫面"></canvas><div id="lines" hidden></div><div id="blink"></div><div id="tag"><b></b><span></span></div><span id="time" hidden>0:00</span>
+<main id="finder"><div id="frame"><canvas id="gl" aria-label="即時預覽，按住可看原本畫面"></canvas><div id="lines" hidden></div><div id="blink"></div><div id="tag"><b></b><span></span></div><span id="time" hidden>0:00</span><button id="iso" hidden>ISO 關</button>
 <div id="start"><button id="open">開鏡頭</button><span id="msg">示範街景。按住畫面看原本顏色</span></div></div></main>
 <style>
 #panel{padding:8px 0 18px;display:grid;gap:8px}
@@ -113,21 +114,22 @@ let mine=[];try{mine=JSON.parse(localStorage.getItem('cam28-films')||'[]').filte
 const sets=()=>[...SETS,{id:'my',brand:'我的底片',short:'我的',films:mine}];
 const find=id=>sets().flatMap(b=>b.films).find(f=>f.id===id);
 const RATIOS=[['3:2',1.5],['4:3',4/3],['1:1',1],['9:16',16/9]];
-let S={film:'gr:7',set:'gr',f:28,r:0,grid:false,...Z};
+let S={film:'gr:7',set:'gr',f:28,r:0,grid:false,iso:0,...Z};
 try{Object.assign(S,JSON.parse(localStorage.getItem('cam28')||'{}'))}catch(e){}
-delete S.look;if(!find(S.film)){S.film='gr:7';S.set='gr'}let film=find(S.film);S.r=RATIOS[S.r]?S.r:0;
+delete S.look;if(!find(S.film)){S.film='gr:7';S.set='gr'}let film=find(S.film);S.r=RATIOS[S.r]?S.r:0;S.iso=[1,2].includes(S.iso)?S.iso:0;
 const keep=()=>{try{localStorage.setItem('cam28',JSON.stringify(S))}catch(e){}};
 const cv=$('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:false});
 const video=document.createElement('video');video.playsInline=true;video.muted=true;video.setAttribute('playsinline','');
 let hold=null,src=null,kind='demo',stream=null,facing='environment',raw=false,vmode=false,rec=null,demo=0;
 const say=t=>{$('msg').textContent=t;$('msg').hidden=!t};
-const FS=`precision highp float;varying vec2 u;uniform sampler2D t;uniform vec2 px,out_;uniform vec4 crop;uniform float k,p,s,l,wh,w,t0,b,gs,c0,g,v,q,str,ev,seed,mono,flip;uniform vec3 sh,md,hi,m;
+const FS=`precision highp float;varying vec2 u;uniform sampler2D t;uniform vec2 px,out_;uniform vec4 crop;uniform float gn,k,p,s,l,wh,w,t0,b,gs,c0,g,v,q,str,ev,seed,mono,flip;uniform vec3 sh,md,hi,m;
 float h(vec2 x){vec3 a=fract(vec3(x.xyx)*.1031);a+=dot(a,a.yzx+33.33);return fract((a.x+a.y)*a.z);}
 float n(vec2 x){vec2 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
 float sg(float x){return 1./(1.+exp(-k*(x-p)));}
 float cu(float x){float a=sg(0.),z=sg(1.);return (sg(x)-a)/(z-a);}
-void main(){vec2 uu=u;if(flip>.5)uu.x=1.-uu.x;vec2 c=crop.xy+uu*crop.zw;vec3 o=texture2D(t,c).rgb;
-vec3 bl=(texture2D(t,c+vec2(px.x,0)).rgb+texture2D(t,c-vec2(px.x,0)).rgb+texture2D(t,c+vec2(0,px.y)).rgb+texture2D(t,c-vec2(0,px.y)).rgb)*.25;
+vec3 T(vec2 c){vec3 a=texture2D(t,c).rgb;if(gn>1.001){a=pow(a,vec3(2.2));a=pow(gn*a/(1.+(gn-1.)*a),vec3(1./2.2));}return a;}
+void main(){vec2 uu=u;if(flip>.5)uu.x=1.-uu.x;vec2 c=crop.xy+uu*crop.zw;vec3 o=T(c);
+vec3 bl=(T(c+vec2(px.x,0))+T(c-vec2(px.x,0))+T(c+vec2(0,px.y))+T(c-vec2(0,px.y)))*.25;
 vec3 x=o+(o-bl)*q;if(abs(c0)>.01){vec3 wd=vec3(0.);float mm=max(out_.x,out_.y);vec2 rr=crop.zw*mm/out_*.022;float a0=h(u*out_)*6.28;for(int i=0;i<12;i++){float a=a0+float(i)*2.4;wd+=texture2D(t,c+vec2(cos(a),sin(a))*rr*sqrt((float(i)+.5)/12.)).rgb;}wd/=12.;float dl=dot(o-wd,vec3(.299,.587,.114));x+=c0>0.?vec3(dl*c0+(.5-dot(wd,vec3(.333)))*c0*.28):(wd-o)*-c0;}x=pow(max(x,0.),vec3(2.2))*exp2(ev);x*=vec3(1.+w*.22,1.,1.-w*.28)*vec3(1.+t0*.05,1.-t0*.13,1.+t0*.05);x=x*(1.+x*.12)/(1.+x*.12*step(1.,x));x=pow(x,vec3(1./2.2));
 float bm=clamp((x.b-max(x.r,x.g*.92))*2.2,0.,1.);x*=1.-bm*b*vec3(.75,.5,.28);float gm=clamp((x.g-max(x.r,x.b))*3.,0.,1.)*gs;x.b+=max(gm,0.)*.16;x.r+=gm<0.?-gm*.1:-gm*.1;
 float y=dot(x,vec3(.299,.587,.114));
@@ -152,8 +154,8 @@ function crop(a){const [W,H]=size(),z=kind==='photo'?28/S.f:24/S.f;let w=W,h=H;i
  return [(W-w)/2+ox,(H-h)/2+oy,w,h]}
 const aspect=()=>{const [W,H]=size(),r=RATIOS[S.r][1];return W>H?r:1/r};
 const eff=F=>{const p={...D,...F.p};return {...p,k:p.k*S.con,s:p.s*S.sat,w:p.w+S.warm,t:p.t+S.tint,l:p.l+S.fade,g:p.g*S.grain,v:p.v*S.vig,e:p.e+S.ev}};
-function draw(w,h,F,o={}){const L=eff(F),[W,H]=size(),c=crop(w/h);gl.viewport(0,o.y||0,w,h);
- const f=(n,x)=>gl.uniform1f(U[n],x);for(const n of ['k','p','s','l','wh','w','b','gs','q'])f(n,L[n]);f('t0',L.t);f('c0',L.c);
+function draw(w,h,F,o={}){const L=eff(F),[W,H]=size(),c=o.crop||crop(w/h);gl.viewport(0,o.y||0,w,h);
+ const f=(n,x)=>gl.uniform1f(U[n],x);for(const n of ['k','p','s','l','wh','w','b','gs','q'])f(n,L[n]);f('gn',o.gain??gain());f('t0',L.t);f('c0',L.c);
  f('g',L.g);f('v',L.v);f('str',o.raw?0:S.str);f('ev',o.raw?0:L.e);f('seed',o.seed??Math.random());f('mono',L.m?1:0);f('flip',o.flip?1:0);
  gl.uniform3fv(U.sh,L.sh);gl.uniform3fv(U.md,L.md);gl.uniform3fv(U.hi,L.hi);gl.uniform3fv(U.m,L.m||[0,0,0]);const e=Math.max(1,c[3]/h);gl.uniform2f(U.px,e/W,e/H);gl.uniform2f(U.out_,w,h);gl.uniform4f(U.crop,c[0]/W,c[1]/H,c[2]/W,c[3]/H);gl.drawArrays(gl.TRIANGLES,0,3)}
 const up=()=>{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,src)};
@@ -167,26 +169,52 @@ function tick(now){requestAnimationFrame(tick);if(!gl||!src||(!$('view').hidden|
  if(!rec&&TH.length&&fw>130&&fh>130){let t=null;const bx=$('looks').getBoundingClientRect();for(let j=0;j<TH.length&&!t;j++){const q=TH[ti++%TH.length],x=q.b.getBoundingClientRect();if(x.right>bx.left&&x.left<bx.right&&x.bottom>bx.top&&x.top<bx.bottom)t=q}if(t){draw(120,120,t.f,{flip:fl});t.k.drawImage(cv,0,fh-120,120,120,0,0,120,120)}}
  draw(fw,fh,film,{raw,flip:fl})}
 requestAnimationFrame(tick);
-function setSrc(s,k){src=s;kind=k;dirty=true;fit();$('start').hidden=k!=='demo';$('open').hidden=false}
+function setSrc(s,k){src=s;kind=k;dirty=true;fit();$('start').hidden=k!=='demo';$('open').hidden=false;isoUI()}
 const imgs=window.SAMPLES||[];
 function loadDemo(i){demo=i;const im=new Image();im.onload=()=>{if(kind==='demo'){const c=document.createElement('canvas');c.width=im.width;c.height=im.height;c.getContext('2d').drawImage(im,0,0);setSrc(c,'demo')}};im.src=imgs[i]}
+
+// 雙 ISO：網頁改不了感光元件的增益，改用連拍疊合。低＝白天，先少曝一點留住亮部再提亮；高＝夜晚，多張平均壓雜訊再提暗部
+const ISO=[['ISO 關',1,1],['低 ISO 白天',4,1],['高 ISO 夜晚',10,1.7]];let ecv=0,busyS=false;
+const isoOn=()=>kind==='cam'&&S.iso>0;
+const gain=()=>!isoOn()?1:S.iso===1?2**-ecv:ISO[2][2];
+async function setEC(){const t=stream?.getVideoTracks()[0];ecv=0;if(!t)return;try{const c=t.getCapabilities?.().exposureCompensation;if(!c||!(c.max>c.min))return;const v=S.iso===1?Math.max(c.min,-.7):Math.min(c.max,Math.max(c.min,0));await t.applyConstraints({advanced:[{exposureCompensation:v}]});const g=t.getSettings().exposureCompensation;if(S.iso===1&&g<0)ecv=Math.max(-1,g)}catch(e){}}
+function isoUI(t){$('iso').hidden=kind!=='cam';$('iso').textContent=t||ISO[S.iso][0];$('iso').classList.toggle('on',S.iso>0)}
+const nextFrame=()=>new Promise(r=>{let d=0;const f=()=>{if(!d){d=1;r()}};video.requestVideoFrameCallback?video.requestVideoFrameCallback(f):setTimeout(f,34);setTimeout(f,150)});
+function lum(d,w,h){const g=new Uint8Array(w*h);for(let i=0,j=0;i<g.length;i++,j+=4)g[i]=(d[j]*77+d[j+1]*150+d[j+2]*29)>>8;return g}
+function small(g,w,h,q){const W=w/q|0,H=h/q|0,o=new Float32Array(W*H);for(let y=0;y<H;y++)for(let x=0;x<W;x++){let s=0;for(let a=0;a<q;a+=2)for(let b=0;b<q;b+=2)s+=g[(y*q+a)*w+x*q+b];o[y*W+x]=s*4/(q*q)}return{o,W,H}}
+// 找出這張跟第一張差多少像素：先粗找，再細找
+function shift(R,G,w,h){const search=(q,cx,cy,r)=>{const A=R['s'+q]??=small(R.g,w,h,q),B=small(G,w,h,q),m=r+Math.max(Math.abs(cx),Math.abs(cy))+1,st=q>4?1:q>2?2:3;let best=1e18,bx=cx,by=cy;for(let dy=cy-r;dy<=cy+r;dy++)for(let dx=cx-r;dx<=cx+r;dx++){let e=0;for(let y=m;y<A.H-m;y+=st)for(let x=m;x<A.W-m;x+=st)e+=Math.abs(A.o[y*A.W+x]-B.o[(y+dy)*A.W+x+dx]);if(e<best){best=e;bx=dx;by=dy}}return[bx,by]};
+ let[x,y]=search(16,0,0,4);[x,y]=search(4,x*4,y*4,3);const X=x*4,Y=y*4;let best=1e18,o=[X,Y];const pts=R.pts;for(let dy=Y-4;dy<=Y+4;dy++)for(let dx=X-4;dx<=X+4;dx++){let e=0;for(const p of pts){const a=p%w+dx,b=(p/w|0)+dy;e+=a<0||b<0||a>=w||b>=h?20:Math.abs(R.g[p]-G[b*w+a])}if(e<best){best=e;o=[dx,dy]}}return o}
+function corners(g,w,h){const P=[],B=Math.max(16,Math.round(Math.sqrt(w*h/3000)));for(let y=24;y+B<h-24;y+=B)for(let x=24;x+B<w-24;x+=B){let m=0,q=0;for(let b=0;b<B;b+=3)for(let a=0;a<B;a+=3){const i=(y+b)*w+x+a,e=Math.abs(g[i+2]-g[i-2])+Math.abs(g[i+2*w]-g[i-2*w]);if(e>m){m=e;q=i}}if(m>24)P.push(q)}return P}
+// 疊合：移動的東西（路人、車）跟第一張差太多就不疊，避免殘影
+async function stack(bm,c){const w=Math.round(c[2]),h=Math.round(c[3]),k=document.createElement('canvas');k.width=w;k.height=h;const x=k.getContext('2d',{willReadFrequently:true}),read=b=>{x.drawImage(b,-Math.round(c[0]),-Math.round(c[1]));b.close?.();return x.getImageData(0,0,w,h)};
+ const im=read(bm[0]),r=im.data,R={g:lum(r,w,h)};R.pts=corners(R.g,w,h);const n=w*h,acc=new Float32Array(n*3),wt=new Float32Array(n).fill(1);for(let i=0,j=0;i<n;i++,j+=4){acc[i*3]=r[j];acc[i*3+1]=r[j+1];acc[i*3+2]=r[j+2]}
+ const Q=16,bw=Math.ceil(w/Q)+1,bh=Math.ceil(h/Q)+1;
+ for(let f=1;f<bm.length;f++){await new Promise(r=>setTimeout(r));const d=read(bm[f]).data,G=lum(d,w,h),[dx,dy]=shift(R,G,w,h),D=new Float32Array(bw*bh);
+  for(let by=0;by<bh;by++)for(let bx=0;bx<bw;bx++){let s=0,m=0,z=0;const y1=Math.min(h,by*Q+Q/2),x1=Math.min(w,bx*Q+Q/2);for(let y=Math.max(0,by*Q-Q/2);y<y1;y+=2){const b=y+dy;if(b<0||b>=h)continue;for(let a=Math.max(0,bx*Q-Q/2);a<x1;a+=2){const q=a+dx;if(q<0||q>=w)continue;const e=G[b*w+q]-R.g[y*w+a];s+=Math.abs(e);m+=e;z++}}D[by*bw+bx]=z?s/z+2.5*Math.abs(m/z):99}
+  const so=Float32Array.from(D).sort(),md=so[so.length>>1]+1.2,W=D.map(e=>Math.max(0,Math.min(1,(3*md-e)/(1.3*md))));
+  for(let y=Math.max(0,-dy),y1=Math.min(h,h-dy);y<y1;y++){const gy=y/Q,iy=gy|0,fy=gy-iy;for(let a=Math.max(0,-dx),x1=Math.min(w,w-dx);a<x1;a++){const gx=a/Q,ix=gx|0,fx=gx-ix,p=iy*bw+ix,v=(W[p]*(1-fx)+W[p+1]*fx)*(1-fy)+(W[p+bw]*(1-fx)+W[p+bw+1]*fx)*fy;if(v<.02)continue;const i=y*w+a,j=((y+dy)*w+a+dx)*4;acc[i*3]+=d[j]*v;acc[i*3+1]+=d[j+1]*v;acc[i*3+2]+=d[j+2]*v;wt[i]+=v}}}
+ const g=gain(),L=new Float32Array(4097);for(let i=0;i<=4096;i++){const v=(i/4096)**2.2;L[i]=255*(g*v/(1+(g-1)*v))**(1/2.2)}
+ for(let i=0,j=0;i<n;i++,j+=4){const s=4096/255/wt[i],t=((i*7919)%64)/64;for(let q=0;q<3;q++)r[j+q]=L[acc[i*3+q]*s+.5|0]+t}x.putImageData(im,0,0);return k}
+async function grab(c){const N=ISO[S.iso][1],B=[];isoUI('拿穩…');for(let i=0;i<N;i++){B.push(await createImageBitmap(video));if(i<N-1)await nextFrame()}isoUI('沖洗中…');await new Promise(r=>setTimeout(r,30));return stack(B,c)}
+$('iso').onclick=async()=>{if(rec||busyS)return;S.iso=(S.iso+1)%3;keep();isoUI();await setEC();dirty=true};
 const wantDemo=()=>film.p.m?1:0;
 // 鏡頭
 function stop(){stream?.getTracks().forEach(t=>t.stop());stream=null}
 async function openCam(){if(!navigator.mediaDevices?.getUserMedia)return noCam();say('等你按允許…');$('start').hidden=false;
  try{stop();stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:facing},width:{ideal:1920},height:{ideal:1440},frameRate:{ideal:30}}});
   video.srcObject=stream;await video.play();for(let i=0;i<60&&!video.videoWidth;i++)await new Promise(r=>setTimeout(r,50));const f=stream.getVideoTracks()[0].getSettings().facingMode;if(f)facing=f;else if(!/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent))facing='user';
-  setSrc(video,'cam');$('flip').hidden=false;$('flip').textContent='翻轉'}catch(e){stop();if(src===video){kind='demo';loadDemo(wantDemo())}noCam(e)}}
+  setSrc(video,'cam');setEC();$('flip').hidden=false;$('flip').textContent='翻轉'}catch(e){stop();if(src===video){kind='demo';loadDemo(wantDemo())}noCam(e)}}
 function noCam(e){$('start').hidden=false;say(e?.name==='NotFoundError'?'這台裝置找不到鏡頭。可以用右下角「選照片」試風格。':e?.name==='NotReadableError'?'鏡頭正被別的程式用著，關掉它再按一次。':'這裡開不了鏡頭。請用手機的 Chrome 或 Safari 打開這一頁；在 Claude app 裡，先按右下角「選照片」現拍一張來套。')}
 video.addEventListener('resize',fit);
-$('open').onclick=openCam;$('flip').onclick=()=>{if(rec)return;if(kind==='cam')facing=facing==='user'?'environment':'user';openCam()};
+$('open').onclick=openCam;$('flip').onclick=()=>{if(rec||busyS)return;if(kind==='cam')facing=facing==='user'?'environment':'user';openCam()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&kind==='cam')video.play().catch(()=>{})});
-$('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f||rec)return;try{const u=URL.createObjectURL(f),im=new Image();im.src=u;await im.decode();const k=Math.min(1,3000/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=im.naturalWidth*k;c.height=im.naturalHeight*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);stop();$('flip').hidden=false;$('flip').textContent='回鏡頭';setSrc(c,'photo');$('open').hidden=true;$('start').hidden=false;say('按快門就會存進底片。');setTimeout(()=>{if(kind==='photo')$('start').hidden=true},2500)}catch(x){$('start').hidden=false;say('這張照片打不開，換一張 JPG 或 PNG 試試。')}};
+$('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f||rec||busyS)return;try{const u=URL.createObjectURL(f),im=new Image();im.src=u;await im.decode();const k=Math.min(1,3000/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=im.naturalWidth*k;c.height=im.naturalHeight*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);stop();$('flip').hidden=false;$('flip').textContent='回鏡頭';setSrc(c,'photo');$('open').hidden=true;$('start').hidden=false;say('按快門就會存進底片。');setTimeout(()=>{if(kind==='photo')$('start').hidden=true},2500)}catch(x){$('start').hidden=false;say('這張照片打不開，換一張 JPG 或 PNG 試試。')}};
 // 拍照、錄影
 const shots=[];let cur=0;
-async function snap(){if(!gl||!src)return;const a=aspect(),c=crop(a),lim=Math.min(4096,gl.getParameter(gl.MAX_TEXTURE_SIZE)),up2=Math.max(1,1600/Math.max(c[2],c[3])),k=Math.min(up2,lim/Math.max(c[2],c[3])),w=Math.round(c[2]*k),h=Math.round(c[3]*k);
- cv.width=w;cv.height=h;up();draw(w,h,film);const o=document.createElement('canvas');o.width=w;o.height=h;o.getContext('2d').drawImage(cv,0,0);cv.width=fw;cv.height=fh;draw(fw,fh,film,{flip:src===video&&facing==='user'});
- $('blink').animate?.([{opacity:1},{opacity:0}],{duration:180});navigator.vibrate?.(15);
+async function snap(){if(!gl||!src||busyS)return;const a=aspect(),c=crop(a);let st=null;if(isoOn()&&src===video){busyS=true;$('blink').animate?.([{opacity:1},{opacity:0}],{duration:180});try{st=await grab(c)}catch(e){console.warn(e)}busyS=false;isoUI()}const lim=Math.min(4096,gl.getParameter(gl.MAX_TEXTURE_SIZE)),up2=Math.max(1,1600/Math.max(c[2],c[3])),k=Math.min(up2,lim/Math.max(c[2],c[3])),w=Math.round(c[2]*k),h=Math.round(c[3]*k);
+ cv.width=w;cv.height=h;const live=src;if(st)src=st;up();draw(w,h,film,st?{crop:[0,0,st.width,st.height],gain:1}:{});src=live;if(st)up();const o=document.createElement('canvas');o.width=w;o.height=h;o.getContext('2d').drawImage(cv,0,0);cv.width=fw;cv.height=fh;draw(fw,fh,film,{flip:src===video&&facing==='user'});
+ if(!st)$('blink').animate?.([{opacity:1},{opacity:0}],{duration:180});navigator.vibrate?.(15);
  const b=await new Promise(r=>o.toBlob(r,'image/jpeg',.93));add(b,'jpg')}
 function add(b,ext,label){const d=new Date(),z=n=>String(n).padStart(2,'0');shots.unshift({b,ext,u:URL.createObjectURL(b),n:`${(label||film.brand+'_'+film.n).replace(/[^\w\u4e00-\u9fff]+/g,'-').replace(/-+$/,'')}_${d.getFullYear()}${z(d.getMonth()+1)}${z(d.getDate())}_${z(d.getHours())}${z(d.getMinutes())}${z(d.getSeconds())}.${ext}`});cur=0;roll()}
 const el=(s,big)=>{const e=document.createElement(s.ext==='jpg'?'img':'video');e.src=s.u;if(s.ext!=='jpg'){e.muted=!big;e.playsInline=true;e.controls=!!big;e.loop=true}else e.alt='拍好的照片';return e};
@@ -197,7 +225,7 @@ function startRec(){if(!cv.captureStream||!window.MediaRecorder){$('start').hidd
  rec.ondataavailable=e=>e.data.size&&ch.push(e.data);const iv=setInterval(()=>{const s=(Date.now()-t0)/1000|0;$('time').textContent=(s/60|0)+':'+String(s%60).padStart(2,'0')},250);
  rec.onstop=()=>{clearInterval(iv);$('time').hidden=true;$('shutter').classList.remove('on');const m=(ty||'').split(';')[0];rec=null;fit();if(ch.length)add(new Blob(ch,{type:m}),m.includes('mp4')?'mp4':'webm')};
  rec.start(500);$('time').textContent='0:00';$('time').hidden=false;$('shutter').classList.add('on')}
-const fire=()=>vmode?(rec?rec.stop():startRec()):snap();
+const fire=()=>vmode?(rec?rec.stop():busyS||startRec()):snap();
 $('shutter').onclick=fire;$('mode').onclick=()=>{if(rec)return;vmode=!vmode;ui()};
 // 底片
 let dl=null,saveSeq=0;(async()=>{try{dl=await window.claude?.use?.('downloads')}catch(e){}})();
@@ -219,7 +247,7 @@ function ndraw(cx,k){const [,W,H]=NR[N.r],C=cells(k);cx.canvas.width=W*k;cx.canv
 const nprev=()=>ndraw($('nc').getContext('2d'),1);
 function nui(){$('nsets').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===N.set));$('nrat').textContent=NR[N.r][0];$('nname').setAttribute('aria-pressed',N.name)}
 function nset(s){N.set=s;N.ids=s==='my'?[...mine.map(f=>f.id),...PICK.mix].slice(0,9):[...PICK[s]];nprev();nui()}
-function nopen(){if(!gl||!src||rec||src===video&&video.readyState<2)return;hold=performance.now();const [w,h]=size(),c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(src,0,0,w,h);old=src;src=c;$('nine').hidden=false;
+function nopen(){if(!gl||!src||rec||busyS||src===video&&video.readyState<2)return;hold=performance.now();const [w,h]=size(),c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(src,0,0,w,h);old=src;src=c;$('nine').hidden=false;
  $('nsets').replaceChildren(...[['mix','混搭'],['gr','GR'],['leica','Leica'],['fuji','Fujifilm'],...(mine.length?[['my','我的']]:[])].map(([i,n])=>{const b=document.createElement('button');b.textContent=n;b.dataset.s=i;b.onclick=()=>nset(i);return b}));nset(N.set==='my'&&!mine.length?'mix':N.set)}
 function nclose(){if(old)src=old;old=null;hold=null;$('nine').hidden=true;cv.width=fw;cv.height=fh;dirty=true}
 $('nine9').onclick=nopen;$('nback').onclick=nclose;$('nrat').onclick=()=>{N.r=(N.r+1)%3;nprev();nui()};$('nname').onclick=()=>{N.name=!N.name;nprev();nui()};
