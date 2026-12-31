@@ -7,7 +7,7 @@ sc,T,fps,W=sys.argv[1],float(sys.argv[3]),int(sys.argv[4]),int(sys.argv[5]); LAN
 spp=int(os.environ.get('SPP',16)); i,n=map(int,os.environ.get('CH','0/1').split('/')); N=round(T*fps)
 ease=lambda x:x*x*(3-2*x)
 def look(o,to): o.rotation_euler=(Vector(to)-o.location).to_track_quat('-Z','Y').to_euler()
-s=getattr(scenes,{'e3':'s3','e4':'s4','e5':'s5','e7':'s7','e8':'s8','e1':'s1','e9':'s9'}[sc])(W,Hh,spp)
+s=getattr(scenes,{'e3':'s3','e4':'s4','e5':'s5','e7':'s7','e8':'s8','e1':'s1','e9':'s9','e6':'s6'}[sc])(W,Hh,spp)
 c=s.camera; s.cycles.use_animated_seed=True
 if sc=='e3':
     c.data.lens=24; birds=[o for o in bpy.data.objects if o.name.startswith('pe')]; z0=[b.rotation_euler.z for b in birds]; p0=[b.location.copy() for b in birds]
@@ -65,6 +65,18 @@ elif sc=='e8':
             d=p-core; a=t*.35/max(1,d.length*.5); r=d.length*(1-.0*esc); q=Vector((d.x*math.cos(a)-d.y*math.sin(a),d.x*math.sin(a)+d.y*math.cos(a),d.z)); w=core+q*(1+1.9*esc); d2=w-c.location; v.co=w if d2.length>3.2 else Vector((0,-60,0))
         e.data.update(); fog.inputs['Density'].default_value=.050*(1-.88*esc)
         c.location=(-1.2+1.2*u,-3.0+3.2*u,.9+.7*u); look(c,(.1,13,2.7))
+elif sc=='e6':
+    c.data.lens=36; O={k:bpy.data.objects[k] for k in('p1','n1','p2','n2')}; fl=[o for o in bpy.data.objects if o.type=='LIGHT' and o.name.startswith('flash')][0]
+    e_=lambda t,a,d:ease(min(1,max(0,(t/T-a)/d)))
+    def upd(t):
+        j1,j2=e_(t,.08,.24),e_(t,.48,.22); R=.5
+        for g,(a,b) in ((-1,('p1','n1')),(1,('p2','n2'))):
+            cx=g*(1.75*(1-j2)+R*.62*j2); cz=g*.35*(1-j2); th=t*(.5+1.1*j1)*g+(0 if g<0 else 1.2)
+            sp=1.25*(1-j1)+R*.86*j1; v=Vector((math.cos(th)*sp,math.sin(th)*sp*.55,math.sin(th)*sp*.8))
+            if j2>0: w=Vector((0,.5*R*1.0*g,R*.86)); w.rotate(__import__('mathutils').Euler((t*.9,t*.5,0))); v=v*(1-j2)+w*j2
+            for k,q in((a,1),(b,-1)): O[k].location=Vector((cx,0,cz))+v*q; O[k].rotation_euler=(t*.8*q,t*.6,g*t*.5)
+        f=math.exp(-((t/T-.31)/.018)**2)*.55+math.exp(-((t/T-.695)/.024)**2)*1.5; fl.data.energy=2600*f+30
+        u=ease(t/T); an=-.35+.75*t/T; r=9.2-3.6*u; c.location=(r*math.sin(an),-r*math.cos(an),1.3-.9*u); look(c,(0,0,0)); c.data.dof.focus_distance=r-.5
 elif sc=='e9':
     c.data.lens=30
     def upd(t):
@@ -73,7 +85,7 @@ elif sc=='e1':
     c.data.lens=46
     def upd(t):
         u=ease(t/T); c.location=(-.9+1.35*u,-5.8+4.2*u,2.4-1.45*u); look(c,(.45+.28*u,2.4-.2*u,.45+.10*u)); c.data.dof.focus_distance=(Vector((.75,1.7,.52))-c.location).length
-if LAND: c.data.lens={'e3':27,'e4':40,'e5':33,'e9':38,'e7':36,'e8':38,'e1':70}[sc]
+if LAND: c.data.lens={'e3':27,'e4':40,'e5':33,'e9':38,'e6':44,'e7':36,'e8':38,'e1':70}[sc]
 os.makedirs(OUT,exist_ok=True)
 only=os.environ.get('ONLY'); fr=[int(float(k)*fps) for k in only.split(',')] if only else range(N*i//n,N*(i+1)//n)
 for k in fr:

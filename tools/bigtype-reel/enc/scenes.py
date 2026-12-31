@@ -214,6 +214,19 @@ def s9(W=1280,H=720,spp=96):
     sph((0,0,0),.05,emi('nuc',(1,.75,.45),20),32); light('POINT',(0,0,0),(0,0,1),60,(1,.6,.3),.1)
     prim('plane',(0,0,-3.5),mat('fl',(.012,.013,.017),.10),size=120,smooth=False)
     cam((0,-9.5,1.6),(0,0,0),42,1.6,(0,-.6,0)); return s
+def s6(W=1280,H=720,spp=96):
+    """第一道菜：質子與中子先兩兩相黏，再黏成氦核"""
+    s=reset(W,H,spp); world((.010,.007,.006),1); random.seed(6)
+    def ball(n,c1,c2,es):
+        m=mat('m'+n,c1,.22,coat=1,noisecol=(3.2,c1,c2),bump=(6,.10,.03)); p=[x for x in m.node_tree.nodes if x.type=='BSDF_PRINCIPLED'][0]; p.inputs['Emission Color'].default_value=(*c2,1); p.inputs['Emission Strength'].default_value=es
+        o=sph((0,0,0),.5,m,64); o.name=n; return o
+    ball('p1',(.70,.13,.015),(1,.28,.03),.60); ball('n1',(.035,.055,.10),(.12,.22,.45),.10); ball('p2',(.70,.13,.015),(1,.28,.03),.60); ball('n2',(.035,.055,.10),(.12,.22,.45),.10)
+    P=[(random.uniform(-9,9),random.uniform(-2,14),random.uniform(-6,6)) for _ in range(2600)]
+    instance(P,prim('ico_sphere',(0,0,0),emi('emb',(1,.30,.05),5),radius=.010,subdivisions=1),'em')
+    volbox((30,30,20),(0,5,0),.007,(1,.75,.55),.35,noise=None)
+    L=light('POINT',(0,-.3,0),(0,0,0),0,(1,.62,.30),.4); L.name='flash'
+    light('AREA',(-5,-3,5),(0,0,0),170,(1,.55,.25),2); light('AREA',(6,2,2),(0,0,0),300,(.35,.55,1),3); light('AREA',(0,7,-4),(0,0,0),110,(1,.35,.10),5)
+    cam((0,-8,1.0),(0,0,0),50,1.8,(0,-.5,0)); return s
 if __name__=='__main__':
     n=sys.argv[1]; k=float(sys.argv[2]) if len(sys.argv)>2 else 1; spp=int(sys.argv[3]) if len(sys.argv)>3 else 96
     globals()[n](int(1280*k),int(720*k),spp); go(f'/home/claude/enc/b3d/{n}.png')
