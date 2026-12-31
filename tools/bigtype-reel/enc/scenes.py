@@ -193,6 +193,27 @@ def s1(W=1280,H=720,spp=128):
     p=(.75,2.15,.52); sph(p,.034,emi('p',(1,.42,.09),7),32).visible_shadow=False; sph(p,.20,emi_h(),48).visible_shadow=False; light('POINT',p,(0,0,0),70,(1,.40,.08),.05)
     light('AREA',(-6,11,6),(0,3,0),150,(.55,.75,1),7); light('AREA',(6,12,3),(0,3,.3),70,(.8,.95,1),5)
     cam((-.5,-4.6,2.0),(.55,2.4,.50),72,1.4,(.75,1.5,.55)); return s
+def s9(W=1280,H=720,spp=96):
+    """電子雲（3d z2），公式移植自 Jim 的「深題目 3D 實驗室」SIMS.orbital"""
+    s=reset(W,H,spp); world((.003,.004,.008),1); random.seed(5)
+    f=lambda r,c:r**4*(3*c*c-1)**2*math.exp(-2*r/3); Rm=22; mx=0
+    for i in range(40000):
+        x,y,z=[random.uniform(-Rm,Rm) for _ in range(3)]; r=math.sqrt(x*x+y*y+z*z)+1e-6; mx=max(mx,f(r,z/r))
+    A=[];B=[];S=.15
+    while len(A)+len(B)<110000:
+        x,y,z=[random.uniform(-Rm,Rm) for _ in range(3)]; r=math.sqrt(x*x+y*y+z*z)+1e-6
+        if random.random()*mx<f(r,z/r): (A if 3*(z/r)**2>1 else B).append((x*S,y*S,z*S))
+    # 每顆亮度不同：多數很暗，少數很亮，才有塵埃光感
+    def pm(n,c1,c2):
+        m=emi(n,c1,1); T=m.node_tree; e=[k for k in T.nodes if k.type=='EMISSION'][0]; o=T.nodes.new('ShaderNodeObjectInfo'); pw=T.nodes.new('ShaderNodeMath'); pw.operation='POWER'; pw.inputs[1].default_value=9
+        mu=T.nodes.new('ShaderNodeMath'); mu.operation='MULTIPLY_ADD'; mu.inputs[1].default_value=7; mu.inputs[2].default_value=.16
+        mxn=T.nodes.new('ShaderNodeMix'); mxn.data_type='RGBA'; q=[k for k in mxn.inputs if k.type=='RGBA']; q[0].default_value=(*c1,1); q[1].default_value=(*c2,1)
+        L=T.links.new; L(o.outputs['Random'],pw.inputs[0]); L(pw.outputs[0],mu.inputs[0]); L(mu.outputs[0],e.inputs['Strength']); L(pw.outputs[0],mxn.inputs[0]); L([k for k in mxn.outputs if k.type=='RGBA'][0],e.inputs['Color']); return m
+    instance(A,prim('ico_sphere',(0,0,0),pm('oa',(1,.20,.02),(1,.55,.2)),radius=.0075,subdivisions=1),'cA')
+    instance(B,prim('ico_sphere',(0,0,0),pm('ob',(.04,.16,1),(.3,.6,1)),radius=.0075,subdivisions=1),'cB')
+    sph((0,0,0),.05,emi('nuc',(1,.75,.45),20),32); light('POINT',(0,0,0),(0,0,1),60,(1,.6,.3),.1)
+    prim('plane',(0,0,-3.5),mat('fl',(.012,.013,.017),.10),size=120,smooth=False)
+    cam((0,-9.5,1.6),(0,0,0),42,1.6,(0,-.6,0)); return s
 if __name__=='__main__':
     n=sys.argv[1]; k=float(sys.argv[2]) if len(sys.argv)>2 else 1; spp=int(sys.argv[3]) if len(sys.argv)>3 else 96
     globals()[n](int(1280*k),int(720*k),spp); go(f'/home/claude/enc/b3d/{n}.png')
