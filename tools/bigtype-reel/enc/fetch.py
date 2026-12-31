@@ -48,7 +48,7 @@ else:
                 time.sleep(6)
             json.dump(dict(mix=J),open('out/list.json','w')); continue
         if s.startswith('ia:'):         # archive.org：挑 300MB 以下最大的 mp4
-            n,i=s[3:].split('=',1); fs=[(int(f.get('size',0)),f['name']) for f in json.loads(get('https://archive.org/metadata/'+i) or '{}').get('files',[]) if f['name'].lower().endswith('.mp4')]; print(i,fs,flush=True); fs=sorted(f for f in fs if f[0]<3.2e8) or sorted(fs)[:1]
+            n,i=s[3:].split('=',1); fs=[(int(f.get('size',0)),f['name']) for f in json.loads(get('https://archive.org/metadata/'+i) or '{}').get('files',[]) if f['name'].lower().endswith('.mp4')]; print(i,fs,json.loads(get('https://archive.org/metadata/'+i)).get('metadata',{}).get('licenseurl'),flush=True); fs=sorted(f for f in fs if f[0]<3.2e8) or sorted(fs)[:1]
             if not fs: continue
             s=f'film:{n}=https://archive.org/download/{i}/'+urllib.parse.quote(fs[-1][1])
         if s.startswith('film:'):
