@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # 守完 5 小時後自己排下一班（GitHub 定時常漏跑，12/11–12/12 曾空窗 10 小時）
 
 concurrency:
   group: ig-poster
@@ -43,7 +44,10 @@ jobs:
           cd tools/meta-poster
           if [ "${{ github.event.inputs.mode }}" = "check" ]; then python ig_publish.py --check; exit $?; fi
           ROUNDS=60
+          START=$(date +%s)
           for i in $(seq 1 $ROUNDS); do
+            # 守到 5 小時就收工，不撞 330 分鐘逾時（以前每次都被判「失敗」）
+            if [ $(( $(date +%s) - START )) -ge 18000 ]; then echo "已守滿 5 小時，收工"; break; fi
             # 每輪先拉最新佇列，已發的不會重發（11/2 坂本 EP01 重複事件）
             git pull -q --rebase origin main || true
             python ig_publish.py || true
@@ -55,3 +59,8 @@ jobs:
             fi
             if [ $i -lt $ROUNDS ]; then sleep 300; fi
           done
+      - name: 排下一班（接力守，不靠 GitHub 定時）
+        if: always() && github.event.inputs.mode != 'check'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ig-poster.yml --repo "${{ github.repository }}" --ref main -f mode=post || echo "排下一班失敗，等定時觸發"

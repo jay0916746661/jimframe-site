@@ -29,7 +29,7 @@ jobs:
     timeout-minutes: 30
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - name: 取出程式與頁面（不下載 photos／videos／social/media）
         uses: actions/checkout@v4
@@ -55,5 +55,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # 12/10–12/12 間歇失敗：剛上傳的包查不到（Fetching artifact metadata failed）或卡在 syncing_files 逾時。
+      # 失敗就等 45 秒自動重試一次。
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: 等 45 秒再重試
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
