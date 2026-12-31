@@ -1,2 +1,2 @@
-instd0 cosy3:p,cosy3:p2,cosy3:p3
-L-coffee-brazil-990 cosy3:p,cosy3:p2,cosy3:p3
+Lfix5 cosy3:p,cosy3:p2
+Lfix6 cosy3:p,cosy3:p2
