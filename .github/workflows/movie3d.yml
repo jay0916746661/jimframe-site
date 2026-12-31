@@ -1,0 +1,46 @@
+name: 電影頻道 3D 鏡頭
+# 只在 movie-long-tts 分支、tools/movie3d/run.txt 有改動時跑 Blender 算圖。只產生圖檔，不發布、不改佇列。
+on:
+  push:
+    branches: [movie-long-tts]
+    paths: [tools/movie3d/run.txt]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/movie3d, persist-credentials: false }
+      - id: p
+        run: |
+          python3 - <<'P' >> "$GITHUB_OUTPUT"
+          import json
+          J=[]
+          for l in open("tools/movie3d/run.txt"):
+              l=l.split()
+              if l and l[0][0]!="#":J+=[dict(s=l[0],a=i,n=int(l[1])) for i in range(int(l[1]))]
+          print("jobs="+json.dumps(J))
+          P
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        j: ${{ fromJSON(needs.plan.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/movie3d, persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 libice6
+          pip install -q bpy==5.3.1 numpy || pip install -q bpy numpy
+      - run: cd tools/movie3d && python3 sc.py ${{ matrix.j.s }} ${{ matrix.j.a }} ${{ matrix.j.n }} 2>&1 | grep -vE "Saved|Fra:" | tail -40; ls rd/${{ matrix.j.s }} | wc -l; test -n "$(ls rd/${{ matrix.j.s }})"
+      - uses: actions/upload-artifact@v4
+        with: { name: "${{ matrix.j.s }}-${{ matrix.j.a }}", path: tools/movie3d/rd, retention-days: 5 }

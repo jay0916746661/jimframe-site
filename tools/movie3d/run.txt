@@ -1,0 +1,14 @@
+# 每行：鏡頭 分幾份
+catch 2
+miss 1
+glue 1
+ring 2
+shut 1
+orbit 2
+key 2
+iext 2
+ifix 3
+iwld 3
+sink 1
+kick 1
+helm 1
