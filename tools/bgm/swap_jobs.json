@@ -382,5 +382,141 @@
   "keyscale": "G major",
   "ts": "4",
   "seed": 1500
+ },
+ "coffee-tp13-r": {
+  "media": "social/media/coffeestory101/tp13.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, mid 2000s taipei city pop groove, bright electric piano, funky clean guitar, round bass, crisp drums, handclaps, urban morning energy",
+  "bpm": 104,
+  "keyscale": "Eb major",
+  "ts": "4",
+  "seed": 3000
+ },
+ "coffee-ep76-r": {
+  "media": "social/media/coffeestory101/ep76.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, 1930s taiwanese colonial era cafe music, violin, accordion, plucked bass, wood percussion, nostalgic mountain town, bittersweet",
+  "bpm": 88,
+  "keyscale": "D minor",
+  "ts": "4",
+  "seed": 3010
+ },
+ "coffee-ep66-r": {
+  "media": "social/media/coffeestory101/ep66.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, inventive retro kitchen groove, muted trumpet, vibraphone, walking bass, brushed drums, curious and playful",
+  "bpm": 112,
+  "keyscale": "F major",
+  "ts": "4",
+  "seed": 3020
+ },
+ "coffee-tp14-r": {
+  "media": "social/media/coffeestory101/tp14.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, late 1990s taiwan pop instrumental, warm piano, nylon guitar, soft strings, steady drums, optimistic everyday life",
+  "bpm": 92,
+  "keyscale": "G major",
+  "ts": "4",
+  "seed": 3030
+ },
+ "coffee-ep83-r": {
+  "media": "social/media/coffeestory101/ep83.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, bold indie funk, dry drum break, fuzzy bass, rhodes, sparse guitar stabs, confident underdog swagger",
+  "bpm": 98,
+  "keyscale": "E minor",
+  "ts": "4",
+  "seed": 3040
+ },
+ "coffee-ep51-r": {
+  "media": "social/media/coffeestory101/ep51.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, 17th century english chamber folk with modern pulse, harpsichord, lute, cello pizzicato, frame drum, scholarly and lively",
+  "bpm": 96,
+  "keyscale": "A minor",
+  "ts": "4",
+  "seed": 3050
+ },
+ "coffee-tp15-r": {
+  "media": "social/media/coffeestory101/tp15.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, 1950s taipei western restaurant lounge, tender tango rhythm, violin, piano, double bass, bandoneon, elegant black and white film mood",
+  "bpm": 84,
+  "keyscale": "C minor",
+  "ts": "4",
+  "seed": 3060
+ },
+ "coffee-ep87-r": {
+  "media": "social/media/coffeestory101/ep87.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, sunny summer bossa funk, nylon guitar, shaker, congas, bright brass hits, slap of upright bass, ice cold refreshing",
+  "bpm": 116,
+  "keyscale": "D major",
+  "ts": "4",
+  "seed": 3070
+ },
+ "coffee-ep68-r": {
+  "media": "social/media/coffeestory101/ep68.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, weightless space age lounge, warm analog synth arpeggio, vibraphone, soft electronic drums, double bass, wonder and lift off",
+  "bpm": 100,
+  "keyscale": "B minor",
+  "ts": "4",
+  "seed": 3080
+ },
+ "coffee-tp16-r": {
+  "media": "social/media/coffeestory101/tp16.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, 1960s rhythm and blues bar band, hammond organ, twangy guitar, tenor sax riff, driving drums, neon night street",
+  "bpm": 118,
+  "keyscale": "G minor",
+  "ts": "4",
+  "seed": 3090
+ },
+ "coffee-ep58-r": {
+  "media": "social/media/coffeestory101/ep58.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, gold rush americana, banjo, fiddle, stomping kick, acoustic guitar, harmonica far behind, adventurous and hopeful",
+  "bpm": 108,
+  "keyscale": "D major",
+  "ts": "4",
+  "seed": 3100
+ },
+ "coffee-ep75-r": {
+  "media": "social/media/coffeestory101/ep75.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, edo japan meets modern lofi groove, shamisen plucks, shakuhachi, koto, taiko hits, warm upright bass, wry humour",
+  "bpm": 90,
+  "keyscale": "E minor",
+  "ts": "4",
+  "seed": 3110
+ },
+ "guitar-ep69-r": {
+  "media": "social/media/theguitarstory101/gs_ep69.mp4",
+  "caption": "instrumental, no vocals, live played feel, layered arrangement that builds, warm analog recording, early 1950s jump blues swing, bold hollow electric guitar lead with P-90 pickups, brass stabs, upright walking bass, snappy drums, glamorous show off",
+  "bpm": 120,
+  "keyscale": "A major",
+  "ts": "4",
+  "seed": 3120
+ },
+ "guitar-ep70-r": {
+  "media": "social/media/theguitarstory101/gs_ep70.mp4",
+  "caption": "instrumental, no vocals, live played feel, layered arrangement that builds, warm analog recording, russian romani seven string guitar romance, passionate nylon and steel guitar runs, violin, accordion, hand percussion, slow start then faster dance",
+  "bpm": 96,
+  "keyscale": "G minor",
+  "ts": "4",
+  "seed": 3130
+ },
+ "guitar-ep71-r": {
+  "media": "social/media/theguitarstory101/gs_ep71.mp4",
+  "caption": "instrumental, no vocals, live played feel, layered arrangement that builds, warm analog recording, percussive fingerstyle acoustic harp guitar, deep ringing sub bass strings, body taps as drums, open tuning harmonics, cello swell, mystical and driving",
+  "bpm": 100,
+  "keyscale": "D minor",
+  "ts": "4",
+  "seed": 3140
+ },
+ "guitar-ep72-r": {
+  "media": "social/media/theguitarstory101/gs_ep72.mp4",
+  "caption": "instrumental, no vocals, live played feel, layered arrangement that builds, warm analog recording, early 1960s merseybeat groove, melodic hollow body bass up front, jangly rhythm guitars, tight drums, tambourine, detective mystery bridge, joyful ending",
+  "bpm": 126,
+  "keyscale": "E major",
+  "ts": "4",
+  "seed": 3150
+ },
+ "guitar-ep73-r": {
+  "media": "social/media/theguitarstory101/gs_ep73.mp4",
+  "caption": "instrumental, no vocals, live played feel, layered arrangement that builds, warm analog recording, mid 1950s big band rockabilly swagger, huge hollow body guitar with bigsby shimmer, brass section, slap bass, ride cymbal, flashy show business",
+  "bpm": 132,
+  "keyscale": "C major",
+  "ts": "4",
+  "seed": 3160
  }
 }
