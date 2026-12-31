@@ -41,3 +41,26 @@ def fin(fn,dk=False,name='THE GUITAR STORY 101'):
     def d(F,t,T,A):
         fn(F,t,T,A);g=C(F);w=g.tw(name,AN,30);g.rect(60,196,w+40,52,INK,.75,26);g.tx(name,80,233,30,CRM,AN)
     d.n=1;d.dk=dk;return d
+
+RED=hx('#C4452D');TEAL=hx('#2F7F79')
+def note(F,s):
+    g=C(F);w=g.tw(s,TC,20);g.rect(40,1386,w+24,36,INK,.62,6);g.tx(s,52,1412,20,CRM,a=.9)
+def objs(F,t,L,edge=9):
+    for i,(k,x,y,h,r,d,m) in enumerate(L):
+        p=cl((t-d)/.45)
+        if p<=0:continue
+        b=bk(p);dx={'L':-1,'R':1}.get(m,0)*900*(1-ea(p));dy={'U':1,'D':-1}.get(m,0)*1100*(1-ea(p))
+        put(F,k,x+dx,y+dy+7*math.sin(t*2.1+i),h,r+2.6*math.sin(t*1.8+i*2),b if m=='pop' else 1,cl((t-d)*7),edge)
+def shot(c,L=(),hd=None,nt='',pre=None,post=None,**kw):
+    def d(F,t,T,A):
+        paper(F,c,t,**kw)
+        if pre:pre(F,t)
+        objs(F,t,L)
+        if hd:head(F,t,*hd[0],**hd[1])
+        if post:post(F,t)
+        capbar(F)
+        if nt:note(F,nt)
+    return fin(d)
+def stamp(F,t,s,x,y,sz=104,rot=-.2,c=None):
+    if t<0:return
+    g=C(F);q=g.c;k=bk(t/.3);w=g.tw(s,BK,sz)/2+44;q.save();q.translate(x,y);q.rotate(rot);q.scale(2.4-1.4*k,2.4-1.4*k);g.rect(-w,-sz*.75,2*w,sz*1.4,CRM,.94,14);g.col(c or RED,1);q.set_line_width(9);q.rectangle(-w+10,-sz*.75+10,2*w-20,sz*1.4-20);q.stroke();g.tx(s,0,sz*.33,sz,c or RED,BK,al=.5);q.restore()
