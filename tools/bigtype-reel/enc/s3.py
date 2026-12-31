@@ -22,7 +22,7 @@ def dial(s,t,T):
         a=k*math.pi/36; r=R-(26 if k%6==0 else 12); d.line([cx+r*math.cos(a),cy+r*math.sin(a),cx+R*math.cos(a),cy+R*math.sin(a)],fill=(130,122,110),width=3 if k%6==0 else 2)
     for w,(x,y) in dict(N=(0,-1),E=(1,0),S=(0,1),W=(-1,0)).items(): ft=font((ANTON,0),46); d.text((cx+x*(R+44),cy+y*(R+44)),w,font=ft,fill=CRM,anchor='mm')
     st=[-90,20,140,250,365]; u=t/T*4; i=min(3,int(u)); a=math.radians(st[i]+(st[i+1]-st[i])*ease((u-i)/.55))
-    for j in range(60): b=a+(j-30)/30*.17; q=1-abs(j-30)/30; d.line([cx,cy,cx+R*math.cos(b),cy+R*math.sin(b)],fill=(int(90*q+20),int(44*q+18),int(16*q+12)),width=9)
+    for j in range(60): b=a+(j-30)/30*.17; q=1-abs(j-30)/30; d.line([cx,cy,cx+R*math.cos(b),cy+R*math.sin(b)],fill=(int(16*q+12),int(48*q+18),int(86*q+22)),width=9)
     d.line([cx,cy,cx+R*math.cos(a),cy+R*math.sin(a)],fill=ACC,width=7); d.ellipse([cx-15,cy-15,cx+15,cy+15],fill=CRM)
     x0,x1,y0=(64,1016,1230) if s.V else (96,900,400); n=(x1-x0)//3; z=NZ[int(t*30)*n%30000:][:n]
     d.line([x0,y0+(110 if s.V else 130),x1,y0+(110 if s.V else 130)],fill=(74,70,64),width=2)
@@ -30,10 +30,10 @@ def dial(s,t,T):
     x=np.asarray(L).astype(np.float32)[...,::-1]; g=cv2.GaussianBlur(cv2.resize(x,None,fx=.25,fy=.25),(0,0),8); return im+x+cv2.resize(g,(s.W,s.H))*.9
 def year(s,t,T):
     """米白紙卡 1978"""
-    im=np.zeros((s.H,s.W,3),np.float32); im[:]=(214,232,240); r=(1-out(t/.5)); W,H=s.W,s.H; q=cv2.getTickCount()*0
-    sz=560 if s.V else 470; ft=font((ANTON,0),sz); L=Image.new('L',(W,H)); d=ImageDraw.Draw(L); x=W/2; y=H*(.40 if s.V else .36)
+    im=np.zeros((s.H,s.W,3),np.float32); im[:]=(244,242,242); r=(1-out(t/.5)); W,H=s.W,s.H; q=cv2.getTickCount()*0
+    sz=470 if s.V else 430; ft=font((ANTON,0),sz); L=Image.new('L',(W,H)); d=ImageDraw.Draw(L); x=W/2; y=H*(.40 if s.V else .36)
     for i,c in enumerate('1978'):
-        v=out((t-i*.09)/.45); d.text((x+(i-1.5)*sz*.425*(1+.035*t/T),y+(1-v)*220),c,font=ft,fill=int(255*v),anchor='mm')
+        v=out((t-i*.09)/.45); d.text((x+(i-1.5)*sz*.50*(1+.035*t/T),y+(1-v)*220),c,font=ft,fill=int(255*v),anchor='mm')
     a=(np.asarray(L).astype(np.float32)/255)[...,None]; im=im*(1-a)+a*np.array([22,20,20],np.float32); w=int((W-(128 if s.V else 700))*out((t-.45)/.5)); X=64 if s.V else 350; Y=int(y+sz*.60); im[Y:Y+12,X:X+w]=ACC[::-1]; s.text(im,W/2,Y+(50 if s.V else 36),'諾貝爾物理學獎',BLK,96 if s.V else 74,(22,20,20),out((t-.7)/.4),'ma',False)
     return im
 def hero(s,t,T):
@@ -49,7 +49,7 @@ def build(mode):
     s.shot(16.2,s.still(C+'/nyc/2.jpg',(1.05,1.14),(.36,.5),(.44,.5),mono=.35),[('是紐約？','zh',190,'w')],'Roger W，1964 年，CC BY-SA 2.0','')
     s.shot(18.3,s.frames(A+('/bl/e3/*.jpg' if V else '/bl/e3h/*.jpg'),.9,1.05,gain=1.12),[('還是鴿子？','zh',170,'a')],'','3D 示意動畫',pos=(300,250))
     s.shot(23.75,s.still(A+f'/out/empty_{"v" if V else "l"}.png',(1.0,1.22),(.5,.42),(.5,.36),gain=1.1),[('聲音還在','zh',210,'a')],'','3D 示意動畫',delay=2.55)
-    s.shot(27.8,s.fn(lambda s,t,T:sky.ball(W,H,(430 if V else 400)*(1+.10*t/T),-.5+t*.16,.5 if V else .68,.38 if V else .44)),[('宇宙的餘溫','zh',180,'w')],'ESA / Planck Collaboration','全天微波背景圖',delay=1.3)
+    s.shot(27.8,s.fn(lambda s,t,T:sky.ball(W,H,(430 if V else 400)*(1+.10*t/T),-.5+t*.16,.5 if V else .68,.45 if V else .44)),[('宇宙的餘溫','zh',180,'w')],'ESA / Planck Collaboration','全天微波背景圖',delay=1.3)
     s.shot(31.6,s.fn(lambda s,t,T:sky.inside(W,H,1.0+t*.10,-.15+.05*t,1.75-.16*t/T)*.80),[('四面八方','zh',220,'w')],'ESA / Planck Collaboration','站在裡面往外看')
     s.shot(36.1,s.fn(year),[],'','',scrim=False,grade=False,dark=True)
     s.shot(39.2,s.clip(D+'/s1_sun_flare_video.mp4',8,1.6,(1.0,1.12),.5,.5),[('又熱，又密','zh',200,'w')],'NASA / SDO','示意：用太陽代表高溫')

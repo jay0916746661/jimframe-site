@@ -1,5 +1,6 @@
 """粒子動畫：加法疊光、景深、拖尾。全部是示意，不代表真實比例。"""
 import numpy as np,cv2,math
+HOT=[14,44,98]
 RGB=np.array([[70,95,255],[110,235,130],[255,140,60]],np.float32)  # BGR：紅綠藍「色荷」示意
 def splat(buf,x,y,col,r):
     """每顆畫成柔光點；r 為半徑（像素）"""
@@ -19,7 +20,7 @@ class Soup:
         q=s.p+s.v*t*sp+.09*np.sin(s.ph+t*np.array([5.1,4.3,6.2])*sp); return (q+1.25)%2.5-1.25
     def draw(s,t,sp=.9,zoom=1,cool=0,bg=1,trail=4,dens=1):
         k=2; W,H=s.W//k,s.H//k; b=np.zeros((H,W,3),np.float32); f=.62*max(W,H)*zoom; n=int(len(s.p)*dens)
-        yy,xx=np.mgrid[0:H,0:W].astype(np.float32); d=np.hypot(xx-W/2,yy-H*.45)/max(W,H); hot=np.array([14,44,98],np.float32)*(1-cool)+np.array([26,12,5],np.float32)*cool; b+=np.exp(-(d/.42)**2)[...,None]*hot*bg
+        yy,xx=np.mgrid[0:H,0:W].astype(np.float32); d=np.hypot(xx-W/2,yy-H*.45)/max(W,H); hot=np.array(HOT,np.float32)*(1-cool)+np.array([26,12,5],np.float32)*cool; b+=np.exp(-(d/.42)**2)[...,None]*hot*bg
         for j in range(trail):
             q=s.pos(t-j*.011,sp)[:n]; z=q[:,2]+2.1; x=W/2+q[:,0]*f/z; y=H*.45+q[:,1]*f/z; r=np.clip(s.sz[:n]*9.5/z,1.2,20)*(zoom**.5); a=(.95-.22*j)*np.clip(1.7-z*.42,.10,1); c=RGB[s.c[:n]]*a[:,None]*.62; m=(z>.35)&(x>-60)&(x<W+60)&(y>-60)&(y<H+60); splat(b,x[m],y[m],c[m],r[m])
         return np.clip(glow(b,s.W,s.H,k),0,400)
