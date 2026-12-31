@@ -1,2 +1,1 @@
-Lfix5 cosy3:p,cosy3:p2
-Lfix6 cosy3:p,cosy3:p2
+Lfix7 cosy3:p,cosy3:p2
