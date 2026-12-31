@@ -1,14 +1,4 @@
-# 批次 4
-flip 4
-side 4
-ram 2
-cup 3
-gui 2
-gstr 2
-dock 3
-sign 2
-crate 1
-met 1
-ball 1
-corn 4
-corna 4
+# 批次 4-2
+pong 4
+air 4
+pongc 4

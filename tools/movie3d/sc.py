@@ -577,7 +577,7 @@ if S in('pong','air','pongc','met','ball'):
         mesh('bw',[(-7,6,0),(7,6,0),(7,6,9),(-7,6,9)],[(0,1,2,3)],bg);mesh('bw2',[(-6,-7,0),(-6,7,0),(-6,7,9),(-6,-7,9)],[(0,1,2,3)],bg)
         per=22;Yh=1.62;ph0=-4
         def ball(f):
-            k=(f-ph0)/per;n=int(math.floor(k));u=k-n;d=1 if n%2==0 else -1;R2=random.Random(n+50);xa=.28*(1 if n%2 else -1)*random.Random(n).uniform(.3,1);xb=.28*(-1 if n%2 else 1)*random.Random(n+1).uniform(.3,1);y=-Yh+2*Yh*u;y*=d;x=xa+(xb-xa)*u;tb=.72;zb=.782;z0=.98
+            k=(f-ph0)/per;n=int(math.floor(k));u=k-n;d=1 if n%2==0 else -1;R2=random.Random(n+50);xa=.42*(-1 if n%2 else 1)*random.Random(n).uniform(.7,1.1);xb=.42*(1 if n%2 else -1)*random.Random(n+1).uniform(.7,1.1);y=-Yh+2*Yh*u;y*=d;x=xa+(xb-xa)*u;tb=.72;zb=.782;z0=.98
             z=(z0+(zb-z0)*(u/tb)+4*.16*(u/tb)*(1-u/tb)*1.0) if u<tb else zb+(z0-zb)*((u-tb)/(1-tb))+4*.06*((u-tb)/(1-tb))*(1-(u-tb)/(1-tb))
             return x,y,z
         if S!='air':
@@ -585,7 +585,7 @@ if S in('pong','air','pongc','met','ball'):
             for f in range(-2,N+3):key(B_,f,ball(f))
         from mathutils import Quaternion
         for side in(-1,1):
-            a_,NN=man();a_.animation_data_clear();a_.location=(0,side*1.84,.945);a_.rotation_euler=(a_.rotation_euler.x,a_.rotation_euler.y,(0 if side>0 else math.pi)-math.pi/2)
+            a_,NN=man();a_.animation_data_clear();a_.location=(0,side*1.98,.945);a_.rotation_euler=(a_.rotation_euler.x,a_.rotation_euler.y,(0 if side>0 else math.pi)-math.pi/2)
             bpy.context.view_layer.update();PB=a_.pose.bones;P=paddle()
             nm=lambda q:next(b for b in PB if q in b.name)
             print('ROT',a_.rotation_euler,a_.scale)
@@ -596,14 +596,14 @@ if S in('pong','air','pongc','met','ball'):
             for f in range(0,N+1,2):
                 k=(f-ph0)/per;n=round(k);
                 if (n%2==0)!=(side<0):n+=1 if k>n else -1
-                dt=k-n;x,y,z=ball(ph0+n*per);sw=max(-1,min(1,dt*2.4));tx=x;ty=side*(1.62+.10)-side*.26*math.sin(sw*1.57);tz=z-.04+.13*math.sin(sw*1.57)
-                if abs(dt)>.55:tx=x*.5
+                dt=k-n;x,y,z=ball(ph0+n*per);sw=max(-1,min(1,dt*2.4));tx=x;ty=side*1.64-side*.22*math.sin(sw*1.57);tz=z-.04+.13*math.sin(sw*1.57)
+                if abs(dt)>.55:tx=x*.95
                 tgt=Vector((tx,ty,tz));bpy.context.view_layer.update();sh=(a_.matrix_world@UA.matrix).translation
-                rx=1 if side<0 else -1;hnd=tgt+Vector((rx*.15,-0*side,-.03));L1=.28;L2=.27;v_=hnd-sh;D=min(v_.length,L1+L2-.01);v_.normalize();ca=(L1*L1+D*D-L2*L2)/(2*L1*D);an=math.acos(max(-1,min(1,ca)));dn=Vector((rx*.5,side*.35,-1));ax=v_.cross(dn).normalized();ud=Matrix.Rotation(an,3,ax)@v_;aim(UA,ud);el=sh+ud*L1;aim(FA,(sh+v_*D)-el);aim(HD,Vector((-rx,0,.12)))
+                rx=1 if side<0 else -1;DD=Vector((rx*.75,-side*.6,.1)).normalized();hnd=tgt-DD*.19;L1=.28;L2=.27;v_=hnd-sh;D=min(v_.length,L1+L2-.01);v_.normalize();ca=(L1*L1+D*D-L2*L2)/(2*L1*D);an=math.acos(max(-1,min(1,ca)));dn=Vector((rx*.5,side*.35,-1));ax=v_.cross(dn).normalized();ud=Matrix.Rotation(an,3,ax)@v_;aim(UA,ud);el=sh+ud*L1;aim(FA,(sh+v_*D)-el);aim(HD,DD)
                 for b in(UA,FA,HD):b.rotation_mode='QUATERNION';b.keyframe_insert('rotation_quaternion',frame=f)
-                bpy.context.view_layer.update();hw_=(a_.matrix_world@HD.matrix).translation;pc=hw_+Vector((-rx*.21,0,.03));key(P,f,pc,None);zax=Vector((0,-side,.25)).normalized();yax=Vector((-rx,0,.1)).normalized();xax=yax.cross(zax).normalized();yax=zax.cross(xax);P.rotation_mode='QUATERNION';P.rotation_quaternion=Matrix((xax,yax,zax)).transposed().to_quaternion();P.keyframe_insert('rotation_quaternion',frame=f)
-        world('bush_restaurant',.16,.4);area((0,0,3.4),(0,0,0),190,1.8,(1,.93,.8));area((3.5,-2.5,2.6),(0,0,1),120,1.2,(1,.75,.5));area((-3.5,3,2.6),(0,0,1),110,1.2,(.55,.75,1));c=cam(30)
-        for f in(0,N):u=f/N;look(c,(3.75-.25*u,-1.15+.7*u,1.6),(-.1,-.12,.95),0,f) if S!='pongc' else look(c,(1.15-.2*u,-1.35+.15*u,1.38),(-.12,1.5,1.12),0,f)
+                bpy.context.view_layer.update();hw_=(a_.matrix_world@HD.matrix).translation;pc=hw_+DD*.2;key(P,f,pc,None);zax=Vector((0,-side,.25)).normalized();yax=DD.copy();xax=yax.cross(zax).normalized();yax=zax.cross(xax);P.rotation_mode='QUATERNION';P.rotation_quaternion=Matrix((xax,yax,zax)).transposed().to_quaternion();P.keyframe_insert('rotation_quaternion',frame=f)
+        world('bush_restaurant',.16,.4);area((0,0,3.4),(0,0,0),190,1.8,(1,.93,.8));area((3.5,-2.5,2.6),(0,0,1),120,1.2,(1,.75,.5));area((-3.5,3,2.6),(0,0,1),110,1.2,(.55,.75,1));c=cam(30 if S!='pongc' else 44)
+        for f in(0,N):u=f/N;look(c,(3.75-.25*u,-1.15+.7*u,1.6),(-.1,-.12,.95),0,f) if S!='pongc' else look(c,(1.0-.2*u,-1.35+.15*u,1.34),(-.2,1.6,1.1),0,f)
         s.render.use_motion_blur=True;s.render.motion_blur_shutter=.4
     if S=='met':
         N=90;br=mat('br',(.75,.5,.2),.25,1);bx=tex('dark_wooden_planks',5,(1.3,.7,.42),.3);v=[(-.055,-.055,0),(.055,-.055,0),(.055,.055,0),(-.055,.055,0),(-.027,-.02,.2),(.027,-.02,.2),(.027,.035,.2),(-.027,.035,.2)];mesh('mb',v,[(0,3,2,1),(4,5,6,7),(1,2,6,5),(2,3,7,6),(3,0,4,7)],bx);mesh('mf',[(-.055,-.055,0),(.055,-.055,0),(.0505,-.05,.03),(-.0505,-.05,.03)],[(0,1,2,3)],bx);mesh('mi',[(-.048,-.036,.03),(.048,-.036,.03),(.026,-.008,.19),(-.026,-.008,.19)],[(0,1,2,3)],mat('iv',(.7,.62,.45),.6))
