@@ -1,1 +1,1 @@
-film-jump-v1 qwen17 3 all
+film-jump-f1 qwen17 6 all
