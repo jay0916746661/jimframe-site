@@ -24,7 +24,7 @@ elif eng=="vox2":
     from voxcpm import VoxCPM
     m=VoxCPM.from_pretrained("openbmb/VoxCPM2",load_denoiser=False,optimize=False,device="cpu")
     def say(t,o):
-        y=m.generate(text=S(t),prompt_wav_path=REF,prompt_text=S(RT),reference_wav_path=REF,cfg_value=2.0,inference_timesteps=10,seed=42);sf.write(o,y,m.tts_model.sample_rate)
+        torch.manual_seed(42);y=m.generate(text=S(t),prompt_wav_path=REF,prompt_text=S(RT),reference_wav_path=REF,cfg_value=2.0,inference_timesteps=10);sf.write(o,y,m.tts_model.sample_rate)
 elif eng in("qwent","qwens"):
     from qwen_tts import Qwen3TTSModel
     cpu=open("/proc/cpuinfo").read();X=S if eng=="qwens" else (lambda s:s)

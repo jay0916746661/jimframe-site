@@ -1,1 +1,1 @@
-set1 vox2:s,vox2:p
+set1 vox2:p,vox2:s

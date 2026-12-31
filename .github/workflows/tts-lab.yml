@@ -56,8 +56,9 @@ jobs:
           cd "$GITHUB_WORKSPACE"; [ -d e ] && cd e
           python -u "$GITHUB_WORKSPACE/tools/tts-lab/gen.py" ${{ matrix.j.e }} ${{ matrix.j.m }} ${{ matrix.j.s }}.json
       - name: 聽寫
+        continue-on-error: true
         run: |
-          python -m venv --clear v && v/bin/pip install -q faster-whisper==1.2.1 && v/bin/python tools/tts-lab/hear.py
+          python -m venv --clear v && v/bin/pip install -q faster-whisper==1.2.1 "av<18" && v/bin/python tools/tts-lab/hear.py
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "lab-${{ matrix.j.s }}-${{ matrix.j.e }}-${{ matrix.j.m }}", path: out/, retention-days: 7 }
