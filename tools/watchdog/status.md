@@ -1,8 +1,8 @@
-# 系統健康日報 2027-01-01 03:47（台北）
+# 系統健康日報 2027-01-01 14:50（台北）
 
 這份每天自動更新（watchdog.yml）。🚨 有「新」問題時才會在 GitHub Issue〈🚨 系統需要處理〉通知你。
 
-## 現在的問題（118 件，其中 27 件是新的）
+## 現在的問題（119 件，其中 12 件是新的）
 
 - 🔴 庫存：讀完之後 只排到 2026-11-05（剩 -57 天），補 31 集可回到 14 天
 - 🔴 庫存：愛情說明書 只排到 2026-11-04（剩 -58 天），補 31 集可回到 14 天
@@ -10,26 +10,27 @@
 - ❌ IG 失敗：perfume-ep32-r（perfume101tw，2026-12-28 19:30）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）：
 - ❌ IG 失敗：perfume-ep33-r（perfume101tw，2026-12-29 19:30）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）：
 - ❌ IG 失敗：perfume-ep34-r（perfume101tw，2026-12-30 19:30）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）：
-- ❌ IG 失敗：perfume-ep35-r（perfume101tw，2026-12-31 19:30）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）： 🆕
-- ⏸️ Threads 卡住：coffee-ep79-t（coffeestory101）預定 2026-12-31 20:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ❌ IG 失敗：perfume-ep35-r（perfume101tw，2026-12-31 19:30）— 找不到這個 IG 帳號（讀到 3 組權杖：perfume101tw、jimframe、zhinv.diary；perfume101tw 權杖無效（開頭 EAAc…，長度 254）：
+- ⏸️ Threads 卡住：coffee-ep79-t（coffeestory101）預定 2026-12-31 20:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ❌ Threads 失敗：jazz-ep78-th（jazz101tw，2026-12-30 20:30）— 12-30 23:30 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
-- ⏸️ Threads 卡住：jazz-ep79-th（jazz101tw）預定 2026-12-31 20:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：jazz-ep79-th（jazz101tw）預定 2026-12-31 20:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ❌ Threads 失敗：sd-b2-12-t（socialdance101，2026-12-30 20:30）— 12-30 23:30 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
-- ❌ Threads 失敗：sd-b2-13-t（socialdance101，2026-12-31 20:30）— 12-31 20:31 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
+- ❌ Threads 失敗：sd-b2-13-t（socialdance101，2026-12-31 20:30）— 12-31 20:31 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
 - ❌ Threads 失敗：guitar-1230-ep61r（theguitarstory101，2026-12-30 20:30）— 12-30 23:30 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
-- ❌ Threads 失敗：guitar-1231-ep62c（theguitarstory101，2026-12-31 12:30）— 12-31 20:31 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
-- ⏸️ Threads 卡住：guitar-1231-ep62r（theguitarstory101）預定 2026-12-31 20:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ❌ Threads 失敗：guitar-1231-ep62c（theguitarstory101，2026-12-31 12:30）— 12-31 20:31 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
+- ❌ Threads 失敗：guitar-1231-ep62r（theguitarstory101，2026-12-31 20:30）— 01-01 12:34 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
 - ❌ Threads 失敗：coffee-zk-z16-t（coffeestory101，2026-12-30 20:30）— 12-30 23:30 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
-- ❌ Threads 失敗：phi-th-mozi-今天（tech101_ai，2026-12-31 08:30）— 12-31 21:34 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
-- ⏸️ Threads 卡住：phi-th-mencius-誤解（tech101_ai）預定 2026-12-31 19:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ❌ Threads 失敗：psy-th-festinger-今天（tech101_ai，2026-12-30 21:30）— 12-31 20:47 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
-- ⏸️ Threads 卡住：psy-th-milgram-誤解（tech101_ai）預定 2026-12-31 21:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ❌ Threads 失敗：jz-th-st-sonny-rollins-bridge-2（jazz101tw，2026-12-31 10:30）— 12-31 21:44 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
-- ⏸️ Threads 卡住：jz-th-wd-cool（jazz101tw）預定 2026-12-31 16:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ❌ Threads 失敗：cf-th-t13（coffeestory101，2026-12-31 09:30）— 12-31 21:18 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
-- ⏸️ Threads 卡住：cf-th-ep30-a（coffeestory101）預定 2026-12-31 15:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：book-th-16（tech101_ai）預定 2026-12-31 12:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ❌ Threads 失敗：jazz-tn-1230-01（jazz101tw，2026-12-30 21:00）— 12-31 20:31 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
+- ❌ Threads 失敗：phi-th-mozi-今天（tech101_ai，2026-12-31 08:30）— 12-31 21:34 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
+- ❌ Threads 失敗：phi-th-mencius-誤解（tech101_ai，2026-12-31 19:00）— 01-01 12:34 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
+- ⏸️ Threads 卡住：phi-th-zhuangzi-故事（tech101_ai）預定 2027-01-01 08:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ❌ Threads 失敗：psy-th-festinger-今天（tech101_ai，2026-12-30 21:30）— 12-31 20:47 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
+- ⏸️ Threads 卡住：psy-th-milgram-誤解（tech101_ai）預定 2026-12-31 21:30，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ❌ Threads 失敗：jz-th-st-sonny-rollins-bridge-2（jazz101tw，2026-12-31 10:30）— 12-31 21:44 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
+- ❌ Threads 失敗：jz-th-wd-cool（jazz101tw，2026-12-31 16:30）— 01-01 10:33 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
+- ❌ Threads 失敗：cf-th-t13（coffeestory101，2026-12-31 09:30）— 12-31 21:18 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
+- ❌ Threads 失敗：cf-th-ep30-a（coffeestory101，2026-12-31 15:30）— 01-01 09:32 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
+- ❌ Threads 失敗：book-th-16（tech101_ai，2026-12-31 12:30）— 01-01 08:31 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
+- ❌ Threads 失敗：jazz-tn-1230-01（jazz101tw，2026-12-30 21:00）— 12-31 20:31 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
 - ❌ Threads 失敗：drink-tn-1227-01（drinkstory.tw，2026-12-27 21:00）— 12-27 21:03 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ❌ Threads 失敗：drink-tn-1230-01（drinkstory.tw，2026-12-30 21:00）— 12-30 23:37 第 1 次失敗：HTTP 400: Error validating access token: You cannot access the app til
 - ⏸️ Threads 卡住：weekendmap-long-1203-1（taipei.weekendmap）預定 2026-12-03 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
@@ -52,12 +53,12 @@
 - ⏸️ Threads 卡住：weekendmap-long-1224-3（taipei.weekendmap）預定 2026-12-24 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1224-4（taipei.weekendmap）預定 2026-12-24 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：weekendmap-long-1224-5（taipei.weekendmap）預定 2026-12-24 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
-- ⏸️ Threads 卡住：weekendmap-long-1231-1（taipei.weekendmap）預定 2026-12-31 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：weekendmap-long-1231-2（taipei.weekendmap）預定 2026-12-31 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：weekendmap-long-1231-3（taipei.weekendmap）預定 2026-12-31 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：weekendmap-long-1231-4（taipei.weekendmap）預定 2026-12-31 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ⏸️ Threads 卡住：weekendmap-long-1231-5（taipei.weekendmap）預定 2026-12-31 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- ❌ Threads 失敗：coffee101-long-1230-1（coffeestory101，2026-12-30 21:15）— 12-31 20:31 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
+- ⏸️ Threads 卡住：weekendmap-long-1231-1（taipei.weekendmap）預定 2026-12-31 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：weekendmap-long-1231-2（taipei.weekendmap）預定 2026-12-31 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：weekendmap-long-1231-3（taipei.weekendmap）預定 2026-12-31 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：weekendmap-long-1231-4（taipei.weekendmap）預定 2026-12-31 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：weekendmap-long-1231-5（taipei.weekendmap）預定 2026-12-31 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ❌ Threads 失敗：coffee101-long-1230-1（coffeestory101，2026-12-30 21:15）— 12-31 20:31 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
 - ⏸️ Threads 卡住：coffee101-long-1230-2（coffeestory101）預定 2026-12-30 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：coffee101-long-1230-3（coffeestory101）預定 2026-12-30 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：coffee101-long-1230-4（coffeestory101）預定 2026-12-30 21:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
@@ -71,6 +72,11 @@
 - ⏸️ Threads 卡住：drinkstory-long-1225-2（drinkstory.tw）預定 2026-12-25 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：drinkstory-long-1225-3（drinkstory.tw）預定 2026-12-25 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：drinkstory-long-1225-4（drinkstory.tw）預定 2026-12-25 22:15，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- ⏸️ Threads 卡住：jazz101-long-1231-1（jazz101tw）預定 2026-12-31 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：jazz101-long-1231-2（jazz101tw）預定 2026-12-31 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：jazz101-long-1231-3（jazz101tw）預定 2026-12-31 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：jazz101-long-1231-4（jazz101tw）預定 2026-12-31 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
+- ⏸️ Threads 卡住：jazz101-long-1231-5（jazz101tw）預定 2026-12-31 22:00，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
 - ⏸️ Threads 卡住：perfume101-long-1206-1（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1206-2（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1206-3（perfume101tw）預定 2026-12-06 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
@@ -92,9 +98,9 @@
 - ⏸️ Threads 卡住：perfume101-long-1227-4（perfume101tw）預定 2026-12-27 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ⏸️ Threads 卡住：perfume101-long-1227-5（perfume101tw）預定 2026-12-27 21:45，過了 6 小時還是「待發」→ 發文 workflow 可能停了
 - ❌ Threads 失敗：phi-a08-th（tech101_ai，2026-12-30 20:45）— 12-30 23:31 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
-- ❌ Threads 失敗：jazz-ep312-th（jazz101tw，2026-12-30 21:40）— 12-31 21:02 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes 🆕
-- ⏸️ Threads 卡住：jazz-ep401-th（jazz101tw）預定 2026-12-31 21:40，過了 6 小時還是「待發」→ 發文 workflow 可能停了 🆕
-- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 3 則（例如 jazz-ep610-th）→ 帳號端可能出問題，先排 1 則影片測試
+- ❌ Threads 失敗：jazz-ep312-th（jazz101tw，2026-12-30 21:40）— 12-31 21:02 第 1 次失敗：HTTP 400: Error validating access token: Session has expired on Wednes
+- ⏸️ Threads 卡住：jazz-ep401-th（jazz101tw）預定 2026-12-31 21:40，過了 6 小時還是「待發」→ 發文 workflow 可能停了
+- 🎞️ Threads 影片變純文字：jazz101tw 3 天內 2 則（例如 jazz-ep320-th）→ 帳號端可能出問題，先排 1 則影片測試
 - 🔑 IG 帳號對不上：astro_labtw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 IG 帳號對不上：brand.origins.tw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
 - 🔑 IG 帳號對不上：perfume101tw：找不到（粉專沒綁這個 IG 或權杖沒勾它）
@@ -113,15 +119,10 @@
 - 🔑 Threads 權杖：theguitarstory101: 失敗 HTTP 400: Error validating access token: Session has expired on Wednesday, 30-Dec-26 05:25:37 PST.
 - 🔑 Threads 權杖：reading.after: 失敗 HTTP 400: Error validating access token: Session has expired on Wednesday, 30-Dec-26 05:18:53 PST. The
 - 🔑 Threads 權杖：drinkstory.tw: 失敗 HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com 
-- 🛑 Actions 失敗：免費語音模型比對（2026-12-31 11:42 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52958325924 🆕
-- 🛑 Actions 失敗：免費語音模型比對（2026-12-31 11:37 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52957701938 🆕
-- 🛑 Actions 失敗：Blender 算圖（手動）（2026-12-31 10:32 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52948629704 🆕
-- 🛑 Actions 失敗：Commons 找圖（手動）（2026-12-31 04:41 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52903038807
-- 🛑 Actions 失敗：Commons 找圖（手動）（2026-12-31 04:40 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52903027898
-- 🛑 Actions 失敗：Commons 找圖（手動）（2026-12-31 04:40 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52903017366
-- 🛑 Actions 失敗：FB 粉專定時發文（2026-12-30 22:00 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52848593365
-- 🛑 Actions 失敗：網站部署（Pages，精簡包）（2026-12-30 19:53 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52827820848
-- 🛑 Actions 失敗：Threads 自動發文（2026-12-30 19:31 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52824179796
+- 🛑 Actions 失敗：bgm-gen（2027-01-01 05:38 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/53095580534 🆕
+- 🛑 Actions 失敗：免費語音模型比對（2026-12-31 11:42 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52958325924
+- 🛑 Actions 失敗：免費語音模型比對（2026-12-31 11:37 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52957701938
+- 🛑 Actions 失敗：Blender 算圖（手動）（2026-12-31 10:32 UTC）https://github.com/jay0916746661/jimframe-site/actions/runs/52948629704
 
 ## 各頻道庫存
 
@@ -135,8 +136,8 @@
 | ✅ | 社交舞101 | 2027-01-23 | 22 天 | — |
 | ✅ | 觀光客沒說的事 | 2027-01-24 | 23 天 | — |
 | ✅ | 香水101 | 2027-01-25 | 24 天 | — |
-| ✅ | JimFrame 拍照這件事 | 2027-02-08 | 38 天 | — |
 | ✅ | 藝術101 | 2027-02-12 | 42 天 | — |
+| ✅ | JimFrame 拍照這件事 | 2027-02-19 | 49 天 | — |
 | ✅ | 咖啡101 | 2027-03-07 | 65 天 | — |
 | ✅ | 哲學101 | 2027-03-16 | 74 天 | — |
 | ✅ | 爵士101 | 2027-03-21 | 79 天 | — |
