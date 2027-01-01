@@ -282,7 +282,7 @@ if S in('pl','plc'):
         c=cam(30);c.parent=P_
         for f in range(0,N+1,2):u=f/N;look(c,(-5.3+.4*u+.015*math.sin(f*1.9),12.3-.6*u,1.35+.015*math.sin(f*2.3)),(-2.8,8.3,.45),.05,f)
     c.data.clip_end=90000;s.render.use_motion_blur=True;s.render.motion_blur_shutter=.5
-if S in('hse','hse2'):
+if S in('hse','hse2','room'):
     N=130;cc=mat('cc',(.52,.51,.48),.75,bump=.15,bs=6);wh=mat('wh',(.72,.70,.65),.6);wd=tex('dark_wooden_planks',.9,(1.7,1.25,.85),.45);gl=mat('gl',(.75,.85,.85),.02,tr=.0,coat=1);gl=mat('g2',(1,1,1),.0,tr=1,ior=1.05);lw=tex('leafy_grass',.45,(.55,1.0,.42),.95);st=tex('large_grey_tiles',.5,(.75,.73,.70),.5);gn=mat('gn',(.02,.55,.10),.8);bd=mat('bd',(.05,.045,.04),.6);dt=tex('brown_mud_leaves_01',.2,(.75,.65,.5),.95)
     mesh('gd',[(-80,-60,-.05),(80,-60,-.05),(80,70,-.05),(-80,70,-.05)],[(0,1,2,3)],dt);box('lawn',20,12,.1,lw,(0,-8,0));box('ter',20,3,.2,st,(0,-.6,.02),.01)
     gr,GN=ph('grass_bermuda_01',1);src=[o for o in GN if o.type=='MESH']
@@ -291,7 +291,7 @@ if S in('hse','hse2'):
     # 一樓：寬、低，整面大窗
     box('fl',18,8,.15,wd,(0,4.6,.12),.01);box('bw',18,.25,3.2,cc,(0,8.5,1.75),.02);box('sw',.25,8,3.2,cc,(-9,4.6,1.75),.02);box('sw',.25,8,3.2,cc,(9,4.6,1.75),.02);box('rf',19.6,10.4,.35,wh,(0,4.0,3.5),.03)
     for x in(-4.5,0,4.5):box('mu',.07,.1,3.1,bd,(x,.75,1.75),.01)
-    box('mu',18,.1,.07,bd,(0,.75,.24),.01);box('mu',18,.1,.07,bd,(0,.75,3.28),.01);box('win',17.9,.02,3.0,gl,(0,.75,1.76))
+    box('mu',18,.1,.07,bd,(0,.75,.24),.01);box('mu',18,.1,.07,bd,(0,.75,3.28),.01);box('win',17.9,.02,3.0,gl,(0,.75,1.76)).visible_shadow=False
     box('pw',4.6,.12,3.0,wd,(-6.2,5.2,1.75),.01);sf=mat('sf',(.34,.30,.25),.9,bump=.2,bs=90)
     box('so',3.6,1.0,.35,sf,(1.5,4.4,.42),.08);box('sb',3.6,.28,.55,sf,(1.5,4.95,.8),.08);box('so',1.0,2.2,.35,sf,(4.2,3.6,.42),.08);box('ct',1.7,.9,.08,wd,(1.4,2.9,.46),.02);[box('cl',.06,.8,.24,bd,(1.4+x,2.9,.3)) for x in(-.7,.7)];box('dt',2.6,1.0,.06,wd,(-3.0,3.0,.85),.02);[box('dl',.07,.07,.65,bd,(-3+x,3+y,.5)) for x in(-1.2,1.2) for y in(-.42,.42)]
     for x,y in((-8.6,-12),(-4,-13),(8.4,-12.5),(4.5,-13.2),(9.2,-7),(-9.3,-6.5)):
@@ -305,11 +305,11 @@ if S in('hse','hse2'):
     su=bpy.data.lights.new('su','SUN');su.energy=5;su.angle=.01;O=link(bpy.data.objects.new('su',su))
     U2=empty('U2');m2=[box('u',11,6.4,2.7,wh,(2.2,5,5.05),.04),box('ur',12,7.4,.28,wh,(2.2,4.7,6.55),.03),box('uw',8.6,.06,1.7,mat('uw',(.03,.045,.055),.05,coat=.5),(2.0,1.78,5.1),.01)]+[box('um',.06,.1,1.75,bd,(x,1.76,5.1)) for x in(-.2,2,4.2)]
     for o in m2:o.parent=U2
-    if S=='hse':
-        world('kloofendal_48d_partly_cloudy_puresky',.55,.6);c=cam(27)
+    if S in('hse','room'):
+        world('kloofendal_48d_partly_cloudy_puresky',.55,.6);c=cam(27 if S=='hse' else 21);su.energy=5 if S=='hse' else 9
         for f in range(0,N+1,2):
-            u=f/N;az=math.radians(-62+124*u);el=math.radians(22+26*math.sin(math.pi*u));d=Vector((math.sin(az)*math.cos(el),-math.cos(az)*math.cos(el),math.sin(el)));O.rotation_mode='QUATERNION';O.rotation_quaternion=d.to_track_quat('Z','Y');O.keyframe_insert('rotation_quaternion',frame=f);w_=1-math.sin(math.pi*u);su.color=(1,1-.34*w_,1-.62*w_);su.keyframe_insert('color',frame=f)
-        for f in(0,N):u=f/N;look(c,(-6.5+2.5*u,-14.5+1.6*u,2.4),(.6,2,2.2),0,f)
+            u=f/N;az=math.radians(-62+124*u);el=math.radians(18+16*math.sin(math.pi*u));d=Vector((math.sin(az)*math.cos(el),-math.cos(az)*math.cos(el),math.sin(el)));O.rotation_mode='QUATERNION';O.rotation_quaternion=d.to_track_quat('Z','Y');O.keyframe_insert('rotation_quaternion',frame=f);w_=1-math.sin(math.pi*u);su.color=(1,1-.34*w_,1-.62*w_);su.keyframe_insert('color',frame=f)
+        for f in(0,N):u=f/N;look(c,(-6.5+2.5*u,-14.5+1.6*u,2.4),(.6,2,2.2),0,f) if S=='hse' else look(c,(-3.6+1.0*u,8.0,1.75),(2.2+.6*u,1.5,1.05),0,f)
     else:
         world('kloofendal_48d_partly_cloudy_puresky',.7,.6);O.rotation_euler=(.85,-.5,.2)
         key(U2,0,(0,0,40));key(U2,66,(0,0,40));key(U2,67,(0,0,0));gb=[box('gb',11.1,.05,2.9,gn,(2.2,1.7,5.1)),box('gb',.05,6.4,2.9,gn,(-3.35,5,5.1)),box('gb',.05,6.4,2.9,gn,(7.75,5,5.1))]+[cyl('gp',.05,3.1,bd,(x,1.9,5.1),seg=10) for x in(-3.3,2.2,7.7)];GE=empty('GE')
