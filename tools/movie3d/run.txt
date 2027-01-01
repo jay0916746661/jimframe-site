@@ -1,3 +1,12 @@
-# 批次 5-2
-room 6
-hse 6
+# 批次 6
+tank 8
+tank2 8
+tower 6
+ramp 8
+toy 5
+under 5
+vball 5
+cal 4
+col 6
+arena 5
+cut 6
