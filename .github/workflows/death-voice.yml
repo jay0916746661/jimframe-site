@@ -8,10 +8,10 @@ permissions:
 jobs:
   gen:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 300
     strategy:
       fail-fast: false
-      matrix: { c: [jimA, jimB, jimD, jimL] }
+      matrix: { c: [E1x, E1y, E2x, E2y, E3x, E3y, D] }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "tools/death-voice\ntools/free-tts", persist-credentials: false }
