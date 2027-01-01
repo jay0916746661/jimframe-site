@@ -35,6 +35,7 @@ jobs:
       - name: 發文（定時或推送觸發時連續守 5 小時，每 5 分鐘檢查；GitHub 定時常常延遲或漏跑）
         timeout-minutes: 330
         env:
+          HC_PING_URL: ${{ secrets.HC_PING_IG }}
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
           IG_LOGIN_TOKENS: "${{ secrets.IG_LOGIN_TOKENS }},${{ secrets.IG_LOGIN_TOKENS_2 }}"
         run: |
@@ -53,5 +54,12 @@ jobs:
               git commit -q -m "IG 發文結果 $(date -u +%F' '%H:%M)"
               git pull -q --rebase origin main && git push -q || true
             fi
+            if [ -n "$HC_PING_URL" ]; then curl -fsS -m 10 --retry 3 -o /dev/null "$HC_PING_URL" || true; fi  # Healthchecks 心跳
             if [ $i -lt $ROUNDS ]; then sleep 300; fi
           done
+      - name: Healthchecks 失敗告警
+        if: failure() || cancelled()
+        env:
+          HC_PING_URL: ${{ secrets.HC_PING_IG }}
+        run: |
+          if [ -n "$HC_PING_URL" ]; then curl -fsS -m 10 --retry 3 -o /dev/null "$HC_PING_URL/fail" || true; fi

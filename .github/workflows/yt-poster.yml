@@ -34,6 +34,7 @@ jobs:
       - run: pip install google-api-python-client google-auth
       - name: 上傳（守 5 小時、每 10 分鐘檢查一次；GitHub 每小時排程實際上常常一天才跑一次）
         env:
+          HC_PING_URL: ${{ secrets.HC_PING_YT }}
           YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
           YT_TOKEN_CAMERAKONG: ${{ secrets.YT_TOKEN_CAMERAKONG }}
           YT_TOKEN_PHILOSOPHY: ${{ secrets.YT_TOKEN_PHILOSOPHY }}
@@ -70,5 +71,12 @@ jobs:
                 git pull -q --rebase origin main && git push -q || true
               fi
             fi
+            if [ -n "$HC_PING_URL" ]; then curl -fsS -m 10 --retry 3 -o /dev/null "$HC_PING_URL" || true; fi  # Healthchecks 心跳
             if [ $i -lt $ROUNDS ]; then sleep 600; fi
           done
+      - name: Healthchecks 失敗告警
+        if: failure() || cancelled()
+        env:
+          HC_PING_URL: ${{ secrets.HC_PING_YT }}
+        run: |
+          if [ -n "$HC_PING_URL" ]; then curl -fsS -m 10 --retry 3 -o /dev/null "$HC_PING_URL/fail" || true; fi
