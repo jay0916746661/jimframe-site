@@ -1,3 +1,12 @@
-# 批次 4-3 全景重拍
-pong 5
-air 5
+# 批次 5
+lbox 3
+lin 3
+flag 3
+tren 3
+pl 3
+plc 3
+hse 3
+hse2 3
+can 4
+canf 4
+wire 1
