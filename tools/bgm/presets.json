@@ -93,5 +93,30 @@
   "caption": "light Brazilian choro, cavaquinho, clarinet, seven string guitar, brushed pandeiro, moving forward like a steam train, understated, plenty of space for narration, instrumental, no vocals",
   "bpm": 104,
   "keyscale": "G major"
+ },
+ "long_paris": {
+  "bpm": 96,
+  "keyscale": "D minor",
+  "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, Parisian documentary score, musette accordion and nylon guitar, pizzicato strings, double bass, brushed snare, light waltz-like swing, curious, airy, a little mischievous, warm uplifting end"
+ },
+ "long_impression": {
+  "bpm": 76,
+  "keyscale": "Db major",
+  "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, impressionist chamber music, flowing felt piano arpeggios, harp, flute, soft string quartet, shimmering, morning light, gentle hope, documentary storytelling"
+ },
+ "long_bigband": {
+  "bpm": 112,
+  "keyscale": "Bb major",
+  "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, 1930s big band swing, plunger-muted trumpet and trombone growls, clarinet and saxophone section, upright piano, walking double bass, brushed drums, elegant late night ballroom, warm vintage recording"
+ },
+ "long_darkroom": {
+  "bpm": 72,
+  "keyscale": "A minor",
+  "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, intimate mystery documentary score, music box, felt piano, glass harmonica, bowed vibraphone, soft cello, ticking wooden percussion, quiet wonder, slowly opening into warm light"
+ },
+ "long_bug": {
+  "bpm": 104,
+  "keyscale": "G major",
+  "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, cheerful 1960s lounge pop, twangy electric guitar, vibraphone, electric organ, bouncy bass, hand claps, light drums, whistling melody, sunny road trip, friendly and optimistic"
  }
 }
