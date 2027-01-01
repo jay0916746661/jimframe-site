@@ -1,1 +1,6 @@
-W-death-3c cosy3:s2,cosy3:s3,cosy3:s5
+W-dfull-1 cosy3:s2,cosy3:s5
+W-dfull-2 cosy3:s2,cosy3:s5
+W-dfull-3 cosy3:s2,cosy3:s5
+W-dfull-4 cosy3:s2,cosy3:s5
+W-dfull-5 cosy3:s2,cosy3:s5
+W-dfull-6 cosy3:s2,cosy3:s5
