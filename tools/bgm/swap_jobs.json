@@ -606,5 +606,85 @@
   "keyscale": "Db major",
   "ts": "4",
   "seed": 3400
+ },
+ "coffee-tp18-r": {
+  "media": "social/media/coffeestory101/tp18.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, breezy bossa nova, nylon guitar, soft rhodes, brushed drums, tree lined street afternoon",
+  "bpm": 104,
+  "keyscale": "D major",
+  "ts": "4",
+  "seed": 3700
+ },
+ "coffee-ep59-r": {
+  "media": "social/media/coffeestory101/ep59.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, american western folk, banjo, harmonica, acoustic guitar strum, upright bass, campfire warmth",
+  "bpm": 108,
+  "keyscale": "G major",
+  "ts": "4",
+  "seed": 3710
+ },
+ "coffee-ep81-r": {
+  "media": "social/media/coffeestory101/ep81.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, tense documentary groove, pulsing bass, muted guitar, hand percussion, low strings, falling market mood",
+  "bpm": 100,
+  "keyscale": "C minor",
+  "ts": "4",
+  "seed": 3720
+ },
+ "coffee-tp19-r": {
+  "media": "social/media/coffeestory101/tp19.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, funky soul groove, clavinet, tight drums, brass stabs, warm bass, energetic roastery",
+  "bpm": 106,
+  "keyscale": "E minor",
+  "ts": "4",
+  "seed": 3730
+ },
+ "coffee-ep61-r": {
+  "media": "social/media/coffeestory101/ep61.mp4",
+  "caption": "instrumental, no vocals, organic instruments, live played feel, layered arrangement that builds, world war one era ragtime march with modern drums, snare, clarinet, upright piano, tuba",
+  "bpm": 112,
+  "keyscale": "Bb major",
+  "ts": "4",
+  "seed": 3740
+ },
+ "jazz-ep93-r": {
+  "media": "social/media/jazz101/jazz_ep93.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, elegant modern piano trio, folk tinged harmony, soprano saxophone, brushes, reflective",
+  "bpm": 92,
+  "keyscale": "E major",
+  "ts": "4",
+  "seed": 3750
+ },
+ "jazz-ep95-r": {
+  "media": "social/media/jazz101/jazz_ep95.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, lively upright bass led latin jazz, hand percussion, piano montuno, playful and bright",
+  "bpm": 124,
+  "keyscale": "A minor",
+  "ts": "4",
+  "seed": 3760
+ },
+ "jazz-ep98-r": {
+  "media": "social/media/jazz101/jazz_ep98.mp4",
+  "caption": "instrumental, no vocals, acoustic jazz, live played feel, small club room, warm analog recording, fast kansas city swing, driving ride cymbal and hi hat, drum breaks, alto saxophone runs, suspense",
+  "bpm": 188,
+  "keyscale": "Bb major",
+  "ts": "4",
+  "seed": 3770
+ },
+ "guitar-ep79-r": {
+  "media": "social/media/theguitarstory101/gs_ep79.mp4",
+  "caption": "instrumental, no vocals, live played feel, layered arrangement that builds, warm analog recording, open tuned acoustic folk guitar, ringing open strings, fretless bass, soft percussion, intimate and free",
+  "bpm": 96,
+  "keyscale": "D major",
+  "ts": "4",
+  "seed": 3780
+ },
+ "guitar-ep80-r": {
+  "media": "social/media/theguitarstory101/gs_ep80.mp4",
+  "caption": "instrumental, no vocals, live played feel, layered arrangement that builds, warm analog recording, 1990s funk metal riff, drop tuned guitar, stuttering rhythmic cuts, hip hop drums, heavy bass",
+  "bpm": 94,
+  "keyscale": "F# minor",
+  "ts": "4",
+  "seed": 3790
  }
 }
