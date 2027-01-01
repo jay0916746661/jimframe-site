@@ -99,7 +99,8 @@ def run():
         if r["狀態"] != "待發" or done >= MAX_PER_RUN:
             continue
         when = datetime.strptime(r["時間"], "%Y-%m-%d %H:%M").replace(tzinfo=TPE)
-        if when > now:
+        sched = r["公開"] == "預約"  # 先傳成 private，由 YouTube 到時間自動公開
+        if when > now and not sched:
             continue
         yt = service(r["頻道"])
         if not yt:
@@ -118,7 +119,8 @@ def run():
                 "defaultLanguage": "zh-Hant",
             },
             "status": {
-                "privacyStatus": r["公開"] or "public",
+                "privacyStatus": "private" if sched else (r["公開"] or "public"),
+                **({"publishAt": when.isoformat()} if sched else {}),
                 "selfDeclaredMadeForKids": False,
             },
         }
@@ -131,8 +133,8 @@ def run():
             res = None
             while res is None:
                 _, res = req.next_chunk()
-            r["狀態"], r["影片ID"] = "已發", res["id"]
-            r["備註"] = f"{now:%m-%d %H:%M} 上傳；狀態 {res['status']['privacyStatus']}"
+            r["狀態"], r["影片ID"] = ("已預約" if sched else "已發"), res["id"]
+            r["備註"] = f"{now:%m-%d %H:%M} 上傳；狀態 {res['status']['privacyStatus']}；公開時間 {res['status'].get('publishAt', '-')}"
             print(f"[已發] {r['id']} → https://youtu.be/{res['id']}")
             thumb = f.with_name(f.stem + "_thumb.jpg")  # 長片縮圖（選用）：同名加 _thumb.jpg
             if thumb.exists():
