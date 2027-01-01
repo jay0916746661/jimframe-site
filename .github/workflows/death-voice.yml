@@ -1,7 +1,7 @@
-name: 死神角色配音
+name: 塔羅系列配音
 on:
   push:
-    branches: [death-voice]
+    branches: [tarot-voice]
     paths: [tools/death-voice/**]
 permissions:
   contents: read
@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      matrix: { c: [TE1, TE2, TE3, TE4, TE5, TE6] }
+      matrix: { c: [T1x, T1y, T3x, T3y] }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "tools/death-voice\ntools/free-tts", persist-credentials: false }
