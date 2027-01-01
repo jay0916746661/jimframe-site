@@ -1,0 +1,63 @@
+name: yt-long
+# 每頻道一支長片：只讀 tools/yt-long/queue.csv，跟 main 的 yt-poster 佇列分開
+on:
+  push:
+    branches: [free-tts-night]
+    paths: [tools/yt-long/run.txt]
+concurrency:
+  group: yt-long
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            tools/yt-long/
+            tools/yt-poster/
+            social/yt_long/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-api-python-client google-auth
+      - name: 組回超過 100MB 的檔
+        run: |
+          cd social/yt_long
+          for a in *.mp4.part00; do [ -e "$a" ] || continue; cat "${a%00}"* > "${a%.part00}"; done
+          ls -la
+      - name: 檢查金鑰或上傳
+        env:
+          YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
+          YT_TOKEN_CAMERAKONG: ${{ secrets.YT_TOKEN_CAMERAKONG }}
+          YT_TOKEN_PHILOSOPHY: ${{ secrets.YT_TOKEN_PHILOSOPHY }}
+          YT_TOKEN_MOUNTAINSEA: ${{ secrets.YT_TOKEN_MOUNTAINSEA }}
+          YT_TOKEN_DESSERT: ${{ secrets.YT_TOKEN_DESSERT }}
+          YT_TOKEN_FLOWER: ${{ secrets.YT_TOKEN_FLOWER }}
+          YT_TOKEN_BRAND: ${{ secrets.YT_TOKEN_BRAND }}
+          YT_TOKEN_PERFUME: ${{ secrets.YT_TOKEN_PERFUME }}
+          YT_TOKEN_WEEKEND: ${{ secrets.YT_TOKEN_WEEKEND }}
+          YT_TOKEN_UNTOLD: ${{ secrets.YT_TOKEN_UNTOLD }}
+          YT_TOKEN_PHOTO: ${{ secrets.YT_TOKEN_PHOTO }}
+          YT_TOKEN_ART: ${{ secrets.YT_TOKEN_ART }}
+          YT_TOKEN_COFFEE: ${{ secrets.YT_TOKEN_COFFEE }}
+          YT_TOKEN_JAZZ: ${{ secrets.YT_TOKEN_JAZZ }}
+          YT_TOKEN_GUITAR: ${{ secrets.YT_TOKEN_GUITAR }}
+          YT_TOKEN_SD: ${{ secrets.YT_TOKEN_SD }}
+          YT_TOKEN_ALCOHOL: ${{ secrets.YT_TOKEN_ALCOHOL }}
+          YT_TOKEN_AFTERREADING: ${{ secrets.YT_TOKEN_AFTERREADING }}
+        run: |
+          if grep -q '^check' tools/yt-long/run.txt; then python tools/yt-long/post.py --check; exit 0; fi
+          python tools/yt-long/post.py
+          git config user.name "yt-long"
+          git config user.email "actions@github.com"
+          git add tools/yt-long/queue.csv
+          git diff --cached --quiet && exit 0
+          git commit -q -m "yt-long: 更新上片結果"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin free-tts-night && git push -q origin HEAD:free-tts-night && exit 0; sleep 10; done
+          exit 1
