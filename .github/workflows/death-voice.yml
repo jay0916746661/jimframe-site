@@ -1,0 +1,26 @@
+name: 死神角色配音
+on:
+  push:
+    branches: [death-voice]
+    paths: [tools/death-voice/**]
+permissions:
+  contents: read
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix: { c: [n1, n2, n3, death, fool, mom] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/death-voice, persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q torch==2.8.0 torchaudio==2.8.0 torchcodec==0.7.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q voxcpm==2.0.3 opencc-python-reimplemented
+      - run: python -u tools/death-voice/gen.py ${{ matrix.c }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "dv-${{ matrix.c }}", path: out/, retention-days: 7 }
