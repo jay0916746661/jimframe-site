@@ -115,3 +115,60 @@ j91=K('''0|一張安靜的唱片|A quiet record
 37.02|收藏起來|Save this.
 38.06|下次下雨的晚上|On the next rainy night,
 39.46|放 Come Away with Me|put on Come Away with Me.'''))
+CAP['j95']=K('''0|2011 年|In 2011
+1.16|一位爵士貝斯手打敗了小賈斯汀|a jazz bassist beat Justin Bieber.
+3.74|她是 Esperanza Spalding|She is Esperanza Spalding.
+5.5|一邊彈大貝斯，一邊唱歌|She plays upright bass and sings.
+7.9|那年葛萊美最佳新人|That year’s Best New Artist nominees
+9.8|入圍的還有 Drake 和 Mumford & Sons|included Drake and Mumford & Sons.
+12.68|幾乎所有人都以為獎會是小賈斯汀的|Almost everyone expected Bieber to win.
+15.44|結果念出來的名字|But the name they read out
+17.18|是 Esperanza Spalding|was Esperanza Spalding.
+19.3|她是史上第一個拿下這個獎的爵士樂手|She was the first jazz artist to win it.
+22.1|小賈的粉絲氣到|Angry Bieber fans
+23.94|跑去亂改她的維基百科頁面|vandalized her Wikipedia page.
+26.36|她其實五歲就在樂團拉小提琴|At five she played violin in an orchestra.
+28.76|十幾歲才換成貝斯|She switched to bass in her teens.
+30.9|二十歲時|At twenty
+31.72|她成為柏克萊音樂學院|she became one of the youngest teachers
+33.36|最年輕的老師之一|at Berklee College of Music.
+34.92|收藏起來|Save this.
+36.06|下次有人說爵士沒人聽|Next time someone says no one hears jazz,
+37.98|跟他說這個晚上|tell them about this night.''')
+CAP['j98']=K('''0|電影《進擊的鼓手》裡|In the film Whiplash
+1.44|有一個關於鈸的故事|there’s a story about a cymbal.
+3.22|老師說|The teacher says
+4.26|鼓手 Jo Jones 把鈸丟向 Charlie Parker 的頭|Jo Jones threw one at Charlie Parker’s head.
+8.2|Parker 回家苦練一年|Parker practiced for a year
+10.04|成了史上最偉大的薩克斯風手|and became the greatest saxophonist ever.
+12.98|真實的事情|What really happened
+14.34|發生在 1937 年的堪薩斯城|was in Kansas City, 1937.
+17.1|十六歲的 Parker 在即興聚會上|At a jam session, Parker, 16,
+19.2|彈錯了和弦，亂了拍子|lost the chords and the beat.
+21.46|Jo Jones 把一片鈸丟在地上|Jo Jones dropped a cymbal on the floor.
+23.96|噹的一聲，意思是：你下台吧|Clang. It meant: get off the stage.
+26.88|鈸並沒有砸向他的頭|It was never thrown at his head.
+29.48|那年夏天，Parker 去鄉下打工|That summer he worked out in the country
+31.96|每天抱著唱片苦練|and studied records every day.
+33.76|他回來以後|When he came back
+34.94|整個人像換了一個樂手|he sounded like a different player.
+36.84|收藏起來|Save this.
+37.9|下次看《進擊的鼓手》|Next time you watch Whiplash,
+39.86|記得那面鈸是丟在地上的|remember: the cymbal hit the floor.''')
+CAP['j93']=K('''0|等了四十三年，才又有一張爵士唱片|It took 43 years for another jazz album
+2.9|拿下葛萊美年度專輯|to win Album of the Year at the Grammys.
+5.56|上一張，是 1965 年的 Getz/Gilberto|The last was Getz/Gilberto in 1965.
+8.56|這一張，是 Herbie Hancock 的|This one was Herbie Hancock’s
+10.94|River: The Joni Letters|River: The Joni Letters.
+13.08|唱片裡，大多是歌手 Joni Mitchell 的歌|Most of its songs are by Joni Mitchell.
+16.05|Herbie 找來 Norah Jones、Tina Turner 一起唱|Norah Jones and Tina Turner sang on it.
+19.27|連 Joni Mitchell 本人，也唱了其中一首|Joni Mitchell herself sang one too.
+22.07|2008 年葛萊美|At the 2008 Grammys
+23.97|它和 Kanye West、Amy Winehouse 一起入圍|it was up against Kanye and Amy Winehouse.
+26.81|頒獎人念出名字時|When the name was read out,
+28.55|很多人都愣住了|many were stunned.
+30.05|Herbie 當年六十七歲|Herbie was 67 then.
+32.0|從十一歲就上台彈鋼琴|He had been on stage at the piano since 11.
+33.91|收藏起來|Save this.
+35.17|下次聽 Joni Mitchell|Next time you play Joni Mitchell,
+36.27|也找 Herbie 的版本來聽|try Herbie’s version too.''')

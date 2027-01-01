@@ -45,5 +45,6 @@ J90=[(0,P('j90_orc/0',H('一把吉他\n一整團機器','',y=430,mx=145),NO,fx=.
 S={'j89':J89,'j90':J90}
 try:from jz_ep2 import S2;S.update(S2)
 except ImportError:pass
-S=S[EPX];DU={'j87':42.333333,'j88':46.066667,'j89':43.6,'j90':43.9,'j91':43.3}[EPX];N_={'j87':87,'j88':88,'j89':89,'j90':90,'j91':91}[EPX]
+from jz_ep3 import S3,DU3
+S.update(S3);S=S[EPX];DU={'j87':42.333333,'j88':46.066667,'j89':43.6,'j90':43.9,'j91':43.3,**DU3}[EPX];N_={'j87':87,'j88':88,'j89':89,'j90':90,'j91':91,'j93':93,'j95':95,'j98':98}[EPX]
 if __name__=='__main__':render('x',GOLD,S,CAP[EPX],f'/tmp/w/q_jazz_ep{N_}.mp4',f'/tmp/w/out_{EPX}.mp4','JAZZ 101',DU,stills=f'/tmp/w/st_{EPX}.jpg' if ST else None)
