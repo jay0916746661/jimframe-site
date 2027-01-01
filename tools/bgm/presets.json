@@ -1,11 +1,52 @@
 {
- "p90_swing": {"bpm": 96, "keyscale": "A major", "caption": "instrumental, early 1950s jump blues and swing, warm hollow electric guitar lead with P-90 pickups through a small tube amp, slight breakup, upright walking bass, brushed snare drum, soft rhythm guitar chords, small room, live played feel, relaxed, storytelling"},
- "slow_blues": {"bpm": 72, "keyscale": "E minor", "caption": "instrumental, slow electric blues, expressive clean-to-crunch electric guitar with string bends and vibrato, tube amp, warm bass guitar, soft shuffle drums with brushes, hammond organ pad far behind, intimate, late night, live band in a small room"},
- "tele_twang": {"bpm": 112, "keyscale": "G major", "caption": "instrumental, 1950s country and rockabilly, bright twangy telecaster lead guitar with slapback echo, acoustic rhythm guitar, upright slap bass, light train-beat snare with brushes, cheerful, open road, vintage recording"},
- "surf_reverb": {"bpm": 124, "keyscale": "E minor", "caption": "instrumental, early 1960s surf and spaghetti western, electric guitar drenched in spring reverb with tremolo picking, tremolo arm dips, electric bass, tom-heavy drums, cinematic, mysterious, vintage"},
- "seventies_rock": {"bpm": 88, "keyscale": "A minor", "caption": "instrumental, 1970s blues rock, overdriven les paul style electric guitar riff, warm sustained lead, tight bass guitar, dry roomy drums, analog tape sound, confident, mid-tempo groove"},
- "acoustic_finger": {"bpm": 84, "keyscale": "D major", "caption": "instrumental, solo acoustic steel-string guitar fingerpicking, warm wooden body, close microphone, gentle bass notes with thumb, soft shaker, reflective, documentary storytelling, natural finger noise"},
- "cafe_underdog": {"bpm": 92, "keyscale": "C major", "caption": "instrumental, warm cafe jazz groove, felt upright piano, double bass, brushed drums, soft vibraphone, muted trumpet far behind, determined underdog story building to a bright uplifting ending, layered, live room"},
- "cafe_quiz": {"bpm": 108, "keyscale": "F major", "caption": "instrumental, playful quiz game jazz, pizzicato strings, finger snaps, walking double bass, light brushed drums, rhodes piano, glockenspiel accents, curious and cheerful, layered, clean ending"},
- "cafe_morning": {"bpm": 84, "keyscale": "G major", "caption": "instrumental, gentle hopeful acoustic, nylon guitar, soft piano, warm cello, light shaker, brushed drums entering midway, intimate cafe morning, layered, resolving warm ending"}
+ "p90_swing": {
+  "bpm": 96,
+  "keyscale": "A major",
+  "caption": "instrumental, early 1950s jump blues and swing, warm hollow electric guitar lead with P-90 pickups through a small tube amp, slight breakup, upright walking bass, brushed snare drum, soft rhythm guitar chords, small room, live played feel, relaxed, storytelling"
+ },
+ "slow_blues": {
+  "bpm": 72,
+  "keyscale": "E minor",
+  "caption": "instrumental, slow electric blues, expressive clean-to-crunch electric guitar with string bends and vibrato, tube amp, warm bass guitar, soft shuffle drums with brushes, hammond organ pad far behind, intimate, late night, live band in a small room"
+ },
+ "tele_twang": {
+  "bpm": 112,
+  "keyscale": "G major",
+  "caption": "instrumental, 1950s country and rockabilly, bright twangy telecaster lead guitar with slapback echo, acoustic rhythm guitar, upright slap bass, light train-beat snare with brushes, cheerful, open road, vintage recording"
+ },
+ "surf_reverb": {
+  "bpm": 124,
+  "keyscale": "E minor",
+  "caption": "instrumental, early 1960s surf and spaghetti western, electric guitar drenched in spring reverb with tremolo picking, tremolo arm dips, electric bass, tom-heavy drums, cinematic, mysterious, vintage"
+ },
+ "seventies_rock": {
+  "bpm": 88,
+  "keyscale": "A minor",
+  "caption": "instrumental, 1970s blues rock, overdriven les paul style electric guitar riff, warm sustained lead, tight bass guitar, dry roomy drums, analog tape sound, confident, mid-tempo groove"
+ },
+ "acoustic_finger": {
+  "bpm": 84,
+  "keyscale": "D major",
+  "caption": "instrumental, solo acoustic steel-string guitar fingerpicking, warm wooden body, close microphone, gentle bass notes with thumb, soft shaker, reflective, documentary storytelling, natural finger noise"
+ },
+ "cafe_underdog": {
+  "bpm": 92,
+  "keyscale": "C major",
+  "caption": "instrumental, warm cafe jazz groove, felt upright piano, double bass, brushed drums, soft vibraphone, muted trumpet far behind, determined underdog story building to a bright uplifting ending, layered, live room"
+ },
+ "cafe_quiz": {
+  "bpm": 108,
+  "keyscale": "F major",
+  "caption": "instrumental, playful quiz game jazz, pizzicato strings, finger snaps, walking double bass, light brushed drums, rhodes piano, glockenspiel accents, curious and cheerful, layered, clean ending"
+ },
+ "cafe_morning": {
+  "bpm": 84,
+  "keyscale": "G major",
+  "caption": "instrumental, gentle hopeful acoustic, nylon guitar, soft piano, warm cello, light shaker, brushed drums entering midway, intimate cafe morning, layered, resolving warm ending"
+ },
+ "desert_dread": {
+  "bpm": 70,
+  "keyscale": "D minor",
+  "caption": "instrumental, dark cinematic desert score, deep sub drone, slow heavy frame drums and taiko pulses, breathy bamboo flute, low bowed cello, distant metallic textures, wide reverb, tense slow build, ominous, ancient, no vocals, strong ending"
+ }
 }
