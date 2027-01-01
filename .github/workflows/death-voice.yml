@@ -11,10 +11,10 @@ jobs:
     timeout-minutes: 180
     strategy:
       fail-fast: false
-      matrix: { c: [n1, n2, n3, death, fool, mom] }
+      matrix: { c: [jimA, jimB, jimD, jimL] }
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: tools/death-voice, persist-credentials: false }
+        with: { sparse-checkout: "tools/death-voice\ntools/free-tts", persist-credentials: false }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: |
