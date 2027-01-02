@@ -73,5 +73,15 @@
     "bpm": 72,
     "keyscale": "D major",
     "caption": "instrumental, cinematic documentary finale, intimate felt piano and solo cello, slow warm string swells, soft choir pad without words, gentle glockenspiel, sense of looking back at a long journey, tender and awe-struck, builds to a wide hopeful orchestral bloom then returns to single piano notes"
+  },
+  "cosmos_cold": {
+    "bpm": 70,
+    "keyscale": "D minor",
+    "caption": "instrumental, cinematic science documentary, crystalline glass bells and bowed vibraphone, cold shimmering synth pads, slow sub bass pulse, sparse felt piano, delicate string harmonics, wonder and stillness, gradually opening, high-end film score, clean mix"
+  },
+  "cosmos_quirk": {
+    "bpm": 104,
+    "keyscale": "G minor",
+    "caption": "instrumental, curious playful science documentary, pizzicato strings, muted upright piano ostinato, ticking percussion, warm double bass, light marimba, subtle analog synth, clever mystery mood, building momentum, high-end film score, clean mix"
   }
 }
