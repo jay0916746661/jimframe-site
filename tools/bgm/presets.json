@@ -78,5 +78,15 @@
   "bpm": 76,
   "keyscale": "A minor",
   "caption": "instrumental, tender Edwardian chamber film score, felt piano and solo viola melody, soft harp, clarinet, pizzicato strings, distant celesta, bittersweet and intimate, snow falling stillness in the middle with solo piano, then hopeful warm strings rising at the end, clean recording, no vocals"
+ },
+ "hanged": {
+  "bpm": 84,
+  "keyscale": "E minor",
+  "caption": "instrumental, dark comic Renaissance court mystery, low pizzicato cello and bass, creeping bassoon, baroque guitar, frame drum, glass harmonica, sudden light playful turn halfway with recorder and harpsichord, then a luminous calm ending with choir-like strings and a soft bell, cinematic, clean recording, no vocals"
+ },
+ "card_swap": {
+  "bpm": 118,
+  "keyscale": "G minor",
+  "caption": "instrumental, clever heist caper score, pizzicato strings, upright bass, brushed drums, clarinet and muted trumpet, harpsichord stabs, sneaky detective groove, builds layer by layer, sparkling celesta reveal in the last third, tight final hit, cinematic, clean recording, no vocals"
  }
 }
