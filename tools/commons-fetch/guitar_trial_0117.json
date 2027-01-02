@@ -1,0 +1,174 @@
+{
+ "a0": "audio:electric guitar clean",
+ "a1": "audio:Stratocaster",
+ "a2": "audio:Les Paul guitar",
+ "a3": "audio:Telecaster",
+ "a4": "audio:classical guitar",
+ "a5": "audio:acoustic guitar steel string",
+ "a6": "audio:guitar distortion",
+ "a7": "audio:wah-wah guitar",
+ "a8": "audio:guitar chorus effect",
+ "a9": "audio:guitar tremolo",
+ "a10": "audio:guitar delay effect",
+ "a11": "audio:guitar phaser flanger",
+ "a12": "audio:guitar chord strum",
+ "a13": "audio:electric guitar riff",
+ "a14": "audio:slide guitar",
+ "a15": "audio:twelve-string guitar",
+ "a16": "audio:guitar arpeggio",
+ "tele": [
+  "Fender Telecaster butterscotch guitar",
+  "Fender Telecaster headstock"
+ ],
+ "strat": [
+  "Fender Stratocaster sunburst guitar",
+  "Fender Stratocaster headstock"
+ ],
+ "lp": [
+  "Gibson Les Paul Standard guitar body",
+  "Gibson Les Paul goldtop"
+ ],
+ "sg": [
+  "Gibson SG Standard cherry guitar",
+  "Gibson SG guitar"
+ ],
+ "es335": [
+  "Gibson ES-335 guitar",
+  "Gibson ES-335 cherry"
+ ],
+ "fv": [
+  "Gibson Flying V guitar",
+  "Flying V guitar 1958"
+ ],
+ "exp": "Gibson Explorer guitar",
+ "jag": "Fender Jaguar guitar",
+ "firebird": "Gibson Firebird guitar",
+ "gretsch": "Gretsch White Falcon guitar",
+ "nylon": [
+  "classical guitar close up",
+  "classical guitar bridge nylon strings"
+ ],
+ "dread": [
+  "Martin D-28 guitar",
+  "dreadnought acoustic guitar"
+ ],
+ "pedals": [
+  "guitar effects pedalboard",
+  "guitar pedals"
+ ],
+ "dist": [
+  "Boss DS-1 distortion pedal",
+  "Ibanez Tube Screamer"
+ ],
+ "wah": [
+  "wah-wah pedal Cry Baby",
+  "Vox wah pedal"
+ ],
+ "delay": [
+  "delay guitar pedal",
+  "Roland Space Echo"
+ ],
+ "chorus": [
+  "Boss CE-1 chorus",
+  "chorus guitar pedal"
+ ],
+ "trem": [
+  "Fender amplifier tremolo",
+  "tremolo guitar pedal"
+ ],
+ "amp": [
+  "guitar amplifier Fender Twin Reverb",
+  "Marshall stack amplifier"
+ ],
+ "witch": [
+  "女巫店 台北",
+  "Witch House Taipei"
+ ],
+ "riverside": [
+  "河岸留言",
+  "Riverside Live House Taipei"
+ ],
+ "revolver": [
+  "Revolver Taipei bar",
+  "Revolver 台北 羅斯福路"
+ ],
+ "gongguan": [
+  "公館商圈 羅斯福路",
+  "Gongguan Taipei night"
+ ],
+ "ximen": [
+  "西門紅樓",
+  "Red House Ximending Taipei night"
+ ],
+ "cks": [
+  "Nanmen Roosevelt Road Taipei",
+  "National Theater Taipei night"
+ ],
+ "heping": [
+  "和平東路 台北",
+  "Shida Road Taipei"
+ ],
+ "tpeband": [
+  "Taiwan rock band live concert",
+  "Taipei live house band"
+ ],
+ "gshop": [
+  "guitar shop wall",
+  "guitar store interior",
+  "music store guitars hanging"
+ ],
+ "gals": [
+  "Gibson guitar factory Kalamazoo",
+  "Gibson factory Parsons Street Kalamazoo",
+  "women factory workers World War II woodworking"
+ ],
+ "banner": [
+  "Gibson J-45 1943",
+  "Gibson J-45 guitar",
+  "Gibson L-00 guitar"
+ ],
+ "chimney": "Heritage Guitar Kalamazoo factory",
+ "martin": [
+  "Martin Guitar factory Nazareth",
+  "C. F. Martin factory North Street",
+  "Martin guitar museum Nazareth"
+ ],
+ "nazareth": [
+  "Nazareth Pennsylvania",
+  "Nazareth Pennsylvania Main Street"
+ ],
+ "cfm": [
+  "Christian Frederick Martin guitar maker",
+  "Martin guitar 19th century"
+ ],
+ "luthier": [
+  "luthier workshop guitar",
+  "guitar making bracing"
+ ],
+ "learn": [
+  "beginner guitar lesson",
+  "person playing acoustic guitar at home",
+  "hands playing guitar chords"
+ ],
+ "tuner": [
+  "guitar tuner clip headstock",
+  "guitar tuning pegs"
+ ],
+ "bedroom": [
+  "guitarist bedroom recording",
+  "guitar collection wall"
+ ],
+ "campfire": [
+  "playing guitar campfire",
+  "guitar party friends singing"
+ ],
+ "solo": [
+  "guitarist solo on stage",
+  "rock guitarist live stage"
+ ],
+ "strings": [
+  "guitar strings fretboard close up",
+  "guitar string action fretboard"
+ ],
+ "hands": "acoustic guitar playing close up"
+}

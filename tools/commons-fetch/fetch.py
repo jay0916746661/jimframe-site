@@ -38,6 +38,10 @@ def search(q, limit):
         p = {"titles": q}
     else:
         p = {"generator": "search", "gsrnamespace": 6, "gsrsearch": q + " filetype:bitmap", "gsrlimit": limit}
+    audio = q.startswith("audio:")
+    if audio:
+        p = {"generator": "search", "gsrnamespace": 6, "gsrsearch": q[6:] + " filetype:audio", "gsrlimit": limit}
+        size = {}
     p.update({"action": "query", "format": "json", "prop": "imageinfo",
               "iiprop": "url|extmetadata|size|mime", **size})
     j = {}
@@ -59,7 +63,7 @@ def search(q, limit):
         lic = strip(md.get("LicenseShortName", {}).get("value", ""))
         if not OK.match(lic) or "nc" in lic.lower().split("-"):
             continue
-        if ii.get("width", 0) < 500:
+        if not audio and ii.get("width", 0) < 500:
             continue
         out.append({"title": pg["title"], "thumb": ii.get("thumburl") or ii.get("url"),
                     "page": ii.get("descriptionurl"), "w": ii.get("width"), "h": ii.get("height"),
@@ -93,7 +97,8 @@ def main():
             time.sleep(1.2)
             if not b:
                 continue
-            (d / f"{i}.jpg").write_bytes(b); c["file"] = f"{key}/{i}.jpg"; keep.append(c)
+            ext = "jpg" if c["w"] else c["thumb"].split("?")[0].rsplit(".", 1)[-1]
+            (d / f"{i}.{ext}").write_bytes(b); c["file"] = f"{key}/{i}.{ext}"; keep.append(c)
         meta[key] = keep
         (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
 
