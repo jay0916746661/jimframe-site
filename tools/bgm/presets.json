@@ -68,5 +68,10 @@
     "bpm": 96,
     "keyscale": "G major",
     "caption": "instrumental, cinematic nature documentary score, playful marimba and kalimba ostinato, warm plucked strings, soft hand percussion, water drop textures, round double bass, flute and clarinet fragments, sense of life emerging and growing, organic and curious, blooms into full warm strings, gentle resolved ending"
+  },
+  "cosmos_home": {
+    "bpm": 72,
+    "keyscale": "D major",
+    "caption": "instrumental, cinematic documentary finale, intimate felt piano and solo cello, slow warm string swells, soft choir pad without words, gentle glockenspiel, sense of looking back at a long journey, tender and awe-struck, builds to a wide hopeful orchestral bloom then returns to single piano notes"
   }
 }
