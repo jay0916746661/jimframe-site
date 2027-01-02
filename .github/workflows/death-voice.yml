@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      matrix: { c: [T4z] }
+      matrix: { c: [T6x, T6y, T7x, T7y, T8x, T8y] }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "tools/death-voice\ntools/free-tts", persist-credentials: false }

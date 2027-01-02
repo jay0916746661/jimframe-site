@@ -88,5 +88,15 @@
   "bpm": 118,
   "keyscale": "G minor",
   "caption": "instrumental, clever heist caper score, pizzicato strings, upright bass, brushed drums, clarinet and muted trumpet, harpsichord stabs, sneaky detective groove, builds layer by layer, sparkling celesta reveal in the last third, tight final hit, cinematic, clean recording, no vocals"
+ },
+ "fool_walk": {
+  "bpm": 104,
+  "keyscale": "D major",
+  "caption": "instrumental, playful folk wanderer theme, tin whistle and fiddle, plucked lute, hand drum, upright bass, accordion, mischievous chase in the middle with staccato strings, airy hopeful ending, layered and cinematic, clean recording, no vocals"
+ },
+ "hidden_rams": {
+  "bpm": 92,
+  "keyscale": "C minor",
+  "caption": "instrumental, regal detective puzzle, low brass and timpani, harpsichord, pizzicato strings, bassoon, ticking percussion, builds layer by layer to a proud royal reveal, warm cello ending, cinematic, clean recording, no vocals"
  }
 }
