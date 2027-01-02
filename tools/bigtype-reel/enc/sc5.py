@@ -27,7 +27,7 @@ def both(s,t,T,at=.60):
     if ta>-1+1e-6: a=A*np.array([3.2,2.2,1.5]); a=a+np.array([0,0,0]); x0=np.stack([-5+ (ta+1)*3.4*(.7+.6*Ab)+a[:,0]*.5,a[:,1],a[:,2]],1); 
     if ta>-1+1e-6:
         for j in range(8): pos=np.vstack([pos,x0-np.array([j*.035,0,0])]); col=np.vstack([col,np.tile(np.array([200,200,205.])*(1-j/8)*1.1,(len(x0),1))])
-    return np.clip(dark(s)+pts(s,pos,col,.0,.10,6.3 if not s.V else 7.2,cx,cy,gain=.62,b1=1.0,b2=7),0,300)
+    return np.clip(dark(s)+pts(s,pos,col,.0,.10,6.3 if not s.V else 7.2,cx,cy,gain=1.0,b1=1.0,b2=7),0,300)
 def bec(s,t,T,at=.55):
     """原子速度的分布：溫度降下來，中間突然長出一根尖峰"""
     cx,cy=ctr(s,.52,.58,.49); u=np.clip(t/(T*.86),0,1); n=300; g=np.linspace(-3.2,3.2,n); X,Z=np.meshgrid(g,g); r2=X*X+Z*Z; w=1.55-.75*ease(u/.8); th=np.exp(-r2/(2*w*w))*(.95/w**.6); pk=ease((u-at)/.34); sp=np.exp(-(X**2/(2*.17**2)+Z**2/(2*.23**2)))*2.9*pk; ns=.018*_noise(X*6+t*.6,Z*6,2)*th; Y=th*(1-.45*pk)+sp+ns

@@ -1,0 +1,3 @@
+cd /home/claude/enc/e5; M=/home/claude/jimframe-site/tools/bigtype-reel/enc/mux.sh
+i=0; for t in 瞬間移動 又死又活的貓 陌生人的信 穿過你的鬼 領不到薪水的人 時鐘先生 少打三個數字 大家在哪裡; do i=$((i+1)); until grep -q "${i}V ok" batch.log; do sleep 5; done; P=../final/百科番外_0${i}_$t; [ -f x$i.done ] && continue; bash $M k${i}V.mp4 mix${i}_a.wav mix${i}_b.wav $P
+ffmpeg -nostdin -v error -y -i ${P}_配音配樂版.mp4 -vf scale=720:-2 -c:v libx264 -preset fast -crf 27 -maxrate 800k -bufsize 2000k -c:a aac -b:a 96k -movflags +faststart ../site/www/v/x$i.mp4; ffmpeg -nostdin -v error -y -ss 9 -i ${P}_配音配樂版.mp4 -frames:v 1 -vf scale=360:-2 -q:v 4 ../site/www/v/x$i.jpg; touch x$i.done; done; echo FIN
