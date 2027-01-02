@@ -165,7 +165,7 @@ def s9(f,t,d):
 
 SC=[(s1,4.8,'愚者牌上的這隻動物，兩百多年前，有人說牠是老虎。','Over 200 years ago, someone called it a tiger.',M81),
 (s2,2.8,'你看這張一七八一年的版畫。','Look at this 1781 engraving.',M81),
-(s3,3.0,'男人背著包袱，正拚命往前走。','Bundle on his shoulder, he hurries on.',M81),
+(s3,3.0,'男人背著包袱，正拼命往前走。','Bundle on his shoulder, he hurries on.',M81),
 (s4,3.2,'後面有隻動物，直接往他身上咬。','An animal bites him from behind.',M81),
 (s5,4.2,'書的作者說，那是一隻老虎，代表他的後悔。','The author called it a tiger, a sign of remorse.',M81),
 (s6,3.8,'在一九零九年的版本裡，牠是一隻小狗。',"In the 1909 design, it's a little dog.",M09),
