@@ -1,0 +1,3 @@
+cd /home/claude/enc/e4; M=/home/claude/jimframe-site/tools/bigtype-reel/enc/mux.sh
+i=0; for t in 腦裡的解說員 你決定了嗎 21公克 只剩現在的人 牆上的手 送出去的唱片 主角會死嗎 回到那團火; do i=$((i+1)); until grep -q "${i}V ok" batch.log; do sleep 5; done; P=../final/百科EP4_0${i}_$t; [ -f w$i.done ] && continue; bash $M k${i}V.mp4 mix${i}_a.wav mix${i}_b.wav $P 
+ffmpeg -v error -y -i ${P}_配音配樂版.mp4 -vf scale=720:-2 -c:v libx264 -preset fast -crf 27 -maxrate 800k -bufsize 2000k -c:a aac -b:a 96k -movflags +faststart ../site/www/v/w$i.mp4; ffmpeg -v error -y -ss 9 -i ${P}_配音配樂版.mp4 -frames:v 1 -vf scale=360:-2 -q:v 4 ../site/www/v/w$i.jpg; touch w$i.done; done; echo FIN
