@@ -1,0 +1,1061 @@
+{
+ "t01": {
+  "title": "只看一個角，猜是哪一把吉他",
+  "accent": "#FFD23F",
+  "bgm": "cafe_quiz_117",
+  "lines": [
+   {
+    "zh": "只露一個角，你認得出是哪一把吉他嗎？",
+    "en": "Only one corner showing. Can you name the guitar?",
+    "img": "q3",
+    "big": "只露一角\n猜是哪把琴",
+    "hl": "猜是哪把琴",
+    "cam": [
+     0.34,
+     0.72,
+     3.2,
+     3.6
+    ]
+   },
+   {
+    "zh": "第一題，看琴頭。",
+    "en": "Question one: the headstock.",
+    "img": "q1a",
+    "big": "第一題",
+    "sub": "看琴頭",
+    "gap": 3,
+    "count": 3,
+    "cam": [
+     0.5,
+     0.35,
+     1.25,
+     1.35
+    ]
+   },
+   {
+    "zh": "Telecaster。它的琴頭，比 Strat 小一圈。",
+    "say": "Telecaster。它的琴頭，比 Strat 小一圈。",
+    "en": "A Telecaster. Its headstock is slimmer than a Strat's.",
+    "img": "q1",
+    "mode": "cut",
+    "big": "Telecaster",
+    "sub": "Fender",
+    "cam": [
+     0.5,
+     0.45,
+     1.15,
+     1.05
+    ]
+   },
+   {
+    "zh": "第二題，兩支尖尖的角。",
+    "en": "Question two: two sharp horns.",
+    "img": "q2",
+    "big": "第二題",
+    "sub": "兩支尖角",
+    "gap": 3,
+    "count": 3,
+    "cam": [
+     0.47,
+     0.49,
+     1.75,
+     1.9
+    ]
+   },
+   {
+    "zh": "Gibson SG。一九六一年剛推出的時候，它其實還叫 Les Paul。",
+    "en": "The Gibson SG. In 1961 it launched under the name Les Paul.",
+    "img": "q2",
+    "mode": "reveal",
+    "big": "Gibson SG",
+    "sub": "1961 年推出",
+    "cam": [
+     0.47,
+     0.5,
+     1,
+     1.05
+    ]
+   },
+   {
+    "zh": "第三題，琴身上有這種洞。",
+    "en": "Question three: a hole like this.",
+    "img": "q3",
+    "big": "第三題",
+    "sub": "琴身有這種洞",
+    "gap": 3,
+    "count": 3,
+    "cam": [
+     0.34,
+     0.72,
+     3.2,
+     3.6
+    ]
+   },
+   {
+    "zh": "ES-335。看起來是空心的，中間其實藏著一整塊實木。",
+    "say": "E S 三三五。看起來是空心的，中間其實藏著一整塊實木。",
+    "en": "The ES-335. It looks hollow, but a solid block runs through the middle.",
+    "img": "q3",
+    "mode": "reveal",
+    "big": "ES-335",
+    "sub": "中間藏著實木",
+    "cam": [
+     0.5,
+     0.55,
+     1,
+     1.06
+    ]
+   },
+   {
+    "zh": "你對了幾題？傳給那個說自己很懂吉他的朋友。",
+    "en": "How many did you get? Send it to the friend who says they know guitars.",
+    "img": "end1",
+    "big": "你對了幾題？",
+    "hl": "幾題",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.12
+    ]
+   }
+  ]
+ },
+ "t03": {
+  "title": "五種效果器，一次聽懂",
+  "accent": "#FF7A3D",
+  "bgm": "seventies_rock_117",
+  "lines": [
+   {
+    "zh": "吉他手腳下踩的那一排，到底在幹嘛？",
+    "en": "What do all those pedals on the floor actually do?",
+    "img": "pedals",
+    "big": "腳下那一排\n到底在幹嘛",
+    "hl": "到底在幹嘛",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ]
+   },
+   {
+    "zh": "同一段吉他，換五種效果給你聽。先聽原本的聲音。",
+    "en": "Same guitar, five different effects. First, the clean sound.",
+    "img": "clean",
+    "big": "原本的聲音",
+    "sub": "什麼都沒踩",
+    "gap": 4.2,
+    "demo": "clean",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "原音：Skimel・CC BY 4.0，效果為軟體模擬｜"
+   },
+   {
+    "zh": "破音，把聲音推到爆掉。",
+    "en": "Distortion: push it until it breaks up.",
+    "img": "dist",
+    "num": 1,
+    "big": "破音",
+    "sub": "Distortion",
+    "gap": 4.2,
+    "demo": "dist",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "原音：Skimel・CC BY 4.0，效果為軟體模擬｜"
+   },
+   {
+    "zh": "哇哇，腳一踩，吉他像在說話。",
+    "en": "Wah: rock your foot and the guitar talks.",
+    "img": "wah",
+    "num": 2,
+    "big": "哇哇",
+    "sub": "Wah",
+    "gap": 4.2,
+    "demo": "wah",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "原音：Skimel・CC BY 4.0，效果為軟體模擬｜"
+   },
+   {
+    "zh": "延遲，每個音都有回聲。",
+    "en": "Delay: every note echoes.",
+    "img": "delay",
+    "num": 3,
+    "big": "延遲",
+    "sub": "Delay",
+    "gap": 4.6,
+    "demo": "delay",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "原音：Skimel・CC BY 4.0，效果為軟體模擬｜"
+   },
+   {
+    "zh": "顫音，聲音忽大忽小。",
+    "en": "Tremolo: the volume pulses.",
+    "img": "trem",
+    "num": 4,
+    "big": "顫音",
+    "sub": "Tremolo",
+    "gap": 4.2,
+    "demo": "trem",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "原音：Skimel・CC BY 4.0，效果為軟體模擬｜"
+   },
+   {
+    "zh": "合唱，一把琴，聽起來像好幾把。",
+    "en": "Chorus: one guitar sounds like several.",
+    "img": "chorus",
+    "num": 5,
+    "big": "合唱",
+    "sub": "Chorus",
+    "gap": 4.2,
+    "demo": "chorus",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "原音：Skimel・CC BY 4.0，效果為軟體模擬｜"
+   },
+   {
+    "zh": "你最喜歡幾號？留言告訴我。",
+    "en": "Which number is your favourite?",
+    "img": "pedals2",
+    "big": "你最喜歡\n幾號？",
+    "hl": "幾號？",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.12
+    ]
+   }
+  ]
+ },
+ "t04": {
+  "title": "五種電吉他，一次認得",
+  "accent": "#FF7A3D",
+  "bgm": "tele_twang_117",
+  "lines": [
+   {
+    "zh": "五種電吉他，三十秒一次認得。",
+    "en": "Five electric guitars you'll recognise in thirty seconds.",
+    "img": "wall",
+    "big": "5 種電吉他\n一次認得",
+    "hl": "5 種",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ]
+   },
+   {
+    "zh": "一個缺角，琴身像一塊平平的木板，是 Telecaster。",
+    "en": "One cutaway, flat as a plank: Telecaster.",
+    "img": "tele",
+    "num": 1,
+    "big": "Telecaster",
+    "sub": "一個缺角・平板",
+    "cam": [
+     0.42,
+     0.45,
+     1.5,
+     1.62
+    ]
+   },
+   {
+    "zh": "兩支角，一長一短，是 Stratocaster。",
+    "en": "Two horns, one longer: Stratocaster.",
+    "img": "strat",
+    "num": 2,
+    "big": "Stratocaster",
+    "sub": "兩支角・一長一短",
+    "cam": [
+     0.5,
+     0.55,
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "zh": "一個缺角，琴面微微鼓起來，是 Les Paul。",
+    "en": "One cutaway and a carved, arched top: Les Paul.",
+    "img": "lp",
+    "num": 3,
+    "big": "Les Paul",
+    "sub": "一個缺角・琴面鼓起",
+    "cam": [
+     0.5,
+     0.5,
+     1,
+     1.1
+    ]
+   },
+   {
+    "zh": "兩支尖角，像小惡魔，是 SG。",
+    "say": "兩支尖角，像小惡魔，是 S G。",
+    "en": "Two devil horns: SG.",
+    "img": "sg",
+    "num": 4,
+    "big": "SG",
+    "sub": "兩支尖角",
+    "cam": [
+     0.42,
+     0.6,
+     1.0,
+     1.2
+    ]
+   },
+   {
+    "zh": "兩邊圓圓的，還有兩個像小提琴的孔，是 ES-335。",
+    "say": "兩邊圓圓的，還有兩個像小提琴的孔，是 E S 三三五。",
+    "en": "Round shoulders and violin-style f-holes: ES-335.",
+    "img": "es",
+    "num": 5,
+    "big": "ES-335",
+    "sub": "圓角・兩個 f 孔",
+    "cam": [
+     0.5,
+     0.55,
+     1,
+     1.12
+    ]
+   },
+   {
+    "zh": "存起來，下次看演唱會，你就叫得出台上那把琴的名字。",
+    "en": "Save this. Next concert, you can name the guitar on stage.",
+    "img": "stage",
+    "big": "下次看演唱會\n叫得出名字",
+    "hl": "叫得出名字",
+    "cam": [
+     0.62,
+     0.4,
+     1,
+     1.12
+    ]
+   }
+  ]
+ },
+ "t05": {
+  "title": "在台北，想近距離看吉他手，先記這三家",
+  "accent": "#FF4D5E",
+  "bgm": "slow_blues_117",
+  "lines": [
+   {
+    "zh": "在台北，想坐在離吉他手很近的地方，先記這三家。",
+    "en": "Three Taipei rooms where you sit close to the guitarist.",
+    "img": "live1",
+    "big": "台北 3 個地方\n離吉他手很近",
+    "hl": "3 個地方",
+    "cam": [
+     0.5,
+     0.5,
+     1,
+     1.15
+    ],
+    "tag": "示意・"
+   },
+   {
+    "zh": "河岸留言，在西門紅樓旁邊，開了二十六年，招牌是 Open Jam 之夜。",
+    "en": "Riverside Live House, by the Red House in Ximen: 26 years, known for its open jam nights.",
+    "img": "river",
+    "num": 1,
+    "big": "河岸留言",
+    "sub": "西寧南路 177 號",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.12
+    ],
+    "tag": "河岸留言西門紅樓展演館，2013｜"
+   },
+   {
+    "zh": "Revolver，在中正紀念堂附近，樓下是酒吧，樓上看獨立樂團。",
+    "en": "Revolver, near CKS Memorial Hall: bar downstairs, indie bands upstairs.",
+    "img": "revo",
+    "num": 2,
+    "big": "Revolver",
+    "sub": "中正紀念堂附近",
+    "cam": [
+     0.33,
+     0.72,
+     1.7,
+     1.9
+    ],
+    "tag": "Revolver，2026 年 4 月｜",
+    "dim": 1.9
+   },
+   {
+    "zh": "女巫店，在公館，每週四、五、六，晚上七點半開唱。",
+    "en": "Witch House in Gongguan: live every Thursday to Saturday, 7:30 pm.",
+    "img": "witch",
+    "num": 3,
+    "big": "女巫店",
+    "sub": "週四、五、六 19:30",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.12
+    ],
+    "tag": "鍾玉鳳與 David Chen 於女巫店演出，2016｜"
+   },
+   {
+    "zh": "去之前先看當天的節目表，然後把這支，傳給想一起去的人。",
+    "en": "Check the schedule first, then send this to whoever you'd go with.",
+    "img": "live2",
+    "big": "傳給想\n一起去的人",
+    "hl": "一起去",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.12
+    ],
+    "tag": "西門紅樓夜景，2020｜"
+   }
+  ]
+ },
+ "t06": {
+  "title": "在台北，想摸到好琴，先去這三家",
+  "accent": "#FF4D5E",
+  "bgm": "tele_twang_218",
+  "lines": [
+   {
+    "zh": "在台北，想親手摸到好吉他，先記這三家。",
+    "en": "Three Taipei shops where you can get your hands on good guitars.",
+    "img": "shop1",
+    "big": "台北摸好琴\n先記這 3 家",
+    "hl": "這 3 家",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "示意・"
+   },
+   {
+    "zh": "海國樂器，在晉江街，它就是 Fender 和 Ibanez 的台灣代理。",
+    "en": "Haikuo on Jinjiang Street, the local distributor of Fender and Ibanez.",
+    "img": "sh_a",
+    "num": 1,
+    "big": "海國樂器",
+    "sub": "中正區晉江街 6 號",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.12
+    ],
+    "tag": "示意：Fender 琴頭｜"
+   },
+   {
+    "zh": "阿通伯樂器，在八德路三段的地下一樓。",
+    "en": "ATB Music, in a basement on Bade Road Section 3.",
+    "img": "sh_b",
+    "num": 2,
+    "big": "阿通伯樂器",
+    "sub": "八德路三段 30 號 B1",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.12
+    ],
+    "tag": "八德路三段街景｜"
+   },
+   {
+    "zh": "他，在旅行，和平東路巷子裡，三兄弟開的，爸爸是佛朗明哥吉他老師。",
+    "en": "Guitar To-Go, in a lane off Heping East Road, run by three brothers whose father taught flamenco guitar.",
+    "img": "sh_c",
+    "num": 3,
+    "big": "他，在旅行",
+    "sub": "和平東路二段 96 巷",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.12
+    ],
+    "tag": "和平東路二段街景｜"
+   },
+   {
+    "zh": "想試彈，先問一聲再拿。去之前，也先打電話確認時間。",
+    "en": "Ask before you pick one up, and call ahead for opening hours.",
+    "img": "shop2",
+    "big": "先問一聲\n再拿下來",
+    "hl": "先問一聲",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.12
+    ],
+    "tag": "示意・"
+   },
+   {
+    "zh": "傳給那個，一直說想買吉他的朋友。",
+    "en": "Send it to the friend who keeps saying they'll buy a guitar.",
+    "img": "shop3",
+    "big": "傳給一直說\n想買的朋友",
+    "hl": "想買",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.12
+    ],
+    "tag": "示意・"
+   }
+  ]
+ },
+ "t07": {
+  "title": "你的朋友，是哪一種吉他手？",
+  "accent": "#3DDCC0",
+  "bgm": "cafe_quiz_218",
+  "lines": [
+   {
+    "zh": "你的朋友，是哪一種吉他手？",
+    "en": "Which kind of guitarist is your friend?",
+    "img": "f0",
+    "big": "你的朋友\n是哪一種？",
+    "hl": "哪一種？",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ]
+   },
+   {
+    "zh": "前奏型。每一首歌，都只會前奏。",
+    "en": "The Intro: knows only the intro of every song.",
+    "img": "f1",
+    "num": 1,
+    "big": "前奏型",
+    "sub": "每首都只會前奏",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ]
+   },
+   {
+    "zh": "調音型。調了十分鐘，彈了三十秒。",
+    "en": "The Tuner: ten minutes tuning, thirty seconds playing.",
+    "img": "f2",
+    "num": 2,
+    "big": "調音型",
+    "sub": "調 10 分鐘・彈 30 秒",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ]
+   },
+   {
+    "zh": "器材型。吉他越買越多，會彈的還是那三首。",
+    "en": "The Collector: more guitars, same three songs.",
+    "img": "f3",
+    "num": 3,
+    "big": "器材型",
+    "sub": "琴變多・歌沒變多",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ]
+   },
+   {
+    "zh": "營火型。不管去哪裡玩，最後都是他在伴奏。",
+    "en": "The Campfire: wherever you go, they end up playing along.",
+    "img": "f4",
+    "num": 4,
+    "big": "營火型",
+    "sub": "永遠在伴奏",
+    "cam": [
+     0.16,
+     0.5,
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "zh": "獨奏型。別人還沒唱完，他已經開始 solo。",
+    "en": "The Soloist: starts the solo before the singer is done.",
+    "img": "f5",
+    "num": 5,
+    "big": "獨奏型",
+    "sub": "歌還沒唱完",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ]
+   },
+   {
+    "zh": "直接傳給他，不用說是第幾種。",
+    "en": "Just send it. No need to say which one.",
+    "img": "f6",
+    "big": "直接傳給他\n不用解釋",
+    "hl": "不用解釋",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.12
+    ]
+   }
+  ]
+ },
+ "t08": {
+  "title": "朋友說想學吉他，先問他三件事",
+  "accent": "#3DDCC0",
+  "bgm": "acoustic_finger_117",
+  "lines": [
+   {
+    "zh": "朋友說今年要學吉他，先別急著買，問他三件事。",
+    "en": "A friend wants to learn guitar? Ask three things before buying.",
+    "img": "g0",
+    "big": "想學吉他？\n先問 3 件事",
+    "hl": "3 件事",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ]
+   },
+   {
+    "zh": "想彈什麼歌？想自彈自唱，選木吉他；想玩搖滾，選電吉他。",
+    "en": "What songs? Sing along: acoustic. Rock: electric.",
+    "img": "g1",
+    "num": 1,
+    "big": "想彈什麼歌",
+    "sub": "自彈自唱＝木吉他",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.14
+    ]
+   },
+   {
+    "zh": "怕不怕手痛？尼龍弦比較軟，鋼弦比較硬。",
+    "en": "Worried about sore fingers? Nylon strings are softer than steel.",
+    "img": "g2",
+    "num": 2,
+    "big": "怕不怕手痛",
+    "sub": "尼龍弦比較軟",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.14
+    ]
+   },
+   {
+    "zh": "弦離指板多高？太高會很難按，買的時候，請店家先調好。",
+    "en": "How high are the strings? Too high is hard to press; ask the shop to set it up.",
+    "img": "g3",
+    "num": 3,
+    "big": "弦有多高",
+    "sub": "請店家先調好",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.14
+    ]
+   },
+   {
+    "zh": "買回家以後，不要收進櫃子，放在看得到的地方，才會真的去彈。",
+    "en": "Then keep it out where you can see it, so you'll actually play.",
+    "img": "g4",
+    "big": "放在\n看得到的地方",
+    "hl": "看得到",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.14
+    ]
+   },
+   {
+    "zh": "傳給那個，說今年要學吉他的人。",
+    "en": "Send it to whoever says this is the year.",
+    "img": "g5",
+    "big": "傳給說\n今年要學的人",
+    "hl": "今年要學",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.12
+    ]
+   }
+  ]
+ },
+ "t09": {
+  "title": "一張老照片，拆穿吉他公司說了幾十年的話",
+  "accent": "#F2B544",
+  "bgm": "slow_blues_218",
+  "lines": [
+   {
+    "zh": "一張老照片，拆穿了一家吉他公司，說了幾十年的話。",
+    "en": "One old photo undid a story a guitar company had told for decades.",
+    "img": "k1",
+    "big": "一張老照片\n拆穿的事",
+    "hl": "拆穿",
+    "cam": [
+     0.22,
+     0.5,
+     1.0,
+     1.12
+    ],
+    "tag": "示意：1943 年美國船廠女焊工（不是 Gibson 那張）｜"
+   },
+   {
+    "zh": "Gibson 一直說，二戰那幾年，工廠沒有在做吉他。",
+    "en": "Gibson long said it made no guitars during World War II.",
+    "img": "k2",
+    "big": "「戰爭時\n沒做吉他」",
+    "hl": "沒做吉他",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "Kalamazoo 的 Gibson 老工廠｜"
+   },
+   {
+    "zh": "可是照片裡，有七十幾位女生，就站在工廠門口。",
+    "en": "Yet the photo showed some seventy women outside the factory.",
+    "img": "k3",
+    "big": "70 幾位女生\n站在門口",
+    "hl": "70 幾位",
+    "cam": [
+     0.72,
+     0.5,
+     1.05,
+     1.2
+    ],
+    "tag": "示意：1943 年美國船廠女焊工｜"
+   },
+   {
+    "zh": "法學教授 John Thomas 登報找人，有十二位女士，真的回覆了他。",
+    "en": "Law professor John Thomas placed newspaper ads. Twelve of the women answered.",
+    "img": "k4",
+    "big": "登報找人\n12 位回覆",
+    "hl": "12 位",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "示意：1942 年的報紙印刷｜"
+   },
+   {
+    "zh": "他又翻出當年的出貨帳本，戰爭期間，出貨將近兩萬五千件樂器。",
+    "en": "The shipping ledgers showed almost 25,000 instruments shipped during the war.",
+    "img": "k5",
+    "big": "將近\n25,000 件",
+    "hl": "25,000",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "示意：老帳本｜"
+   },
+   {
+    "zh": "他還拿吉他去照 X 光，發現女生做的那批，木片磨得更薄、更平滑。",
+    "en": "X-rays showed the women's guitars had thinner, smoother wood inside.",
+    "img": "k6",
+    "big": "照 X 光\n磨得更薄",
+    "hl": "更薄",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "示意：Gibson J-45｜"
+   },
+   {
+    "zh": "她們做的琴，被彈了八十年。她們的名字，卻晚了幾十年才有人問。",
+    "en": "Their guitars have been played for eighty years. It took decades for anyone to ask their names.",
+    "img": "k7",
+    "big": "琴留下來了\n名字沒有",
+    "hl": "名字沒有",
+    "cam": [
+     0.5,
+     0.4,
+     1,
+     1.12
+    ],
+    "tag": "Buddy Holly 的 Gibson J-45，1943–44 年製｜"
+   }
+  ]
+ },
+ "t10": {
+  "title": "這間老工廠，因為吉他太紅，才不再做吉他",
+  "accent": "#F2B544",
+  "bgm": "acoustic_finger_218",
+  "lines": [
+   {
+    "zh": "這間老工廠，做了一百多年的吉他，最後是因為吉他太紅，才停下來。",
+    "en": "This old factory built guitars for over a century, and stopped because guitars got too popular.",
+    "img": "m1",
+    "big": "因為太紅\n才停下來",
+    "hl": "太紅",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "Martin 老吉他，約 1845 年與 1859 年製｜"
+   },
+   {
+    "zh": "一八五九年，德國移民 Martin，在美國小鎮 Nazareth，把工廠蓋在自己家旁邊。",
+    "en": "In 1859, German immigrant C. F. Martin built it beside his own house in Nazareth, Pennsylvania.",
+    "img": "m2",
+    "big": "蓋在\n自己家旁邊",
+    "hl": "自己家",
+    "sub": "1859 年",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "創辦人 C. F. Martin｜"
+   },
+   {
+    "zh": "訂單變多，就往旁邊加蓋一塊，蓋了又蓋。",
+    "en": "More orders, another extension. Again and again.",
+    "img": "m3",
+    "big": "不夠用\n就再加蓋",
+    "hl": "再加蓋",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "Nazareth 街景｜"
+   },
+   {
+    "zh": "到了一九六零年代，民謠大流行，老工廠真的塞不下了。",
+    "en": "Then came the 1960s folk boom, and the old place could not keep up.",
+    "img": "m4",
+    "big": "民謠大流行\n塞不下了",
+    "hl": "塞不下了",
+    "cam": [
+     0.5,
+     0.5,
+     1.0,
+     1.15
+    ],
+    "tag": "Peter, Paul and Mary，1963｜"
+   },
+   {
+    "zh": "一九六四年，生產搬到新廠，老房子沒有拆。",
+    "en": "In 1964 production moved to a new plant. The old building stayed.",
+    "img": "m5",
+    "big": "1964\n搬走了",
+    "hl": "1964",
+    "cam": [
+     0.3,
+     0.6,
+     1.0,
+     1.12
+    ],
+    "tag": "1964 年啟用的新廠，2012 年攝｜"
+   },
+   {
+    "zh": "它後來變成一間店，賣木料、零件和工具，讓你自己做一把吉他。",
+    "en": "It became a shop selling wood, parts and tools so you can build your own guitar.",
+    "img": "m6",
+    "big": "換你自己\n做一把",
+    "hl": "自己",
+    "cam": [
+     0.5,
+     0.5,
+     1.1,
+     1.22
+    ],
+    "tag": "示意：製琴工作室｜"
+   },
+   {
+    "zh": "如果是你，會想自己做一把吉他嗎？",
+    "en": "Would you build your own guitar?",
+    "img": "m7",
+    "big": "你會想\n自己做嗎？",
+    "hl": "自己做",
+    "cam": [
+     0.5,
+     0.5,
+     1.08,
+     1.2
+    ],
+    "tag": "示意・"
+   }
+  ]
+ },
+ "t02": {
+  "title": "三段真的錄音，你聽得出是哪一把嗎",
+  "accent": "#FFD23F",
+  "bgm": "seventies_rock_218",
+  "lines": [
+   {
+    "zh": "三段真的吉他錄音，你聽得出是哪一把嗎？",
+    "en": "Three real guitar recordings. Can you tell which is which?",
+    "img": "amp",
+    "big": "閉上眼睛\n聽聲音猜琴",
+    "hl": "聽聲音猜琴",
+    "cam": [
+     0.5,
+     0.5,
+     1,
+     1.15
+    ]
+   },
+   {
+    "zh": "第一題，Telecaster，還是 Les Paul？",
+    "en": "Question one: Telecaster or Les Paul?",
+    "img": "pick1",
+    "big": "第一題",
+    "sub": "Telecaster？Les Paul？",
+    "gap": 6,
+    "demo": "qa",
+    "cam": [
+     0.5,
+     0.5,
+     1,
+     1.15
+    ]
+   },
+   {
+    "zh": "答案是 Telecaster。聲音比較亮，像在你耳邊彈一下。",
+    "en": "Telecaster: brighter, with a snap.",
+    "img": "tele",
+    "mode": "cut",
+    "big": "Telecaster",
+    "sub": "比較亮",
+    "cam": [
+     0.42,
+     0.45,
+     1.5,
+     1.62
+    ],
+    "tag": "錄音：Skimel・CC BY 4.0（Squier Telecaster）｜"
+   },
+   {
+    "zh": "第二題，一樣，Telecaster，還是 Les Paul？",
+    "en": "Question two, same choice.",
+    "img": "pick2",
+    "big": "第二題",
+    "sub": "Telecaster？Les Paul？",
+    "gap": 6,
+    "demo": "qb",
+    "cam": [
+     0.5,
+     0.5,
+     1,
+     1.15
+    ]
+   },
+   {
+    "zh": "這次是 Les Paul。聲音比較厚，比較暖。",
+    "en": "This one is a Les Paul: thicker and warmer.",
+    "img": "lp2",
+    "big": "Les Paul",
+    "sub": "比較厚、比較暖",
+    "cam": [
+     0.5,
+     0.5,
+     1,
+     1.1
+    ],
+    "tag": "錄音：RiverCO・Public domain（Gibson R8，含伴奏）｜"
+   },
+   {
+    "zh": "第三題，這一把，弦是鋼做的，還是尼龍做的？",
+    "en": "Question three: steel strings or nylon?",
+    "img": "pick3",
+    "big": "第三題",
+    "sub": "鋼弦？尼龍弦？",
+    "gap": 6,
+    "demo": "qc",
+    "cam": [
+     0.5,
+     0.5,
+     1,
+     1.15
+    ]
+   },
+   {
+    "zh": "尼龍弦，這是古典吉他。",
+    "en": "Nylon. It's a classical guitar.",
+    "img": "nylon",
+    "big": "古典吉他",
+    "sub": "尼龍弦",
+    "cam": [
+     0.5,
+     0.5,
+     1,
+     1.1
+    ],
+    "tag": "錄音：RiverCO・CC BY-SA 3.0｜"
+   },
+   {
+    "zh": "三題全對的，留言報到。",
+    "en": "Three out of three? Say so in the comments.",
+    "img": "end2",
+    "big": "三題全對\n留言報到",
+    "hl": "留言報到",
+    "cam": [
+     0.5,
+     0.5,
+     1,
+     1.12
+    ]
+   }
+  ]
+ }
+}
