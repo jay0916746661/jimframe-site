@@ -1,122 +1,127 @@
 {
- "p90_swing": {
-  "bpm": 96,
-  "keyscale": "A major",
-  "caption": "instrumental, early 1950s jump blues and swing, warm hollow electric guitar lead with P-90 pickups through a small tube amp, slight breakup, upright walking bass, brushed snare drum, soft rhythm guitar chords, small room, live played feel, relaxed, storytelling"
- },
- "slow_blues": {
-  "bpm": 72,
-  "keyscale": "E minor",
-  "caption": "instrumental, slow electric blues, expressive clean-to-crunch electric guitar with string bends and vibrato, tube amp, warm bass guitar, soft shuffle drums with brushes, hammond organ pad far behind, intimate, late night, live band in a small room"
- },
- "tele_twang": {
-  "bpm": 112,
-  "keyscale": "G major",
-  "caption": "instrumental, 1950s country and rockabilly, bright twangy telecaster lead guitar with slapback echo, acoustic rhythm guitar, upright slap bass, light train-beat snare with brushes, cheerful, open road, vintage recording"
- },
- "surf_reverb": {
-  "bpm": 124,
-  "keyscale": "E minor",
-  "caption": "instrumental, early 1960s surf and spaghetti western, electric guitar drenched in spring reverb with tremolo picking, tremolo arm dips, electric bass, tom-heavy drums, cinematic, mysterious, vintage"
- },
- "seventies_rock": {
-  "bpm": 88,
-  "keyscale": "A minor",
-  "caption": "instrumental, 1970s blues rock, overdriven les paul style electric guitar riff, warm sustained lead, tight bass guitar, dry roomy drums, analog tape sound, confident, mid-tempo groove"
- },
- "acoustic_finger": {
-  "bpm": 84,
-  "keyscale": "D major",
-  "caption": "instrumental, solo acoustic steel-string guitar fingerpicking, warm wooden body, close microphone, gentle bass notes with thumb, soft shaker, reflective, documentary storytelling, natural finger noise"
- },
- "cafe_underdog": {
-  "bpm": 92,
-  "keyscale": "C major",
-  "caption": "instrumental, warm cafe jazz groove, felt upright piano, double bass, brushed drums, soft vibraphone, muted trumpet far behind, determined underdog story building to a bright uplifting ending, layered, live room"
- },
- "cafe_quiz": {
-  "bpm": 108,
-  "keyscale": "F major",
-  "caption": "instrumental, playful quiz game jazz, pizzicato strings, finger snaps, walking double bass, light brushed drums, rhodes piano, glockenspiel accents, curious and cheerful, layered, clean ending"
- },
- "cafe_morning": {
-  "bpm": 84,
-  "keyscale": "G major",
-  "caption": "instrumental, gentle hopeful acoustic, nylon guitar, soft piano, warm cello, light shaker, brushed drums entering midway, intimate cafe morning, layered, resolving warm ending"
- },
- "ic_parlor": {
-  "caption": "warm upright piano in a gentle early 1900s parlor ragtime mood, soft brushed snare, clarinet answering quietly, light and curious, sparse arrangement leaving space for narration, instrumental, no vocals",
-  "bpm": 88,
-  "keyscale": "F major"
- },
- "ic_trench": {
-  "caption": "restrained documentary underscore, muted trumpet, low upright bass, soft snare brushes like a distant march, sparse upright piano, serious but not tragic, plenty of space for narration, instrumental, no vocals",
-  "bpm": 76,
-  "keyscale": "D minor"
- },
- "ic_swing": {
-  "caption": "relaxed 1940s small swing combo, hollow body guitar, walking upright bass, brushed drums, muted trumpet, warm vintage room, understated under narration, instrumental, no vocals",
-  "bpm": 104,
-  "keyscale": "Bb major"
- },
- "ic_lounge": {
-  "caption": "cool 1960s lounge jazz, vibraphone, upright bass, brushed cymbals, soft electric piano, clean and curious science documentary mood, sparse, instrumental, no vocals",
-  "bpm": 96,
-  "keyscale": "G minor"
- },
- "ic_taiwan": {
-  "caption": "nostalgic early 1980s soft pop instrumental, warm electric piano, nylon guitar, round fretless bass, gentle drum machine, tender and homely, sparse, instrumental, no vocals",
-  "bpm": 84,
-  "keyscale": "C major"
- },
- "br_smoke": {
-  "caption": "brooding documentary underscore, low cello drone, slow nylon guitar notes, distant soft bass drum, smoky harbor mood, tense but restrained, plenty of space for narration, instrumental, no vocals",
-  "bpm": 70,
-  "keyscale": "E minor"
- },
- "br_legend": {
-  "caption": "gentle Brazilian nylon string guitar and wooden flute, light pandeiro, curious storytelling mood, early colonial adventure, warm and airy, plenty of space for narration, instrumental, no vocals",
-  "bpm": 92,
-  "keyscale": "D major"
- },
- "br_labor": {
-  "caption": "solemn respectful underscore, solo cello and sparse upright piano, soft low strings, slow and dignified, serious history documentary, plenty of space for narration, instrumental, no vocals",
-  "bpm": 62,
-  "keyscale": "C minor"
- },
- "br_ship": {
-  "caption": "wistful accordion and nylon guitar, soft upright bass, slow waltz, immigrants leaving home by steamship around 1900, hopeful and melancholic, plenty of space for narration, instrumental, no vocals",
-  "bpm": 84,
-  "keyscale": "A minor"
- },
- "br_rail": {
-  "caption": "light Brazilian choro, cavaquinho, clarinet, seven string guitar, brushed pandeiro, moving forward like a steam train, understated, plenty of space for narration, instrumental, no vocals",
-  "bpm": 104,
-  "keyscale": "G major"
- },
- "long_paris": {
-  "bpm": 96,
-  "keyscale": "D minor",
-  "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, Parisian documentary score, musette accordion and nylon guitar, pizzicato strings, double bass, brushed snare, light waltz-like swing, curious, airy, a little mischievous, warm uplifting end"
- },
- "long_impression": {
-  "bpm": 76,
-  "keyscale": "Db major",
-  "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, impressionist chamber music, flowing felt piano arpeggios, harp, flute, soft string quartet, shimmering, morning light, gentle hope, documentary storytelling"
- },
- "long_bigband": {
-  "bpm": 112,
-  "keyscale": "Bb major",
-  "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, 1930s big band swing, plunger-muted trumpet and trombone growls, clarinet and saxophone section, upright piano, walking double bass, brushed drums, elegant late night ballroom, warm vintage recording"
- },
- "long_darkroom": {
-  "bpm": 72,
-  "keyscale": "A minor",
-  "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, intimate mystery documentary score, music box, felt piano, glass harmonica, bowed vibraphone, soft cello, ticking wooden percussion, quiet wonder, slowly opening into warm light"
- },
- "long_bug": {
-  "bpm": 104,
-  "keyscale": "G major",
-  "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, cheerful 1960s lounge pop, twangy electric guitar, vibraphone, electric organ, bouncy bass, hand claps, light drums, whistling melody, sunny road trip, friendly and optimistic"
- }
+  "p90_swing": {
+    "bpm": 96,
+    "keyscale": "A major",
+    "caption": "instrumental, early 1950s jump blues and swing, warm hollow electric guitar lead with P-90 pickups through a small tube amp, slight breakup, upright walking bass, brushed snare drum, soft rhythm guitar chords, small room, live played feel, relaxed, storytelling"
+  },
+  "slow_blues": {
+    "bpm": 72,
+    "keyscale": "E minor",
+    "caption": "instrumental, slow electric blues, expressive clean-to-crunch electric guitar with string bends and vibrato, tube amp, warm bass guitar, soft shuffle drums with brushes, hammond organ pad far behind, intimate, late night, live band in a small room"
+  },
+  "tele_twang": {
+    "bpm": 112,
+    "keyscale": "G major",
+    "caption": "instrumental, 1950s country and rockabilly, bright twangy telecaster lead guitar with slapback echo, acoustic rhythm guitar, upright slap bass, light train-beat snare with brushes, cheerful, open road, vintage recording"
+  },
+  "surf_reverb": {
+    "bpm": 124,
+    "keyscale": "E minor",
+    "caption": "instrumental, early 1960s surf and spaghetti western, electric guitar drenched in spring reverb with tremolo picking, tremolo arm dips, electric bass, tom-heavy drums, cinematic, mysterious, vintage"
+  },
+  "seventies_rock": {
+    "bpm": 88,
+    "keyscale": "A minor",
+    "caption": "instrumental, 1970s blues rock, overdriven les paul style electric guitar riff, warm sustained lead, tight bass guitar, dry roomy drums, analog tape sound, confident, mid-tempo groove"
+  },
+  "acoustic_finger": {
+    "bpm": 84,
+    "keyscale": "D major",
+    "caption": "instrumental, solo acoustic steel-string guitar fingerpicking, warm wooden body, close microphone, gentle bass notes with thumb, soft shaker, reflective, documentary storytelling, natural finger noise"
+  },
+  "cafe_underdog": {
+    "bpm": 92,
+    "keyscale": "C major",
+    "caption": "instrumental, warm cafe jazz groove, felt upright piano, double bass, brushed drums, soft vibraphone, muted trumpet far behind, determined underdog story building to a bright uplifting ending, layered, live room"
+  },
+  "cafe_quiz": {
+    "bpm": 108,
+    "keyscale": "F major",
+    "caption": "instrumental, playful quiz game jazz, pizzicato strings, finger snaps, walking double bass, light brushed drums, rhodes piano, glockenspiel accents, curious and cheerful, layered, clean ending"
+  },
+  "cafe_morning": {
+    "bpm": 84,
+    "keyscale": "G major",
+    "caption": "instrumental, gentle hopeful acoustic, nylon guitar, soft piano, warm cello, light shaker, brushed drums entering midway, intimate cafe morning, layered, resolving warm ending"
+  },
+  "ic_parlor": {
+    "caption": "warm upright piano in a gentle early 1900s parlor ragtime mood, soft brushed snare, clarinet answering quietly, light and curious, sparse arrangement leaving space for narration, instrumental, no vocals",
+    "bpm": 88,
+    "keyscale": "F major"
+  },
+  "ic_trench": {
+    "caption": "restrained documentary underscore, muted trumpet, low upright bass, soft snare brushes like a distant march, sparse upright piano, serious but not tragic, plenty of space for narration, instrumental, no vocals",
+    "bpm": 76,
+    "keyscale": "D minor"
+  },
+  "ic_swing": {
+    "caption": "relaxed 1940s small swing combo, hollow body guitar, walking upright bass, brushed drums, muted trumpet, warm vintage room, understated under narration, instrumental, no vocals",
+    "bpm": 104,
+    "keyscale": "Bb major"
+  },
+  "ic_lounge": {
+    "caption": "cool 1960s lounge jazz, vibraphone, upright bass, brushed cymbals, soft electric piano, clean and curious science documentary mood, sparse, instrumental, no vocals",
+    "bpm": 96,
+    "keyscale": "G minor"
+  },
+  "ic_taiwan": {
+    "caption": "nostalgic early 1980s soft pop instrumental, warm electric piano, nylon guitar, round fretless bass, gentle drum machine, tender and homely, sparse, instrumental, no vocals",
+    "bpm": 84,
+    "keyscale": "C major"
+  },
+  "br_smoke": {
+    "caption": "brooding documentary underscore, low cello drone, slow nylon guitar notes, distant soft bass drum, smoky harbor mood, tense but restrained, plenty of space for narration, instrumental, no vocals",
+    "bpm": 70,
+    "keyscale": "E minor"
+  },
+  "br_legend": {
+    "caption": "gentle Brazilian nylon string guitar and wooden flute, light pandeiro, curious storytelling mood, early colonial adventure, warm and airy, plenty of space for narration, instrumental, no vocals",
+    "bpm": 92,
+    "keyscale": "D major"
+  },
+  "br_labor": {
+    "caption": "solemn respectful underscore, solo cello and sparse upright piano, soft low strings, slow and dignified, serious history documentary, plenty of space for narration, instrumental, no vocals",
+    "bpm": 62,
+    "keyscale": "C minor"
+  },
+  "br_ship": {
+    "caption": "wistful accordion and nylon guitar, soft upright bass, slow waltz, immigrants leaving home by steamship around 1900, hopeful and melancholic, plenty of space for narration, instrumental, no vocals",
+    "bpm": 84,
+    "keyscale": "A minor"
+  },
+  "br_rail": {
+    "caption": "light Brazilian choro, cavaquinho, clarinet, seven string guitar, brushed pandeiro, moving forward like a steam train, understated, plenty of space for narration, instrumental, no vocals",
+    "bpm": 104,
+    "keyscale": "G major"
+  },
+  "long_paris": {
+    "bpm": 96,
+    "keyscale": "D minor",
+    "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, Parisian documentary score, musette accordion and nylon guitar, pizzicato strings, double bass, brushed snare, light waltz-like swing, curious, airy, a little mischievous, warm uplifting end"
+  },
+  "long_impression": {
+    "bpm": 76,
+    "keyscale": "Db major",
+    "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, impressionist chamber music, flowing felt piano arpeggios, harp, flute, soft string quartet, shimmering, morning light, gentle hope, documentary storytelling"
+  },
+  "long_bigband": {
+    "bpm": 112,
+    "keyscale": "Bb major",
+    "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, 1930s big band swing, plunger-muted trumpet and trombone growls, clarinet and saxophone section, upright piano, walking double bass, brushed drums, elegant late night ballroom, warm vintage recording"
+  },
+  "long_darkroom": {
+    "bpm": 72,
+    "keyscale": "A minor",
+    "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, intimate mystery documentary score, music box, felt piano, glass harmonica, bowed vibraphone, soft cello, ticking wooden percussion, quiet wonder, slowly opening into warm light"
+  },
+  "long_bug": {
+    "bpm": 104,
+    "keyscale": "G major",
+    "caption": "instrumental, no vocals, layered, unobtrusive under narration, clean production, cheerful 1960s lounge pop, twangy electric guitar, vibraphone, electric organ, bouncy bass, hand claps, light drums, whistling melody, sunny road trip, friendly and optimistic"
+  },
+  "city_grow": {
+    "bpm": 100,
+    "keyscale": "D major",
+    "caption": "instrumental, hopeful cinematic documentary build, starts sparse with soft felt piano and plucked strings, steady light pulse like a train on rails, marimba pattern, warm cello, brushed drums entering a third of the way, then full strings and gentle synth pads, uplifting, clear final chord ending, no vocals"
+  }
 }

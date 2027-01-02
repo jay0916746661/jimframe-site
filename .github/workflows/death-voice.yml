@@ -1,7 +1,7 @@
 name: 死神角色配音
 on:
   push:
-    branches: [death-voice]
+    branches: [metro-voice]
     paths: [tools/death-voice/**]
 permissions:
   contents: read
@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      matrix: { c: [TE1, TE2, TE3, TE4, TE5, TE6] }
+      matrix: { c: [MT1, MT2, MT3, MT4, MT5, MT6] }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "tools/death-voice\ntools/free-tts", persist-credentials: false }
